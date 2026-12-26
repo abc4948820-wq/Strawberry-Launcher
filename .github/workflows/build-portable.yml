@@ -32,6 +32,18 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
 
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Prepare Gradle wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          sed -i 's/\r$//' packages/app-lib/java/gradlew
+          chmod +x packages/app-lib/java/gradlew
+
       - name: Install Linux build dependencies
         shell: bash
         run: |
@@ -133,7 +145,7 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 180
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix:
         include:
           - arch: arm64
@@ -153,6 +165,18 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: pnpm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Prepare Gradle wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          sed -i 's/\r$//' packages/app-lib/java/gradlew
+          chmod +x packages/app-lib/java/gradlew
 
       - name: Install Rust toolchain and macOS targets
         shell: bash
