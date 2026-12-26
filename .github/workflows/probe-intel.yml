@@ -1,0 +1,15 @@
+name: Probe Intel macOS runner labels
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe13:
+    runs-on: macos-13
+    steps: [{run: echo macos-13 works}]
+  probe26intel:
+    runs-on: macos-26-intel
+    steps: [{run: echo macos-26-intel works}]
+  probe15intel:
+    runs-on: macos-15-intel
+    steps: [{run: echo macos-15-intel works}]
