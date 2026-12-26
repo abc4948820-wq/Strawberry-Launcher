@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: Rinth, Inc. and Modrinth contributors
+# SPDX-License-Identifier: GPL-3.0-only
+
+[files]
+exclude = ["target/", "**/node_modules/"]
+
+# required since Tauri doesn't support TOML v1.1.0
+# and breaks on inline tables with newlines
+[[schemas]]
+toml-version = "v1.0.0"
+path = "tombi://www.schemastore.org/cargo.json"
+include = ["Cargo.toml"]

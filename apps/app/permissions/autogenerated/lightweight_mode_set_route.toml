@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-lightweight-mode-set-route"
+description = "Enables the lightweight_mode_set_route command without any pre-configured scope."
+commands.allow = ["lightweight_mode_set_route"]
+
+[[permission]]
+identifier = "deny-lightweight-mode-set-route"
+description = "Denies the lightweight_mode_set_route command without any pre-configured scope."
+commands.deny = ["lightweight_mode_set_route"]

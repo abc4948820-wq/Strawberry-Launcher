@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-check-symlink-capability"
+description = "Enables the check_symlink_capability command without any pre-configured scope."
+commands.allow = ["check_symlink_capability"]
+
+[[permission]]
+identifier = "deny-check-symlink-capability"
+description = "Denies the check_symlink_capability command without any pre-configured scope."
+commands.deny = ["check_symlink_capability"]

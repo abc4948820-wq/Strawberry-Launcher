@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-allow-symlink-target"
+description = "Enables the allow_symlink_target command without any pre-configured scope."
+commands.allow = ["allow_symlink_target"]
+
+[[permission]]
+identifier = "deny-allow-symlink-target"
+description = "Denies the allow_symlink_target command without any pre-configured scope."
+commands.deny = ["allow_symlink_target"]

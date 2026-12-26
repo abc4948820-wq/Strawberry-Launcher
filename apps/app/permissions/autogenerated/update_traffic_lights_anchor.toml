@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-update-traffic-lights-anchor"
+description = "Enables the update_traffic_lights_anchor command without any pre-configured scope."
+commands.allow = ["update_traffic_lights_anchor"]
+
+[[permission]]
+identifier = "deny-update-traffic-lights-anchor"
+description = "Denies the update_traffic_lights_anchor command without any pre-configured scope."
+commands.deny = ["update_traffic_lights_anchor"]

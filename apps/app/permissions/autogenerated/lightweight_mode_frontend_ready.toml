@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-lightweight-mode-frontend-ready"
+description = "Enables the lightweight_mode_frontend_ready command without any pre-configured scope."
+commands.allow = ["lightweight_mode_frontend_ready"]
+
+[[permission]]
+identifier = "deny-lightweight-mode-frontend-ready"
+description = "Denies the lightweight_mode_frontend_ready command without any pre-configured scope."
+commands.deny = ["lightweight_mode_frontend_ready"]

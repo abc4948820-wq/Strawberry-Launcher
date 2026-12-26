@@ -1,0 +1,7 @@
+{
+  "identifier": "updater",
+  "description": "",
+  "local": true,
+  "webviews": ["main"],
+  "permissions": ["updater:default"]
+}

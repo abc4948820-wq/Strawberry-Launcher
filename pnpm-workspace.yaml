@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Rinth, Inc. and Modrinth contributors
+# SPDX-License-Identifier: GPL-3.0-only
+
+packages:
+  - 'apps/*'
+  - 'packages/*'
+minimumReleaseAge: 10080 # 7 days
