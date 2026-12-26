@@ -1,0 +1,280 @@
+name: Build macOS and Linux portable packages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SQLX_OFFLINE: 'true'
+  AXOLOTL_SKIP_BLOCKBENCH_BUILD: '1'
+  CARGO_HTTP_MULTIPLEXING: 'false'
+  CARGO_HTTP_TIMEOUT: '120'
+  CARGO_PROFILE_RELEASE_LTO: 'false'
+
+jobs:
+  linux:
+    name: Linux x64 portable .deb
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      CARGO_BUILD_JOBS: '4'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install Linux build dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y \
+            libwebkit2gtk-4.1-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            patchelf \
+            xdg-utils \
+            libxdo-dev \
+            libssl-dev \
+            libgtk-3-dev
+
+      - name: Install Rust toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.95.0 --profile minimal
+          rustup default 1.95.0
+          rustc --version
+
+      - name: Install JavaScript dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Apply private build credentials
+        env:
+          STRAWBERRY_CREDENTIALS_JSON: ${{ secrets.STRAWBERRY_CREDENTIALS_JSON }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          credentials = json.loads(os.environ['STRAWBERRY_CREDENTIALS_JSON'])
+
+          replacements = {
+              'packages/app-lib/src/state/minecraft_auth.rs': [
+                  ('"在这里填写你的微软 Azure 应用（客户端）ID"', f'"{credentials["MS_CLIENT_ID"]}"'),
+                  ('"在这里填写你的微软 Azure 应用客户端密钥；如果使用公共客户端可留空"', f'"{credentials["MS_CLIENT_SECRET"]}"'),
+              ],
+              'packages/app-lib/src/api/ai.rs': [
+                  ('"在这里填写你的 GitHub Copilot OAuth Client ID"', f'"{credentials["COPILOT_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 OpenAI/ChatGPT OAuth Client ID"', f'"{credentials["OPENAI_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 xAI/Grok OAuth Client ID"', f'"{credentials["XAI_CLIENT_ID"]}"'),
+              ],
+              'packages/app-lib/src/state/discord.rs': [
+                  ('DiscordIpcClient::new("在这里填写你的 Discord 应用 ID")', f'DiscordIpcClient::new("{credentials["DISCORD_APP_ID"]}")'),
+              ],
+              'packages/app-lib/src/api/third_party_accounts.rs': [
+                  ('const CLIENT_ID: &str = "在这里填写你的第三方账号 OAuth Client ID";', f'const CLIENT_ID: &str = "{credentials["THIRD_PARTY_CLIENT_ID"]}";'),
+              ],
+              'packages/app-lib/src/api/translation.rs': [
+                  ('"在这里填写你的 Google Translate API Key"', f'"{credentials["GOOGLE_TRANSLATE_API_KEY"]}"'),
+              ],
+          }
+
+          for name, pairs in replacements.items():
+              path = Path(name)
+              text = path.read_text(encoding='utf-8')
+              for old, new in pairs:
+                  if old not in text:
+                      raise SystemExit(f'Missing placeholder in {name}')
+                  text = text.replace(old, new, 1)
+              path.write_text(text, encoding='utf-8')
+          PY
+
+      - name: Build Linux .deb
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/axolotl/tauri.mjs build --ci --bundles deb --config tauri-release.conf.json
+
+      - name: Package portable Linux archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          deb="$(find target/release/bundle/deb -maxdepth 1 -name '*.deb' -print -quit)"
+          test -n "$deb"
+          echo "Built package: $deb"
+          mkdir -p dist
+          cp "$deb" dist/StrawberryLauncher.deb
+          cd dist
+          zip -9 'StrawberryLauncher(liunx).zip' 'StrawberryLauncher.deb'
+          unzip -l 'StrawberryLauncher(liunx).zip'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-zip
+          path: dist/StrawberryLauncher(liunx).zip
+          if-no-files-found: error
+          retention-days: 7
+
+  macos:
+    name: macOS ${{ matrix.arch }}
+    runs-on: macos-15
+    timeout-minutes: 180
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - arch: arm64
+            target: aarch64-apple-darwin
+          - arch: x64
+            target: x86_64-apple-darwin
+    env:
+      CARGO_BUILD_JOBS: '2'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install Rust toolchain and macOS targets
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.95.0 --profile minimal
+          rustup default 1.95.0
+          rustup target add aarch64-apple-darwin x86_64-apple-darwin
+          rustc --version
+
+      - name: Install JavaScript dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Apply private build credentials
+        env:
+          STRAWBERRY_CREDENTIALS_JSON: ${{ secrets.STRAWBERRY_CREDENTIALS_JSON }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          credentials = json.loads(os.environ['STRAWBERRY_CREDENTIALS_JSON'])
+
+          replacements = {
+              'packages/app-lib/src/state/minecraft_auth.rs': [
+                  ('"在这里填写你的微软 Azure 应用（客户端）ID"', f'"{credentials["MS_CLIENT_ID"]}"'),
+                  ('"在这里填写你的微软 Azure 应用客户端密钥；如果使用公共客户端可留空"', f'"{credentials["MS_CLIENT_SECRET"]}"'),
+              ],
+              'packages/app-lib/src/api/ai.rs': [
+                  ('"在这里填写你的 GitHub Copilot OAuth Client ID"', f'"{credentials["COPILOT_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 OpenAI/ChatGPT OAuth Client ID"', f'"{credentials["OPENAI_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 xAI/Grok OAuth Client ID"', f'"{credentials["XAI_CLIENT_ID"]}"'),
+              ],
+              'packages/app-lib/src/state/discord.rs': [
+                  ('DiscordIpcClient::new("在这里填写你的 Discord 应用 ID")', f'DiscordIpcClient::new("{credentials["DISCORD_APP_ID"]}")'),
+              ],
+              'packages/app-lib/src/api/third_party_accounts.rs': [
+                  ('const CLIENT_ID: &str = "在这里填写你的第三方账号 OAuth Client ID";', f'const CLIENT_ID: &str = "{credentials["THIRD_PARTY_CLIENT_ID"]}";'),
+              ],
+              'packages/app-lib/src/api/translation.rs': [
+                  ('"在这里填写你的 Google Translate API Key"', f'"{credentials["GOOGLE_TRANSLATE_API_KEY"]}"'),
+              ],
+          }
+
+          for name, pairs in replacements.items():
+              path = Path(name)
+              text = path.read_text(encoding='utf-8')
+              for old, new in pairs:
+                  if old not in text:
+                      raise SystemExit(f'Missing placeholder in {name}')
+                  text = text.replace(old, new, 1)
+              path.write_text(text, encoding='utf-8')
+          PY
+
+      - name: Build macOS app bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/axolotl/tauri.mjs build --ci --bundles app --config tauri-release.conf.json --target "${{ matrix.target }}"
+
+      - name: Upload macOS app bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          app="$(find "target/${{ matrix.target }}/release/bundle/macos" -maxdepth 1 -name '*.app' -print -quit)"
+          test -n "$app"
+          echo "Built app: $app"
+          mkdir -p dist
+          ditto -c -k --keepParent "$app" "dist/macos-${{ matrix.arch }}.zip"
+          unzip -l "dist/macos-${{ matrix.arch }}.zip" | head -20
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-${{ matrix.arch }}
+          path: dist/macos-${{ matrix.arch }}.zip
+          if-no-files-found: error
+          retention-days: 7
+
+  macos-package:
+    name: Package universal macOS app
+    needs: macos
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: macos-arm64
+          path: downloads/arm64
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: macos-x64
+          path: downloads/x64
+
+      - name: Merge architectures and package Apple zip
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p unpacked/arm64 unpacked/x64 dist
+          ditto -x -k downloads/arm64/*.zip unpacked/arm64
+          ditto -x -k downloads/x64/*.zip unpacked/x64
+          arm_app="$(find unpacked/arm64 -maxdepth 1 -name '*.app' -print -quit)"
+          x64_app="$(find unpacked/x64 -maxdepth 1 -name '*.app' -print -quit)"
+          test -n "$arm_app"
+          test -n "$x64_app"
+          app_name="$(basename "$arm_app")"
+          arm_exe="$(find "$arm_app/Contents/MacOS" -maxdepth 1 -type f -perm -111 -print -quit)"
+          x64_exe="$(find "$x64_app/Contents/MacOS" -maxdepth 1 -type f -perm -111 -print -quit)"
+          test -n "$arm_exe"
+          test -n "$x64_exe"
+          exe_name="$(basename "$arm_exe")"
+          ditto "$arm_app" "dist/$app_name"
+          lipo -create "$arm_exe" "$x64_exe" -output "dist/$app_name/Contents/MacOS/$exe_name"
+          lipo -info "dist/$app_name/Contents/MacOS/$exe_name"
+          codesign --force --deep --sign - "dist/$app_name"
+          ditto -c -k --keepParent "dist/$app_name" "dist/StrawberryLauncher(apple).zip"
+          unzip -l "dist/StrawberryLauncher(apple).zip" | head -20
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apple-zip
+          path: dist/StrawberryLauncher(apple).zip
+          if-no-files-found: error
+          retention-days: 7
