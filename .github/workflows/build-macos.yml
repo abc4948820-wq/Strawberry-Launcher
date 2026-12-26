@@ -49,7 +49,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          sed -i 's/\r$//' packages/app-lib/java/gradlew
+          python3 - <<'PY'
+          from pathlib import Path
+          path = Path('packages/app-lib/java/gradlew')
+          path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+          PY
           chmod +x packages/app-lib/java/gradlew
 
       - name: Install Rust toolchain and macOS targets
