@@ -81,10 +81,10 @@
         <array>
             <dict>
                 <key>CFBundleURLName</key>
-                <string>AxolotlLauncher</string>
+                <string>StrawberryLauncher</string>
                 <key>CFBundleURLSchemes</key>
                 <array>
-                    <string>axolotl</string>
+                    <string>strawberry</string>
                 </array>
             </dict>
         </array>
