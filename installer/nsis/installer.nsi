@@ -36,6 +36,7 @@ SetCompressor /SOLID lzma
 !define MUI_FINISHPAGE_TEXT "Strawberry Launcher 已成功安装到您的计算机。$\r$\n$\r$\n点击「完成」退出安装向导。"
 !define MUI_FINISHPAGE_RUN "$INSTDIR\${APP_EXE}"
 !define MUI_FINISHPAGE_RUN_TEXT "运行 Strawberry Launcher"
+!define MUI_UNCONFIRMPAGE_TEXT_TOP "卸载 Strawberry Launcher 会同时删除所有设置和用户数据，包括游戏实例、存档、缓存和登录信息，且无法恢复。"
 
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_DIRECTORY
@@ -130,6 +131,11 @@ Section "Main" SecMain
 SectionEnd
 
 Section "Uninstall"
+  ; Stop the launcher before deleting its settings and game data.
+  nsExec::ExecToLog 'taskkill /F /IM StrawberryLauncher.exe'
+  Pop $0
+  Sleep 500
+
   Delete "$DESKTOP\Strawberry Launcher.lnk"
   Delete "$SMPROGRAMS\Strawberry Launcher\Strawberry Launcher.lnk"
   RMDir "$SMPROGRAMS\Strawberry Launcher"
@@ -159,6 +165,12 @@ Section "Uninstall"
   DeleteRegKey HKCU "Software\StrawberryLauncher"
 
   System::Call 'shell32::SHChangeNotify(i 0x08000000, i 0, i 0, i 0)'
+
+  ; Uninstall always removes every launcher setting and all game/user data.
+  RMDir /r "$APPDATA\com.simplemcserver.strawberrylauncher"
+  RMDir /r "$LOCALAPPDATA\com.simplemcserver.strawberrylauncher"
+  RMDir /r "$APPDATA\StrawberryLauncher"
+  RMDir /r "$LOCALAPPDATA\StrawberryLauncher"
 
   Delete "$INSTDIR\Uninstall.exe"
   RMDir /r "$INSTDIR"
