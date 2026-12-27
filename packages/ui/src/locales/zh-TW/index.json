@@ -4231,5 +4231,716 @@
   },
   "modal.share.twitter": {
     "defaultMessage": "分享到 X"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "清除搜尋"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "這裡還是空的"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "網路未連接"
+  },
+  "browse.retry": {
+    "defaultMessage": "重試"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "The search could not be completed. Check your connection or filters and try again."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "全選（{count}）"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "正在選擇 {completed}/{total}"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "首次發佈時間"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "最近發佈時間"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "專案創建時間"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "專案修改時間"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "項目首次公開時間"
+  },
+  "button.collapse": {
+    "defaultMessage": "收起"
+  },
+  "button.confirm": {
+    "defaultMessage": "確認"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "關閉通知"
+  },
+  "button.expand": {
+    "defaultMessage": "展開"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "取色器"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "染料顏色"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "黑色"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "藍色"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "棕色"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "青色"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "灰色"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "綠色"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "淡藍色"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "淡灰色"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "黃綠色"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "洋紅色"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "橘色"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "粉紅色"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "紫色"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "紅色"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "白色"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "黃色"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "十六進位顏色"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "色相"
+  },
+  "color-picker.open": {
+    "defaultMessage": "選擇顏色"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "最近使用"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "飽和度與亮度"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "飽和度 {saturation}%，亮度 {brightness}%"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "發送命令"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "移除或取代Connector 錯誤中指出的Fabric 模組，改用相容Forge 的替代版本。"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Sinytra Connector 發現不相容的Fabric 模組"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "請釋放實例所在磁碟的空間，然後重試啟動。"
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "磁碟空間不足"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "關閉證據中指出的程序，包括其他啟動器、備份工具或防毒掃描，然後再試一次。"
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "另一個進程正在使用必需文件"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "在修改實例前查看證據以及相關的Minecraft、載入器、Java、圖形或模組版本。"
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "偵測到已知崩潰特徵"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "請安裝Oculus 針對此Minecraft 和Forge 版本所需的Embeddium 版本。"
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus 需要Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "請安裝與已安裝Fabric Loader 和Sodium 版本相容的Indium 版本。"
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "模組需要Indium"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}：{filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "新增"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "已修改"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "已移除"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "新增 {added} 項，移除 {removed} 項，修改 {modified} 項"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "上次成功啟動後模組檔案發生了變化"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "相關Windows 應用程式事件"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "滾動到底部"
+  },
+  "console.log.export": {
+    "defaultMessage": "Save complete log"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Update all"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "The selected content could not be deleted. Try again."
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "The selected content and dependencies could not be deleted. Try again."
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "安裝來源平台"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "內容歸屬"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "本地發現"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "整合套件管理"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "用戶新增"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planet Minecraft"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "無法停用依賴這些內容的項目。請重試以完成刪除。"
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} 項符合· 全部副本：{updates} 項可更新· {disabled} 項已禁用· {missing} 項缺失· {installing} 項處理中"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Scroll to top"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "預覽全部 {count, number} 個副本的更新"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "遊戲目錄"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Axolotl 目錄"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "是，直接添加"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "否，導入其中的實例"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "看起來這是一個.minecraft 資料夾，是否直接將其新增至啟動器？"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "新增.minecraft 資料夾"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "導入實例"
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "The download estimate is unavailable. You can still import."
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Retry"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Skip this instance"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "程式碼編輯器不可用"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "此視圖中沒有相符的文件"
+  },
+  "files.select-view": {
+    "defaultMessage": "選擇此視圖中的全部文件"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "動畫結果預覽"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "使用圖片"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "寬高比"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "自動壓縮"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "無法開啟這張圖片，請選擇其他圖片。"
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} 像素"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "拖曳圖片調整位置。"
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "無法產生裁剪後的圖片，請重試。"
+  },
+  "image-crop.help": {
+    "defaultMessage": "拖曳圖片調整位置。在工作區捲動或使用縮放控制項進行縮放。"
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "保留原圖"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "正在加載圖片…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "原始檔為 {size} MB，常規上限為 {limit} MB。繼續可能會佔用大量記憶體。"
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "保留原圖會保留原始解析度和幀率，動畫可能佔用更多記憶體和CPU。"
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "圖片尺寸為 {width} × {height} 像素，常規上限為 {limit} 百萬像素。繼續可能會佔用大量記憶體。"
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "文件超過常規上限"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "結果預覽"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "裁剪結果預覽：{width} × {height} 像素"
+  },
+  "image-crop.title": {
+    "defaultMessage": "裁切圖片"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "圖片尺寸過大，無法裁剪。"
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "裁切工作區"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "縮放"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "縮放 {percent}%，{width} × {height} 像素"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Close"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Edit"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Colour"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Reset crop"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Delete selected annotation"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Area"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Element"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Eraser mode"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Image editing tools"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "More save options"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Overwrite"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Redo"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Save copy"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Save image"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Size"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Arrow"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Censor"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Crop"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellipse"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Eraser"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Highlight"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Pen"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Rectangle"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Select"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Text"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Undo"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Width"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Fit"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Fit to workspace"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Zoom in"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Zoom out"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Next image"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Previous image"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Loading editor..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Loading more versions…"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "The action could not be completed. Try again."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "在此輸入…"
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "若要確認繼續，請在下方輸入<confirmation-text>{confirmationText}</confirmation-text>："
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "未定義標題"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "繼續"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "此伺服器需要模組內容才能遊玩。接受後將安裝來自Modrinth 所需的檔案。"
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "共享伺服器實例"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>今天與你分享了此實例。"
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "共享實例"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "安裝後遊玩"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}。{text}（第 {count} 次）"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}。{text}"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "複製到剪貼簿"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "複製錯誤詳情以便支持"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "忽略"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "匯出錯誤日誌"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "第一頁"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "跳到頁碼"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "頁碼"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "一次最多可向後跳轉 {count} 頁。"
+  },
+  "pagination.last-page": {
+    "defaultMessage": "最後一頁"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "正在加載頁面…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "專案創建於 {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "首次發佈於 {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "項目修改於 {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "項目首次公開於 {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "最近發佈於 {date}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "沒有符合所選篩選條件的版本。"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "內建"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "可選"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "必要"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "依賴：{project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "搜尋項目…"
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "排除：{projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "移除項目"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "搜尋內容…"
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "包含：{projects}"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "依賴於"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "包含內容"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "然後按下你想讓這個快捷鍵使用的按鍵。"
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "點擊此處開始錄製"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "目前快速鍵"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "鍵盤"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "滑鼠"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "數字鍵"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "功能鍵"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "字母鍵"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "滑鼠鍵"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "導航鍵"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "符號鍵"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "滾輪"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "已被「{label}”佔用。"
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "請同時按住Ctrl/Cmd、Alt 或Shift，或改選功能鍵、導覽鍵。"
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "「{label}”由啟動器保留。"
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "請按下你想使用的按鍵。"
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "正在監聽…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "組合不一致，已重新開始錄製。"
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "修飾鍵"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "後退鍵"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "前進鍵"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "滑鼠左鍵"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "滑鼠中鍵"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "滑鼠右鍵"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "沒有錄製到按鍵。"
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "恢復預設"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "儲存"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Shift"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "滑鼠鍵、滾輪以及與它們組合的按鍵只能在這裡選擇。"
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "設定快速鍵"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "設定&quot;{action}」的快速鍵"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "快捷鍵可用的輸入"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "未設定"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "改用按鍵錄製"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "改用特殊方式選擇"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "已確認，保存後生效。"
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "已確認"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "用於確認組合是否正確錄製。"
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "請再按一次以確認"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "滾輪向下"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "滾輪向上"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "回到頂部"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "查看版本"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Uploaded by"
   }
 }

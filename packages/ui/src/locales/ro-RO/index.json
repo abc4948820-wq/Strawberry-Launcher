@@ -480,7 +480,7 @@
     "defaultMessage": "fișiere"
   },
   "files.item-type.folder": {
-    "defaultMessage": "folder"
+    "defaultMessage": "pliant"
   },
   "files.item-type.folders": {
     "defaultMessage": "foldere"
@@ -564,7 +564,7 @@
     "defaultMessage": "Data Nașterii"
   },
   "form.label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "form.label.first-name": {
     "defaultMessage": "Prenume"
@@ -738,7 +738,7 @@
     "defaultMessage": "Tip de instanță"
   },
   "instances.content-install.loader-label": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Încărcător"
   },
   "instances.content-install.name-label": {
     "defaultMessage": "Nume"
@@ -1293,7 +1293,7 @@
     "defaultMessage": "Descoperi"
   },
   "payment-method.eftpos": {
-    "defaultMessage": "EFTPOS"
+    "defaultMessage": "POS electronic"
   },
   "payment-method.gift-card": {
     "defaultMessage": "Card cadou"
@@ -1305,7 +1305,7 @@
     "defaultMessage": "JCB"
   },
   "payment-method.mastercard": {
-    "defaultMessage": "Mastercard"
+    "defaultMessage": "MasterCard"
   },
   "payment-method.paypal": {
     "defaultMessage": "PayPal"
@@ -1440,13 +1440,13 @@
     "defaultMessage": ""
   },
   "project.about.compatibility.environments.singleplayer": {
-    "defaultMessage": "Singleplayer"
+    "defaultMessage": "Jucător unic"
   },
   "project.about.compatibility.environments.singleplayer-only": {
     "defaultMessage": "Doar singleplayer"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Ediția Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Platforme"
@@ -1482,7 +1482,7 @@
     "defaultMessage": "Alătură-te serverului de Discord"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Cumpără-mi o cafea"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Donează"
@@ -1641,7 +1641,7 @@
     "defaultMessage": "Zuluneză"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} Domnișoară"
   },
   "project.server.region.asia": {
     "defaultMessage": "Asia"
@@ -1731,10 +1731,10 @@
     "defaultMessage": "Afișează"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "O"
   },
   "project.versions.channel.beta.symbol": {
-    "defaultMessage": "B"
+    "defaultMessage": "B."
   },
   "project.versions.channel.release.symbol": {
     "defaultMessage": "R"
@@ -1833,13 +1833,13 @@
     "defaultMessage": "Sursă deschisă"
   },
   "search.filter_type.mod_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Încărcător"
   },
   "search.filter_type.modpack_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Încărcător"
   },
   "search.filter_type.plugin_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Încărcător"
   },
   "search.filter_type.plugin_platform": {
     "defaultMessage": "Platformă"
@@ -1860,7 +1860,7 @@
     "defaultMessage": "Stare"
   },
   "search.filter_type.shader_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Încărcător"
   },
   "search.server_content_type.modpack": {
     "defaultMessage": "Modat"
@@ -1917,7 +1917,7 @@
     "defaultMessage": "Luminos"
   },
   "settings.display.theme.oled": {
-    "defaultMessage": "OLED"
+    "defaultMessage": "OLED-uri"
   },
   "settings.display.theme.preferred-dark-theme": {
     "defaultMessage": "Temă întunecată preferată"
@@ -2088,7 +2088,7 @@
     "defaultMessage": "Genă"
   },
   "tag.category.gui": {
-    "defaultMessage": "GUI"
+    "defaultMessage": "Interfață grafică"
   },
   "tag.category.hardcore-mode": {
     "defaultMessage": "Modul Extrem"
@@ -2136,13 +2136,13 @@
     "defaultMessage": "Micro jocuri"
   },
   "tag.category.minigame": {
-    "defaultMessage": "Minigame"
+    "defaultMessage": "Minijoc"
   },
   "tag.category.minigames": {
     "defaultMessage": "Mini jocuri"
   },
   "tag.category.mmo": {
-    "defaultMessage": "MMO"
+    "defaultMessage": "MMO-uri"
   },
   "tag.category.mobs": {
     "defaultMessage": "Mobi"
@@ -2202,7 +2202,7 @@
     "defaultMessage": "Curse"
   },
   "tag.category.realistic": {
-    "defaultMessage": "Realistic"
+    "defaultMessage": "Realist"
   },
   "tag.category.recording-smp": {
     "defaultMessage": "Înregistrarea SMP"
@@ -2214,7 +2214,7 @@
     "defaultMessage": "Joc de rol"
   },
   "tag.category.rpg": {
-    "defaultMessage": "RPG"
+    "defaultMessage": "RPG-uri"
   },
   "tag.category.screenshot": {
     "defaultMessage": "Captură de ecran"
@@ -2301,7 +2301,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "Folie"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2319,22 +2319,22 @@
     "defaultMessage": "Legacy Fabric"
   },
   "tag.loader.liteloader": {
-    "defaultMessage": "LiteLoader"
+    "defaultMessage": "Încărcător Lite"
   },
   "tag.loader.minecraft": {
-    "defaultMessage": "Resource Pack"
+    "defaultMessage": "Pachet de resurse"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Încărcătorul de moduri al lui Risugami"
   },
   "tag.loader.mrpack": {
-    "defaultMessage": "Modpack"
+    "defaultMessage": "Pachet de modificări"
   },
   "tag.loader.neoforge": {
     "defaultMessage": "NeoForge"
   },
   "tag.loader.nilloader": {
-    "defaultMessage": "NilLoader"
+    "defaultMessage": "Încărcător zero"
   },
   "tag.loader.optifine": {
     "defaultMessage": "OptiFine"
@@ -2343,7 +2343,7 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Hârtie"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2352,10 +2352,10 @@
     "defaultMessage": "Pilota"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Ruptură"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Robinet"
   },
   "tag.loader.sponge": {
     "defaultMessage": "Burete"
@@ -2364,9 +2364,2583 @@
     "defaultMessage": "Shader Vanilla"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Viteză"
   },
   "tag.loader.waterfall": {
     "defaultMessage": "Cascadă"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Anula"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Recunoscut"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Eșuat"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Aşteptare"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Scanare"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Omis"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Recunoscut {done} de {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Scanare {count, plural, one {Fișier #} other {Fișiere #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Această instanță este legată de „{path}&quot;. Modificările vor afecta și fișierele originale."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Instanță partajată"
+  },
+  "badge.release": {
+    "defaultMessage": "Eliberare"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Șterge căutarea"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Nimic aici încă"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Fără conexiune"
+  },
+  "browse.retry": {
+    "defaultMessage": "Încearcă din nou"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Căutarea nu a putut fi finalizată. Verificați conexiunea sau filtrele și încercați din nou."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Selectați tot ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Selectarea {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Ascundeți proiectele selectate"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Spectacol {count, plural, one {Proiect selectat de #} other {Proiecte selectate de #}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Data publicării"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Data actualizării"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Descărcări"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Prima lansare publicată"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Urmăritori"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Ultima versiune publicată"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Jucători"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Proiect creat"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Proiect modificat"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Proiect publicat pentru prima dată"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Relevanţă"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Jocuri verificate"
+  },
+  "button.collapse": {
+    "defaultMessage": "Colaps"
+  },
+  "button.confirm": {
+    "defaultMessage": "Confirma"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Închide notificarea"
+  },
+  "button.expand": {
+    "defaultMessage": "Extinde"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Deschide în browser"
+  },
+  "button.remove": {
+    "defaultMessage": "Elimina"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Comutare la versiune"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Selector de culori"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Culori de colorare"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Negru"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Albastru"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Maro"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Cian"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Gri"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Verde"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Albastru deschis"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Gri deschis"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Lămâie verde"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Magenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Portocale"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Roz"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Violet"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Roşu"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Alb"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Galben"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Culoare hexagonală"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Nuanţă"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Alege culoarea"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Folosit recent"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Saturație și luminozitate"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Saturaţie {saturation}%, luminozitate {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Colaps"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Extinde"
+  },
+  "console.action.share": {
+    "defaultMessage": "Distribuie"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Intrarea comenzii este dezactivată"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Trimiteți o comandă"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Serverul nu rulează"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Exportați contextul erorii"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Reinstalați un driver grafic AMD actual și încercați din nou fără suprapuneri grafice."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Driverul grafic AMD s-a blocat"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Eliminați sau înlocuiți modurile Fabric menționate în eroarea conectorului cu alternative compatibile cu Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Conectorul Sinytra a găsit moduri Fabric incompatibile."
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Eliminați și reinstalați fișierul menționat în dovezi dintr-o sursă de încredere."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Un jar nu a reușit verificarea semnăturii"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Actualizați sau eliminați temporar Mod-ul identificat de dovezile încărcătorului Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric a identificat o eroare specifică a Modului"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Actualizați, reparați sau eliminați temporar Mod-ul identificat de dovezi și de fișierul jar corespunzător."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Un anumit mod a cauzat prăbușirea"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Eliberați spațiu pe unitatea care conține instanța, apoi încercați din nou lansarea sau instalarea."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Discul a rămas fără spațiu liber"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Păstrează o singură versiune compatibilă a fiecărui Mod în folderul mods."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Modurile duplicate sunt instalate"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Eliminați directorul extras din folderul mods și instalați fișierul jar original."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "A fost găsit un Mod extras"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Aplicați modificările de dependențe enumerate în dovezi înainte de a lansa din nou."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric a găsit un Mod incompatibil sau o dependență lipsă."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Examinați dovezile de mai jos și Modurile corespondente din instanța locală."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Diagnostic necunoscut: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Închideți programul menționat în evidență, inclusiv alte programe de lansare, instrumente de backup sau scanări antivirus, apoi încercați din nou."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Un alt proces este utilizarea unui fișier necesar"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Examinați dovezile de eroare Forge și testați modulul numit fără modificări recente."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge a raportat o eroare în joc"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Reparați sau reinstalați încărcătorul Forge pentru această instanță."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Instalarea Forge este incompletă"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Folosiți versiunea Java așteptată de această versiune Forge sau actualizați Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Această versiune Forge este incompatibilă cu runtime-ul Java selectat."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Urmați detaliile de compatibilitate din dovezi și actualizați, eliminați sau înlocuiți Mod-urile conflictuale."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Modurile instalate sunt incompatibile"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Instalați un driver grafic Intel actual sau rulați Minecraft pe o altă placă grafică disponibilă."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Driverul grafic Intel s-a blocat"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Selectați Java 11 sau instalați o versiune Mod compatibilă cu versiunea Java selectată."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Un Mod necesită Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Instalați și selectați un runtime Java pe 64 de biți, apoi încercați din nou lansarea."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "Un runtime Java pe 32 de biți nu poate aloca memoria solicitată."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Folosește un runtime Java compatibil sau instalează o versiune a modului raportat pentru această versiune Java."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Un mod necesită o versiune diferită de Java"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Selectați versiunea majoră Java așteptată de această versiune Minecraft și de mod-loader."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Runtime-ul Java este prea nou pentru această instanță."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Selectați un runtime standard HotSpot Java pentru această versiune Minecraft."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "A fost selectat un JDK runtime în loc de un JRE"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Eliminați argumentul JVM personalizat raportat, apoi lansați din nou instanța."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Argumente JVM nevalide"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Verificați dovezile și versiunile aferente de Minecraft, încărcător, Java, grafică sau Mod înainte de a modifica instanța."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "A fost detectată o semnătură de eroare cunoscută"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Dezactivați pachetul de resurse sau utilizați o versiune cu rezoluție mai mică."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Pachetul de resurse activ este prea mare pentru configurația grafică"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Lansați din nou și evitați să apăsați apăsată combinația de taste depanare manuală-blocare."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Comanda rapidă pentru eroare de depanare a fost declanșată"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Mod potrivit: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Instalați versiunea de dependență necesară sau utilizați o versiune Mod care corespunde acestei versiuni Minecraft."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "O dependență de Mod lipsește sau nu este acceptată"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Instalați versiunea de Embeddium necesară de Oculus pentru această versiune Minecraft și Forge."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus necesită Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Instalați versiunea Indium compatibilă cu încărcătorul Fabric instalat și versiunea Sodium."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Un mod necesită indiu"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Reparați instalarea mod loader-ului și verificați dacă fiecare mod vizează loader-ul instalat."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Lipsește bootstrapul Mixin"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Actualizați sau eliminați Mod-ul corespunzător și verificați dacă versiunile sale de Minecraft și de loader sunt compatibile."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Aplicarea unui mixin Mod nu a reușit."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Faceți o copie de rezervă și eliminați fișierul de configurare numit, astfel încât Mod-ul să îl poată regenera."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Un fișier de configurare Mod nu a putut fi citit."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Redenumiți sau reinstalați fișierul jar Mod folosind un nume de fișier simplu, format din litere latine."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Un nume de fișier Mod conține caractere neacceptate"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Eliminați modurile neutilizate sau împărțiți instalarea în profiluri compatibile mai mici."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Prea multe Mod-uri au depășit limita de ID."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Actualizați Mod-ul numit și verificați dacă sunt instalate toate dependențele necesare."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Un mod nu a reușit să se inițializeze"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Reparați instalarea încărcătorului și verificați dacă fișierele Mod listate corespund acestei versiuni de joc."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Încărcătorul de moduri a raportat o eroare"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Reparați instalația încărcătorului și urmați mesajul de defecțiune afișat în documentele justificative."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Încărcătorul de moduri a eșuat înainte de a identifica un fișier Mod."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Reparați instanța astfel încât profilul său de versiune să conțină o singură instalare Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Profilul de versiune conține mai multe versiuni Forge"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Faceți o copie de rezervă a folderului de configurare, eliminați configurația deteriorată și lăsați Mod-ul să o regenereze."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig nu a putut citi un fișier de configurare"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Reinstalați un driver grafic NVIDIA actual și încercați din nou fără suprapuneri grafice."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Driverul grafic NVIDIA s-a blocat"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Instalați driverul grafic de la producătorul GPU-ului și asigurați-vă că Minecraft utilizează GPU-ul destinat."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL nu este acceptat de driverul grafic activ"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Selectați un runtime Java bazat pe HotSpot, cum ar fi Eclipse Temurin sau runtime-ul Minecraft inclus."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Runtime-ul OpenJ9 selectat este incompatibil."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Instalați o versiune OptiFine compatibilă sau eliminați OptiFine și shader-ul Mod care produce conflicte."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine intră în conflict cu încărcătorul sau Mod-ul instalat."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Eliminați OptiFine sau instalați o versiune compatibilă cu această versiune Minecraft și Forge."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine a împiedicat încărcarea lumii"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Măriți alocarea de memorie a instanței sau eliminați modurile și pachetele de resurse care consumă multă memorie."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft a rămas fără memorie"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Actualizați sau reinstalați driverul grafic și dezactivați suprapunerile conflictuale înainte de a încerca din nou."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Driverul grafic nu a putut seta un format de pixel"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Dezactivați shaderul și pachetele de resurse active, apoi reactivați-le pe rând."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Un shader sau un pachet de resurse a declanșat o eroare grafică"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Eliminați modulul separat Shaders, deoarece OptiFine oferă deja suport pentru shadere."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod și OptiFine sunt instalate împreună"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Reîncercați o dată, apoi verificați Java, instalarea încărcătorului și ieșirea lansatorului pentru o eroare anterioară."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Jocul s-a oprit înainte de a produce un jurnal util"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Folosește o copie de rezervă a lumii sau un editor de lumi pentru a elimina blocul de la coordonatele din evidență."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Un anumit bloc a cauzat accidentul"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Folosește o copie de rezervă a lumii sau un editor de lumi pentru a elimina entitatea de la coordonatele din dovezi."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "O entitate specifică a cauzat accidentul"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Actualizați sau eliminați temporar Modul corespunzător, apoi testați din nou instanța."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Urmărirea stivei indică un Mod instalat"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Actualizați sau eliminați temporar Modurile suspectate și cele compatibile local, apoi încercați din nou."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Raportul de avarie suspectează unul sau mai mulți Moditori"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Rezultatul diagnosticului local #} other {Rezultatele diagnosticului local #}} din {sources, plural, one {Fișier legat de #} other {Fișiere legate de #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Adăugat"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Modificat"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Îndepărtat"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} adăugat, {removed} îndepărtat, {modified} modificat"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Fișierele mod au fost modificate de la ultima lansare reușită"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Problemă # detectată} other {Probleme # detectate}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Evenimente conexe ale aplicației Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Ștergerea acestui fișier jurnal nu poate fi anulată. Sigur doriți să continuați?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Acest lucru este ireversibil"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Ștergeți fișierul jurnal"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Faceți clic pe butonul Redare pentru a începe să primiți jurnale live."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Încă nu există jurnale"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Apasă butonul de pornire pentru a porni serverul!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Bine ați venit pe serverul dumneavoastră Modrinth!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Eroare"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Informații"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Avertiza"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Derulați până jos"
+  },
+  "console.log.export": {
+    "defaultMessage": "Salvați jurnalul complet"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Comutare încadrare linie"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Înfășurare"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Ștergerea fișierului jurnal a eșuat"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Nu s-au putut partaja jurnalele"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Jurnalul este prea mare, așa că au fost încărcați doar ultimii 9 MB."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Eroare necunoscută."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Jurnale de căutare"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Partajați jurnalele"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Actualizați tot"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Dependenţă"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Acest mod este instalat {count, number} ori."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Mod Hardcore"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Încă nu a fost jucat"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Dependență orfană"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Descărcare manuală necesară"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Reveniți la {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Conținutul selectat nu a putut fi șters. Încercați din nou."
+  },
+  "content.confirm-modpack-update.admonition-header": {
+    "defaultMessage": "{action, select, downgrade {Retrogradare} other {Actualizare}} avertizare"
+  },
+  "content.confirm-modpack-update.confirm-button": {
+    "defaultMessage": "{action, select, downgrade {Retrogradare} other {Actualizare}} pachet de mod-uri"
+  },
+  "content.confirm-modpack-update.header": {
+    "defaultMessage": "{action, select, downgrade {Retrogradare} other {Actualizare}} pachet de mod-uri"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Acest conținut este necesar pentru alte tipuri de conținut"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Afectat {count, plural, one {proiect} other {proiecte}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Unele proiecte selectate sunt instalate ca dependențe. Ștergerea lor ar putea deteriora {context} sau să oprească încărcarea corectă a conținutului dependent."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "exemplu"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "server"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Șterge oricum"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Conținutul și dependențele selectate nu au putut fi șterse. Încercați din nou."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Şterge {count, number} {itemType} oricum"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Ștergere"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Dezactivați persoanele dependente după ștergere"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Conținutul dependent poate să nu se încarce sau se poate dezactiva automat"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Al tău {context} se poate bloca, poate refuza să pornească sau se poate comporta neașteptat"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Avertisment privind dependența"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} este instalat ca o dependență. Ștergerea acesteia ar putea deteriora {context} sau să oprească încărcarea corectă a conținutului dependent."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Ce se întâmplă?"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Duplicate"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Autor"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Clar"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Mediu"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Client"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Client și server"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Server"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Jucător unic"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Fișiere externe"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Fișier extern"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Proiect online"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Sursa de instalare"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Încărcător"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Alte"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Apăsați lung pentru a reseta filtrele"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Sursă deschisă"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Sursă închisă"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Sursă deschisă"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Proprietatea privind conținutul"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Descoperit local"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Pachet gestionat"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Utilizator adăugat"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Căutare..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Selectați tot"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planeta Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Filtra"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filtru ({count, number} activ)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Necunoscut"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "Răsfoiți conținutul"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Conținutul dependent nu a putut fi dezactivat. Încercați din nou să finalizați ștergerea."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} potrivire · Toate copiile: {updates} actualizări · {disabled} dizabil · {missing} lipsă · {installing} în curs"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "Răsfoiți sau încărcați {contentType} pentru a începe"
+  },
+  "content.page-layout.empty.no-content-installed": {
+    "defaultMessage": "Niciun conținut instalat"
+  },
+  "content.page-layout.failed-to-load": {
+    "defaultMessage": "Nu s-a putut încărca conținutul"
+  },
+  "content.page-layout.no-content-found": {
+    "defaultMessage": "Nu s-a găsit niciun conținut."
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Fixează vizualizarea curentă"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Resetare vizualizare"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Derulați în sus"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Căutare {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "Nume de fișiere"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Nume fișier AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Nume fișier ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Numele proiectului AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Numele proiectului ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Anulează fixarea vizualizării curente"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Revizuirea actualizărilor pentru toți {count, number} copii"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Vizualizați dependențele"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Vizualizați opțiunile"
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Ștergere {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Dezactivare {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Activare {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Actualizare {count, number} {contentType}"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "Import {count, plural, one {Instanță #} other {Instanțe #}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Se verifică compatibilitatea..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Verificare nereușită {loader} compatibilitate."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "O versiune compatibilă va fi selectată înainte de descărcare."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Încărcătoare suplimentare"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Nu s-a putut verifica compatibilitatea OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine necesită OptiFabric, dar nu este disponibilă nicio versiune compatibilă."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Încărcătorul de moduri selectat nu este compatibil cu această versiune de joc."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Selectați o versiune a jocului pentru a verifica compatibilitatea."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Nu este compatibil {loader} versiunea este disponibilă pentru această versiune de joc."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "Număr de versiune"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "Selectați numărul de versiune"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "Căutați numărul de versiune..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "Încărcător de conținut"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Directorul de jocuri"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Directorul Axolotl"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Aprilie păcăleli"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Vechi"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Eliberare"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Instantaneu"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Nu s-au putut încărca versiunile jocului"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Nicio versiune de joc nu este compatibilă cu acest încărcător"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "Selectați versiunea jocului"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "Caută versiunea jocului..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "Eliminare pictogramă"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "Selectați pictograma"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "Cele mai recente"
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Nu s-a putut verifica compatibilitatea încărcătorului"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Nu sunt disponibile astfel de versiuni"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Acest încărcător nu este compatibil cu versiunea de joc selectată."
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "Introduceți numele instanței"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Se va instala: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Trageți și plasați folderele de lansare, fișierele modpack sau folderele .minecraft pentru a importa o instanță cu un singur clic"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Selectați fișierul de importat"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Importați un fișier modpack sau o arhivă de lansare"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Selectați folderul pentru import"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Importați un folder de lansare sau un folder .minecraft"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "O instanță este o configurație Minecraft cu un încărcător, o versiune și moduri specifice."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Începeți de la zero alegând un încărcător și o versiune de joc."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "Configurare personalizată"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "Importați o instanță din Prism, CurseForge sau similar."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "Importați instanța"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Răsfoiți pachetele de mod-uri pe Modrinth sau importați unul dintr-un fișier."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "Instalați pachetul de mod-uri"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Minecraft clasic fără moduri sau pluginuri."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "Vanilie Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "Selectați tipul de instalare"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Alegeți tipul de instanță"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Selectați tipul de lume"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Alegeți pachetul de mod-uri"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "Creați o instanță"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "Creează o lume"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Importați instanța"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Pachet de date"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Instalați un pachet de date într-o salvare"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Scanează un folder .minecraft pentru a crea instanțe"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "Lansatorul HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Exemplu"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Importați instanțele Minecraft dintr-un alt lansator"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Lansator"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Instalați un mod JAR într-o instanță Minecraft"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Pachet de modificări"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Creați o nouă instanță dintr-un modpack"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Pachet de resurse"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Instalați un pachet de resurse într-o instanță"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Schematic"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Importați o schemă Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Pachet Shader"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Instalați un pachet de shadere pe o instanță"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Salvare mondială"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Importați o salvare mondială într-o instanță"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Anula"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Ce pot să scap?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Da, adaugă folderul"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Nu, importă instanțe"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Acesta pare a fi un folder .minecraft. Vrei să îl adaugi direct în lansator?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Adăugați folderul .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Importă asta ca altceva"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "În ce format doriți să importați asta?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Anula"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Creați o instanță nouă..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Instala"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Nu au fost găsite instanțe de joc"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Căutați instanțe..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Instala {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Importați instanțe"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Anula"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Deselectați tot"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Import ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Nu au fost găsite instanțe de joc"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Selectați tot"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} selectat"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Scanat {count} instanțe în {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Importați instanțe din {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Anula"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Confirma"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Definit de utilizator"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "De obicei, nu ar trebui să îl personalizați, decât dacă sunteți sigur că a fost detectat incorect."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Detectare..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Estimarea pentru descărcare nu este disponibilă. Puteți totuși importa."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Versiunea jocului"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Calea versiunii"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Calea de import"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Exemplu"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Comutare la {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Cele mai recente"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Încărcător"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Încărcătorul nu este recunoscut. Este posibil ca modurile să nu se încarce corect."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Versiunea încărcătoarei"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Versiunea încărcătorului nu a fost detectată. Va fi utilizată o versiune personalizată."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Lipsește"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Nu este disponibilă nicio cale de import"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Următorul"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Indisponibil"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Estimarea importului a eșuat"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Resetează modificările"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Reîncercați"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Rădăcină"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Rădăcină în timpul rulării"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Căutați versiuni de joc"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Căutați versiuni de încărcător"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Selectați versiunea jocului"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Selectați instanța"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Selectați versiunea încărcătorului"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Sari peste această instanță"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Estima"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Cache"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Cache-ul Axolotl"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} fișiere"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Reutilizare"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Reutilizare locală"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Migra"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Necesită migrare"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Descărcare"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Necesită descărcare"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Importarea {n} instanță(i)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Nerecunoscut"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "Nu"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "Număr permanent"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "Neidentificat"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "Cu atribuire"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "Cu atribuire și sursă"
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "Da"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "Extras rezumat"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "Suprascriere"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "Va suprascrie<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "Peste 100 de fișiere vor fi suprascrise dacă continuați cu extragerea; iată câteva dintre ele."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Următoarele {count} Fișierele există deja pe serverul dvs. și vor fi suprascrise dacă continuați cu extragerea."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} suprascris"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "Fișierele vor fi suprascrise"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Ștergeți mai multe elemente"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Elementele selectate vor fi șterse definitiv. Această acțiune nu poate fi anulată."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Ștergere {count} articole"
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "Ștergeți fișierul"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Modificați fișiere într-o instanță partajată legată la „{path}&quot;. Modificările vor afecta instanța originală."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Instanță partajată"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "Acest fișier va fi șters definitiv. Această acțiune nu poate fi anulată."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Acest folder și tot conținutul său vor fi șterse definitiv. Această acțiune nu poate fi anulată."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Editorul de cod nu este disponibil"
+  },
+  "files.editor.failed-to-open-text": {
+    "defaultMessage": "Nu s-a putut încărca conținutul fișierului."
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "Nu s-a putut deschide fișierul"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "Comutare înlocuire"
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "Adresa URL a jurnalului a fost copiată"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "Nu s-a putut salva fișierul."
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Fișierul jurnal este prea mare, așa că au fost încărcați doar ultimii 9 MB."
+  },
+  "files.error.go-to-home": {
+    "defaultMessage": "Accesați folderul principal"
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "Imaginea este prea mare pentru a fi vizualizată (max. {maxDimension}x{maxDimension} pixeli)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "Fișier imagine nevalid sau gol."
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "Nu s-a putut încărca imaginea"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "Imagine vizualizată"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "Eroare la rularea simulației"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "Funcționarea fără funcționare a eșuat"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "Nu există fișiere sau foldere."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Niciun fișier nu corespunde acestei vizualizări"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "Calea de destinație"
+  },
+  "files.navbar.home": {
+    "defaultMessage": "Acasă"
+  },
+  "files.navbar.new-file": {
+    "defaultMessage": "Fișier nou"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "Dosar nou"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "Căutare fișiere"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Jurnal de partajare"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "Redenumire {name}"
+  },
+  "files.rename-modal.new-name-label": {
+    "defaultMessage": "Nume nou"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {Articol #} other {Articole #}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Dosarul părinte"
+  },
+  "files.select-view": {
+    "defaultMessage": "Selectați toate fișierele din această vizualizare"
+  },
+  "files.table-header.created": {
+    "defaultMessage": "Creat"
+  },
+  "files.table-header.modified": {
+    "defaultMessage": "Modificat"
+  },
+  "files.table-header.name": {
+    "defaultMessage": "Nume"
+  },
+  "files.table-header.size": {
+    "defaultMessage": "Dimensiune"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "Aveți modificări nesalvate care se vor pierde dacă plecați. Doriți să le salvați înainte de a pleca?"
+  },
+  "files.unsaved-changes-modal.discard": {
+    "defaultMessage": "Aruncați"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "Modificări nesalvate"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Mai multe categorii CurseForge"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Previzualizare animată a rezultatului"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Folosește imaginea"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Raport de aspect"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Compresie automată"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Această imagine nu a putut fi deschisă. Alegeți o altă imagine."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Trageți imaginea pentru a o repoziționa."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Imaginea decupată nu a putut fi creată. Încercați din nou."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Trageți imaginea pentru a o repoziționa. Derulați peste spațiul de lucru sau utilizați controlul zoom pentru a mări."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Păstrați originalul"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Se încarcă imaginea…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Sursa este {size} MB; limita obișnuită este {limit} MB. Continuarea poate utiliza multă memorie."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Opțiunea „Păstrează originalul” păstrează rezoluția și rata de cadre pe secundă a sursei; animația poate utiliza mai multă memorie și procesor."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Imaginea este {width} × {height} pixeli; limita obișnuită este {limit} megapixeli. Continuarea poate utiliza multă memorie."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Acest fișier este mai mare decât limita obișnuită"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Previzualizare rezultat"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Previzualizare rezultat decupat, {width} de {height} pixeli"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Decupează imaginea"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Această imagine este prea mare pentru a fi decupată."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Spațiul de lucru decupat"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoom {percent}%, {width} × {height} pixeli"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Aproape"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Edita"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Culoare"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Resetați decuparea"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Ștergeți adnotarea selectată"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Zonă"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Element"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Mod radieră"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Instrumente de editare a imaginilor"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Mai multe opțiuni de salvare"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Suprascriere"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Refaceți"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Salvați copia"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Salvați imaginea"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Dimensiune"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Săgeată"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Cenzura"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Cultivare"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Elipsă"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Radieră"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Evidențiați"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Stilou"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Dreptunghi"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Selecta"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Text"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Anula"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Lăţime"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Potrivire"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Potrivit pentru spațiul de lucru"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Măriți"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Micșorare"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Imaginea următoare"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Imaginea anterioară"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "Versiunea de căutare..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "Selectați versiunea"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "Selectați versiunea jocului"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "Selecta {loader} versiune"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "Selectați platforma"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "Confirma"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "Schimbarea la {gameVersion} va modifica următorul conținut de pe serverul dumneavoastră."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "Revizuirea modificărilor de conținut"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "Editați instalarea"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "Nu recomandăm editarea setărilor de instalare după instalarea conținutului. Dacă doriți să le editați, fiți precauți, deoarece acest lucru poate cauza probleme."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "Nu recomandăm editarea setărilor de instalare după instalarea conținutului. Dacă doriți să le editați, resetați serverul."
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "Corecție automată"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "Schimbați încărcătorul"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "Dezactivați conflictele"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "Când schimbăm versiunea jocului, putem fie să dezactivăm conținutul instalat incompatibil, fie să încercăm să rezolvăm incompatibilitățile."
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "Avertisment de incompatibilitate"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "Conținut incompatibil instalat"
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "La schimbarea încărcătorului, tot conținutul instalat va fi dezactivat. Vă recomandăm să resetați serverul."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "Schimbarea încărcătorului este distructivă"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Legat {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "pachet de mod-uri"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "proiect de server"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} versiune"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Nu s-au putut încărca versiunile încărcătoarei"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Acest încărcător nu este compatibil cu versiunea de joc selectată."
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "Va trebui să resetați serverul pentru a schimba încărcătorul."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Reinstalarea modpack-ului resetează {type} conținutul la starea sa originală, eliminând orice modificări sau conținut pe care l-ați adăugat."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "Reinstalați pachetul de moduri"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "Reinstalarea modpack-ului"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "Eliminat (incompatibil)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "Reinstalează dependențele Minecraft și verifică dacă există corupții. Aceasta ar putea rezolva problemele dacă jocul nu se lansează din cauza unor erori legate de launcher."
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "Instanță de reparare"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "Reinstalează încărcătorul și dependențele Minecraft fără a șterge conținutul. Acest lucru ar putea rezolva problemele dacă serverul nu pornește corect."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "Repararea serverului"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "Economisire..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "Caută versiunea jocului..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "exemplu"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "instanță"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "server"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "serverului"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "Deconectare"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Deconectarea definitivă deconectează acest lucru {type} din {projectType} proiect, permițându-vă să schimbați încărcătorul și versiunea Minecraft, dar nu veți primi actualizări viitoare."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Repararea reinstalează încărcătorul și dependențele Minecraft fără a șterge conținutul. Acest lucru ar putea rezolva problemele dacă serverul nu pornește corect."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Se încarcă editorul..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Se încarcă mai multe versiuni…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Găsiți versiunea compatibilă"
+  },
+  "label.server-only": {
+    "defaultMessage": "Numai server"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Acțiunea nu a putut fi finalizată. Încercați din nou."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Scrieți aici..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Pentru a confirma că doriți să continuați, tastați<confirmation-text>{confirmationText}</confirmation-text>de mai jos:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Niciun titlu definit"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Continuă"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Acest server necesită conținut modificat pentru a fi utilizat. Acceptați instalarea fișierelor necesare de la Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Instanță de server partajată"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>am împărtășit acest exemplu cu tine astăzi."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Instanță partajată"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Instalează pentru a juca"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} selectat"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Apariția #} other {Apariții #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Linkul a fost copiat în clipboard"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "Cod QR copiat în clipboard"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Text copiat în clipboard"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Copierea a eșuat"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Copiați codul QR"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Copiați textul"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Trimiteți ca e-mail"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Distribuie pe Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Deschide linkul în browser"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Deschide într-o filă nouă"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Distribuie pe Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Distribuie"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Distribuie pe X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Copiați în clipboard"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Copiați detaliile erorii pentru asistență"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Închide"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Exportați jurnalele de erori"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Încărcare"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Prima pagină"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Mergi la pagină"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Pagină"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "O săritură acoperă până la {count, plural, one {Pagina #} other {Pagini #}} înainte."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Ultima pagină"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Se încarcă pagina…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Proiect creat {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Prima lansare publicată {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Proiect modificat {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Proiect publicat pentru prima dată {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Ultima versiune publicată {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Schematic} other {Scheme}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Scheme"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {schematic} other {scheme}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Platformă} other {Platforme}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "N / A"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Necunoscut"
+  },
+  "project.server.language.be": {
+    "defaultMessage": "Belarusă"
+  },
+  "project.server.language.bg": {
+    "defaultMessage": "bulgar"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "Bengaleză"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "Bosniac"
+  },
+  "project.server.language.ca": {
+    "defaultMessage": "catalan"
+  },
+  "project.server.language.cs": {
+    "defaultMessage": "ceh"
+  },
+  "project.server.language.da": {
+    "defaultMessage": "danez"
+  },
+  "project.server.language.de": {
+    "defaultMessage": "german"
+  },
+  "project.server.language.el": {
+    "defaultMessage": "Greacă"
+  },
+  "project.server.language.en": {
+    "defaultMessage": "Engleză"
+  },
+  "project.server.language.eo": {
+    "defaultMessage": "esperanto"
+  },
+  "project.server.language.es": {
+    "defaultMessage": "Spaniolă"
+  },
+  "project.server.language.et": {
+    "defaultMessage": "Estonia"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "Bască"
+  },
+  "project.server.language.fa": {
+    "defaultMessage": "persană"
+  },
+  "project.server.language.fi": {
+    "defaultMessage": "finlandeză"
+  },
+  "project.server.language.fr": {
+    "defaultMessage": "franceză"
+  },
+  "project.server.language.ga": {
+    "defaultMessage": "irlandez"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "Galiciană"
+  },
+  "project.server.language.he": {
+    "defaultMessage": "Ebraică"
+  },
+  "project.server.language.hi": {
+    "defaultMessage": "hindi"
+  },
+  "project.server.language.hr": {
+    "defaultMessage": "croat"
+  },
+  "project.server.language.hu": {
+    "defaultMessage": "Maghiară"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "armean"
+  },
+  "project.server.language.id": {
+    "defaultMessage": "Indoneziană"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "islandez"
+  },
+  "project.server.language.it": {
+    "defaultMessage": "italian"
+  },
+  "project.server.language.ja": {
+    "defaultMessage": "japonez"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "georgian"
+  },
+  "project.server.language.kk": {
+    "defaultMessage": "Kazahă"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "Khmer"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "Kannada"
+  },
+  "project.server.language.ko": {
+    "defaultMessage": "coreean"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "Lao"
+  },
+  "project.server.language.lt": {
+    "defaultMessage": "lituanian"
+  },
+  "project.server.language.lv": {
+    "defaultMessage": "Letonă"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "macedonean"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "Malayalam"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "mongol"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "Marathi"
+  },
+  "project.server.language.ms": {
+    "defaultMessage": "Malaeziană"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "Birmanez"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "Nepaleză"
+  },
+  "project.server.language.nl": {
+    "defaultMessage": "Olandeză"
+  },
+  "project.server.language.no": {
+    "defaultMessage": "norvegian"
+  },
+  "project.server.language.sr": {
+    "defaultMessage": "sârb"
+  },
+  "project.server.language.ta": {
+    "defaultMessage": "Tamilă"
+  },
+  "project.server.language.te": {
+    "defaultMessage": "Telugu"
+  },
+  "project.server.language.yo": {
+    "defaultMessage": "Yoruba"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Versiuni de joc"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Canale"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Comutare filtru pentru {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Nicio versiune nu corespunde filtrelor selectate."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "Încărcător de moduri"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Descărcări"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Mediu"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Versiunea jocului"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Platformă"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Publicat"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Versiune"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Reținut"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Versiune reținută din cauza lipsei permisiunilor"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Rezolva"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Încorporat"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Opțional"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Necesar"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Depinde de: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Caută un proiect..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Exclude: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Eliminați proiectul"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Căutați conținut..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Include: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Avansat"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Excludeți pachetele de date"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Excludeți modurile"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Excludeți pluginurile"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Depinde de"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Conținut inclus"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "Australia"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "America Centrală de Nord"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "America de Nord de Est"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "Vestul Americii de Nord"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "Vă rugăm să nu închideți această pagină în timpul încărcării."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "Încărcarea pachetului de mod-uri"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Steaguri de caracteristici"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Material de armură"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Lanț de zale"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Cupru"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Diamant"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Aur"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Fier"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Piele"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherit"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Carapace de broască țestoasă"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Armură și ornamente"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "piesă de armură"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Elimina {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Fără armură"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Cizme"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Plasă de piept"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Cască"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Jambiere"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Material de finisare"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Ametist"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Smarald"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis Lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Cuarţ"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Piatră roșie"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Cărămidă de rășină"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Model de decupare"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Ornamente de armură Bolt"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Coast Armor Trim"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Dune Armor Trim"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Garnitură pentru armură oculară"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Trim Flow Armor"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Armura gazdei"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Armura Raiser"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Garnitură de armură a nervurilor"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Armură Sentry"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Armură Shaper"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Armură Silence Trim"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Garnitură de armură pentru bot"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Armură Spire"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Trim Tide Armor"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Armură Vex"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Gardă de armură"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Ornamente de armură Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Armură sălbatică"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Neechipat"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Trageți pentru a roti"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "Kit PvP"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "Pokémon"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "PvE"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "PvP"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Aveți modificări nesalvate care se vor pierde dacă părăsiți această pagină."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "Aveți modificări nesalvate"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "Părăsește pagina"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "Rămâneți pe pagină"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "Părăsiți pagina?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Anula"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Apoi apăsați tastele pe care doriți să le utilizați această comandă rapidă."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Faceți clic aici pentru a înregistra"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Comanda rapidă curentă"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Tastatură"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Mouse"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Cifre"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Taste funcționale"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Scrisori"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Butoane"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Taste de navigare"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Punctuaţie"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Roată"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Deja folosit de {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Țineți apăsate tastele Ctrl/Cmd, Alt sau Shift sau selectați o tastă funcțională sau de navigare."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} este rezervat de lansator."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Apăsați tastele pe care doriți să le utilizați."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Ascultare…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Aceea a fost o combinație diferită, așa că înregistrarea a început din nou."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Modificatori"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Buton Înapoi"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Buton Înainte"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Clic stânga"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Clic din mijloc"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Clic dreapta"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Nu a fost înregistrată nicio cheie."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Restaurare implicită"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Salva"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Schimbare"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Butoanele mouse-ului, rotița și combinațiile cu acestea pot fi selectate doar aici."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Setați o scurtătură"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Comandă rapidă pentru {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Intrări pe care le poate folosi o comandă rapidă"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Nesetat"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Înregistrați o combinație în schimb"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Alegeți o intrare în alt mod"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Confirmat. Salvați pentru a utiliza această comandă rapidă."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Confirmat"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Aceasta verifică dacă combinația a fost înregistrată corect."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Apăsați din nou pentru a confirma"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Roată în jos"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Roată sus"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Derulați în sus"
+  },
+  "version.content.name": {
+    "defaultMessage": "Nume"
+  },
+  "version.content.version": {
+    "defaultMessage": "Versiune"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Jar pentru dezvoltatori"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Jar Javadoc"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Pachet de resurse opțional"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Primar"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Pachet de resurse necesar"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Fișier de semnătură"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Borcan sursă"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Alte"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Modificări"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Compatibilitate"
+  },
+  "version.section.content": {
+    "defaultMessage": "Conţinut"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Căutați conținut..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Orice versiune compatibilă"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Orice versiune"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Versiune indisponibilă"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Este posibil ca această versiune să fi fost ștearsă sau să fie revizuită de moderatori."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Versiunea necesară poate fi ștearsă sau este în curs de revizuire de către moderatori."
+  },
+  "version.section.files": {
+    "defaultMessage": "Fișiere"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Conținut inclus"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Incompatibilități cunoscute"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Nu a fost furnizat niciun jurnal de modificări."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Fără încărcător de moduri"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Dependențe opționale"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Conținut obligatoriu"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Resurse suplimentare"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Vizualizați versiunea"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Fişier"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Dimensiune"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Tip"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Încărcat de"
   }
 }

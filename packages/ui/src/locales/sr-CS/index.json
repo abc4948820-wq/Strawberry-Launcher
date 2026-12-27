@@ -6,7 +6,7 @@
     "defaultMessage": "Alfa"
   },
   "badge.beta": {
-    "defaultMessage": "Beta"
+    "defaultMessage": "Бета"
   },
   "badge.beta-release": {
     "defaultMessage": "Beta izdanje"
@@ -141,7 +141,7 @@
     "defaultMessage": "Prilagođeni sadržaj"
   },
   "tag.loader.mrpack": {
-    "defaultMessage": "Modpack"
+    "defaultMessage": "Модпак"
   },
   "ui.confirm-leave-modal.header": {
     "defaultMessage": "Imaš nesačuvane promene"
@@ -193,5 +193,4754 @@
   },
   "version.supplementary-resources.type": {
     "defaultMessage": "Tip"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Откажи"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Признато"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Неуспешно"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Чекање"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Скенирање"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Прескочено"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Признато {done} од {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Скенирање {count, plural, one {# датотека} other {# датотеке}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Ова инстанца је повезана са „{path}„. Промене ће утицати и на оригиналне датотеке.“"
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Дељена инстанца"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Обриши претрагу"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Још нема ничега овде"
+  },
+  "browse.offline": {
+    "defaultMessage": "Тренутно сте офлајн. Повежите се на интернет да бисте прегледали Modrinth!"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Нема везе"
+  },
+  "browse.retry": {
+    "defaultMessage": "Покушај поново"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Претрага није могла бити завршена. Проверите везу или филтере и покушајте поново."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Изабери све ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Избор {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Сакриј изабране пројекте"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Прикажи {count, plural, one {# одабрани пројекат} other {Одабрани пројекти #}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Датум објављивања"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Датум ажурирања"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Преузимања"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Прво издање објављено"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Пратиоци"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Објављено најновије издање"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Играчи"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Пројекат је креиран"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Пројекат измењен"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Пројекат је први пут објављен"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Релевантност"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Проверене представе"
+  },
+  "button.clear": {
+    "defaultMessage": "Јасно"
+  },
+  "button.close": {
+    "defaultMessage": "Затвори"
+  },
+  "button.collapse": {
+    "defaultMessage": "Склопи"
+  },
+  "button.confirm": {
+    "defaultMessage": "Потврди"
+  },
+  "button.continue": {
+    "defaultMessage": "Настави"
+  },
+  "button.copy-filename": {
+    "defaultMessage": "Копирај име датотеке"
+  },
+  "button.copy-full-path": {
+    "defaultMessage": "Копирај целу путању"
+  },
+  "button.copy-id": {
+    "defaultMessage": "Копирање ИД-а"
+  },
+  "button.copy-link": {
+    "defaultMessage": "Копирај линк"
+  },
+  "button.copy-permalink": {
+    "defaultMessage": "Копирај трајну везу"
+  },
+  "button.decline": {
+    "defaultMessage": "Одбијање"
+  },
+  "button.disable": {
+    "defaultMessage": "Онемогући"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Одбаци обавештење"
+  },
+  "button.download": {
+    "defaultMessage": "Преузми"
+  },
+  "button.downloading": {
+    "defaultMessage": "Преузимање"
+  },
+  "button.edit": {
+    "defaultMessage": "Измени"
+  },
+  "button.enable": {
+    "defaultMessage": "Омогући"
+  },
+  "button.expand": {
+    "defaultMessage": "Прошири"
+  },
+  "button.extract": {
+    "defaultMessage": "Извод"
+  },
+  "button.follow": {
+    "defaultMessage": "Прати"
+  },
+  "button.hide-snapshots": {
+    "defaultMessage": "Сакриј снимке"
+  },
+  "button.install": {
+    "defaultMessage": "Инсталирај"
+  },
+  "button.max": {
+    "defaultMessage": "Макс"
+  },
+  "button.more-options": {
+    "defaultMessage": "Више опција"
+  },
+  "button.move": {
+    "defaultMessage": "Помери"
+  },
+  "button.next": {
+    "defaultMessage": "Следеће"
+  },
+  "button.open-folder": {
+    "defaultMessage": "Отвори фасциклу"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Отвори у прегледачу"
+  },
+  "button.open-in-folder": {
+    "defaultMessage": "Отвори у фолдеру"
+  },
+  "button.open-in-modrinth": {
+    "defaultMessage": "Отворено у Modrinth"
+  },
+  "button.play": {
+    "defaultMessage": "Играј"
+  },
+  "button.refresh": {
+    "defaultMessage": "Освежи"
+  },
+  "button.reinstall-modpack": {
+    "defaultMessage": "Поново инсталирајте модпак"
+  },
+  "button.remove": {
+    "defaultMessage": "Уклони"
+  },
+  "button.remove-image": {
+    "defaultMessage": "Уклони слику"
+  },
+  "button.rename": {
+    "defaultMessage": "Преименуј"
+  },
+  "button.repair": {
+    "defaultMessage": "Поправка"
+  },
+  "button.repairing": {
+    "defaultMessage": "Поправка..."
+  },
+  "button.report": {
+    "defaultMessage": "Пријави"
+  },
+  "button.reset": {
+    "defaultMessage": "Ресетуј"
+  },
+  "button.retry": {
+    "defaultMessage": "Покушај поново"
+  },
+  "button.save": {
+    "defaultMessage": "Сачувај"
+  },
+  "button.save-changes": {
+    "defaultMessage": "Сачувај промене"
+  },
+  "button.saving": {
+    "defaultMessage": "Чување"
+  },
+  "button.show-all-versions": {
+    "defaultMessage": "Прикажи све верзије"
+  },
+  "button.show-file": {
+    "defaultMessage": "Прикажи датотеку"
+  },
+  "button.sign-in": {
+    "defaultMessage": "Пријавите се"
+  },
+  "button.sign-out": {
+    "defaultMessage": "Одјавите се"
+  },
+  "button.sign-up": {
+    "defaultMessage": "Региструј се"
+  },
+  "button.stop": {
+    "defaultMessage": "Заустави"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Пређи на верзију"
+  },
+  "button.switch-version": {
+    "defaultMessage": "Промени верзију"
+  },
+  "button.unfollow": {
+    "defaultMessage": "Престани праћење"
+  },
+  "button.unlink-modpack": {
+    "defaultMessage": "Уклони везу са модпаком"
+  },
+  "button.update": {
+    "defaultMessage": "Ажурирање"
+  },
+  "button.upload-image": {
+    "defaultMessage": "Отпреми слику"
+  },
+  "collections.label.private": {
+    "defaultMessage": "Приватно"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Бирач боја"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Боје за бојење"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Црна"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Плава"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Браун"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Цијан"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Сива"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Зелено"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Светлоплава"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Светло сива"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Лајм"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Магента"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Наранџаста"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Розе"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Љубичаста"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Црвена"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Бела"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Жута"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Хексадецимална боја"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Хуе"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Изаберите боју"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Недавно коришћено"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Засићеност и осветљеност"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Засићеност {saturation}%, осветљеност {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Склопи"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Прошири"
+  },
+  "console.action.share": {
+    "defaultMessage": "Дели"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Унос команди је онемогућен"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Пошаљи команду"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Сервер не ради"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Извоз контекста рушења програма"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Чисто инсталирајте тренутни AMD графички драјвер и покушајте поново без графичких преклапања."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Драјвер за AMD графику се срушио"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Уклоните или замените Fabric модове наведене у грешци конектора алтернативама компатибилним са Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Синитра конектор је пронашао некомпатибилне Fabric модове"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Уклоните и поново инсталирајте датотеку наведену у доказима из поузданог извора."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Верификација потписа у тегли није успела"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Ажурирајте или привремено уклоните Мод идентификован доказом Fabric учитавача."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric је идентификовао одређени квар мода"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Ажурирајте, поправите или привремено уклоните Мод идентификован доказима и подударном JAR датотеком."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Одређени мод је изазвао пад система"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Ослободите простор на диску који садржи инстанцу, а затим поново покушајте покретање или инсталацију."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Диску је понестало слободног простора"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Чувајте само једну компатибилну верзију сваког мода у фасцикли са модовима."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Дуплирани модови су инсталирани"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Уклоните распаковани директоријум из фасцикле модс и инсталирајте оригиналну јар датотеку."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Пронађен је распаковани мод"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Примените измене зависности наведене у доказима пре поновног покретања."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric је пронашао некомпатибилан мод или недостајућу зависност"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Прегледајте доказе испод и модове који се упоређују са локалне инстанце."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Непозната дијагноза: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Затворите програм наведен у доказима, укључујући друге покретаче, алате за прављење резервних копија или антивирусна скенирања, а затим покушајте поново."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Други процес користи потребну датотеку"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Прегледајте доказе о кварању Forge и тестирајте именовани мод без недавних промена."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge је пријавио грешку у игри"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Поправите или поново инсталирајте Forge лоадер за ову инстанцу."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Инсталација Forge је непотпуна"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Користите верзију Java коју очекује ово издање Forge или ажурирајте Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Ова верзија Forge није компатибилна са изабраним Java временом извршавања"
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Пратите детаље компатибилности у доказима и ажурирајте, уклоните или замените конфликтне модове."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Инсталирани модови нису компатибилни"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Инсталирајте тренутни Intel графички драјвер или покрените Minecraft на другом доступном GPU-у."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Драјвер за графичку картицу компаније Intel се срушио"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Изаберите Java 11 или инсталирајте Мод верзију компатибилну са изабраном верзијом Java."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Мод захтева Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Инсталирајте и изаберите 64-битни Java рунтиме, а затим поново покушајте покретање."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "32-битни Java извршни систем не може да додели тражену меморију"
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Користите компатибилно Java окружење за извршавање или инсталирајте верзију пријављеног мода за ову Java верзију."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Мод захтева другу верзију Java"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Изаберите главну верзију Java коју очекује овај Minecraft и верзију програма за учитавање модова."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Java извршно окружење је превише ново за ову инстанцу"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Изаберите стандардно HotSpot Java окружење за извршавање за ову Minecraft верзију."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Уместо JRE-а је изабран JDK runtime"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Уклоните пријављени прилагођени JVM аргумент, а затим поново покрените инстанцу."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Неважећи JVM аргументи"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Прегледајте доказе и повезане верзије Minecraft, програма за учитавање, Java, графике или модова пре него што промените инстанцу."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Откривен је познати потпис пада система"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Онемогућите пакет ресурса или користите верзију ниже резолуције."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Активни пакет ресурса је превелик за графичку конфигурацију"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Поново покрените и избегавајте држање комбинације тастера за ручно отклањање грешака и пад система."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Пречица за отклањање грешака је активирана"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Усклађени мод: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Инсталирајте потребну верзију зависности или користите Мод верзију која одговара овој Minecraft верзији."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Зависност мода недостаје или није подржана"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Инсталирајте верзију Embeddium-а коју захтева Oculus за ове Minecraft и Forge верзије."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Окулус захтева Ембедијум"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Инсталирајте верзију Индијума компатибилну са инсталираном верзијом Fabric Loader-а и Sodium-а."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Мод захтева индијум"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Поправите инсталацију програма за учитавање модова и проверите да ли сваки мод циља инсталирани програм за учитавање модова."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Недостаје Mixin bootstrap"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Ажурирајте или уклоните одговарајући мод и проверите да ли су његове верзије Minecraft и лоадера компатибилне."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Примена мода није успела"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Направите резервну копију и уклоните именовану конфигурациону датотеку како би је Модер могао регенерисати."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Датотека конфигурације мода није могла бити прочитана"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Преименујте или поново инсталирајте Mod jar користећи једноставно име датотеке са латиничним словима."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Назив датотеке модификације садржи неподржане знакове"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Уклоните неискоришћене модове или поделите инсталацију на мање компатибилне профиле."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Превише модератора је премашило ограничење ИД-а"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Ажурирајте именовани мод и проверите да ли су све његове потребне зависности инсталиране."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Иницијализација мода није успела"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Поправите инсталацију програма за учитавање и проверите да ли наведене датотеке мода одговарају овој верзији игре."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Програм за учитавање модова је пријавио грешку"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Поправите инсталацију утоваривача и пратите поруку о квару приказану у доказима."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Учитавач модова није успео пре него што је идентификовао датотеку модова"
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Поправите инстанцу тако да њен профил верзије садржи само једну Forge инсталацију."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Профил верзије садржи више Forge верзија"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Направите резервну копију фасцикле са конфигурацијом, уклоните оштећену конфигурацију и пустите Мод да је регенерише."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig није могао да прочита конфигурациону датотеку"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Чисто инсталирајте тренутни NVIDIA графички драјвер и покушајте поново без графичких преклапања."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "NVIDIA графички драјвер се срушио"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Инсталирајте графички драјвер од произвођача графичке картице и уверите се да Minecraft користи предвиђену графичку картицу."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "Активни графички драјвер не подржава OpenGL"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Изаберите Java извршно окружење засновано на HotSpot-у, као што је Eclipse Temurin или укључено Minecraft извршно окружење."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Изабрано OpenJ9 окружење за извршавање није компатибилно"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Инсталирајте компатибилну OptiFine верзију или уклоните OptiFine и конфликтни шејдерски мод."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine је у сукобу са инсталираним програмом за учитавање или модом"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Уклоните OptiFine или инсталирајте верзију компатибилну са овом Minecraft и Forge верзијом."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine је спречио учитавање света"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Повећајте алокацију меморије инстанце или уклоните модове и пакете ресурса који захтевају много меморије."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft је остао без меморије"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Ажурирајте или поново инсталирајте графички драјвер и онемогућите конфликтне преклапања пре него што поново покушате."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Графички драјвер није могао да подеси формат пиксела"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Онемогућите активни шејдер и пакете ресурса, а затим их поново омогућите један по један."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Шејдер или пакет ресурса је изазвао графичку грешку"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Уклоните засебан мод за шејдере јер OptiFine већ пружа подршку за шејдере."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Шејдерс Мод и ОптиФајн се инсталирају заједно"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Покушајте поново једном, а затим проверите Java, инсталацију програма за учитавање и излаз покретача за ранију грешку."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Игра је заустављена пре него што је направила користан лог"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Користите резервну копију света или уређивач света да бисте уклонили блок на координатама у доказима."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Одређени блок је изазвао пад"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Користите резервну копију света или уређивач света да бисте уклонили ентитет на координатама у доказима."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Одређени ентитет је изазвао пад"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Ажурирајте или привремено уклоните одговарајући мод, а затим поново тестирајте инстанцу."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Траг стека указује на инсталирани мод"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Ажурирајте или привремено уклоните сумњиве и локално подударне модове, а затим покушајте поново."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Извештај о паду система сумња на једног или више модова"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Резултат локалне дијагнозе #} other {Резултати локалне дијагнозе #}} од {sources, plural, one {# повезана датотека} other {# повезане датотеке}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Додато"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Измењено"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Уклоњено"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} додато, {removed} уклоњено, {modified} модификовано"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Мод датотеке су промењене од последњег успешног лансирања"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Откривен је проблем са #} other {Откривени проблеми са #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Повезани догађаји апликације Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Брисање ове датотеке дневника не може се поништити. Да ли сте сигурни да желите да наставите?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Ово је неповратно"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Обриши датотеку дневника"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Кликните на дугме Репродукуј да бисте почели да примате логове уживо."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Још нема логова"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Кликните на дугме за покретање да бисте покренули сервер!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Добродошли на ваш Modrinth сервер!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Грешка"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Информације"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Упозорење"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Померите се до дна"
+  },
+  "console.log.export": {
+    "defaultMessage": "Сачувај комплетан дневник"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Укључи/искључи прелом реда"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Замотај"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Брисање датотеке дневника није успело"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Дељење логова није успело"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Дневник је превелик, па је отпремљено само последњих 9 MB."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Непозната грешка."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Претрага евиденција"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Дели логове"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Ажурирај све"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Зависност"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Овај мод је инсталиран {count, number} пута."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Хардкор режим"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Још није играно"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Осироћена зависност"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Потребно је ручно преузимање"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Врати се на {fileName}"
+  },
+  "content.confirm-deletion.admonition-header": {
+    "defaultMessage": "Упозорење о брисању"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Обриши {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Изабрани садржај није могао бити обрисан. Покушајте поново."
+  },
+  "content.confirm-modpack-update.admonition-body": {
+    "defaultMessage": "{action, select, downgrade {Снижавање нивоа} other {Ажурирање}} може изазвати проблеме са компатибилношћу. Модови или садржај који сте додали преко модпак-а биће задржани, али можда неће бити компатибилни са новом верзијом."
+  },
+  "content.confirm-modpack-update.admonition-header": {
+    "defaultMessage": "{action, select, downgrade {Снижење верзије} other {Ажурирање}} упозорење"
+  },
+  "content.confirm-modpack-update.confirm-button": {
+    "defaultMessage": "{action, select, downgrade {Снижење верзије} other {Ажурирање}} модпак"
+  },
+  "content.confirm-modpack-update.header": {
+    "defaultMessage": "{action, select, downgrade {Снижење верзије} other {Ажурирање}} модпак"
+  },
+  "content.confirm-unlink.admonition-body": {
+    "defaultMessage": "Модови и садржај ће бити спојени са оним што сте додали преко модпак-а и престаће да прима ажурирања."
+  },
+  "content.confirm-unlink.admonition-header": {
+    "defaultMessage": "Раскидање везе са модпаком"
+  },
+  "content.confirm-unlink.header": {
+    "defaultMessage": "Уклони везу са модпаком"
+  },
+  "content.confirm-unlink.unlink-button": {
+    "defaultMessage": "Уклони везу"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Овај садржај захтева други садржај"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Погођено {count, plural, one {пројекат} other {пројекти}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Неки одабрани пројекти су инсталирани као зависности. Њихово брисање може да поквари ваше {context} или спречити исправно учитавање зависног садржаја."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "примерак"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "сервер"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Ипак обриши"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Изабрани садржај и зависности нису могли бити обрисани. Покушајте поново."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Обриши {count, number} {itemType} у сваком случају"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Брисање"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Онемогућите зависне чланове након брисања"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Зависни садржај се можда неће учитати или се може сам онемогућити"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Ваш {context} може се срушити, одбити да се покрене или се понашати неочекивано"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Упозорење о зависности"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} је инсталиран као зависност. Његово брисање може да поквари ваш {context} или спречити исправно учитавање зависног садржаја."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Шта се дешава?"
+  },
+  "content.diff-modal.added-count": {
+    "defaultMessage": "{count} додато"
+  },
+  "content.diff-modal.diff-type.added": {
+    "defaultMessage": "Додато (зависност)"
+  },
+  "content.diff-modal.diff-type.removed": {
+    "defaultMessage": "Онемогућено"
+  },
+  "content.diff-modal.diff-type.updated": {
+    "defaultMessage": "Ажурирано"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} уклоњено"
+  },
+  "content.diff-modal.unknown-content-body": {
+    "defaultMessage": "Део садржаја на вашем серверу није могао бити анализиран и на њега може утицати ова промена."
+  },
+  "content.diff-modal.updated-count": {
+    "defaultMessage": "{count} ажурирано"
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "Онемогућено"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Дупликати"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "Омогућено"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "Ажурирање је доступно"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Аутор"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Јасно"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Окружење"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Клијент"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Клијент и сервер"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Сервер"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Једноиграч"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Спољне датотеке"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Спољна датотека"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Онлајн пројекат"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Извор инсталације"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Утоваривач"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Друго"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Дуго притисните да бисте ресетовали филтере"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Отворени код"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Затворени извор"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Отворени код"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Власништво над садржајем"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Локално откривено"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Управљање пакетом"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Корисник је додат"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Претрага..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Изабери све"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Планета Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Филтер"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Филтер ({count, number} активно)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Непознато"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "Прегледајте садржај"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Зависни садржај није могао бити онемогућен. Покушајте поново да завршите брисање."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} подударање · Све копије: {updates} ажурирања · {disabled} инвалид · {missing} недостаје · {installing} у току"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "Прегледајте или отпремите {contentType} да почнемо"
+  },
+  "content.page-layout.empty.no-content-installed": {
+    "defaultMessage": "Није инсталиран садржај"
+  },
+  "content.page-layout.failed-to-load": {
+    "defaultMessage": "Учитавање садржаја није успело"
+  },
+  "content.page-layout.no-content-found": {
+    "defaultMessage": "Није пронађен садржај."
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Закачи тренутни приказ"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Ресетуј приказ"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Померите се на врх"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Претрага {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "Имена датотека"
+  },
+  "content.page-layout.share.label": {
+    "defaultMessage": "Дели"
+  },
+  "content.page-layout.share.markdown-links": {
+    "defaultMessage": "Линкови за маркдаун"
+  },
+  "content.page-layout.share.project-links": {
+    "defaultMessage": "Линкови пројекта"
+  },
+  "content.page-layout.share.project-names": {
+    "defaultMessage": "Називи пројеката"
+  },
+  "content.page-layout.sort.alphabetical": {
+    "defaultMessage": "Абецедно"
+  },
+  "content.page-layout.sort.date-added-newest": {
+    "defaultMessage": "Најновије прво"
+  },
+  "content.page-layout.sort.date-added-oldest": {
+    "defaultMessage": "Од најстаријих"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Име датотеке AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Име датотеке ЗА"
+  },
+  "content.page-layout.sort.label": {
+    "defaultMessage": "Сортирај по {mode}"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Назив пројекта Аризона"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Назив пројекта ЗА"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Откачи тренутни приказ"
+  },
+  "content.page-layout.update-all": {
+    "defaultMessage": "Ажурирај све"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Прегледајте ажурирања за све {count, number} копије"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Прикажи зависности"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Прикажи опције"
+  },
+  "content.selection-bar.all-already-disabled": {
+    "defaultMessage": "Сав изабрани садржај је већ онемогућен"
+  },
+  "content.selection-bar.all-already-enabled": {
+    "defaultMessage": "Сав изабрани садржај је већ омогућен"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Брисање {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Брисање {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "Брисање {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "Онемогућавање {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Онемогућавање {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "Онемогућавање {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Омогућавање {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Омогућавање {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "Омогућавање {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "Ажурирање {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Ажурирање {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "Ажурирање {contentType}..."
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} одабрано"
+  },
+  "content.selection-bar.selected-count-simple": {
+    "defaultMessage": "{count, number} одабрано"
+  },
+  "creation-flow.button.create-instance": {
+    "defaultMessage": "Направи инстанцу"
+  },
+  "creation-flow.button.create-world": {
+    "defaultMessage": "Створи свет"
+  },
+  "creation-flow.button.finish": {
+    "defaultMessage": "Заврши"
+  },
+  "creation-flow.button.import": {
+    "defaultMessage": "Увоз"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "Увоз {count, plural, one {# инстанца} other {# инстанце}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Провера компатибилности..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Верификација није успела {loader} компатибилност."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Компатибилна верзија ће бити изабрана пре преузимања."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Додатни утоваривачи"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Није успела провера компатибилности са OptiFabric-ом."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine захтева OptiFabric, али није доступна компатибилна верзија."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Изабрани програм за учитавање модова не подржава ову верзију игре."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Изаберите верзију игре да бисте проверили компатибилност."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Нема компатибилности {loader} верзија је доступна за ову верзију игре."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "Број верзије"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "Изаберите број верзије"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "Претражи број верзије..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "Учитавач садржаја"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Директоријум игара"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Аксолотлов именик"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Први април"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Древни"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Издање"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Снимак"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Учитавање верзија игре није успело"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Ниједна верзија игре не подржава овај програм за учитавање"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "Изаберите верзију игре"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "Претражи верзију игре..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "Уклони икону"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "Изаберите икону"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "Најновије"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.other": {
+    "defaultMessage": "Кориснички дефинисано"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "Штала"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "Верзија учитавача модова"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "Изаберите верзију учитавача"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "Претражи верзију програма за учитавање..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Није успела провера компатибилности програма за учитавање"
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "Учитавач модова"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Нема таквих верзија доступних"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Овај програм за учитавање не подржава изабрану верзију игре"
+  },
+  "creation-flow.modal.custom-setup.name.label": {
+    "defaultMessage": "Име"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "Унесите назив инстанце"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "Нема доступних верзија"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Инсталираће се: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Превуците и испустите фасцикле покретача, датотеке модпакова или .minecraft фасцикле да бисте увезли инстанцу једним кликом"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Изаберите датотеку за увоз"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Увезите датотеку модпак-а или архиву покретача"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Изаберите фасциклу за увоз"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Увезите фасциклу за покретање или фасциклу .minecraft"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "Инстанца је Minecraft подешавање са одређеним програмом за учитавање, верзијом и модовима."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Почните од нуле тако што ћете изабрати програм за учитавање и верзију игре."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "Прилагођено подешавање"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "Увезите инстанцу из Prism-а, CurseForge-а или сличног."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "Увези инстанцу"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Прегледајте модпакове на Modrinth или их увезите из датотеке."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "Инсталирај модпак"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Класични Minecraft без модова или додатака."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "Ванила Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "Изаберите тип инсталације"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Изаберите тип инстанце"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Изаберите тип света"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Изаберите модпак"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "Направи инстанцу"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "Створи свет"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Увези инстанцу"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Пакет података"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Инсталирајте пакет података за чување"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": "Мајнкрафт"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Скенирајте .minecraft фолдер да бисте креирали инстанце"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL лансер"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Инстанца"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Увезите Minecraft инстанце из другог покретача"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Покретач"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Мод"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Инсталирајте JAR датотеку модификације на Minecraft инстанцу"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Модпак"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Направите нову инстанцу из модпака"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Пакет ресурса"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Инсталирајте пакет ресурса на инстанцу"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Шематски приказ"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Увезите Litematic шему"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Пакет шејдера"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Инсталирајте пакет шејдера на инстанцу"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Светско спасавање"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Увезите сачувани свет у инстанцу"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Откажи"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Шта могу да испустим?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Да, додај фасциклу"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Не, увези инстанце"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Ово изгледа као фасцикла .minecraft. Да ли желите да је додате директно у покретач?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Додај .minecraft фолдер"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Увези ово као нешто друго"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "У који формат желите да ово увезете?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Откажи"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Направи нову инстанцу..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Инсталирај"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Није пронађена ниједна инстанца игре"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Претражи инстанце..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Инсталирај {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Увези инстанце"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Откажи"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Поништи избор свих"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Увоз ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Није пронађена ниједна инстанца игре"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Изабери све"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} одабрано"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Скенирано {count} случајеви у {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Увези инстанце из {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Откажи"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Потврди"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Кориснички дефинисано"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Обично га не би требало прилагођавати, осим ако нисте сигурни да је погрешно детектован."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Откривање..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Процена преузимања није доступна. И даље можете да увезете."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Верзија игре"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Путања верзије"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Путања увоза"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Инстанца"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Пређи на {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Најновије"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Утоваривач"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Учитавање није препознато. Модови се можда неће правилно учитати."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Верзија учитавача"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Верзија програма за учитавање није откривена. Користиће се прилагођена верзија."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Недостаје"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Није доступна путања за увоз"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Следеће"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Недоступно"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Процена увоза није успела"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Ресетуј промене"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Покушај поново"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Корен"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Рут времена извршавања"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Претражите верзије игре"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Претражи верзије програма за учитавање програма"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Изаберите верзију игре"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Изаберите инстанцу"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Изаберите верзију учитавача"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Прескочи ову инстанцу"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Процена"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Кеш"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Аксолотлов кеш"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} датотеке"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Поновна употреба"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Локална поновна употреба"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Мигрирај"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Потребна је миграција"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Преузми"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Потребно је преузимање"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Увоз {n} инстанца(е)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Непрепознато"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "Не"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "Трајни број"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "Неидентификовано"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "Са приписивањем"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "Са атрибуцијом и извором"
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "Да"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "Издвој резиме"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "Пребриши"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "Пребрисаће<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "Преко 100 датотека ће бити пребрисано ако наставите са екстракцијом; ево неких од њих."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Следеће {count} Датотеке већ постоје на вашем серверу и биће пребрисане ако наставите са распакивањем."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} преписан"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "Датотеке ће бити пребрисане"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "Креирај {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "Направите {type}"
+  },
+  "files.create-modal.placeholder-directory": {
+    "defaultMessage": "нпр. моја фасцикла"
+  },
+  "files.create-modal.placeholder-file": {
+    "defaultMessage": "нпр. config.yml"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Обриши више ставки"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Изабране ставке ће бити трајно избрисане. Ова радња се не може опозвати."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Брисање {count} ставке"
+  },
+  "files.delete-modal.deleting-name": {
+    "defaultMessage": "Брисање &quot;{name}\""
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "Обриши датотеку"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Мењате датотеке у дељеној инстанци повезаној са „{path}&quot;. Промене ће утицати на оригиналну инстанцу."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Дељена инстанца"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "Ова датотека ће бити трајно обрисана. Ова радња се не може опозвати."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Ова фасцикла и сав њен садржај биће трајно избрисани. Ова радња се не може опозвати."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Уређивач кода није доступан"
+  },
+  "files.editor.failed-to-open-text": {
+    "defaultMessage": "Није могуће учитати садржај датотеке."
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "Отварање датотеке није успело"
+  },
+  "files.editor.failed-to-share-text": {
+    "defaultMessage": "Није могуће делити датотеку дневника."
+  },
+  "files.editor.failed-to-share-title": {
+    "defaultMessage": "Дељење датотеке није успело"
+  },
+  "files.editor.file-saved-text": {
+    "defaultMessage": "Ваша датотека је сачувана."
+  },
+  "files.editor.file-saved-title": {
+    "defaultMessage": "Датотека је сачувана"
+  },
+  "files.editor.find-close": {
+    "defaultMessage": "Затвори"
+  },
+  "files.editor.find-in-file": {
+    "defaultMessage": "Пронађи"
+  },
+  "files.editor.find-match-count": {
+    "defaultMessage": "{current} од {total}"
+  },
+  "files.editor.find-next-match": {
+    "defaultMessage": "Следећа утакмица"
+  },
+  "files.editor.find-no-results": {
+    "defaultMessage": "Нема резултата"
+  },
+  "files.editor.find-previous-match": {
+    "defaultMessage": "Претходна утакмица"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "Укључи/искључи замену"
+  },
+  "files.editor.log-url-copied-text": {
+    "defaultMessage": "URL адреса ваше датотеке дневника је копирана у вашу међуспремник."
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "URL дневника је копиран"
+  },
+  "files.editor.replace": {
+    "defaultMessage": "Замени"
+  },
+  "files.editor.replace-all": {
+    "defaultMessage": "Замени све"
+  },
+  "files.editor.replace-in-file": {
+    "defaultMessage": "Замени"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "Није могуће сачувати датотеку."
+  },
+  "files.editor.save-failed-title": {
+    "defaultMessage": "Чување није успело"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Датотека дневника је превелика, па је отпремљено само последњих 9 MB."
+  },
+  "files.error.go-to-home": {
+    "defaultMessage": "Иди у почетну фасциклу"
+  },
+  "files.error.try-again": {
+    "defaultMessage": "Покушај поново"
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "Слика је превелика за преглед (макс. {maxDimension}x{maxDimension} пиксела)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "Неважећа или празна датотека слике."
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "Учитавање слике није успело"
+  },
+  "files.image_viewer.reset_zoom": {
+    "defaultMessage": "Ресетуј зумирање"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "Прегледана слика"
+  },
+  "files.image_viewer.zoom_in": {
+    "defaultMessage": "Увећај"
+  },
+  "files.image_viewer.zoom_out": {
+    "defaultMessage": "Умањи"
+  },
+  "files.item-type.file": {
+    "defaultMessage": "датотека"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "датотеке"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "фасцикла"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "фасцикле"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "Грешка при покретању пробног рада"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "Пробни рад није успео"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "Нема датотека или фасцикли."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "Ова фасцикла је празна"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "Фолдер можда не постоји."
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "Није могуће учитати датотеке"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "Екстракција је започета"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Ниједна датотека не одговара овом приказу"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} одабрано"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "Имате несачуване измене."
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "Тренутна локација"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "Путања одредишта"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "нпр. /my-folder"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "Помери {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "Назад кући"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "Навигација путем навигације"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "Направи ново..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "Навигација по датотекама"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "Пронађи у датотеци"
+  },
+  "files.navbar.home": {
+    "defaultMessage": "Дом"
+  },
+  "files.navbar.new-file": {
+    "defaultMessage": "Нова датотека"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "Нова фасцикла"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "Претражи датотеке"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Дели дневник"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "Преименуј {name}"
+  },
+  "files.rename-modal.new-name-label": {
+    "defaultMessage": "Ново име"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {# ставка} other {# ставке}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Надређена фасцикла"
+  },
+  "files.select-view": {
+    "defaultMessage": "Изаберите све датотеке у овом приказу"
+  },
+  "files.table-header.created": {
+    "defaultMessage": "Креирано"
+  },
+  "files.table-header.modified": {
+    "defaultMessage": "Измењено"
+  },
+  "files.table-header.name": {
+    "defaultMessage": "Име"
+  },
+  "files.table-header.size": {
+    "defaultMessage": "Величина"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "Имате несачуване измене које ће бити изгубљене ако одете. Да ли желите да их сачувате пре него што одете?"
+  },
+  "files.unsaved-changes-modal.discard": {
+    "defaultMessage": "Одбаци"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "Несачуване промене"
+  },
+  "files.validation.name-invalid-directory": {
+    "defaultMessage": "Име мора да садржи само алфанумеричке знакове, цртице, подвлаке, тачке или размаке."
+  },
+  "files.validation.name-invalid-file": {
+    "defaultMessage": "Име мора да садржи само алфанумеричке знакове, цртице, подвлаке, тачке или размаке."
+  },
+  "files.validation.name-label": {
+    "defaultMessage": "Име"
+  },
+  "files.validation.name-required": {
+    "defaultMessage": "Име је обавезно."
+  },
+  "form.label.address-line": {
+    "defaultMessage": "Адресни ред"
+  },
+  "form.label.address-line-2": {
+    "defaultMessage": "Адреса, ред 2 (опционо)"
+  },
+  "form.label.amount": {
+    "defaultMessage": "Износ"
+  },
+  "form.label.bank-name": {
+    "defaultMessage": "Назив банке"
+  },
+  "form.label.business-name": {
+    "defaultMessage": "Назив предузећа"
+  },
+  "form.label.city": {
+    "defaultMessage": "Град"
+  },
+  "form.label.country": {
+    "defaultMessage": "Земља"
+  },
+  "form.label.date-of-birth": {
+    "defaultMessage": "Датум рођења"
+  },
+  "form.label.email": {
+    "defaultMessage": "Е-пошта"
+  },
+  "form.label.first-name": {
+    "defaultMessage": "Име"
+  },
+  "form.label.last-name": {
+    "defaultMessage": "Презиме"
+  },
+  "form.label.postal-code": {
+    "defaultMessage": "Поштански број"
+  },
+  "form.label.state-province": {
+    "defaultMessage": "Држава/покрајина"
+  },
+  "form.placeholder.address": {
+    "defaultMessage": "Унесите адресу"
+  },
+  "form.placeholder.address-2": {
+    "defaultMessage": "Стан, апартман итд."
+  },
+  "form.placeholder.amount": {
+    "defaultMessage": "Унесите износ"
+  },
+  "form.placeholder.bank-name": {
+    "defaultMessage": "Унесите назив банке"
+  },
+  "form.placeholder.bank-name-dropdown": {
+    "defaultMessage": "Изаберите назив банке"
+  },
+  "form.placeholder.business-name": {
+    "defaultMessage": "Унесите назив предузећа"
+  },
+  "form.placeholder.city": {
+    "defaultMessage": "Унесите град"
+  },
+  "form.placeholder.country": {
+    "defaultMessage": "Изаберите земљу"
+  },
+  "form.placeholder.email": {
+    "defaultMessage": "Унесите адресу е-поште"
+  },
+  "form.placeholder.first-name": {
+    "defaultMessage": "Унесите име"
+  },
+  "form.placeholder.last-name": {
+    "defaultMessage": "Унесите презиме"
+  },
+  "form.placeholder.postal-code": {
+    "defaultMessage": "Унесите поштански број"
+  },
+  "form.placeholder.state": {
+    "defaultMessage": "Унесите државу/покрајину"
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {# бајт} other {# бајтова}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} КиБ"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} МиБ"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} ГиБ"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} ТиБ"
+  },
+  "header.category.category": {
+    "defaultMessage": "Категорија"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Више CurseForge категорија"
+  },
+  "header.category.feature": {
+    "defaultMessage": "Карактеристика"
+  },
+  "header.category.minecraft-server-community": {
+    "defaultMessage": "Заједница"
+  },
+  "header.category.minecraft-server-features": {
+    "defaultMessage": "Карактеристике"
+  },
+  "header.category.minecraft-server-gameplay": {
+    "defaultMessage": "Играње"
+  },
+  "header.category.minecraft-server-meta": {
+    "defaultMessage": "Мета"
+  },
+  "header.category.performance-impact": {
+    "defaultMessage": "Утицај на перформансе"
+  },
+  "header.category.resolutions": {
+    "defaultMessage": "Резолуција"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Анимирани преглед резултата"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Користи слику"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Однос ширине и висине"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Аутоматска компресија"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Ова слика не може бити отворена. Изаберите другу слику."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} пиксели"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Превуците слику да бисте је преместили."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Исечена слика није могла бити направљена. Покушајте поново."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Превуците слику да бисте је преместили. Померите се преко радног простора или користите контролу зумирања да бисте зумирали."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Задржи оригинал"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Учитавање слике…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Извор је {size} МБ; уобичајено ограничење је {limit} МБ. Наставак може да потроши доста меморије."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Опција „Задржи оригинал“ задржава изворну резолуцију и број слика у секунди; анимација може користити више меморије и процесора."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Слика је {width} × {height} пиксела; уобичајено ограничење је {limit} мегапиксела. Наставак може да потроши много меморије."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Ова датотека је већа од уобичајеног ограничења"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Преглед резултата"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Преглед исеченог резултата, {width} од стране {height} пиксели"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Обрезивање слике"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Ова слика је превелика за исецање."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Радни простор за обрезивање"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Зумирање"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Зумирање {percent}%, {width} × {height} пиксели"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Затвори"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Измени"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Боја"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} пиксели"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Ресетуј опсецање"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Обриши изабрану напомену"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Област"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Елемент"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Режим брисача"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Алати за уређивање слика"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Више опција за чување"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Пребриши"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Понови"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Сачувај копију"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Сачувај слику"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Величина"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Стрелица"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Цензор"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Обрезивање"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Елипса"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Гумица"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Истакните"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Оловка"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Правоугаоник"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Изаберите"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Текст"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Поништи"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Ширина"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Прилагодити се"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Прилагоди радном простору"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Увећај"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Умањи"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} пиксели"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Следећа слика"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Претходна слика"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "Претражи верзију..."
+  },
+  "input.search.placeholder": {
+    "defaultMessage": "Претрага..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "Изаберите верзију"
+  },
+  "input.view.gallery": {
+    "defaultMessage": "Приказ галерије"
+  },
+  "input.view.grid": {
+    "defaultMessage": "Приказ мреже"
+  },
+  "input.view.list": {
+    "defaultMessage": "Приказ редова"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "Изаберите верзију игре"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "Изаберите {loader} верзија"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "Изаберите платформу"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "Потврди"
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "Прегледајте промене садржаја"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "Измени инсталацију"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "Не препоручујемо уређивање подешавања инсталације након инсталирања садржаја. Ако желите да их измените, будите опрезни јер то може проузроковати проблеме."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "Не препоручујемо уређивање подешавања инсталације након инсталирања садржаја. Ако желите да их измените, ресетујте сервер."
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "Аутоматска поправка"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "Промени програм за учитавање"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "Онемогући сукобе"
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "Упозорење о некомпатибилности"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "Инсталиран је некомпатибилан садржај"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Повезано {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "модпак"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "серверски пројекат"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} верзија"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Учитавање верзија програма за учитавање није успело"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Овај програм за учитавање не подржава изабрану верзију игре"
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "Мораћете да ресетујете сервер да бисте променили програм за учитавање."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Поновна инсталација модпака ресетује {type} садржај у првобитно стање, уклањајући све модификације или садржај који сте додали."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "Поново инсталирајте модпак"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "Поновна инсталација модпака"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "Уклоњено (некомпатибилно)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "Поново инсталира зависности Minecraft и проверава да ли има оштећења. Ово може решити проблеме ако се ваша игра не покреће због грешака повезаних са покретачем."
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "Поправка инстанце"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "Поново инсталира зависности програма за учитавање и Minecraft без брисања садржаја. Ово може решити проблеме ако се ваш сервер не покреће исправно."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "Поправка сервера"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "Чување..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "Претражи верзију игре..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "примерак"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "инстанце"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "сервер"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "серверов"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "Уклони везу"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Прекидање везе трајно прекида везу {type} од {projectType} пројекат, што вам омогућава да промените програм за учитавање и верзију Minecraft, али нећете добијати будућа ажурирања."
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "Верификује се..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "Поновна инсталација ће ресетовати сав инсталирани или измењени садржај на оно што је обезбеђено у модпак-у, уклањајући све модове или садржај који сте додали преко оригиналне инсталације."
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "Упозорење о поновној инсталацији"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "Поново инсталирајте модпак"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "Поново инсталирајте модпак"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Поправка поновних инсталација програма за покретање и зависности Minecraft без брисања садржаја. Ово може решити проблеме ако се ваша игра не покреће због грешака повезаних са покретачем."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Поправка поновних инсталација зависности програма за учитавање и Minecraft без брисања садржаја. Ово може решити проблеме ако се ваш сервер не покреће исправно."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "Поправка {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "примерак"
+  },
+  "instance.confirm-repair.repair-button": {
+    "defaultMessage": "Поправка"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "сервер"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Учитавање уређивача..."
+  },
+  "instance.worlds.game_mode.adventure": {
+    "defaultMessage": "Авантуристички режим"
+  },
+  "instance.worlds.game_mode.creative": {
+    "defaultMessage": "Креативни режим"
+  },
+  "instance.worlds.game_mode.spectator": {
+    "defaultMessage": "Режим гледаоца"
+  },
+  "instance.worlds.game_mode.survival": {
+    "defaultMessage": "Режим преживљавања"
+  },
+  "instance.worlds.game_mode.unknown": {
+    "defaultMessage": "Непознати режим игре"
+  },
+  "instances.content-install.compatible-count": {
+    "defaultMessage": "{count} компатибилан {count, plural, one {примерак} other {инстанце}}"
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "Постојећа инстанца"
+  },
+  "instances.content-install.game-version-placeholder": {
+    "defaultMessage": "Изаберите верзију игре"
+  },
+  "instances.content-install.header": {
+    "defaultMessage": "Инсталирај пројекат"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Ова инстанца користи другачији програм за учитавање или верзију игре од оне коју овај пројекат подржава."
+  },
+  "instances.content-install.install-button": {
+    "defaultMessage": "Инсталирај"
+  },
+  "instances.content-install.installed-badge": {
+    "defaultMessage": "Инсталирано"
+  },
+  "instances.content-install.instance-type": {
+    "defaultMessage": "Тип инстанце"
+  },
+  "instances.content-install.loader-label": {
+    "defaultMessage": "Утоваривач"
+  },
+  "instances.content-install.name-label": {
+    "defaultMessage": "Име"
+  },
+  "instances.content-install.name-placeholder": {
+    "defaultMessage": "Унесите назив инстанце"
+  },
+  "instances.content-install.new-tab": {
+    "defaultMessage": "Нова инстанца"
+  },
+  "instances.content-install.no-instances": {
+    "defaultMessage": "Нису пронађене компатибилне инстанце"
+  },
+  "instances.content-install.remove-icon": {
+    "defaultMessage": "Уклони икону"
+  },
+  "instances.content-install.search-placeholder": {
+    "defaultMessage": "Претрага инстанце"
+  },
+  "instances.content-install.select-icon": {
+    "defaultMessage": "Изаберите икону"
+  },
+  "instances.updater-modal.badge.current": {
+    "defaultMessage": "Тренутни"
+  },
+  "instances.updater-modal.badge.incompatible": {
+    "defaultMessage": "Некомпатибилно"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "Врати на старију верзију {version}"
+  },
+  "instances.updater-modal.header": {
+    "defaultMessage": "Ажурирај верзију"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "Промени верзију модпака"
+  },
+  "instances.updater-modal.header-switch": {
+    "defaultMessage": "Промени верзију"
+  },
+  "instances.updater-modal.hide-incompatible": {
+    "defaultMessage": "Сакриј некомпатибилно"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Ова верзија није означена као компатибилна са овом инстанцом. Зависности се неће инсталирати аутоматски."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "Изаберите верзију"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} није означен као компатибилан са овом инсталацијом. Можда се неће покренути или ће се понашати неочекивано."
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "Ажурирање на некомпатибилну верзију?"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "Ипак ажурирај"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "Ипак инсталирај"
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "Учитавање дневника промена..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Учитавање додатних верзија…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "Учитавање верзија..."
+  },
+  "instances.updater-modal.no-changelog": {
+    "defaultMessage": "За ову верзију није дат дневник промена."
+  },
+  "instances.updater-modal.no-versions": {
+    "defaultMessage": "Није пронађена ниједна верзија"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Пронађите компатибилну верзију"
+  },
+  "instances.updater-modal.search-placeholder": {
+    "defaultMessage": "Претражи верзију..."
+  },
+  "instances.updater-modal.select-version": {
+    "defaultMessage": "Изаберите верзију да бисте видели њен дневник промена"
+  },
+  "instances.updater-modal.show-incompatible": {
+    "defaultMessage": "Прикажи некомпатибилно"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "Пређи на {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "Ажурирај на {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "Ажурирање може да поквари вашу инстанцу. Прво прегледајте дневнике промена верзије и направите резервну копију."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "Ажурирање може да вам уништи свет. Прво прегледајте дневнике промена верзије и направите резервну копију."
+  },
+  "label.actions": {
+    "defaultMessage": "Акције"
+  },
+  "label.available": {
+    "defaultMessage": "{amount} доступно."
+  },
+  "label.changelog": {
+    "defaultMessage": "Дневник промена"
+  },
+  "label.changes-saved": {
+    "defaultMessage": "Промене сачуване"
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "Овај мод зависи од мода на страни клијента и може изазвати проблеме приликом покретања сервера."
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "Ово је мод на страни клијента и може изазвати проблеме приликом покретања сервера."
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "Ово је мод на страни клијента који је инсталиран као зависност и може изазвати проблеме приликом покретања вашег сервера."
+  },
+  "label.collections": {
+    "defaultMessage": "Колекције"
+  },
+  "label.confirm-password": {
+    "defaultMessage": "Потврдите лозинку"
+  },
+  "label.content": {
+    "defaultMessage": "Садржај"
+  },
+  "label.copied-filename": {
+    "defaultMessage": "Копирано име датотеке"
+  },
+  "label.copied-path": {
+    "defaultMessage": "Копирана путања"
+  },
+  "label.create-failed": {
+    "defaultMessage": "Креирање није успело"
+  },
+  "label.dashboard": {
+    "defaultMessage": "Контролна табла"
+  },
+  "label.delete": {
+    "defaultMessage": "Обриши"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "Брисање није успело"
+  },
+  "label.delete-immediately": {
+    "defaultMessage": "Одмах обриши"
+  },
+  "label.description": {
+    "defaultMessage": "Опис"
+  },
+  "label.details": {
+    "defaultMessage": "Детаљи"
+  },
+  "label.done": {
+    "defaultMessage": "Готово"
+  },
+  "label.download-failed": {
+    "defaultMessage": "Преузимање није успело"
+  },
+  "label.email": {
+    "defaultMessage": "Е-пошта"
+  },
+  "label.email-username": {
+    "defaultMessage": "Имејл или корисничко име"
+  },
+  "label.error": {
+    "defaultMessage": "Грешка"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "Издвајање није успело"
+  },
+  "label.filter-by": {
+    "defaultMessage": "Филтрирај по"
+  },
+  "label.filters": {
+    "defaultMessage": "Филтери"
+  },
+  "label.followed-projects": {
+    "defaultMessage": "Праћени пројекти"
+  },
+  "label.game-version": {
+    "defaultMessage": "Верзија игре"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "Сакриј садржај који је већ инсталиран"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "Сакриј изабрани садржај"
+  },
+  "label.installation-info": {
+    "defaultMessage": "Информације о инсталацији"
+  },
+  "label.installed": {
+    "defaultMessage": "Инсталирано"
+  },
+  "label.installed-modpack": {
+    "defaultMessage": "Инсталирани модпак"
+  },
+  "label.installing": {
+    "defaultMessage": "Инсталирање..."
+  },
+  "label.installing-content": {
+    "defaultMessage": "Инсталирање садржаја"
+  },
+  "label.loading": {
+    "defaultMessage": "Учитавање..."
+  },
+  "label.moderation": {
+    "defaultMessage": "Модерација"
+  },
+  "label.modpack": {
+    "defaultMessage": "Модпак"
+  },
+  "label.move-failed": {
+    "defaultMessage": "Премештање није успело"
+  },
+  "label.no": {
+    "defaultMessage": "Не"
+  },
+  "label.no-items": {
+    "defaultMessage": "Нема артикала"
+  },
+  "label.notifications": {
+    "defaultMessage": "Обавештења"
+  },
+  "label.or": {
+    "defaultMessage": "или"
+  },
+  "label.password": {
+    "defaultMessage": "Лозинка"
+  },
+  "label.plan-custom": {
+    "defaultMessage": "Кориснички дефинисано"
+  },
+  "label.plan-large": {
+    "defaultMessage": "Велико"
+  },
+  "label.plan-medium": {
+    "defaultMessage": "Средњи"
+  },
+  "label.plan-small": {
+    "defaultMessage": "Мали"
+  },
+  "label.plan-unknown": {
+    "defaultMessage": "Непознато"
+  },
+  "label.platform": {
+    "defaultMessage": "Платформа"
+  },
+  "label.project": {
+    "defaultMessage": "Пројекат"
+  },
+  "label.public": {
+    "defaultMessage": "Јавно"
+  },
+  "label.rejected": {
+    "defaultMessage": "Одбијено"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "Преименовање није успело"
+  },
+  "label.rewards-program-terms-agreement": {
+    "defaultMessage": "Слажем се са<terms-link> Услови програма награђивања</terms-link>"
+  },
+  "label.saved": {
+    "defaultMessage": "Сачувано"
+  },
+  "label.scopes": {
+    "defaultMessage": "Опсези"
+  },
+  "label.search": {
+    "defaultMessage": "Претрага"
+  },
+  "label.select-all": {
+    "defaultMessage": "Изабери све"
+  },
+  "label.selected": {
+    "defaultMessage": "Изабрано"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "Радње селекције"
+  },
+  "label.server": {
+    "defaultMessage": "Сервер"
+  },
+  "label.server-only": {
+    "defaultMessage": "Само сервер"
+  },
+  "label.servers": {
+    "defaultMessage": "Сервери"
+  },
+  "label.settings": {
+    "defaultMessage": "Подешавања"
+  },
+  "label.singleplayer": {
+    "defaultMessage": "Једноиграч"
+  },
+  "label.sort-by": {
+    "defaultMessage": "Сортирај по: "
+  },
+  "label.success": {
+    "defaultMessage": "Успех"
+  },
+  "label.title": {
+    "defaultMessage": "Наслов"
+  },
+  "label.unknown": {
+    "defaultMessage": "Непознато"
+  },
+  "label.unlisted": {
+    "defaultMessage": "Ненаведено"
+  },
+  "label.update-available": {
+    "defaultMessage": "Ажурирање је доступно"
+  },
+  "label.updating": {
+    "defaultMessage": "Ажурирање..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "Отпремање није успело"
+  },
+  "label.username": {
+    "defaultMessage": "Корисничко име"
+  },
+  "label.validating": {
+    "defaultMessage": "Валидација"
+  },
+  "label.version": {
+    "defaultMessage": "Верзија"
+  },
+  "label.view": {
+    "defaultMessage": "Поглед"
+  },
+  "label.visibility": {
+    "defaultMessage": "Видљивост"
+  },
+  "label.visit-your-profile": {
+    "defaultMessage": "Посетите свој профил"
+  },
+  "label.yes": {
+    "defaultMessage": "Да"
+  },
+  "locale.cs-CZ": {
+    "defaultMessage": "Чешки"
+  },
+  "locale.da-DK": {
+    "defaultMessage": "Дански"
+  },
+  "locale.de-CH": {
+    "defaultMessage": "Немачки (Швајцарска)"
+  },
+  "locale.de-DE": {
+    "defaultMessage": "немачки (Немачка)"
+  },
+  "locale.es-419": {
+    "defaultMessage": "Шпански (Латинска Америка)"
+  },
+  "locale.es-ES": {
+    "defaultMessage": "шпански (Шпанија)"
+  },
+  "locale.fi-FI": {
+    "defaultMessage": "Фински"
+  },
+  "locale.fil-PH": {
+    "defaultMessage": "Филипински"
+  },
+  "locale.fr-FR": {
+    "defaultMessage": "Француски"
+  },
+  "locale.he-IL": {
+    "defaultMessage": "Хебрејски"
+  },
+  "locale.hu-HU": {
+    "defaultMessage": "Мађарски"
+  },
+  "locale.id-ID": {
+    "defaultMessage": "индонежански"
+  },
+  "locale.it-IT": {
+    "defaultMessage": "италијански (Италија)"
+  },
+  "locale.ja-JP": {
+    "defaultMessage": "Јапански"
+  },
+  "locale.ko-KR": {
+    "defaultMessage": "Корејски"
+  },
+  "locale.ms-MY": {
+    "defaultMessage": "Малајски"
+  },
+  "locale.nl-NL": {
+    "defaultMessage": "Холандски"
+  },
+  "locale.no-NO": {
+    "defaultMessage": "Норвешки бокмол"
+  },
+  "locale.pl-PL": {
+    "defaultMessage": "Пољски"
+  },
+  "locale.pt-BR": {
+    "defaultMessage": "Португалски (Бразил)"
+  },
+  "locale.pt-PT": {
+    "defaultMessage": "Португалски (Португал)"
+  },
+  "locale.ro-RO": {
+    "defaultMessage": "Румунски"
+  },
+  "locale.ru-RU": {
+    "defaultMessage": "Руски"
+  },
+  "locale.sr-CS": {
+    "defaultMessage": "Српски (латиница)"
+  },
+  "locale.sv-SE": {
+    "defaultMessage": "Шведски"
+  },
+  "locale.th-TH": {
+    "defaultMessage": "Тајландски"
+  },
+  "locale.tr-TR": {
+    "defaultMessage": "турски"
+  },
+  "locale.uk-UA": {
+    "defaultMessage": "Украјински"
+  },
+  "locale.vi-VN": {
+    "defaultMessage": "Вијетнамски"
+  },
+  "locale.zh-CN": {
+    "defaultMessage": "Кинески (поједностављени)"
+  },
+  "locale.zh-TW": {
+    "defaultMessage": "Кинески (традиционални)"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Радња није могла бити завршена. Покушајте поново."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Куцајте овде..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Да бисте потврдили да желите да наставите, откуцајте<confirmation-text>{confirmationText}</confirmation-text>испод:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Није дефинисан наслов"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Настави"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Овај сервер захтева модификовани садржај за играње. Прихватите инсталирање потребних датотека са Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Дељена инстанца сервера"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>поделио је овај пример са вама данас."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Дељена инстанца"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Инсталирај да би играо/ла"
+  },
+  "modal.open-in-app.benefit.install": {
+    "defaultMessage": "Аутоматски инсталирај потребан садржај"
+  },
+  "modal.open-in-app.benefit.launch": {
+    "defaultMessage": "Покрените игру директно на сервер"
+  },
+  "modal.open-in-app.benefit.update": {
+    "defaultMessage": "Ажурирајте датотеке када се сервер промени"
+  },
+  "modal.open-in-app.get-app": {
+    "defaultMessage": "Преузмите Modrinth апликацију"
+  },
+  "modal.open-in-app.opening-automatically": {
+    "defaultMessage": "Апликација Modrinth ће се аутоматски отворити..."
+  },
+  "modal.open-in-app.title": {
+    "defaultMessage": "Отварање Modrinth апликације"
+  },
+  "modal.open-in-app.why-use": {
+    "defaultMessage": "Зашто користити Modrinth апликацију"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} одабрано"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Појава #} other {Појаве #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "notification.error.title": {
+    "defaultMessage": "Дошло је до грешке"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Линк је копиран у међуспремник"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR код је копиран у међуспремник"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Текст копиран у међуспремник"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Копирање није успело"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Копирајте QR код"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Копирај текст"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Пошаљи као имејл"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Подели на Мастодону"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Отвори линк у прегледачу"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Отвори у новој картици"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Подели на Редиту"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Дели"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Подели на X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Копирај у међуспремник"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Копирајте детаље о грешци за подршку"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Одбаци"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Извоз евиденције грешака"
+  },
+  "omorphia.component.badge.label.accepted": {
+    "defaultMessage": "Прихваћено"
+  },
+  "omorphia.component.badge.label.approved": {
+    "defaultMessage": "Одобрено"
+  },
+  "omorphia.component.badge.label.archived": {
+    "defaultMessage": "Архивирано"
+  },
+  "omorphia.component.badge.label.closed": {
+    "defaultMessage": "Затворено"
+  },
+  "omorphia.component.badge.label.creator": {
+    "defaultMessage": "Креатор"
+  },
+  "omorphia.component.badge.label.draft": {
+    "defaultMessage": "Нацрт"
+  },
+  "omorphia.component.badge.label.failed": {
+    "defaultMessage": "Неуспешно"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "Јавно"
+  },
+  "omorphia.component.badge.label.moderator": {
+    "defaultMessage": "Модератор"
+  },
+  "omorphia.component.badge.label.modrinth-team": {
+    "defaultMessage": "Modrinth тим"
+  },
+  "omorphia.component.badge.label.pending": {
+    "defaultMessage": "На чекању"
+  },
+  "omorphia.component.badge.label.private": {
+    "defaultMessage": "Приватно"
+  },
+  "omorphia.component.badge.label.processed": {
+    "defaultMessage": "Обрађено"
+  },
+  "omorphia.component.badge.label.rejected": {
+    "defaultMessage": "Одбијено"
+  },
+  "omorphia.component.badge.label.returned": {
+    "defaultMessage": "Враћено"
+  },
+  "omorphia.component.badge.label.safe": {
+    "defaultMessage": "Пропус"
+  },
+  "omorphia.component.badge.label.scheduled": {
+    "defaultMessage": "Заказано"
+  },
+  "omorphia.component.badge.label.under-review": {
+    "defaultMessage": "У току је преглед"
+  },
+  "omorphia.component.badge.label.unlisted": {
+    "defaultMessage": "Ненаведено"
+  },
+  "omorphia.component.badge.label.unsafe": {
+    "defaultMessage": "Неуспех"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "Није наведено од стране особља"
+  },
+  "omorphia.component.copy.action.copy": {
+    "defaultMessage": "Копирај код у међуспремник"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Учитавање"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Прва страница"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Иди на страницу"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Страница"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Један скок покрива до {count, plural, one {# страница} other {# странице}} напред."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Последња страница"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Учитавање странице…"
+  },
+  "payment-method.amazon_pay": {
+    "defaultMessage": "Амазон Пеј"
+  },
+  "payment-method.amex": {
+    "defaultMessage": "Америкен Експрес"
+  },
+  "payment-method.card_display": {
+    "defaultMessage": "{card_brand} завршава се на {last_four}"
+  },
+  "payment-method.cashapp": {
+    "defaultMessage": "Апликација за готовину"
+  },
+  "payment-method.charity": {
+    "defaultMessage": "Добротворност"
+  },
+  "payment-method.charity-plural": {
+    "defaultMessage": "Добротворне организације"
+  },
+  "payment-method.diners": {
+    "defaultMessage": "Дајнерс клуб"
+  },
+  "payment-method.discover": {
+    "defaultMessage": "Откријте"
+  },
+  "payment-method.eftpos": {
+    "defaultMessage": "ЕФТПОС"
+  },
+  "payment-method.gift-card": {
+    "defaultMessage": "Поклон картица"
+  },
+  "payment-method.gift-card-plural": {
+    "defaultMessage": "Поклон картице"
+  },
+  "payment-method.jcb": {
+    "defaultMessage": "ЈЦБ"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "Мастеркард"
+  },
+  "payment-method.paypal": {
+    "defaultMessage": "PayPal"
+  },
+  "payment-method.paypal_international": {
+    "defaultMessage": "PayPal International"
+  },
+  "payment-method.unionpay": {
+    "defaultMessage": "UnionPay"
+  },
+  "payment-method.unknown": {
+    "defaultMessage": "Непознат начин плаћања"
+  },
+  "payment-method.venmo": {
+    "defaultMessage": "Венмо"
+  },
+  "payment-method.virtual-visa": {
+    "defaultMessage": "Виртуелна виза"
+  },
+  "payment-method.virtual-visa-plural": {
+    "defaultMessage": "Виртуелне визе"
+  },
+  "payment-method.visa": {
+    "defaultMessage": "Виза"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Пројекат је креиран {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Прво издање објављено {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Пројекат измењен {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Пројекат је први пут објављен {date}"
+  },
+  "project-card.date.published.tooltip": {
+    "defaultMessage": "Објављено {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Објављено најновије издање {date}"
+  },
+  "project-card.date.updated.tooltip": {
+    "defaultMessage": "Ажурирано {date}"
+  },
+  "project-card.environment.client": {
+    "defaultMessage": "Клијент"
+  },
+  "project-card.environment.client-and-server": {
+    "defaultMessage": "Клијент и сервер"
+  },
+  "project-card.environment.client-or-server": {
+    "defaultMessage": "Клијент или сервер"
+  },
+  "project-card.environment.server": {
+    "defaultMessage": "Сервер"
+  },
+  "project-type.all": {
+    "defaultMessage": "Сви"
+  },
+  "project-type.datapack.capital": {
+    "defaultMessage": "{count, plural, one {Пакет података} other {Пакети података}}"
+  },
+  "project-type.datapack.category": {
+    "defaultMessage": "Пакети података"
+  },
+  "project-type.datapack.lowercase": {
+    "defaultMessage": "{count, plural, one {пакет података} other {пакети података}}"
+  },
+  "project-type.mod.capital": {
+    "defaultMessage": "{count, plural, one {Мод} other {Модови}}"
+  },
+  "project-type.mod.category": {
+    "defaultMessage": "Модови"
+  },
+  "project-type.mod.lowercase": {
+    "defaultMessage": "{count, plural, one {мод} other {модови}}"
+  },
+  "project-type.modpack.capital": {
+    "defaultMessage": "{count, plural, one {Модпак} other {Модпакови}}"
+  },
+  "project-type.modpack.category": {
+    "defaultMessage": "Модпакови"
+  },
+  "project-type.modpack.lowercase": {
+    "defaultMessage": "{count, plural, one {модпак} other {модпакови}}"
+  },
+  "project-type.plugin.capital": {
+    "defaultMessage": "{count, plural, one {Додатак} other {Додаци}}"
+  },
+  "project-type.plugin.category": {
+    "defaultMessage": "Додаци"
+  },
+  "project-type.plugin.lowercase": {
+    "defaultMessage": "{count, plural, one {додатак} other {додаци}}"
+  },
+  "project-type.project.capital": {
+    "defaultMessage": "{count, plural, one {Пројекат} other {Пројекти}}"
+  },
+  "project-type.project.category": {
+    "defaultMessage": "Пројекти"
+  },
+  "project-type.project.lowercase": {
+    "defaultMessage": "{count, plural, one {пројекат} other {пројекти}}"
+  },
+  "project-type.resourcepack.capital": {
+    "defaultMessage": "{count, plural, one {Пакет ресурса} other {Пакети ресурса}}"
+  },
+  "project-type.resourcepack.category": {
+    "defaultMessage": "Пакети ресурса"
+  },
+  "project-type.resourcepack.lowercase": {
+    "defaultMessage": "{count, plural, one {пакет ресурса} other {пакети ресурса}}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Шематски приказ} other {Шеме}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Шеме"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {шематски} other {шеме}}"
+  },
+  "project-type.server.capital": {
+    "defaultMessage": "{count, plural, one {Сервер} other {Сервери}}"
+  },
+  "project-type.server.category": {
+    "defaultMessage": "Сервери"
+  },
+  "project-type.server.lowercase": {
+    "defaultMessage": "{count, plural, one {сервер} other {сервери}}"
+  },
+  "project-type.shader.capital": {
+    "defaultMessage": "{count, plural, one {Шејдер} other {Шејдери}}"
+  },
+  "project-type.shader.category": {
+    "defaultMessage": "Шејдери"
+  },
+  "project-type.shader.lowercase": {
+    "defaultMessage": "{count, plural, one {шејдер} other {шејдери}}"
+  },
+  "project.about.compatibility.environments": {
+    "defaultMessage": "Подржана окружења"
+  },
+  "project.about.compatibility.environments.client-and-server": {
+    "defaultMessage": "Клијент и сервер"
+  },
+  "project.about.compatibility.environments.client-side": {
+    "defaultMessage": "На страни клијента"
+  },
+  "project.about.compatibility.environments.dedicated-servers-only": {
+    "defaultMessage": "Само наменски сервери"
+  },
+  "project.about.compatibility.environments.server-side": {
+    "defaultMessage": "На страни сервера"
+  },
+  "project.about.compatibility.environments.singleplayer": {
+    "defaultMessage": "Једноиграч"
+  },
+  "project.about.compatibility.environments.singleplayer-only": {
+    "defaultMessage": "Само за једног играча"
+  },
+  "project.about.compatibility.game.minecraftJava": {
+    "defaultMessage": "Minecraft: Java издање"
+  },
+  "project.about.compatibility.platforms": {
+    "defaultMessage": "Платформе"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Платформа} other {Платформе}}"
+  },
+  "project.about.compatibility.title": {
+    "defaultMessage": "Компатибилност"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "Организација"
+  },
+  "project.about.creators.owner": {
+    "defaultMessage": "Власник пројекта"
+  },
+  "project.about.creators.title": {
+    "defaultMessage": "Креатори"
+  },
+  "project.about.details.created": {
+    "defaultMessage": "Креирано {date}"
+  },
+  "project.about.details.licensed": {
+    "defaultMessage": "Лиценцирано {license}"
+  },
+  "project.about.details.published": {
+    "defaultMessage": "Објављено {date}"
+  },
+  "project.about.details.submitted": {
+    "defaultMessage": "Послато {date}"
+  },
+  "project.about.details.updated": {
+    "defaultMessage": "Ажурирано {date}"
+  },
+  "project.about.links.discord": {
+    "defaultMessage": "Придружи се Discord серверу"
+  },
+  "project.about.links.donate.bmac": {
+    "defaultMessage": "Купи ми кафу"
+  },
+  "project.about.links.donate.generic": {
+    "defaultMessage": "Донирајте"
+  },
+  "project.about.links.donate.github": {
+    "defaultMessage": "Спонзор на GitHub"
+  },
+  "project.about.links.donate.kofi": {
+    "defaultMessage": "Донирајте на Ko-fi-ју"
+  },
+  "project.about.links.donate.patreon": {
+    "defaultMessage": "Донирајте на Patreon-у"
+  },
+  "project.about.links.donate.paypal": {
+    "defaultMessage": "Донирајте путем PayPal-а"
+  },
+  "project.about.links.issues": {
+    "defaultMessage": "Пријави проблеме"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "МЦ Мод"
+  },
+  "project.about.links.site": {
+    "defaultMessage": "Посетите веб-сајт"
+  },
+  "project.about.links.source": {
+    "defaultMessage": "Погледајте извор"
+  },
+  "project.about.links.store": {
+    "defaultMessage": "Посетите страницу продавнице"
+  },
+  "project.about.links.title": {
+    "defaultMessage": "Линкови"
+  },
+  "project.about.links.wiki": {
+    "defaultMessage": "Посетите вики"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "Копирај адресу Java сервера"
+  },
+  "project.about.server.copied": {
+    "defaultMessage": "Копирано!"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "Адреса сервера је копирана у међуспремник"
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "Преузми модпак"
+  },
+  "project.about.server.languages": {
+    "defaultMessage": "Језици"
+  },
+  "project.about.server.recommendedVersion": {
+    "defaultMessage": "(Препоручено)"
+  },
+  "project.about.server.region": {
+    "defaultMessage": "Регион"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "Обавезни садржај"
+  },
+  "project.about.server.title": {
+    "defaultMessage": "Детаљи сервера"
+  },
+  "project.about.tags.title": {
+    "defaultMessage": "Ознаке"
+  },
+  "project.download-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {преузимање} other {преузимања}}"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Н/Д"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Непознато"
+  },
+  "project.follower-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {следбеник} other {следбеници}}"
+  },
+  "project.online-player-count": {
+    "defaultMessage": "{count, number} онлајн"
+  },
+  "project.online-player-count.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {играч} other {играчи}} онлајн"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {недавно играње} other {недавне представе}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {недавно играње} other {недавне представе}} од Modrinth у последње 2 недеље"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "Овај пројекат користи прилагођени модпак"
+  },
+  "project.server.language.af": {
+    "defaultMessage": "Африканс"
+  },
+  "project.server.language.am": {
+    "defaultMessage": "Амхарски"
+  },
+  "project.server.language.ar": {
+    "defaultMessage": "Арапски"
+  },
+  "project.server.language.az": {
+    "defaultMessage": "Азербејџански"
+  },
+  "project.server.language.be": {
+    "defaultMessage": "Белоруски"
+  },
+  "project.server.language.bg": {
+    "defaultMessage": "Бугарски"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "Бенгалски"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "Босански"
+  },
+  "project.server.language.ca": {
+    "defaultMessage": "Каталонски"
+  },
+  "project.server.language.cs": {
+    "defaultMessage": "Чешки"
+  },
+  "project.server.language.da": {
+    "defaultMessage": "Дански"
+  },
+  "project.server.language.de": {
+    "defaultMessage": "Немачки"
+  },
+  "project.server.language.el": {
+    "defaultMessage": "Грчки"
+  },
+  "project.server.language.eo": {
+    "defaultMessage": "Есперанто"
+  },
+  "project.server.language.es": {
+    "defaultMessage": "Шпански"
+  },
+  "project.server.language.et": {
+    "defaultMessage": "Естонски"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "Баскијски"
+  },
+  "project.server.language.fa": {
+    "defaultMessage": "Персијски"
+  },
+  "project.server.language.fi": {
+    "defaultMessage": "Фински"
+  },
+  "project.server.language.fr": {
+    "defaultMessage": "Француски"
+  },
+  "project.server.language.ga": {
+    "defaultMessage": "Ирски"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "Галицијска"
+  },
+  "project.server.language.he": {
+    "defaultMessage": "Хебрејски"
+  },
+  "project.server.language.hi": {
+    "defaultMessage": "Хинди"
+  },
+  "project.server.language.hr": {
+    "defaultMessage": "Хрватски"
+  },
+  "project.server.language.hu": {
+    "defaultMessage": "Мађарски"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "Јерменски"
+  },
+  "project.server.language.id": {
+    "defaultMessage": "индонежански"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "Исландски"
+  },
+  "project.server.language.it": {
+    "defaultMessage": "Италијански"
+  },
+  "project.server.language.ja": {
+    "defaultMessage": "Јапански"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "Грузијски"
+  },
+  "project.server.language.kk": {
+    "defaultMessage": "Казашки"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "Кмер"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "Канада"
+  },
+  "project.server.language.ko": {
+    "defaultMessage": "Корејски"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "Лао"
+  },
+  "project.server.language.lt": {
+    "defaultMessage": "Литвански"
+  },
+  "project.server.language.lv": {
+    "defaultMessage": "Летонски"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "Македонски"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "Малајалам"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "Монголски"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "Марати"
+  },
+  "project.server.language.ms": {
+    "defaultMessage": "Малајски"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "Бурмански"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "Непалски"
+  },
+  "project.server.language.nl": {
+    "defaultMessage": "Холандски"
+  },
+  "project.server.language.no": {
+    "defaultMessage": "Норвешки"
+  },
+  "project.server.language.pa": {
+    "defaultMessage": "Панџапски"
+  },
+  "project.server.language.pl": {
+    "defaultMessage": "Пољски"
+  },
+  "project.server.language.pt": {
+    "defaultMessage": "Португалски"
+  },
+  "project.server.language.ro": {
+    "defaultMessage": "Румунски"
+  },
+  "project.server.language.ru": {
+    "defaultMessage": "Руски"
+  },
+  "project.server.language.si": {
+    "defaultMessage": "Синхалски"
+  },
+  "project.server.language.sk": {
+    "defaultMessage": "Словачки"
+  },
+  "project.server.language.sl": {
+    "defaultMessage": "Словеначки"
+  },
+  "project.server.language.sq": {
+    "defaultMessage": "Албански"
+  },
+  "project.server.language.sr": {
+    "defaultMessage": "Српски"
+  },
+  "project.server.language.sv": {
+    "defaultMessage": "Шведски"
+  },
+  "project.server.language.sw": {
+    "defaultMessage": "Свахили"
+  },
+  "project.server.language.ta": {
+    "defaultMessage": "Тамилски"
+  },
+  "project.server.language.te": {
+    "defaultMessage": "Телугу"
+  },
+  "project.server.language.th": {
+    "defaultMessage": "Тајландски"
+  },
+  "project.server.language.tl": {
+    "defaultMessage": "Филипински"
+  },
+  "project.server.language.tr": {
+    "defaultMessage": "турски"
+  },
+  "project.server.language.uk": {
+    "defaultMessage": "Украјински"
+  },
+  "project.server.language.ur": {
+    "defaultMessage": "Урду"
+  },
+  "project.server.language.uz": {
+    "defaultMessage": "Узбечки"
+  },
+  "project.server.language.vi": {
+    "defaultMessage": "Вијетнамски"
+  },
+  "project.server.language.yo": {
+    "defaultMessage": "Јоруба"
+  },
+  "project.server.language.zh": {
+    "defaultMessage": "Кинески"
+  },
+  "project.server.language.zu": {
+    "defaultMessage": "Зулу"
+  },
+  "project.server.ping.ms": {
+    "defaultMessage": "{ping, number} мс"
+  },
+  "project.server.region.asia": {
+    "defaultMessage": "Азија"
+  },
+  "project.server.region.australia": {
+    "defaultMessage": "Аустралија"
+  },
+  "project.server.region.europe": {
+    "defaultMessage": "Европа"
+  },
+  "project.server.region.middle_east": {
+    "defaultMessage": "Блиски исток"
+  },
+  "project.server.region.russia": {
+    "defaultMessage": "Русија"
+  },
+  "project.server.region.south_america": {
+    "defaultMessage": "Јужна Америка"
+  },
+  "project.server.region.tooltip": {
+    "defaultMessage": "Сервер хостован у {regionName}"
+  },
+  "project.server.region.us_east": {
+    "defaultMessage": "Исток САД"
+  },
+  "project.server.region.us_west": {
+    "defaultMessage": "Запад САД"
+  },
+  "project.server.status.offline": {
+    "defaultMessage": "Офлајн"
+  },
+  "project.server.status.offline.tooltip": {
+    "defaultMessage": "Сервер је ван мреже"
+  },
+  "project.server.status.online": {
+    "defaultMessage": "Онлајн"
+  },
+  "project.settings.analytics.title": {
+    "defaultMessage": "Аналитика"
+  },
+  "project.settings.content.title": {
+    "defaultMessage": "Садржај"
+  },
+  "project.settings.description.title": {
+    "defaultMessage": "Опис"
+  },
+  "project.settings.environment.title": {
+    "defaultMessage": "Окружење"
+  },
+  "project.settings.gallery.title": {
+    "defaultMessage": "Галерија"
+  },
+  "project.settings.general.title": {
+    "defaultMessage": "Опште"
+  },
+  "project.settings.license.title": {
+    "defaultMessage": "Лиценца"
+  },
+  "project.settings.links.title": {
+    "defaultMessage": "Линкови"
+  },
+  "project.settings.members.title": {
+    "defaultMessage": "Чланови"
+  },
+  "project.settings.notice.no-permission.description": {
+    "defaultMessage": "Немате дозволу да ово измените."
+  },
+  "project.settings.notice.no-permission.title": {
+    "defaultMessage": "Без дозволе"
+  },
+  "project.settings.server.title": {
+    "defaultMessage": "Сервер"
+  },
+  "project.settings.tags.title": {
+    "defaultMessage": "Ознаке"
+  },
+  "project.settings.upload.title": {
+    "defaultMessage": "Отпреми"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "Дозволе"
+  },
+  "project.settings.versions.title": {
+    "defaultMessage": "Верзије"
+  },
+  "project.settings.view.title": {
+    "defaultMessage": "Поглед"
+  },
+  "project.versions.channel.alpha.symbol": {
+    "defaultMessage": "А"
+  },
+  "project.versions.channel.beta.symbol": {
+    "defaultMessage": "Б"
+  },
+  "project.versions.channel.release.symbol": {
+    "defaultMessage": "Р"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Верзије игре"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Канали"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Укључи/искључи филтер за {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Ниједна верзија не одговара изабраним филтерима."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "МодЛоадер"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Преузимања"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Окружење"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Верзија игре"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Платформа"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Објављено"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Верзија"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Задржано"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Верзија је задржана због недостајућих дозвола"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Решити"
+  },
+  "project.visibility.archived": {
+    "defaultMessage": "Архивирано"
+  },
+  "project.visibility.draft": {
+    "defaultMessage": "Нацрт"
+  },
+  "project.visibility.private": {
+    "defaultMessage": "Приватно"
+  },
+  "project.visibility.public": {
+    "defaultMessage": "Јавно"
+  },
+  "project.visibility.rejected": {
+    "defaultMessage": "Одбијено"
+  },
+  "project.visibility.scheduled": {
+    "defaultMessage": "Заказано"
+  },
+  "project.visibility.under-review": {
+    "defaultMessage": "У току је преглед"
+  },
+  "project.visibility.unknown": {
+    "defaultMessage": "Непознато"
+  },
+  "project.visibility.unlisted": {
+    "defaultMessage": "Ненаведено"
+  },
+  "project.visibility.unlisted-by-staff": {
+    "defaultMessage": "Није наведено од стране особља"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "садржај"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "пројекат"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "корисник"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "верзија"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Уграђено"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Опционо"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Обавезно"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Зависи од: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Потражите пројекат..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Искључује: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Уклони пројекат"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Претражи садржај..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Укључује: {projects}"
+  },
+  "search.filter.locked.default": {
+    "defaultMessage": "Филтер закључан"
+  },
+  "search.filter.locked.default.sync": {
+    "defaultMessage": "Синхронизациони филтер"
+  },
+  "search.filter.locked.default.title": {
+    "defaultMessage": "{type} је закључано"
+  },
+  "search.filter.locked.default.unlock": {
+    "defaultMessage": "Откључај филтер"
+  },
+  "search.filter.option.exclusion.add.tooltip": {
+    "defaultMessage": "Искључи"
+  },
+  "search.filter.option.search.clear.aria_label": {
+    "defaultMessage": "Обриши претрагу"
+  },
+  "search.filter.option.search.placeholder": {
+    "defaultMessage": "Претрага..."
+  },
+  "search.filter.option.show_fewer": {
+    "defaultMessage": "Прикажи мање"
+  },
+  "search.filter.option.show_more": {
+    "defaultMessage": "Прикажи више"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Напредно"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Искључи пакете података"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Искључи модове"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Искључи додатке"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Зависи од"
+  },
+  "search.filter_type.environment": {
+    "defaultMessage": "Окружење"
+  },
+  "search.filter_type.environment.client": {
+    "defaultMessage": "Клијент"
+  },
+  "search.filter_type.environment.server": {
+    "defaultMessage": "Сервер"
+  },
+  "search.filter_type.game_version": {
+    "defaultMessage": "Верзија игре"
+  },
+  "search.filter_type.game_version.all_versions": {
+    "defaultMessage": "Прикажи све верзије"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Укључени садржај"
+  },
+  "search.filter_type.license": {
+    "defaultMessage": "Лиценца"
+  },
+  "search.filter_type.license.open_source": {
+    "defaultMessage": "Отворени код"
+  },
+  "search.filter_type.mod_loader": {
+    "defaultMessage": "Утоваривач"
+  },
+  "search.filter_type.plugin_loader": {
+    "defaultMessage": "Утоваривач"
+  },
+  "search.filter_type.plugin_platform": {
+    "defaultMessage": "Платформа"
+  },
+  "search.filter_type.project_id": {
+    "defaultMessage": "ИД пројекта"
+  },
+  "search.filter_type.server_content_type": {
+    "defaultMessage": "Тип"
+  },
+  "search.filter_type.server_language": {
+    "defaultMessage": "Језик"
+  },
+  "search.filter_type.server_region": {
+    "defaultMessage": "Регион"
+  },
+  "search.filter_type.server_status": {
+    "defaultMessage": "Статус"
+  },
+  "search.filter_type.shader_loader": {
+    "defaultMessage": "Утоваривач"
+  },
+  "search.server_content_type.vanilla": {
+    "defaultMessage": "Ванила"
+  },
+  "servers.notice.dismissable": {
+    "defaultMessage": "Може се одбацити"
+  },
+  "servers.notice.level.critical.name": {
+    "defaultMessage": "Критично"
+  },
+  "servers.notice.level.info.name": {
+    "defaultMessage": "Информације"
+  },
+  "servers.notice.level.survey.name": {
+    "defaultMessage": "Анкета"
+  },
+  "servers.notice.level.warn.name": {
+    "defaultMessage": "Упозорење"
+  },
+  "servers.notice.undismissable": {
+    "defaultMessage": "Не може се одбацити"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "Аустралија"
+  },
+  "servers.region.central-europe": {
+    "defaultMessage": "Централна Европа"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "Централна Северна Америка"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "Источна Северна Америка"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "Западна Северна Америка"
+  },
+  "servers.region.southeast-asia": {
+    "defaultMessage": "Југоисточна Азија"
+  },
+  "servers.region.western-europe": {
+    "defaultMessage": "Западна Европа"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "Молимо вас да не затварате ову страницу током отпремања."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "Отпремање модпака"
+  },
+  "settings.account.title": {
+    "defaultMessage": "Налог и безбедност"
+  },
+  "settings.appearance.title": {
+    "defaultMessage": "Изглед"
+  },
+  "settings.applications.title": {
+    "defaultMessage": "Ваше апликације"
+  },
+  "settings.authorized-apps.title": {
+    "defaultMessage": "Овлашћене апликације"
+  },
+  "settings.display.theme.dark": {
+    "defaultMessage": "Тамно"
+  },
+  "settings.display.theme.description": {
+    "defaultMessage": "Изаберите жељену тему боја за Modrinth на овом уређају."
+  },
+  "settings.display.theme.light": {
+    "defaultMessage": "Светло"
+  },
+  "settings.display.theme.oled": {
+    "defaultMessage": "ОЛЕД"
+  },
+  "settings.display.theme.preferred-dark-theme": {
+    "defaultMessage": "Преферирана тамна тема"
+  },
+  "settings.display.theme.preferred-light-theme": {
+    "defaultMessage": "Жељена светла тема"
+  },
+  "settings.display.theme.retro": {
+    "defaultMessage": "Ретро"
+  },
+  "settings.display.theme.system": {
+    "defaultMessage": "Синхронизација са системом"
+  },
+  "settings.display.theme.title": {
+    "defaultMessage": "Тема боја"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Заставице функција"
+  },
+  "settings.language.description": {
+    "defaultMessage": "Изаберите жељени језик за {platform}Преводе доприносе волонтери.<crowdin-link> на Краудину</crowdin-link> ."
+  },
+  "settings.language.languages.search-field.placeholder": {
+    "defaultMessage": "Претражи језик..."
+  },
+  "settings.language.platform.app": {
+    "defaultMessage": "апликација"
+  },
+  "settings.language.title": {
+    "defaultMessage": "Језик"
+  },
+  "settings.pats.title": {
+    "defaultMessage": "Лични приступни токени"
+  },
+  "settings.profile.title": {
+    "defaultMessage": "Јавни профил"
+  },
+  "settings.sessions.title": {
+    "defaultMessage": "Сесије"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Материјал оклопа"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Ланчана оклопка"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Бакар"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Дијамант"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Злато"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Гвожђе"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Кожа"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Нетерит"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Оклоп корњаче"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Оклоп и украси"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Део оклопа"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Уклони {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Без оклопних украса"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Чизме"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Оклоп за груди"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Кацига"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Хеланке"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Материјал за украсе"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Аметист"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Смарагд"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Лапис лазули"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Кварц"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Редстоун"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Смола цигла"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Шаблон за скраћивање"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Bolt Armor Trim"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Обална оклопна облога"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Дина оклопна облога"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Оклоп за очи"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Flow Armor Trim"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Оклоп домаћина"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Оклоп за подизање"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Оклоп ребара"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Опрема за стражарски оклоп"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Облога за обликовање оклопа"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Тишина Оклоп Трим"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Оклоп за њушку"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Оклоп шпиља"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Тајд оклоп украс"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Векс оклопна облога"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Вард Армор Трим"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Оклопна облога Вејфајндера"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Дивљи оклоп - украс"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Неопремљен"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Превуците да бисте ротирали"
+  },
+  "tag.category.128x": {
+    "defaultMessage": "128 пута"
+  },
+  "tag.category.16x": {
+    "defaultMessage": "16 пута"
+  },
+  "tag.category.256x": {
+    "defaultMessage": "256 пута"
+  },
+  "tag.category.32x": {
+    "defaultMessage": "32 пута"
+  },
+  "tag.category.48x": {
+    "defaultMessage": "48 пута"
+  },
+  "tag.category.512x+": {
+    "defaultMessage": "512x или више"
+  },
+  "tag.category.64x": {
+    "defaultMessage": "64 пута"
+  },
+  "tag.category.8x-": {
+    "defaultMessage": "8 пута или мање"
+  },
+  "tag.category.adventure": {
+    "defaultMessage": "Авантура"
+  },
+  "tag.category.adventure-mode": {
+    "defaultMessage": "Авантуристички режим"
+  },
+  "tag.category.anarchy": {
+    "defaultMessage": "Анархија"
+  },
+  "tag.category.atmosphere": {
+    "defaultMessage": "Атмосфера"
+  },
+  "tag.category.audio": {
+    "defaultMessage": "Аудио"
+  },
+  "tag.category.battle-royale": {
+    "defaultMessage": "Краљевска битка"
+  },
+  "tag.category.bedwars": {
+    "defaultMessage": "Ратови у кревету"
+  },
+  "tag.category.blocks": {
+    "defaultMessage": "Блокови"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "Блум"
+  },
+  "tag.category.bosses": {
+    "defaultMessage": "Шефови"
+  },
+  "tag.category.cartoon": {
+    "defaultMessage": "Цртани филм"
+  },
+  "tag.category.challenging": {
+    "defaultMessage": "Изазовно"
+  },
+  "tag.category.classes": {
+    "defaultMessage": "Часови"
+  },
+  "tag.category.colored-lighting": {
+    "defaultMessage": "Обојено осветљење"
+  },
+  "tag.category.combat": {
+    "defaultMessage": "Борба"
+  },
+  "tag.category.competitive": {
+    "defaultMessage": "Конкурентни"
+  },
+  "tag.category.core-shaders": {
+    "defaultMessage": "Основни шејдери"
+  },
+  "tag.category.creative-mode": {
+    "defaultMessage": "Креативни режим"
+  },
+  "tag.category.creator-community": {
+    "defaultMessage": "Заједница креатора"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "Кросплеј"
+  },
+  "tag.category.cursed": {
+    "defaultMessage": "Проклет"
+  },
+  "tag.category.decoration": {
+    "defaultMessage": "Декорација"
+  },
+  "tag.category.dungeons": {
+    "defaultMessage": "Тамнице"
+  },
+  "tag.category.economy": {
+    "defaultMessage": "Економија"
+  },
+  "tag.category.entities": {
+    "defaultMessage": "Ентитети"
+  },
+  "tag.category.environment": {
+    "defaultMessage": "Окружење"
+  },
+  "tag.category.equipment": {
+    "defaultMessage": "Опрема"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "Фракције"
+  },
+  "tag.category.fantasy": {
+    "defaultMessage": "Фантазија"
+  },
+  "tag.category.foliage": {
+    "defaultMessage": "Лишће"
+  },
+  "tag.category.fonts": {
+    "defaultMessage": "Фонтови"
+  },
+  "tag.category.food": {
+    "defaultMessage": "Храна"
+  },
+  "tag.category.game-mechanics": {
+    "defaultMessage": "Механика игре"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "Генс"
+  },
+  "tag.category.gui": {
+    "defaultMessage": "Графички кориснички интерфејс"
+  },
+  "tag.category.hardcore-mode": {
+    "defaultMessage": "Хардкор режим"
+  },
+  "tag.category.high": {
+    "defaultMessage": "Високо"
+  },
+  "tag.category.items": {
+    "defaultMessage": "Ставке"
+  },
+  "tag.category.keep-inventory": {
+    "defaultMessage": "Водите инвентар"
+  },
+  "tag.category.kitchen-sink": {
+    "defaultMessage": "Судопера за кухињу"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "PvP комплет"
+  },
+  "tag.category.library": {
+    "defaultMessage": "Библиотека инстанци"
+  },
+  "tag.category.lifesteal": {
+    "defaultMessage": "Крађа живота"
+  },
+  "tag.category.lightweight": {
+    "defaultMessage": "Лагана"
+  },
+  "tag.category.locale": {
+    "defaultMessage": "Локалитет"
+  },
+  "tag.category.low": {
+    "defaultMessage": "Ниско"
+  },
+  "tag.category.magic": {
+    "defaultMessage": "Магија"
+  },
+  "tag.category.management": {
+    "defaultMessage": "Менаџмент"
+  },
+  "tag.category.media": {
+    "defaultMessage": "Медији"
+  },
+  "tag.category.medium": {
+    "defaultMessage": "Средњи"
+  },
+  "tag.category.microgames": {
+    "defaultMessage": "Микроигре"
+  },
+  "tag.category.minigame": {
+    "defaultMessage": "Мини-игра"
+  },
+  "tag.category.minigames": {
+    "defaultMessage": "Мини-игре"
+  },
+  "tag.category.mmo": {
+    "defaultMessage": "ММО"
+  },
+  "tag.category.mobs": {
+    "defaultMessage": "Руље"
+  },
+  "tag.category.modded": {
+    "defaultMessage": "Модификовано"
+  },
+  "tag.category.models": {
+    "defaultMessage": "Модели"
+  },
+  "tag.category.multiplayer": {
+    "defaultMessage": "Више играча"
+  },
+  "tag.category.network": {
+    "defaultMessage": "Мрежа"
+  },
+  "tag.category.offline-mode": {
+    "defaultMessage": "Офлајн режим"
+  },
+  "tag.category.oneblock": {
+    "defaultMessage": "Један блок"
+  },
+  "tag.category.op": {
+    "defaultMessage": "ОП"
+  },
+  "tag.category.optimization": {
+    "defaultMessage": "Оптимизација"
+  },
+  "tag.category.parkour": {
+    "defaultMessage": "Паркур"
+  },
+  "tag.category.path-tracing": {
+    "defaultMessage": "Праћење путање"
+  },
+  "tag.category.pbr": {
+    "defaultMessage": "ПБР"
+  },
+  "tag.category.personal-worlds": {
+    "defaultMessage": "Лични светови"
+  },
+  "tag.category.plots": {
+    "defaultMessage": "Заплети"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "Покемон"
+  },
+  "tag.category.potato": {
+    "defaultMessage": "Кромпир"
+  },
+  "tag.category.prison": {
+    "defaultMessage": "Затвор"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "PvE"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "PvP"
+  },
+  "tag.category.questing": {
+    "defaultMessage": "Потрага"
+  },
+  "tag.category.quests": {
+    "defaultMessage": "Задаци"
+  },
+  "tag.category.racing": {
+    "defaultMessage": "Трке"
+  },
+  "tag.category.realistic": {
+    "defaultMessage": "Реалистично"
+  },
+  "tag.category.recording-smp": {
+    "defaultMessage": "Снимање СМП-а"
+  },
+  "tag.category.reflections": {
+    "defaultMessage": "Рефлексије"
+  },
+  "tag.category.roleplay": {
+    "defaultMessage": "Играње улога"
+  },
+  "tag.category.rpg": {
+    "defaultMessage": "РПГ"
+  },
+  "tag.category.screenshot": {
+    "defaultMessage": "Снимак екрана"
+  },
+  "tag.category.semi-realistic": {
+    "defaultMessage": "Полуреалистично"
+  },
+  "tag.category.shadows": {
+    "defaultMessage": "Сенке"
+  },
+  "tag.category.simplistic": {
+    "defaultMessage": "Једноставно"
+  },
+  "tag.category.skyblock": {
+    "defaultMessage": "Скајблок"
+  },
+  "tag.category.smp": {
+    "defaultMessage": "СМП"
+  },
+  "tag.category.social": {
+    "defaultMessage": "Друштвене мреже"
+  },
+  "tag.category.storage": {
+    "defaultMessage": "Складиштење"
+  },
+  "tag.category.survival-mode": {
+    "defaultMessage": "Режим преживљавања"
+  },
+  "tag.category.teams": {
+    "defaultMessage": "Тимови"
+  },
+  "tag.category.technical": {
+    "defaultMessage": "Технички"
+  },
+  "tag.category.technology": {
+    "defaultMessage": "Технологија"
+  },
+  "tag.category.themed": {
+    "defaultMessage": "Тематски"
+  },
+  "tag.category.towns": {
+    "defaultMessage": "Градови"
+  },
+  "tag.category.transportation": {
+    "defaultMessage": "Превоз"
+  },
+  "tag.category.tweaks": {
+    "defaultMessage": "Подешавања"
+  },
+  "tag.category.utility": {
+    "defaultMessage": "Услужност"
+  },
+  "tag.category.vanilla-like": {
+    "defaultMessage": "Слично ванилу"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "На белој листи"
+  },
+  "tag.category.world-resets": {
+    "defaultMessage": "Ресетовање света"
+  },
+  "tag.category.worldgen": {
+    "defaultMessage": "Светска генерација"
+  },
+  "tag.loader.babric": {
+    "defaultMessage": "Бабрић"
+  },
+  "tag.loader.bta-babric": {
+    "defaultMessage": "БТА (Бабрић)"
+  },
+  "tag.loader.bukkit": {
+    "defaultMessage": "Букит"
+  },
+  "tag.loader.bungeecord": {
+    "defaultMessage": "Банџи кабл"
+  },
+  "tag.loader.canvas": {
+    "defaultMessage": "Платно"
+  },
+  "tag.loader.datapack": {
+    "defaultMessage": "Пакет података"
+  },
+  "tag.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "tag.loader.folia": {
+    "defaultMessage": "Фолија"
+  },
+  "tag.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "tag.loader.geyser": {
+    "defaultMessage": "Проширење гејзира"
+  },
+  "tag.loader.iris": {
+    "defaultMessage": "Ирис"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "Java агент"
+  },
+  "tag.loader.legacy-fabric": {
+    "defaultMessage": "Наслеђе Fabric"
+  },
+  "tag.loader.liteloader": {
+    "defaultMessage": "LiteLoader"
+  },
+  "tag.loader.minecraft": {
+    "defaultMessage": "Пакет ресурса"
+  },
+  "tag.loader.modloader": {
+    "defaultMessage": "Рисугамијев програм за учитавање модова"
+  },
+  "tag.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "tag.loader.nilloader": {
+    "defaultMessage": "NilLoader"
+  },
+  "tag.loader.optifine": {
+    "defaultMessage": "ОптиФајн"
+  },
+  "tag.loader.ornithe": {
+    "defaultMessage": "Орнит"
+  },
+  "tag.loader.paper": {
+    "defaultMessage": "Папир"
+  },
+  "tag.loader.purpur": {
+    "defaultMessage": "Пурпур"
+  },
+  "tag.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "tag.loader.rift": {
+    "defaultMessage": "Раскол"
+  },
+  "tag.loader.spigot": {
+    "defaultMessage": "Славина"
+  },
+  "tag.loader.sponge": {
+    "defaultMessage": "Сунђер"
+  },
+  "tag.loader.vanilla": {
+    "defaultMessage": "Ванила шејдер"
+  },
+  "tag.loader.velocity": {
+    "defaultMessage": "Брзина"
+  },
+  "tag.loader.waterfall": {
+    "defaultMessage": "Водопад"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Имате несачуване измене које ће бити изгубљене ако напустите ову страницу."
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Алтернативно"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Откажи"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Затим притисните тастере које желите да ова пречица користи."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Кликните овде да бисте снимили"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Тренутна пречица"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Тастатура"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Миш"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Цифре"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Функцијски тастери"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Писма"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Дугмад"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Навигациони тастери"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Интерпункција"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Точак"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Већ користи {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Држите притиснуте и Ctrl/Cmd, Alt или Shift, или изаберите функцијски или навигациони тастер."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} је резервисан од стране покретача."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Притисните тастере које желите да користите."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Слушање…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "То је била другачија комбинација, па је снимање поново почело."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Модификатори"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Дугме за назад"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Дугме за напред"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Леви клик"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Средњи клик"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Десни клик"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Није забележен ниједан кључ."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Врати подразумевано"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Сачувај"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Померање"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Дугмад миша, точак и комбинације са њима могу се бирати само овде."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Подесите пречицу"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Пречица за {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Уноси које пречица може да користи"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Није подешено"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Уместо тога, снимите комбинацију"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Изаберите унос на други начин"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Потврђено. Сачувајте да бисте користили ову пречицу."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Потврђено"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Овим се проверава да ли је комбинација исправно забележена."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Притисните поново да бисте потврдили"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Точак надоле"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Точак горе"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Померите се на врх"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Програмерска тег"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Јавадоц јар"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Опциони пакет ресурса"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Примарни"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Потребан пакет ресурса"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Датотека потписа"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Изворна тегла"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Друго"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Промене"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Компатибилност"
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Било која компатибилна верзија"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Било која верзија"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Недоступна верзија"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Ова верзија је можда обрисана или је прегледају модератори."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Потребна верзија је можда обрисана или је прегледају модератори."
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Познате некомпатибилности"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Није достављен дневник промена."
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Погледајте верзију"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Отпремио/ла"
   }
 }

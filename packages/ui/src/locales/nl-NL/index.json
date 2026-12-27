@@ -120,13 +120,13 @@
     "defaultMessage": "Volgende"
   },
   "button.open-folder": {
-    "defaultMessage": "Open folder"
+    "defaultMessage": "Map openen"
   },
   "button.open-in-folder": {
     "defaultMessage": "Open in map"
   },
   "button.open-in-modrinth": {
-    "defaultMessage": "Open in Modrinth"
+    "defaultMessage": "Openen in Modrinth"
   },
   "button.play": {
     "defaultMessage": "Speel"
@@ -231,10 +231,10 @@
     "defaultMessage": "{action, select, downgrade {Downgrade} other {Update}} waarschuwing"
   },
   "content.confirm-modpack-update.confirm-button": {
-    "defaultMessage": "{action, select, downgrade {Downgrade} other {Update}} modpack"
+    "defaultMessage": "{action, select, downgrade {Verlaging} other {Update}} modpack"
   },
   "content.confirm-modpack-update.header": {
-    "defaultMessage": "{action, select, downgrade {Downgrade} other {Update}} modpack"
+    "defaultMessage": "{action, select, downgrade {Verlaging} other {Update}} modpack"
   },
   "content.confirm-unlink.admonition-body": {
     "defaultMessage": "Mods en content zullen samengevoegd worden met wat je bovenop de modpack hebt toegevoegd, en het zal geen nieuwe updates ontvangen."
@@ -294,7 +294,7 @@
     "defaultMessage": "Link insluiten"
   },
   "content.page-layout.share.project-links": {
-    "defaultMessage": "Project links"
+    "defaultMessage": "Projectlinks"
   },
   "content.page-layout.share.project-names": {
     "defaultMessage": "Projectnamen"
@@ -555,7 +555,7 @@
     "defaultMessage": "Nieuwe naam"
   },
   "files.row.item-count": {
-    "defaultMessage": "{count, plural, one {# item} other {# items}}"
+    "defaultMessage": "{count, plural, one {#-item} other {#-artikelen}}"
   },
   "files.table-header.created": {
     "defaultMessage": "Aangemaakt"
@@ -630,7 +630,7 @@
     "defaultMessage": "Staat/provincie"
   },
   "form.placeholder.address": {
-    "defaultMessage": "Enter address"
+    "defaultMessage": "Voer het adres in"
   },
   "form.placeholder.address-2": {
     "defaultMessage": "Appartement, suite, enz."
@@ -675,7 +675,7 @@
     "defaultMessage": "Functie"
   },
   "header.category.minecraft-server-community": {
-    "defaultMessage": "Community"
+    "defaultMessage": "Gemeenschap"
   },
   "header.category.minecraft-server-features": {
     "defaultMessage": "Kenmerken"
@@ -987,7 +987,7 @@
     "defaultMessage": "Het downloaden is mislukt"
   },
   "label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "label.email-username": {
     "defaultMessage": "Email of gebruikersnaam"
@@ -1365,7 +1365,7 @@
     "defaultMessage": "PayPal"
   },
   "payment-method.paypal_international": {
-    "defaultMessage": "PayPal International"
+    "defaultMessage": "PayPal Internationaal"
   },
   "payment-method.unionpay": {
     "defaultMessage": "UnionPay"
@@ -1392,7 +1392,7 @@
     "defaultMessage": "Geüpdatet op {date}"
   },
   "project-card.environment.client": {
-    "defaultMessage": "Client"
+    "defaultMessage": "Cliënt"
   },
   "project-card.environment.client-and-server": {
     "defaultMessage": "Client en server"
@@ -1407,13 +1407,13 @@
     "defaultMessage": "Alles"
   },
   "project-type.datapack.capital": {
-    "defaultMessage": "{count, plural, one {Data Pack} other {Data Packs}}"
+    "defaultMessage": "{count, plural, one {Datapakket} other {Datapakketten}}"
   },
   "project-type.datapack.category": {
     "defaultMessage": "Datapakketten"
   },
   "project-type.datapack.lowercase": {
-    "defaultMessage": "{count, plural, one {data pack} other {data packs}}"
+    "defaultMessage": "{count, plural, one {datapakket} other {datapakketten}}"
   },
   "project-type.mod.capital": {
     "defaultMessage": "{count, plural, one {Mod} other {Mods}}"
@@ -1440,7 +1440,7 @@
     "defaultMessage": "Plugins"
   },
   "project-type.plugin.lowercase": {
-    "defaultMessage": "{count, plural, one {plugin} other {plugins}}"
+    "defaultMessage": "{count, plural, one {plugin} other {plug-ins}}"
   },
   "project-type.project.capital": {
     "defaultMessage": "{count, plural, one {Project} other {Projecten}}"
@@ -1452,13 +1452,13 @@
     "defaultMessage": "{count, plural, one {project} other {projecten}}"
   },
   "project-type.resourcepack.capital": {
-    "defaultMessage": "{count, plural, one {Resource Pack} other {Resource Packs}}"
+    "defaultMessage": "{count, plural, one {Resourcepakket} other {Resourcepakketten}}"
   },
   "project-type.resourcepack.category": {
     "defaultMessage": "Resourcepaketten"
   },
   "project-type.resourcepack.lowercase": {
-    "defaultMessage": "{count, plural, one {resource pack} other {resource packs}}"
+    "defaultMessage": "{count, plural, one {bronnenpakket} other {resourcepakketten}}"
   },
   "project-type.server.capital": {
     "defaultMessage": "{count, plural, one {Server} other {Servers}}"
@@ -1536,7 +1536,7 @@
     "defaultMessage": "Wordt lid van de Discord server"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Koop een koffie voor me"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Doneer"
@@ -1596,25 +1596,25 @@
     "defaultMessage": "Verplichte inhoud"
   },
   "project.about.server.title": {
-    "defaultMessage": "Server details"
+    "defaultMessage": "Servergegevens"
   },
   "project.about.tags.title": {
     "defaultMessage": "Tags"
   },
   "project.download-count-tooltip": {
-    "defaultMessage": "{count, number} {count, plural, one {download} other {downloads}}"
+    "defaultMessage": "{count, number} {count, plural, one {downloaden} other {downloads}}"
   },
   "project.follower-count-tooltip": {
-    "defaultMessage": "{count, number} {count, plural, one {follower} other {followers}}"
+    "defaultMessage": "{count, number} {count, plural, one {volgeling} other {volgers}}"
   },
   "project.online-player-count": {
     "defaultMessage": "{count, number} online"
   },
   "project.online-player-count.tooltip": {
-    "defaultMessage": "{count} {countPlural, plural, one {player} other {players}} online"
+    "defaultMessage": "{count} {countPlural, plural, one {speler} other {spelers}} online"
   },
   "project.recent-plays": {
-    "defaultMessage": "{count} {countPlural, plural, one {recent play} other {recent plays}}"
+    "defaultMessage": "{count} {countPlural, plural, one {recent spel} other {recente toneelstukken}}"
   },
   "project.recent-plays.tooltip": {
     "defaultMessage": "{count} {countPlural, plural, one {recent play} other {recent plays}} van Modrinth in de afgelopen twee weken"
@@ -1842,7 +1842,7 @@
     "defaultMessage": "Zoeloe"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} mevrouw"
   },
   "project.server.region.asia": {
     "defaultMessage": "Azië"
@@ -1920,7 +1920,7 @@
     "defaultMessage": "Trefwoorden"
   },
   "project.settings.upload.title": {
-    "defaultMessage": "Upload"
+    "defaultMessage": "Uploaden"
   },
   "project.settings.versions.title": {
     "defaultMessage": "Versies"
@@ -2001,7 +2001,7 @@
     "defaultMessage": "Omgeving"
   },
   "search.filter_type.environment.client": {
-    "defaultMessage": "Client"
+    "defaultMessage": "Cliënt"
   },
   "search.filter_type.environment.server": {
     "defaultMessage": "Server"
@@ -2031,7 +2031,7 @@
     "defaultMessage": "Platform"
   },
   "search.filter_type.project_id": {
-    "defaultMessage": "Project ID"
+    "defaultMessage": "Project-ID"
   },
   "search.filter_type.server_content_type": {
     "defaultMessage": "Type"
@@ -2061,7 +2061,7 @@
     "defaultMessage": "Kritisch"
   },
   "servers.notice.level.info.name": {
-    "defaultMessage": "Info"
+    "defaultMessage": "Informatie"
   },
   "servers.notice.level.survey.name": {
     "defaultMessage": "Vragenlijst"
@@ -2076,7 +2076,7 @@
     "defaultMessage": "Centraal Europa"
   },
   "servers.region.southeast-asia": {
-    "defaultMessage": "Southeast Asia"
+    "defaultMessage": "Zuidoost-Azië"
   },
   "servers.region.western-europe": {
     "defaultMessage": "West Europa"
@@ -2247,13 +2247,13 @@
     "defaultMessage": "Decoratie"
   },
   "tag.category.dungeons": {
-    "defaultMessage": "Dungeons"
+    "defaultMessage": "Kerkers"
   },
   "tag.category.economy": {
     "defaultMessage": "Economie"
   },
   "tag.category.entities": {
-    "defaultMessage": "Entities"
+    "defaultMessage": "Entiteiten"
   },
   "tag.category.environment": {
     "defaultMessage": "Omgeving"
@@ -2262,7 +2262,7 @@
     "defaultMessage": "Uitrusting"
   },
   "tag.category.factions": {
-    "defaultMessage": "Factions"
+    "defaultMessage": "Facties"
   },
   "tag.category.fantasy": {
     "defaultMessage": "Fantasie"
@@ -2307,7 +2307,7 @@
     "defaultMessage": "Bibliotheek"
   },
   "tag.category.lifesteal": {
-    "defaultMessage": "Lifesteal"
+    "defaultMessage": "Levensroof"
   },
   "tag.category.lightweight": {
     "defaultMessage": "Lichtgewicht"
@@ -2346,7 +2346,7 @@
     "defaultMessage": "Mobs"
   },
   "tag.category.modded": {
-    "defaultMessage": "Modded"
+    "defaultMessage": "Gemodificeerd"
   },
   "tag.category.models": {
     "defaultMessage": "Modellen"
@@ -2361,7 +2361,7 @@
     "defaultMessage": "Offline modus"
   },
   "tag.category.oneblock": {
-    "defaultMessage": "One Block"
+    "defaultMessage": "Eén blok"
   },
   "tag.category.op": {
     "defaultMessage": "OP"
@@ -2382,7 +2382,7 @@
     "defaultMessage": "Persoonlijke wereld"
   },
   "tag.category.plots": {
-    "defaultMessage": "Plots"
+    "defaultMessage": "Percelen"
   },
   "tag.category.pokemon": {
     "defaultMessage": "Pokémon"
@@ -2400,19 +2400,19 @@
     "defaultMessage": "PvP"
   },
   "tag.category.questing": {
-    "defaultMessage": "Questing"
+    "defaultMessage": "Op zoek gaan naar een missie"
   },
   "tag.category.quests": {
     "defaultMessage": "Missies"
   },
   "tag.category.racing": {
-    "defaultMessage": "Racing"
+    "defaultMessage": "Racen"
   },
   "tag.category.realistic": {
     "defaultMessage": "Realistisch"
   },
   "tag.category.recording-smp": {
-    "defaultMessage": "Recording SMP"
+    "defaultMessage": "Registratie SMP"
   },
   "tag.category.reflections": {
     "defaultMessage": "Reflecties"
@@ -2502,7 +2502,7 @@
     "defaultMessage": "Canvas"
   },
   "tag.loader.datapack": {
-    "defaultMessage": "Data Pack"
+    "defaultMessage": "Datapakket"
   },
   "tag.loader.fabric": {
     "defaultMessage": "Fabric"
@@ -2529,10 +2529,10 @@
     "defaultMessage": "LiteLoader"
   },
   "tag.loader.minecraft": {
-    "defaultMessage": "Resource Pack"
+    "defaultMessage": "Resourcepakket"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Risugami&#39;s ModLoader"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Modpack"
@@ -2550,7 +2550,7 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Papier"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2562,19 +2562,19 @@
     "defaultMessage": "Rift"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Kraan"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Spons"
   },
   "tag.loader.vanilla": {
-    "defaultMessage": "Vanilla Shader"
+    "defaultMessage": "Vanille Shader"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Snelheid"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Waterval"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "Er zijn wijzigingen die nog niet zijn opgeslagen. Deze gaan verloren als u deze pagina verlaat."
@@ -2590,5 +2590,2357 @@
   },
   "ui.confirm-leave-modal.title": {
     "defaultMessage": "Wil je de pagina verlaten?"
+  },
+  "action.no-permission": {
+    "defaultMessage": "Je hebt geen toestemming."
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Annuleren"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Erkend"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Mislukt"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Wachten"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Scannen"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Overgeslagen"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Erkend {done} van {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Scannen {count, plural, one {#-bestand} other {#-bestanden}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Deze instantie is gekoppeld aan &quot;{path}Wijzigingen hebben ook gevolgen voor de originele bestanden."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Gedeelde instantie"
+  },
+  "badge.release": {
+    "defaultMessage": "Uitgave"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Zoekopdracht wissen"
+  },
+  "browse.filter-results": {
+    "defaultMessage": "Filter de resultaten..."
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Nog niets hier"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Geen verbinding"
+  },
+  "browse.retry": {
+    "defaultMessage": "Probeer het opnieuw"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "De zoekopdracht kon niet worden voltooid. Controleer uw verbinding of filters en probeer het opnieuw."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "Zoekopdracht {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Alles selecteren ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Selecteren {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Verberg geselecteerde projecten"
+  },
+  "browse.selected-projects-floating-bar.install": {
+    "defaultMessage": "Installeren {count, plural, one {#-project} other {#-projecten}}"
+  },
+  "browse.selected-projects-floating-bar.selected-count": {
+    "defaultMessage": "{count, plural, one {#-project geselecteerd} other {#-projecten geselecteerd}}"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Show {count, plural, one {# geselecteerd project} other {# geselecteerde projecten}}"
+  },
+  "browse.selected-projects-leave-modal.admonition-body": {
+    "defaultMessage": "U hebt geselecteerd {count, plural, one {#-project} other {#-projecten}} Om te installeren. Installeer ze nu of ga terug zonder ze te installeren."
+  },
+  "browse.selected-projects-leave-modal.header": {
+    "defaultMessage": "Geselecteerde projecten zijn nog niet geïnstalleerd."
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Publicatiedatum"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Datum bijgewerkt"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Downloads"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Eerste publicatie"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Volgers"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Laatste publicatie"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Spelers"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Project aangemaakt"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Project aangepast"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Project voor het eerst gepubliceerd"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Relevantie"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Geverifieerde spellen"
+  },
+  "button.collapse": {
+    "defaultMessage": "Instorten"
+  },
+  "button.confirm": {
+    "defaultMessage": "Bevestigen"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Melding sluiten"
+  },
+  "button.expand": {
+    "defaultMessage": "Uitbreiden"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Openen in browser"
+  },
+  "button.remove": {
+    "defaultMessage": "Verwijderen"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Schakel over naar versie"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Kleurenkiezer"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Verfkleuren"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Zwart"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Blauw"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Bruin"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Cyaan"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Grijs"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Groente"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Lichtblauw"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Lichtgrijs"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Limoen"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Magenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Oranje"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Roze"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Paars"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Rood"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Wit"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Geel"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Hex-kleur"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Tint"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Kies een kleur"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Recent gebruikt"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Verzadiging en helderheid"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Verzadiging {saturation}%, helderheid {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Instorten"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Uitbreiden"
+  },
+  "console.action.share": {
+    "defaultMessage": "Deel"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Opdrachtinvoer uitgeschakeld"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Verzend een commando"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "De server draait niet."
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Exporteer crashcontext"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Installeer een recente AMD-grafische driver en probeer het opnieuw zonder grafische overlays."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Het AMD-grafische stuurprogramma is vastgelopen."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Verwijder of vervang de Fabric-mods die in de connectorfout worden genoemd door Forge-compatibele alternatieven."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Sinytra-connector blijkt incompatibel met Fabric-mods."
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Verwijder het in het bewijsmateriaal genoemde bestand en installeer het opnieuw vanaf een betrouwbare bron."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Een JAR-bestand is niet geslaagd voor de verificatie van de digitale handtekening."
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Update of verwijder tijdelijk de mod die is geïdentificeerd door het Fabric-loader-signaal."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric heeft een specifieke Mod-fout geïdentificeerd."
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Update, repareer of verwijder tijdelijk de mod die is geïdentificeerd aan de hand van het bewijsmateriaal en het bijbehorende jar-bestand."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Een specifieke mod veroorzaakte de crash."
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Maak ruimte vrij op de schijf waarop het exemplaar zich bevindt en probeer het opstarten of de installatie opnieuw."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "De schijf had geen vrije ruimte meer."
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Bewaar slechts één compatibele versie van elke mod in de mods-map."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Er zijn dubbele mods geïnstalleerd."
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Verwijder de uitgepakte map uit de mods-map en installeer het originele jar-bestand."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Er is een geëxtraheerde mod gevonden."
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Voer de in het bewijsmateriaal vermelde afhankelijkheidswijzigingen door voordat u de applicatie opnieuw opstart."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric heeft een incompatibele mod of een ontbrekende afhankelijkheid gevonden."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Bekijk het onderstaande bewijsmateriaal en de overeenkomende mods uit de lokale instantie."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Onbekende diagnose: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Sluit het programma dat in het bewijsmateriaal wordt genoemd, inclusief andere launchers, back-uptools of antivirusscans, en probeer het vervolgens opnieuw."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Een ander proces maakt gebruik van een vereist bestand."
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Bekijk de foutmeldingen van Forge en test de betreffende module zonder recente wijzigingen."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge meldde een spelfout."
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Repareer of installeer de Forge-loader opnieuw voor deze instantie."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "De Forge-installatie is onvolledig."
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Gebruik de Java-versie die wordt verwacht bij deze Forge-release of update naar Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Deze Forge-versie is incompatibel met de geselecteerde Java-runtime."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Volg de compatibiliteitsinstructies in het bewijsmateriaal en update, verwijder of vervang de conflicterende mods."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "De geïnstalleerde mods zijn incompatibel."
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Installeer een actuele Intel-grafische driver of voer Minecraft uit op een andere beschikbare GPU."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Het Intel-grafische stuurprogramma is vastgelopen."
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Selecteer Java 11 of installeer een mod die compatibel is met de geselecteerde Java-versie."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Een mod vereist Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Installeer en selecteer een 64-bits Java-runtime en probeer het vervolgens opnieuw op te starten."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "Een 32-bits Java-runtime kan het gevraagde geheugen niet toewijzen."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Gebruik een compatibele Java-runtime of installeer een build van de gemelde mod voor deze Java-versie."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Een mod vereist een andere Java-versie."
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Selecteer de Java-hoofdversie die door deze Minecraft- en mod-loader-versie wordt verwacht."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "De Java-runtime is te nieuw voor dit geval."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Selecteer een standaard HotSpot Java-runtime voor deze Minecraft-versie."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "In plaats van een JRE werd een JDK-runtime geselecteerd."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Verwijder het gerapporteerde aangepaste JVM-argument en start de instantie vervolgens opnieuw."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Ongeldige JVM-argumenten"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Bekijk het bewijsmateriaal en de bijbehorende Minecraft-, loader-, Java-, grafische of mod-versies voordat u de instantie wijzigt."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Er werd een bekend crashpatroon gedetecteerd."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Schakel het resourcepakket uit of gebruik een versie met een lagere resolutie."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Het actieve resourcepakket is te groot voor de grafische configuratie."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Start het programma opnieuw op en vermijd het ingedrukt houden van de toetscombinatie voor handmatige debuggen en crashen."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "De snelkoppeling voor het debuggen van een crash werd geactiveerd."
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Bijpassende mod: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Installeer de vereiste afhankelijkheidsversie of gebruik een Mod-build die overeenkomt met deze Minecraft-versie."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Een Mod-afhankelijkheid ontbreekt of wordt niet ondersteund."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Installeer de Embeddium-versie die Oculus vereist voor deze Minecraft- en Forge-versie."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus vereist Embeddium."
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Installeer de Indium-versie die compatibel is met de geïnstalleerde Fabric Loader en Sodium-versie."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Een mod vereist Indium."
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Repareer de installatie van de modloader en controleer of elke mod de geïnstalleerde loader als doel heeft."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin bootstrap ontbreekt"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Update of verwijder de betreffende mod en controleer of de Minecraft- en loaderversies compatibel zijn."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Een Mod Mixin kon niet worden toegepast."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Maak een back-up van het betreffende configuratiebestand en verwijder het, zodat de mod het opnieuw kan genereren."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Het configuratiebestand van de mod kon niet worden gelezen."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Hernoem of installeer het Mod JAR-bestand opnieuw met een eenvoudige bestandsnaam die uit Latijnse letters bestaat."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Een mod-bestandsnaam bevat niet-ondersteunde tekens."
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Verwijder ongebruikte mods of splits de installatie op in kleinere, compatibele profielen."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Te veel mods overschreden de ID-limiet."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Werk de genoemde mod bij en controleer of alle benodigde afhankelijkheden zijn geïnstalleerd."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Een mod kon niet correct worden geïnitialiseerd."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Repareer de loader-installatie en controleer of de vermelde mod-bestanden overeenkomen met deze spelversie."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "De mod-loader meldde een fout."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Repareer de laadinstallatie en volg de foutmelding die in het bewijsmateriaal wordt weergegeven."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "De mod-loader is vastgelopen voordat een mod-bestand kon worden gevonden."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Herstel de instantie zodat het versieprofiel slechts één Forge-installatie bevat."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Het versieprofiel bevat meerdere Forge-versies."
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Maak een back-up van de configuratiemap, verwijder de beschadigde configuratie en laat de mod deze opnieuw genereren."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig kon een configuratiebestand niet lezen."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Installeer een recente NVIDIA-grafische driver en probeer het opnieuw zonder grafische overlays."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Het NVIDIA-grafische stuurprogramma is vastgelopen."
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Installeer het grafische stuurprogramma van de GPU-fabrikant en zorg ervoor dat Minecraft de bedoelde GPU gebruikt."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL wordt niet ondersteund door het actieve grafische stuurprogramma."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Selecteer een HotSpot-gebaseerde Java-runtime, zoals Eclipse Temurin of de meegeleverde Minecraft-runtime."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "De geselecteerde OpenJ9-runtime is incompatibel."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Installeer een compatibele OptiFine-build of verwijder OptiFine en de conflicterende shader-mod."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine conflicteert met de geïnstalleerde loader of mod."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Verwijder OptiFine of installeer een build die compatibel is met deze Minecraft- en Forge-versie."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine verhinderde dat de wereld laadde."
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Verhoog de geheugentoewijzing van de instantie of verwijder geheugenintensieve mods en resource packs."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft had onvoldoende geheugen."
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Werk het grafische stuurprogramma bij of installeer het opnieuw en schakel conflicterende overlays uit voordat u het opnieuw probeert."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Het grafische stuurprogramma kon geen pixelformaat instellen."
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Schakel de actieve shader- en resourcepakketten uit en schakel ze vervolgens één voor één weer in."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Een shader of resource pack heeft een grafische fout veroorzaakt."
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Verwijder de aparte Shaders Mod, omdat OptiFine al shader-ondersteuning biedt."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod en OptiFine worden samen geïnstalleerd."
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Probeer het nogmaals en controleer vervolgens Java, de loaderinstallatie en de uitvoer van de launcher op een eerdere fout."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Het spel stopte voordat er een bruikbaar logboek werd gegenereerd."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Gebruik een wereldback-up of een wereldeditor om het blok op de coördinaten in het bewijsmateriaal te verwijderen."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Een specifiek onderdeel veroorzaakte de crash."
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Gebruik een wereldback-up of een wereldeditor om de entiteit op de coördinaten in het bewijsmateriaal te verwijderen."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Een specifieke entiteit heeft de crash veroorzaakt."
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Werk de betreffende mod bij of verwijder deze tijdelijk, en test het vervolgens opnieuw."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "De stacktrace wijst naar een geïnstalleerde mod."
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Update of verwijder tijdelijk de verdachte en lokaal overeenkomende mods en probeer het vervolgens opnieuw."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Het crashrapport wijst op een of meer mods."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {# lokale diagnose resultaat} other {# lokale diagnoseresultaten}} van {sources, plural, one {#-gerelateerd bestand} other {#-gerelateerde bestanden}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Toegevoegd"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Gewijzigd"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "VERWIJDERD"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} voegde eraan toe, {removed} VERWIJDERD, {modified} gewijzigd"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "De mod-bestanden zijn gewijzigd sinds de laatste succesvolle lancering."
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {#-probleem gedetecteerd} other {#-problemen gedetecteerd}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Gerelateerde Windows-toepassingsevenementen"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Het verwijderen van dit logbestand kan niet ongedaan worden gemaakt. Weet u zeker dat u wilt doorgaan?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Dit is onomkeerbaar."
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Logbestand verwijderen"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Klik op de afspeelknop om live logboeken te ontvangen."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Nog geen logbestanden"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Klik op de startknop om de server te starten!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Welkom op je Modrinth-server!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Fout"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Informatie"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Waarschuwen"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Scroll naar beneden"
+  },
+  "console.log.export": {
+    "defaultMessage": "Sla het volledige logboek op."
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Regelterugloop in- of uitschakelen"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Wrap"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Het verwijderen van het logbestand is mislukt."
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Het delen van logbestanden is mislukt."
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Het logbestand is te groot, daarom is slechts de laatste 9 MB geüpload."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Onbekende fout."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Zoeklogboeken"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Logboeken delen"
+  },
+  "content-type.content.lowercase": {
+    "defaultMessage": "inhoud"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {item} other {items}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Alles bijwerken"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Afhankelijkheid"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Deze mod is geïnstalleerd {count, number} keer."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Hardcore-modus"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Nog niet gespeeld"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Verweesde afhankelijkheid"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Handmatige download vereist"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Teruggaan naar {fileName}"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Verwijderen {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "De geselecteerde inhoud kon niet worden verwijderd. Probeer het opnieuw."
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "Verwijderen {itemType}"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Deze inhoud is vereist voor andere inhoud."
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Aangetast {count, plural, one {project} other {projecten}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Sommige geselecteerde projecten worden als afhankelijkheden geïnstalleerd. Het verwijderen ervan kan problemen veroorzaken. {context} of ervoor zorgen dat afhankelijke inhoud niet correct wordt geladen."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "aanleg"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "server"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Toch verwijderen"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "De geselecteerde inhoud en bijbehorende bestanden konden niet worden verwijderd. Probeer het opnieuw."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Verwijderen {count, number} {itemType} Hoe dan ook"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Verwijderen"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Schakel afhankelijke apparaten uit na het verwijderen."
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Afhankelijke inhoud kan mogelijk niet laden of zichzelf uitschakelen."
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Jouw {context} kan vastlopen, weigeren te starten of zich onverwacht gedragen."
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Afhankelijkheidswaarschuwing"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} is geïnstalleerd als een afhankelijkheid. Het verwijderen ervan kan problemen veroorzaken. {context} of ervoor zorgen dat afhankelijke inhoud niet correct wordt geladen."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Wat gebeurt er?"
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "Gehandicapt"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Duplicaten"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "Ingeschakeld"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "Update beschikbaar"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Auteur"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Duidelijk"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Omgeving"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Cliënt"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Client &amp; server"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Server"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Singleplayer"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Externe bestanden"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Extern bestand"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Online project"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Installatiebron"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Lader"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Ander"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Houd ingedrukt om de filters te resetten."
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Open source"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Gesloten bron"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Open source"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Eigendom van de inhoud"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Lokaal ontdekt"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Pakket beheerd"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Gebruiker toegevoegd"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Zoekopdracht..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Alles selecteren"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planeet Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Filter"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filter ({count, number} actief)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Onbekend"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Afhankelijke inhoud kon niet worden uitgeschakeld. Probeer het opnieuw om de verwijdering te voltooien."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} overeenkomend · Alle exemplaren: {updates} updates · {disabled} gehandicapt · {missing} ontbrekend · {installing} bezig"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Vastzetten van de huidige weergave"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Weergave opnieuw instellen"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Scroll naar boven"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Zoekopdracht {count, number} {contentType}..."
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Bestandsnaam AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Bestandsnaam ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Projectnaam AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Projectnaam ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Huidige weergave losmaken"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Bekijk updates voor alle {count, number} kopieën"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Afhankelijkheden bekijken"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Weergaveopties"
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Verwijderen {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Uitschakelen {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Mogelijk maken {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Bijwerken {count, number} {contentType}"
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} gekozen"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "Importeren {count, plural, one {#-instantie} other {#-instanties}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Compatibiliteit controleren..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Verificatie mislukt {loader} verenigbaarheid."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Voordat u gaat downloaden, wordt een compatibele versie geselecteerd."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Extra laders"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Compatibiliteit met OptiFabric kon niet worden geverifieerd."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine vereist OptiFabric, maar er is geen compatibele versie beschikbaar."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "De geselecteerde modloader ondersteunt deze spelversie niet."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Selecteer een spelversie om de compatibiliteit te controleren."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Niet compatibel {loader} Deze versie is beschikbaar voor deze spelversie."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "Inhoudslader"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Speldirectory"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Axolotl-directory"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "1 aprilgrap"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Oud"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Uitgave"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Momentopname"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Het laden van de spelversies is mislukt."
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Geen enkele spelversie ondersteunt deze loader."
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "Zoek naar de spelversie..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "Verwijder pictogram"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "Selecteer pictogram"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "Laatste"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.other": {
+    "defaultMessage": "Door de gebruiker gedefinieerd"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "Stabiel"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "Mod Loader-versie"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "Selecteer de loaderversie"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "Zoekladerversie..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "De compatibiliteit van de loader kon niet worden geverifieerd."
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "Mod Loader"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Er zijn geen dergelijke versies beschikbaar."
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Deze loader ondersteunt de geselecteerde spelversie niet."
+  },
+  "creation-flow.modal.custom-setup.name.label": {
+    "defaultMessage": "Naam"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "Voer de instantienaam in"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "Geen versies beschikbaar"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Zal installeren: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Sleep launcher-mappen, modpack-bestanden of .minecraft-mappen naar dit venster om een ​​instantie met één klik te importeren."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Selecteer het bestand dat u wilt importeren."
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Importeer een modpack-bestand of een launcher-archief."
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Selecteer de map die u wilt importeren."
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Importeer een launcher-map of een .minecraft-map."
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "Een instantie is een Minecraft-configuratie met een specifieke loader, versie en mods."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Begin helemaal opnieuw door een loader en spelversie te kiezen."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "Aangepaste configuratie"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "Importeer een instantie vanuit Prism, CurseForge of een vergelijkbare bibliotheek."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "Importeer instantie"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Blader door modpacks op Modrinth of importeer er een vanuit een bestand."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "Installeer het modpakket"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Klassieke Minecraft zonder aanpassingen of plugins."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "Vanille Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "Selecteer het installatietype"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Kies het instantietype"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Selecteer wereldtype"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Kies een modpack"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "Een instantie maken"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "Creëer een wereld"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Importeer instantie"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Datapakket"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Installeer een datapakket in een opgeslagen spel."
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Scan een .minecraft-map om instanties te creëren."
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL Launcher"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Aanleg"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Minecraft-instanties importeren vanuit een andere launcher"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Launcher"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Installeer een mod JAR-bestand in een Minecraft-instantie."
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Maak een nieuwe instantie aan vanuit een modpack."
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Resourcepakket"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Installeer een resourcepakket op een instantie."
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Schematisch"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Een Litematic-schema importeren"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Shaderpakket"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Installeer een shaderpakket in een instantie."
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Wereld redden"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Importeer een opgeslagen wereld in een instantie."
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Annuleren"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Wat kan ik laten vallen?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Ja, map toevoegen"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Nee, importeer instanties"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Dit lijkt een .minecraft-map te zijn. Wil je deze direct aan de launcher toevoegen?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Voeg de .minecraft-map toe"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Importeer dit als iets anders."
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Onder welke naam wilt u dit importeren?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Annuleren"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Een nieuwe instantie aanmaken..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Installeren"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Geen spelinstanties gevonden"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Zoek naar instanties..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Installeren {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Importeer instanties"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Annuleren"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Alles deselecteren"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Importeren ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Geen spelinstanties gevonden"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Alles selecteren"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} gekozen"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Gescand {count} gevallen in {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Importeer instanties van {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Annuleren"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Bevestigen"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Door de gebruiker gedefinieerd"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Normaal gesproken moet je het niet aanpassen, tenzij je er zeker van bent dat het onjuist is gedetecteerd."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Detecteren..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "De geschatte downloadtijd is niet beschikbaar. U kunt het bestand wel nog steeds importeren."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Spelversie"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Versiepad"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Importeer pad"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Aanleg"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Schakel over naar {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Laatste"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Lader"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Loader niet herkend. Mods laden mogelijk niet correct."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Laderversie"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "De loaderversie is niet gedetecteerd. Er wordt een aangepaste versie gebruikt."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Vermist"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Geen importpad beschikbaar"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Volgende"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Niet beschikbaar"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Importschatting mislukt"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Wijzigingen resetten"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Opnieuw proberen"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Wortel"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Runtime-root"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Zoek spelversies"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Zoek loader versies"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Selecteer de spelversie"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Selecteer instantie"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Selecteer de loaderversie"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Sla dit geval over"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Schatting"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Cache"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotl-cache"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} bestanden"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Hergebruik"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Lokaal hergebruik"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Migreren"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Vereist migratie"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Download"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Downloaden is nodig"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Importeren {n} instantie(s)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Niet herkend"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "Nee"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "Permanent nee"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "Niet geïdentificeerd"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "Met bronvermelding"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "Met bronvermelding."
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "Ja"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "Wordt overschreven<file-path>{path}</file-path>"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "Creëren {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "Maak een {type}"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Meerdere items verwijderen"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "De geselecteerde items worden permanent verwijderd. Deze actie kan niet ongedaan worden gemaakt."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Verwijderen {count} items"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "U wijzigt bestanden in een gedeelde instantie die is gekoppeld aan &quot;{path}Wijzigingen hebben gevolgen voor het oorspronkelijke exemplaar."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Gedeelde instantie"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "Dit bestand wordt permanent verwijderd. Deze actie kan niet ongedaan worden gemaakt."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Deze map en alle inhoud ervan worden permanent verwijderd. Deze actie kan niet ongedaan worden gemaakt."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Code-editor niet beschikbaar"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Het logbestand is te groot, daarom is slechts de laatste 9 MB geüpload."
+  },
+  "files.item-type.file": {
+    "defaultMessage": "bestand"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "bestanden"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "map"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "mappen"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Geen bestanden komen overeen met deze weergave."
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "Beweging {type}"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Deel logboek"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "Naam wijzigen {name}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Hoofdmap"
+  },
+  "files.select-view": {
+    "defaultMessage": "Selecteer alle bestanden in deze weergave"
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {# byte} other {# bytes}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} KiB"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} MiB"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} GiB"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} TiB"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Meer CurseForge-categorieën"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Geanimeerde resultaatweergave"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Gebruik afbeelding"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Beeldverhouding"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Automatisch comprimeren"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Deze afbeelding kon niet worden geopend. Kies een andere afbeelding."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Sleep de afbeelding om deze te verplaatsen."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "De bijgesneden afbeelding kon niet worden gemaakt. Probeer het opnieuw."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Sleep de afbeelding om deze te verplaatsen. Beweeg de muis over het werkgebied of gebruik de zoomfunctie om in te zoomen."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Origineel behouden"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Afbeelding laden…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "De bron is {size} MB; de gebruikelijke limiet is {limit} MB. Doorgaan kan veel geheugen in beslag nemen."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Bij &#39;Kies origineel&#39; blijven de resolutie en framesnelheid van de bron behouden; de animatie kan echter meer geheugen en CPU-kracht verbruiken."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "De afbeelding is {width} × {height} pixels; de gebruikelijke limiet is {limit} megapixels. Doorgaan kan veel geheugen in beslag nemen."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Dit bestand is groter dan de gebruikelijke limiet."
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Resultaatvoorbeeld"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Voorbeeldweergave van het bijgesneden resultaat, {width} door {height} pixels"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Afbeelding bijsnijden"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Deze afbeelding is te groot om bij te snijden."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Crop-werkruimte"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoom {percent}%, {width} × {height} pixels"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Dichtbij"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Bewerking"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Kleur"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Oogst opnieuw instellen"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Verwijder de geselecteerde annotatie"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Gebied"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Element"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Gummodus"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Hulpmiddelen voor beeldbewerking"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Meer besparingsopties"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Overschrijven"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Opnieuw doen"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Kopie opslaan"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Afbeelding opslaan"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Maat"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Pijl"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Censor"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Gewas"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellips"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Gom"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Markeer"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Pen"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Rechthoek"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Select"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Tekst"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Ongedaan maken"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Breedte"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Fit"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Geschikt voor de werkruimte"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Zoom in"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Uitzoomen"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Volgende afbeelding"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Vorige afbeelding"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Gekoppeld {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "modpack"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "serverproject"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Het laden van de loaderversies is mislukt."
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Deze loader ondersteunt de geselecteerde spelversie niet."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Het opnieuw installeren van het modpakket zet de instellingen terug naar de standaardwaarden. {type} Zet de inhoud terug naar de oorspronkelijke staat en verwijder alle mods of inhoud die je hebt toegevoegd."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "aanleg"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "instantie"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "server"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "server"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Door de koppeling permanent te verbreken, wordt deze verbinding verbroken. {type} van de {projectType} Dit project stelt je in staat om de loader en de Minecraft-versie te wijzigen, maar je ontvangt geen toekomstige updates meer."
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Door de reparatiefunctie worden de loader en de Minecraft-afhankelijkheden opnieuw geïnstalleerd zonder uw gegevens te verwijderen. Dit kan problemen oplossen als uw spel niet start vanwege fouten in de launcher."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Door de reparatiefunctie worden de loader en de Minecraft-afhankelijkheden opnieuw geïnstalleerd zonder uw inhoud te verwijderen. Dit kan problemen oplossen als uw server niet correct opstart."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "Reparatie {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "aanleg"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "server"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Editor wordt geladen..."
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Deze instantie gebruikt een andere loader of spelversie dan dit project ondersteunt."
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "Downgraden naar {version}"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Deze versie is niet compatibel met deze instantie. Afhankelijkheden worden niet automatisch geïnstalleerd."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "Kies versie"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} is niet compatibel met deze installatie. Het kan zijn dat het programma niet start of zich onverwacht gedraagt."
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "Updaten naar een incompatibele versie?"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "Update toch"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "Toch installeren"
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Meer versies laden…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Zoek een compatibele versie"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "Schakel over naar {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "Update naar {version}"
+  },
+  "label.filters": {
+    "defaultMessage": "Filters"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "Verberg reeds geïnstalleerde inhoud"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "Verberg geselecteerde inhoud"
+  },
+  "label.installed": {
+    "defaultMessage": "Geïnstalleerd"
+  },
+  "label.installing-content": {
+    "defaultMessage": "Inhoud installeren"
+  },
+  "label.selected": {
+    "defaultMessage": "Gekozen"
+  },
+  "label.server-only": {
+    "defaultMessage": "Alleen server"
+  },
+  "label.validating": {
+    "defaultMessage": "Valideren"
+  },
+  "label.view": {
+    "defaultMessage": "Weergave"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "De actie kon niet worden voltooid. Probeer het opnieuw."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Typ hier..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Om te bevestigen dat u wilt doorgaan, typt u<confirmation-text>{confirmationText}</confirmation-text>onderstaand:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Geen titel gedefinieerd"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Doorgaan"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Deze server vereist gemodificeerde content om te kunnen spelen. Accepteer de installatie van de benodigde bestanden van Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Gedeelde serverinstantie"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>Ik heb dit voorbeeld vandaag met u gedeeld."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Gedeelde instantie"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Installeren om te spelen"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} gekozen"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {#-voorkomen} other {#-gebeurtenissen}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Link gekopieerd naar het klembord."
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR-code gekopieerd naar het klembord"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Tekst gekopieerd naar het klembord"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Kopieerfout"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "QR-code kopiëren"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Tekst kopiëren"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Verzenden als e-mail"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Delen op Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Open de link in uw browser."
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Openen in een nieuw tabblad"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Delen op Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Deel"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Delen op X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Kopiëren naar het klembord"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Kopieer de foutdetails voor ondersteuning."
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Afwijzen"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Foutlogboeken exporteren"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "Openbaar"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "Niet vermeld door het personeel"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Laden"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Eerste pagina"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Ga naar pagina"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Pagina"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Eén sprong dekt tot {count, plural, one {#-pagina} other {#-pagina&#39;s}} vooruit."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Laatste pagina"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Pagina wordt geladen…"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "MasterCard"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Project aangemaakt {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Eerste publicatie {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Project aangepast {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Project voor het eerst gepubliceerd {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Laatste publicatie {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Schematisch} other {Schema&#39;s}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Schema&#39;s"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {schematisch} other {schema&#39;s}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Platform} other {Platformen}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Niet van toepassing"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Onbekend"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "Toestemmingen"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Spelversies"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Kanalen"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Schakel het filter in/uit voor {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Geen enkele versie voldoet aan de geselecteerde filters."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Downloads"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Omgeving"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Spelversie"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Platform"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Gepubliceerd"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Versie"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Ingehouden"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Versie niet beschikbaar vanwege ontbrekende machtigingen"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Oplossen"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "inhoud"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "project"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "gebruiker"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "versie"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Ingebed"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Optioneel"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Vereist"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Hangt af van: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Zoek naar een project..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Uitsluitingen: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Project verwijderen"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Zoekinhoud..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Inclusief: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Geavanceerd"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Datapakketten uitsluiten"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Mods uitsluiten"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Plugins uitsluiten"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Hangt ervan af"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Inbegrepen inhoud"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "Australië"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "Centraal-Noord-Amerika"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "Oost-Noord-Amerika"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "Westelijk Noord-Amerika"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Pantsermateriaal"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Kettingmail"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Koper"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Diamant"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Goud"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Ijzer"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Leer"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherite"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Schildpadschild"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Pantser en afwerking"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Pantserstuk"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Verwijderen {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Geen pantserafwerking"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Laarzen"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Borstplaat"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Helm"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Leggings"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Bekledingsmateriaal"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Amethist"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Smaragd"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kwarts"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Redstone"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Harssteen"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Trimpatroon"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Bolt Armor Trim"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Kustpantser Trim"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Dune Armor Trim"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Oogbeschermingsafwerking"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Flow Armor Trim"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Host Armor Trim"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Raiser Armor Trim"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Ribpantserafwerking"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Sentry Armor Trim"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Vormgevende pantserafwerking"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Silence Armor Trim"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Snuitpantserafwerking"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Spire Armor Trim"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Tide Armor Trim"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex Armor Trim"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Ward Armor Trim"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Wayfinder pantserafwerking"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Wild Armor Trim"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Niet uitgerust"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Sleep om te draaien"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Annuleren"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Druk vervolgens op de toetsen die u voor deze sneltoets wilt gebruiken."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Klik hier om op te nemen"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Huidige snelkoppeling"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Toetsenbord"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Muis"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Cijfers"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Functietoetsen"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Brieven"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Knoppen"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Navigatietoetsen"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Interpunctie"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Wiel"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Reeds in gebruik door {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Houd Ctrl/Cmd, Alt of Shift ingedrukt, of kies een functietoets of navigatietoets."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} is gereserveerd door de lanceerder."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Druk op de toetsen die u wilt gebruiken."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Luisteren…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Dat was een andere combinatie, dus de opname begon opnieuw."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Modifiers"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Terugknop"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Vooruitknop"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Links klikken"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Middelste muisklik"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Rechtsklikken"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Er is geen sleutel opgenomen."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Standaardinstellingen herstellen"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Redden"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Verschuiving"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Muisknoppen, het scrollwiel en combinaties daarmee kunnen alleen hier worden geselecteerd."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Stel een snelkoppeling in"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Snelkoppeling voor {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Invoerwaarden die een sneltoets kan gebruiken"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Niet ingesteld"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Noteer in plaats daarvan een combinatie."
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Kies een andere invoeroptie"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Bevestigd. Sla dit op om deze snelkoppeling te gebruiken."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Bevestigd"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Hiermee wordt gecontroleerd of de combinatie correct is ingevoerd."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Druk er nogmaals op om te bevestigen."
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Wiel omlaag"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Opstappen met de wielen omhoog"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Scroll naar boven"
+  },
+  "version.content.name": {
+    "defaultMessage": "Naam"
+  },
+  "version.content.version": {
+    "defaultMessage": "Versie"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Dev jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Optioneel resourcepakket"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Primair"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Vereist resourcepakket"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Handtekeningbestand"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Bron-jar"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Ander"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Wijzigingen"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Verenigbaarheid"
+  },
+  "version.section.content": {
+    "defaultMessage": "Inhoud"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Zoekinhoud..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Elke compatibele versie"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Elke versie"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Niet beschikbare versie"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Deze versie is mogelijk verwijderd of wordt momenteel door moderators beoordeeld."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "De vereiste versie is mogelijk verwijderd of wordt momenteel door moderators beoordeeld."
+  },
+  "version.section.files": {
+    "defaultMessage": "Bestanden"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Inbegrepen inhoud"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Bekende onverenigbaarheden"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Er is geen wijzigingslogboek beschikbaar gesteld."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Geen modloader"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Optionele afhankelijkheden"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Vereiste inhoud"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Aanvullende bronnen"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Bekijk versie"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Bestand"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Maat"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Type"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Geüpload door"
   }
 }

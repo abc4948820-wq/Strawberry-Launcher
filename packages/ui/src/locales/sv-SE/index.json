@@ -822,7 +822,7 @@
     "defaultMessage": "Funktion"
   },
   "header.category.minecraft-server-community": {
-    "defaultMessage": "Community"
+    "defaultMessage": "Gemenskap"
   },
   "header.category.minecraft-server-features": {
     "defaultMessage": "Funktioner"
@@ -885,7 +885,7 @@
     "defaultMessage": "Vi rekommenderar inte att du ändrar installationsinställningarna efter att du har installerat innehållet. Om du vill ändra dem måste du starta om servern."
   },
   "installation-settings.incompatible-content.auto-fix-button": {
-    "defaultMessage": "Auto-fix"
+    "defaultMessage": "Autokorrigering"
   },
   "installation-settings.linked.modpack": {
     "defaultMessage": "modpaket"
@@ -993,7 +993,7 @@
     "defaultMessage": "Instanstyp"
   },
   "instances.content-install.loader-label": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Lastare"
   },
   "instances.content-install.name-label": {
     "defaultMessage": "Namn"
@@ -1476,7 +1476,7 @@
     "defaultMessage": "{card_brand} som slutar i {last_four}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "Kontantapp"
   },
   "payment-method.charity": {
     "defaultMessage": "Välgörenhet"
@@ -1524,7 +1524,7 @@
     "defaultMessage": "Virtuella Visa"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "Visum"
   },
   "project-card.date.published.tooltip": {
     "defaultMessage": "Skapades {date}"
@@ -1575,10 +1575,10 @@
     "defaultMessage": "{count, plural, one {modpaket} other {modpaket}}"
   },
   "project-type.plugin.capital": {
-    "defaultMessage": "{count, plural, one {Plugin} other {Plugins}}"
+    "defaultMessage": "{count, plural, one {Plugin} other {Insticksprogram}}"
   },
   "project-type.plugin.category": {
-    "defaultMessage": "Plugins"
+    "defaultMessage": "Insticksprogram"
   },
   "project-type.plugin.lowercase": {
     "defaultMessage": "{count, plural, one {plugin} other {plugins}}"
@@ -1641,7 +1641,7 @@
     "defaultMessage": "Endast enspelarläge"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Java-utgåva"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Plattformar"
@@ -1677,7 +1677,7 @@
     "defaultMessage": "Gå med i Discord Servern"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Bjud mig på en kaffe"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Donera"
@@ -1731,7 +1731,7 @@
     "defaultMessage": "(Rekommenderad)"
   },
   "project.about.server.region": {
-    "defaultMessage": "Region"
+    "defaultMessage": "Område"
   },
   "project.about.server.requiredContent": {
     "defaultMessage": "Krävd innehåll"
@@ -1782,7 +1782,7 @@
     "defaultMessage": "Bulgariska"
   },
   "project.server.language.bn": {
-    "defaultMessage": "Bengali"
+    "defaultMessage": "Bengaliska"
   },
   "project.server.language.bs": {
     "defaultMessage": "Bosniska"
@@ -1875,7 +1875,7 @@
     "defaultMessage": "Koreanska"
   },
   "project.server.language.lo": {
-    "defaultMessage": "Lao"
+    "defaultMessage": "Laotiska"
   },
   "project.server.language.lt": {
     "defaultMessage": "Litauiska"
@@ -1887,13 +1887,13 @@
     "defaultMessage": "Makedoniska"
   },
   "project.server.language.ml": {
-    "defaultMessage": "Malayalam"
+    "defaultMessage": "malayalam"
   },
   "project.server.language.mn": {
     "defaultMessage": "Mongoliska"
   },
   "project.server.language.mr": {
-    "defaultMessage": "Marathi"
+    "defaultMessage": "Marathiska"
   },
   "project.server.language.ms": {
     "defaultMessage": "Malajiska"
@@ -1902,7 +1902,7 @@
     "defaultMessage": "Burmesiska"
   },
   "project.server.language.ne": {
-    "defaultMessage": "Nepali"
+    "defaultMessage": "Nepalesiska"
   },
   "project.server.language.nl": {
     "defaultMessage": "Holländska"
@@ -1947,7 +1947,7 @@
     "defaultMessage": "Swahili"
   },
   "project.server.language.ta": {
-    "defaultMessage": "Tamil"
+    "defaultMessage": "tamilska"
   },
   "project.server.language.te": {
     "defaultMessage": "Telugu"
@@ -2013,7 +2013,7 @@
     "defaultMessage": "Västra USA"
   },
   "project.server.status.offline": {
-    "defaultMessage": "Offline"
+    "defaultMessage": "Off-line"
   },
   "project.server.status.offline.tooltip": {
     "defaultMessage": "Servern är offline"
@@ -2070,7 +2070,7 @@
     "defaultMessage": "Visa"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "En"
   },
   "project.versions.channel.beta.symbol": {
     "defaultMessage": "B"
@@ -2187,7 +2187,7 @@
     "defaultMessage": "Språk"
   },
   "search.filter_type.server_region": {
-    "defaultMessage": "Region"
+    "defaultMessage": "Område"
   },
   "search.filter_type.server_status": {
     "defaultMessage": "Status"
@@ -2199,7 +2199,7 @@
     "defaultMessage": "Moddat"
   },
   "search.server_content_type.vanilla": {
-    "defaultMessage": "Vanilla"
+    "defaultMessage": "Vanilj"
   },
   "servers.notice.dismissable": {
     "defaultMessage": "Kan avvisas"
@@ -2280,7 +2280,7 @@
     "defaultMessage": "Sök efter ett språk..."
   },
   "settings.language.platform.app": {
-    "defaultMessage": "app"
+    "defaultMessage": "appen"
   },
   "settings.language.title": {
     "defaultMessage": "Språk"
@@ -2310,7 +2310,7 @@
     "defaultMessage": "32x"
   },
   "tag.category.48x": {
-    "defaultMessage": "48x"
+    "defaultMessage": "48 gånger"
   },
   "tag.category.512x+": {
     "defaultMessage": "512x eller högre"
@@ -2340,13 +2340,13 @@
     "defaultMessage": "Battle Royale"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Sängkrig"
   },
   "tag.category.blocks": {
     "defaultMessage": "Block"
   },
   "tag.category.bloom": {
-    "defaultMessage": "Bloom"
+    "defaultMessage": "Blomma"
   },
   "tag.category.bosses": {
     "defaultMessage": "Bossar"
@@ -2439,7 +2439,7 @@
     "defaultMessage": "Bibliotek"
   },
   "tag.category.lifesteal": {
-    "defaultMessage": "Lifesteal"
+    "defaultMessage": "Livsstöld"
   },
   "tag.category.lightweight": {
     "defaultMessage": "Resurs-snålt"
@@ -2523,7 +2523,7 @@
     "defaultMessage": "Uppdrag"
   },
   "tag.category.racing": {
-    "defaultMessage": "Racing"
+    "defaultMessage": "Tävling"
   },
   "tag.category.realistic": {
     "defaultMessage": "Realistiskt"
@@ -2613,7 +2613,7 @@
     "defaultMessage": "BungeeCord"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Duk"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Datapack"
@@ -2634,10 +2634,10 @@
     "defaultMessage": "Iris"
   },
   "tag.loader.java-agent": {
-    "defaultMessage": "Java Agent"
+    "defaultMessage": "Java-agent"
   },
   "tag.loader.legacy-fabric": {
-    "defaultMessage": "Legacy Fabric"
+    "defaultMessage": "Äldre Fabric"
   },
   "tag.loader.liteloader": {
     "defaultMessage": "LiteLoader"
@@ -2646,7 +2646,7 @@
     "defaultMessage": "Resurspaket"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Risugamis ModLoader"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Modpaket"
@@ -2661,33 +2661,2286 @@
     "defaultMessage": "OptiFine"
   },
   "tag.loader.ornithe": {
-    "defaultMessage": "Ornithe"
+    "defaultMessage": "Ornith"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Papper"
   },
   "tag.loader.purpur": {
-    "defaultMessage": "Purpur"
+    "defaultMessage": "Purpurfärgad"
   },
   "tag.loader.quilt": {
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Reva"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Tapp"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Svamp"
   },
   "tag.loader.vanilla": {
-    "defaultMessage": "Vanilla Shader"
+    "defaultMessage": "Vaniljshader"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Hastighet"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Vattenfall"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Avboka"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Erkänd"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Misslyckades"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Väntan"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Scanning"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Hoppade över"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Erkänd {done} av {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Scanning {count, plural, one {#-filen} other {#-filer}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Denna instans är länkad till &quot;{path}&quot;. Ändringarna kommer även att påverka originalfilerna."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Delad instans"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Rensa sökningen"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Inget här ännu"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Ingen anslutning"
+  },
+  "browse.retry": {
+    "defaultMessage": "Försök igen"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Sökningen kunde inte slutföras. Kontrollera din anslutning eller dina filter och försök igen."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Markera alla ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Väljer {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Dölj valda projekt"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Visa {count, plural, one {# valt projekt} other {# utvalda projekt}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Publiceringsdatum"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Datum uppdaterat"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Nedladdningar"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Första utgåvan publicerad"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Följare"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Senaste utgåvan publicerad"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Spelare"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Projekt skapat"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Projektet modifierat"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Projektet publicerades först"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Relevans"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Verifierade spelningar"
+  },
+  "button.collapse": {
+    "defaultMessage": "Kollapsa"
+  },
+  "button.confirm": {
+    "defaultMessage": "Bekräfta"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Stäng avisering"
+  },
+  "button.expand": {
+    "defaultMessage": "Expandera"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Öppna i webbläsaren"
+  },
+  "button.remove": {
+    "defaultMessage": "Ta bort"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Växla till version"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Färgväljare"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Färgämnen"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Svart"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Blå"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Brun"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Cyan"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Grå"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Grön"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Ljusblå"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Ljusgrå"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Kalk"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Magenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Orange"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Rosa"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Purpur"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Röd"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Vit"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Gul"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Hexfärg"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Nyans"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Välj färg"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Nyligen använt"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Mättnad och ljusstyrka"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Mättnad {saturation}%, ljusstyrka {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Kollapsa"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Expandera"
+  },
+  "console.action.share": {
+    "defaultMessage": "Dela"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Kommandoinmatning inaktiverad"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Skicka ett kommando"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Servern körs inte"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Exportera kraschkontext"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Reninstallera en aktuell AMD-grafikdrivrutin och försök igen utan grafiköverlägg."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "AMD-grafikdrivrutinen kraschade"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Ta bort eller ersätt Fabric-moddarna som nämns i anslutningsfelet med Forge-kompatibla alternativ."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Sinytra-kontakten hittades i inkompatibla Fabric-moddar"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Ta bort och installera om filen som nämns i bevisen från en betrodd källa."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "En jar misslyckades med signaturverifieringen"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Uppdatera eller ta tillfälligt bort modden som identifierats av Fabric-loaderbeviset."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric identifierade ett specifikt Mod-fel"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Uppdatera, reparera eller ta tillfälligt bort modden som identifierats av bevisen och den matchande jar-filen."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "En specifik mod orsakade kraschen"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Frigör utrymme på den hårddisk som innehåller instansen och försök sedan starta eller installera igen."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Disken fick slut på ledigt utrymme"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Behåll endast en kompatibel version av varje Mod i modsmappen."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Duplicerade moddar är installerade"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Ta bort den extraherade katalogen från mods-mappen och installera den ursprungliga jar-filen."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "En extraherad Mod hittades"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Tillämpa beroendeändringarna som anges i bevisen innan du startar igen."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric hittade en inkompatibel mod eller ett saknat beroende"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Granska bevisen nedan och de matchade moddarna från den lokala instansen."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Okänd diagnos: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Stäng programmet som nämns i bevisen, inklusive andra startprogram, säkerhetskopieringsverktyg eller antivirusskanningar, och försök sedan igen."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "En annan process är att använda en obligatorisk fil"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Granska bevisen för Forge-felet och testa den namngivna Modden utan de senaste ändringarna."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge rapporterade ett spelfel"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Reparera eller installera om Forge-laddaren för den här instansen."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Forge-installationen är ofullständig"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Använd den Java-version som förväntas av den här Forge-utgåvan eller uppdatera Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Denna Forge-version är inkompatibel med den valda Java-körtiden"
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Följ kompatibilitetsinformationen i bevisen och uppdatera, ta bort eller ersätt de motstridiga moddarna."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "De installerade moddarna är inkompatibla"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Installera en aktuell Intel-grafikdrivrutin eller kör Minecraft på en annan tillgänglig GPU."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Intel-grafikdrivrutinen kraschade"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Välj Java 11 eller installera en Mod-version som är kompatibel med den valda Java-versionen."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "En mod kräver Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Installera och välj en 64-bitars Java-körning och försök sedan starta igen."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "En 32-bitars Java-körning kan inte allokera det begärda minnet"
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Använd en kompatibel Java-körningstid eller installera en version av den rapporterade modden för denna Java-version."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "En mod kräver en annan Java-version"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Välj den huvudsakliga Java-versionen som förväntas av denna Minecraft- och mod-loader-version."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Java-körningsmiljön är för ny för den här instansen"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Välj en standard HotSpot Java-körtid för den här Minecraft-versionen."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "En JDK-körning valdes istället för en JRE"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Ta bort det rapporterade anpassade JVM-argumentet och starta sedan instansen igen."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Ogiltiga JVM-argument"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Granska bevisen och relaterade Minecraft-, loader-, Java-, grafik- eller Mod-versioner innan du ändrar instansen."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "En känd kraschsignatur upptäcktes"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Inaktivera resurspaketet eller använd en version med lägre upplösning."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Det aktiva resurspaketet är för stort för grafikkonfigurationen"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Starta om och undvik att hålla ned tangentkombinationen manuell felsökning och krasch."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Genvägen för felsökningskraschen utlöstes"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Matchad mod: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Installera den nödvändiga beroendeversionen eller använd en Mod-version som matchar denna Minecraft-version."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Ett Mod-beroende saknas eller stöds inte"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Installera Embeddium-versionen som krävs av Oculus för Minecraft- och Forge-versionerna."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus kräver Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Installera Indium-versionen som är kompatibel med den installerade Fabric Loader- och Sodium-versionen."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "En mod kräver indium"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Reparera mod-loader-installationen och verifiera att varje mod riktar sig mot den installerade laddaren."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin bootstrap saknas"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Uppdatera eller ta bort den matchande modden och kontrollera att dess Minecraft- och loader-versioner är kompatibla."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "En Mod Mixin misslyckades med att tillämpa"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Säkerhetskopiera och ta bort den namngivna konfigurationsfilen så att modden kan återskapa den."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "En Mod-konfigurationsfil kunde inte läsas"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Byt namn på eller installera om Mod-jar-filen med ett enkelt filnamn med latinska bokstäver."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Ett Mod-filnamn innehåller tecken som inte stöds"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Ta bort oanvända moddar eller dela upp installationen i mindre kompatibla profiler."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "För många moddar har överskridit ID-gränsen"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Uppdatera den namngivna modden och verifiera att alla dess nödvändiga beroenden är installerade."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "En mod misslyckades med att initialisera"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Reparera laddarinstallationen och verifiera att de listade Mod-filerna matchar den här spelversionen."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Mod-laddaren rapporterade ett fel"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Reparera lastarinstallationen och följ felmeddelandet som visas i bevisen."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Mod-laddaren misslyckades innan den identifierade en Mod-fil"
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Reparera instansen så att dess versionsprofil endast innehåller en Forge-installation."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Versionsprofilen innehåller flera Forge-versioner"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Säkerhetskopiera konfigurationsmappen, ta bort den skadade konfigurationen och låt modden regenerera den."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig kunde inte läsa en konfigurationsfil"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Reninstallera en aktuell NVIDIA-grafikdrivrutin och försök igen utan grafiköverlägg."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "NVIDIA-grafikdrivrutinen kraschade"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Installera grafikdrivrutinen från GPU-tillverkaren och se till att Minecraft använder den avsedda GPU:n."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL stöds inte av den aktiva grafikdrivrutinen"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Välj en HotSpot-baserad Java-körning, till exempel Eclipse Temurin eller den medföljande Minecraft-körningen."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Den valda OpenJ9-körtiden är inkompatibel"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Installera en kompatibel OptiFine-version eller ta bort OptiFine och den konflikterande shader-modden."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine kolliderar med den installerade laddaren eller Modden"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Ta bort OptiFine eller installera en version som är kompatibel med Minecraft- och Forge-versionerna."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine hindrade världen från att laddas"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Öka minnesallokeringen för instansen eller ta bort minnestunga mods och resurspaket."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft fick slut på minne"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Uppdatera eller installera om grafikdrivrutinen och inaktivera konflikterande överlägg innan du försöker igen."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Grafikdrivrutinen kunde inte ställa in ett pixelformat"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Inaktivera den aktiva shadern och resurspaketen och återaktivera dem sedan ett i taget."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "En shader eller ett resurspaket utlöste ett grafikfel"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Ta bort den separata Shaders-modden eftersom OptiFine redan erbjuder stöd för shaders."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod och OptiFine installeras tillsammans"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Försök igen en gång och verifiera sedan Java, installationsprogrammet och utdata från startprogrammet för att se om det fanns ett tidigare fel."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Spelet stoppades innan en användbar logg genererades"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Använd en världsbackup eller en världsredigerare för att ta bort blocket vid koordinaterna i beviset."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Ett specifikt block orsakade kraschen"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Använd en världsbackup eller en världsredigerare för att ta bort entiteten vid koordinaterna i beviset."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "En specifik enhet orsakade kraschen"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Uppdatera eller ta tillfälligt bort den matchande modden och testa sedan instansen igen."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Stackspåret pekar på en installerad Mod"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Uppdatera eller ta tillfälligt bort de misstänkta och lokalt matchande moddarna och försök sedan igen."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Kraschrapporten misstänker en eller flera mods"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Lokalt diagnosresultat för #} other {Lokala diagnosresultat för #}} från {sources, plural, one {#-relaterad fil} other {#-relaterade filer}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Tillagd"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Ändrad"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Borttagen"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} tillade, {removed} borttagen, {modified} ändrad"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Modfiler har ändrats sedan den senaste lyckade starten"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {#-problem upptäckt} other {#-problem upptäckta}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Relaterade Windows-applikationshändelser"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Det går inte att ångra borttagningen av den här loggfilen. Är du säker på att du vill fortsätta?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Detta är oåterkalleligt"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Ta bort loggfilen"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Klicka på knappen Spela upp för att börja ta emot liveloggar."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Inga loggar ännu"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Klicka på startknappen för att starta servern!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Välkommen till din Modrinth-server!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Fel"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Info"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Varna"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Scrolla till botten"
+  },
+  "console.log.export": {
+    "defaultMessage": "Spara hela loggen"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Växla radbrytning"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Sjal"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Misslyckades med att ta bort loggfilen"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Misslyckades med att dela loggar"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Loggen är för stor, så bara de sista 9 MB laddades upp."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Okänt fel."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Sökloggar"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Dela loggar"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Uppdatera alla"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Beroende"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Denna modd är installerad {count, number} gånger."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Hardcore-läge"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Inte spelat än"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Föräldralöst beroende"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Manuell nedladdning krävs"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Rulla tillbaka till {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Det gick inte att radera det valda innehållet. Försök igen."
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Det gick inte att ta bort det valda innehållet och beroendena. Försök igen."
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Inaktivera beroenden efter borttagning"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Beroende innehåll kan misslyckas med att laddas eller inaktiveras självt"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Din {context} kan krascha, vägra starta eller bete sig oväntat"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Beroendevarning"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} är installerat som ett beroende. Om du tar bort det kan det förstöra din {context} eller stoppa beroende innehåll från att laddas korrekt."
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Dubbletter"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Författare"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Rensa"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Miljö"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Klient"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Klient och server"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Server"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Enspelarläge"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Externa filer"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Extern fil"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Online-projekt"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Installationskälla"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Lastare"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Andra"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Långt tryck för att återställa filter"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Öppen källkod"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Sluten källa"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Öppen källkod"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Ägarskap av innehåll"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Lokalt upptäckt"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Pakethantering"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Användare tillagd"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Söka..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Markera alla"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArkiv"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planeten Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Filtrera"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filtrera ({count, number} aktiv)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Okänd"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Beroende innehåll kunde inte inaktiveras. Försök igen för att slutföra borttagningen."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} matchande · Alla kopior: {updates} uppdateringar · {disabled} funktionshindrad · {missing} saknas · {installing} pågår"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Fäst aktuell vy"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Återställ vyn"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Scrolla till toppen"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Filnamn AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Filnamn ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Projektnamn AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Projektnamn ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Lossa aktuell vy"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Granska uppdateringar för alla {count, number} kopior"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Visa beroenden"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Visa alternativ"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Kontrollerar kompatibilitet..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Misslyckades med att verifiera {loader} kompatibilitet."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "En kompatibel version kommer att väljas innan nedladdning."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Ytterligare lastare"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Misslyckades med att verifiera OptiFabric-kompatibilitet."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine kräver OptiFabric, men ingen kompatibel version finns tillgänglig."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Den valda modladdaren stöder inte den här spelversionen."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Välj en spelversion för att kontrollera kompatibiliteten."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Ingen kompatibel {loader} versionen är tillgänglig för den här spelversionen."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "Byggnummer"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "Välj byggnummer"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "Sök byggnummer..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "Innehållsladdare"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Spelkatalog"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Axolotl-katalogen"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Aprilskämt"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Gammal"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Släppa"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Ögonblicksbild"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Misslyckades med att ladda spelversioner"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Inga spelversioner stöder denna laddare"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "Mod Loader-version"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "Välj lastarversion"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "Sök efter laddarversion..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Kunde inte verifiera laddarens kompatibilitet"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Inga sådana versioner tillgängliga"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Den här laddaren stöder inte den valda spelversionen"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "Ange instansnamn"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Kommer att installera: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Dra och släpp launcher-mappar, modpack-filer eller .minecraft-mappar för att importera en instans med ett enda klick."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Välj fil att importera"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Importera en modpack-fil eller ett launcher-arkiv"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Välj mapp att importera"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Importera en launcher-mapp eller .minecraft-mapp"
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Börja från början genom att välja en laddare och spelversion."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Bläddra bland modpacks på Modrinth eller importera ett från en fil."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "Installera modpack"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "Vanilj Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "Välj installationstyp"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Välj instanstyp"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Välj världstyp"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Välj modpack"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Importera instans"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Datapaket"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Installera ett datapaket för att spara"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Skanna en .minecraft-mapp för att skapa instanser"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL-startare"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Exempel"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Importera Minecraft-instanser från en annan startprogramvara"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Launcher"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Installera en mod-JAR till en Minecraft-instans"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Skapa en ny instans från ett modpack"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Resurspaket"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Installera ett resurspaket till en instans"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Schematisk"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Importera ett Litematic-schema"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Shader-paket"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Installera ett shaderpaket till en instans"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Världsräddning"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Importera en sparad värld till en instans"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Avboka"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Vad kan jag släppa?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Ja, lägg till mapp"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Nej, importera instanser"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Det här ser ut som en .minecraft-mapp. Vill du lägga till den direkt i launchern?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Lägg till .minecraft-mappen"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Importera detta som något annat"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Vad vill du importera detta som?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Avboka"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Skapa ny instans..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Installera"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Inga spelinstanser hittades"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Sök instanser..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Installera {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Importera instanser"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Avboka"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Avmarkera alla"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Importera ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Inga spelinstanser hittades"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Markera alla"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} vald"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Skannad {count} instanser i {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Importera instanser från {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Avboka"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Bekräfta"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Användardefinierad"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Vanligtvis bör du inte anpassa den, såvida du inte är säker på att den upptäcktes felaktigt."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Upptäcker..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Nedladdningsberäkningen är inte tillgänglig. Du kan fortfarande importera."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Spelversion"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Versionssökväg"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Importsökväg"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Exempel"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Växla till {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Senast"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Lastare"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Laddaren känns inte igen. Moddar kanske inte laddas korrekt."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Loader-version"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Loader-versionen hittades inte. En anpassad version kommer att användas."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Saknad"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Ingen importsökväg tillgänglig"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Nästa"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Inte tillgänglig"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Importuppskattning misslyckades"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Återställ ändringar"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Försöka igen"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Rot"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Runtime-rot"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Sök spelversioner"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Sök efter laddarversioner"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Välj spelversion"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Välj instans"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Välj lastarversion"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Hoppa över den här instansen"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Uppskatta"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Cache"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotl-cache"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} filer"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Återanvändning"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Lokal återanvändning"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Flytta"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Behöver migrering"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Ladda ner"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Behöver nedladdning"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Importerar {n} instans(er)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Okänd"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "Med tillskrivning"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "Med tillskrivning och källa"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Ta bort flera objekt"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "De valda objekten kommer att raderas permanent. Åtgärden kan inte ångras."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Tar bort {count} föremål"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Du ändrar filer i en delad instans länkad till &quot;{path}&quot;. Ändringarna kommer att påverka den ursprungliga instansen."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Delad instans"
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Den här mappen och allt dess innehåll kommer att raderas permanent. Åtgärden kan inte ångras."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Kodredigeraren är inte tillgänglig"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Loggfilen är för stor, så bara de sista 9 MB laddades upp."
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "Ogiltig eller tom bildfil."
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "Visad bild"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "Fel vid körning av torrkörning"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "Torrkörning misslyckades"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "Det finns inga filer eller mappar."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "Den här mappen är tom"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "Extraktionen har startat"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Inga filer matchar den här vyn"
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "Nuvarande plats"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "Destinationsväg"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "t.ex. /min-mapp"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "Flytta {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "Tillbaka hem"
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "Filnavigering"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "Hitta i filen"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Dela logg"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Överordnad mapp"
+  },
+  "files.select-view": {
+    "defaultMessage": "Markera alla filer i den här vyn"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Fler CurseForge-kategorier"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Animerad förhandsgranskning av resultat"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Använd bild"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Bildförhållande"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Automatisk komprimering"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Den här bilden kunde inte öppnas. Välj en annan bild."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Dra bilden för att flytta den."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Den beskurna bilden kunde inte skapas. Försök igen."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Dra bilden för att flytta den. Scrolla över arbetsytan eller använd zoomkontrollen för att zooma."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Behåll originalet"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Laddar bild…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Källan är {size} MB; den vanliga gränsen är {limit} MB. Att fortsätta kan förbruka mycket minne."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Om du behåller originalet behålls källupplösningen och bildfrekvensen; animationen kan använda mer minne och processor."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Bilden är {width} × {height} pixlar; den vanliga gränsen är {limit} megapixlar. Att fortsätta kan förbruka mycket minne."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Den här filen är större än den vanliga gränsen"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Förhandsgranskning av resultat"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Förhandsgranskning av beskuret resultat, {width} av {height} pixlar"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Beskär bilden"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Den här bilden är för stor för att beskäras."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Beskärningsarbetsyta"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoom {percent}%, {width} × {height} pixlar"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Nära"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Redigera"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Färg"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Återställ beskärning"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Ta bort vald annotering"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Område"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Element"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Radergummiläge"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Bildredigeringsverktyg"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Fler sparalternativ"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Skriva över"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Göra om"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Spara kopia"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Spara bild"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Storlek"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Pil"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Censurera"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Beskära"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellips"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Suddgummi"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Markera"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Penna"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Rektangel"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Välja"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Text"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Ångra"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Bredd"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Färdig"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Anpassa till arbetsytan"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Zooma in"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Zooma ut"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Nästa bild"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Föregående bild"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "Byt laddare"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "Inaktivera konflikter"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "När vi ändrar spelversionen kan vi antingen inaktivera inkompatibelt installerat innehåll eller försöka lösa inkompatibilitetsproblemen."
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "Varning om inkompatibilitet"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "Inkompatibelt innehåll installerat"
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "När du byter laddare inaktiveras allt installerat innehåll. Vi rekommenderar att du återställer servern istället."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "Att byta lastare är destruktivt"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Länkad {projectType}"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "serverprojekt"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Misslyckades med att ladda laddarversionerna"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Den här laddaren stöder inte den valda spelversionen"
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Att installera om modpacket återställer {type} innehållet till sitt ursprungliga skick och tar bort alla modifieringar eller innehåll du har lagt till."
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "instansens"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "serverns"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Om du permanent tar bort länken kopplas detta bort {type} från {projectType} projektet, vilket gör att du kan ändra laddaren och Minecraft-versionen, men du kommer inte att få framtida uppdateringar."
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Reparation av startprogrammet installerar om beroendena för laddaren och Minecraft utan att ta bort innehållet. Detta kan lösa problem om spelet inte startar på grund av fel relaterade till startprogrammet."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Reparation ominstallerar loader- och Minecraft-beroenden utan att ta bort ditt innehåll. Detta kan lösa problem om din server inte startar korrekt."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "Reparera {type}"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Laddar redigeraren..."
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Den här instansen använder en annan laddare eller spelversion än vad det här projektet stöder."
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Den här versionen är inte markerad som kompatibel med den här instansen. Beroenden installeras inte automatiskt."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Laddar fler versioner…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Hitta kompatibel version"
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "Denna mod är beroende av en klientsidesmod och kan orsaka problem när du startar din server"
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "Detta är en klientsidesmodifiering och kan orsaka problem när du startar servern"
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "Detta är en klientsidesmod som installerades som ett beroende och kan orsaka problem när du startar servern"
+  },
+  "label.create-failed": {
+    "defaultMessage": "Skapandet misslyckades"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "Raderingen misslyckades"
+  },
+  "label.done": {
+    "defaultMessage": "Gjort"
+  },
+  "label.download-failed": {
+    "defaultMessage": "Nedladdningen misslyckades"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "Extraheringen misslyckades"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "Dölj innehåll som redan är installerat"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "Dölj valt innehåll"
+  },
+  "label.move-failed": {
+    "defaultMessage": "Flytten misslyckades"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "Misslyckades med att byta namn"
+  },
+  "label.selected": {
+    "defaultMessage": "Vald"
+  },
+  "label.server-only": {
+    "defaultMessage": "Endast server"
+  },
+  "label.upload-failed": {
+    "defaultMessage": "Uppladdningen misslyckades"
+  },
+  "label.validating": {
+    "defaultMessage": "Validerar"
+  },
+  "label.view": {
+    "defaultMessage": "Se"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Åtgärden kunde inte slutföras. Försök igen."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Skriv här..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "För att bekräfta att du vill fortsätta, skriv<confirmation-text>{confirmationText}</confirmation-text>nedan:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Ingen titel definierad"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Fortsätta"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Den här servern kräver moddat innehåll för att spelas. Godkänn installationen av nödvändiga filer från Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Delad serverinstans"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>delade detta exempel med dig idag."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Delad instans"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Installera för att spela"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} vald"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {#-förekomst} other {#-förekomster}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Länk kopierad till urklipp"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR-kod kopierad till urklipp"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Text kopierad till urklipp"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Kopieringen misslyckades"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Kopiera QR-kod"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Kopiera text"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Skicka som e-post"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Dela på Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Öppna länken i webbläsaren"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Öppna i ny flik"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Dela på Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Dela"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Dela på X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Kopiera till urklipp"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Kopiera felinformation för support"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Avfärda"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Exportera felloggar"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "Offentlig"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "Ej listad av personal"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Belastning"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Första sidan"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Gå till sidan"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Sida"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Ett hopp täcker upp till {count, plural, one {#-sida} other {#-sidor}} framåt."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Sista sidan"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Laddar sidan…"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "Mastercard"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Projekt skapat {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Första utgåvan publicerad {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Projektet modifierat {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Projektet publicerades först {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Senaste utgåvan publicerad {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Schematisk} other {Schema}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Schema"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {schematisk} other {scheman}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Plattform} other {Plattformar}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC-mod"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Ej tillämpligt"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Okänd"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "Behörigheter"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Spelversioner"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Kanaler"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Växla filter för {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Inga versioner matchar de valda filtren."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Nedladdningar"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Miljö"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Spelversion"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Plattform"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Publicerad"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Version"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Undanhållen"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Version undanhållen på grund av saknade behörigheter"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Lösa"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "innehåll"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "projekt"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Inbäddad"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Frivillig"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Nödvändig"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Beror på: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Sök efter ett projekt..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Exkluderar: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Ta bort projekt"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Sök innehåll..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Innehåller: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Avancerad"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Exkludera datapaket"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Exkludera moddar"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Exkludera plugin-program"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Beror på"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Inkluderat innehåll"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "Australien"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "Centrala Nordamerika"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "Östra Nordamerika"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "Västra Nordamerika"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Funktionsflaggor"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Pansarmaterial"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Kedjebrynja"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Koppar"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Diamant"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Guld"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Järn"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Läder"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherit"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Sköldpaddsskal"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Rustning och utrustning"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "rustningsdel"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Ta bort {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Ingen rustningsbeklädnad"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Stövlar"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Bröstplåt"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Hjälm"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Damasker"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Kantmaterial"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Ametist"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Smaragd"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kvarts"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Rödsten"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Hartstegel"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Kantmönster"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Bolt Pansardetaljer"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Coast Armor-trim"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Dune-pansardetaljer"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Ögonskyddsdetaljer"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Flow Armor-detaljer"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Värdpansartrim"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Raiser-pansarskydd"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Ribbad skyddslist"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Sentry-pansardetaljer"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Shaper Armor Trim"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Tystnadsskydd"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Nosskyddslister"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Spire Armor Trim"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Tide Armor Trim"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex rustningsdetaljer"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Ward Pansardetaljer"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Wayfinder-pansardetaljer"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Vild rustningstrimman"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Outrustad"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Dra för att rotera"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "Crossplay"
+  },
+  "tag.category.dungeons": {
+    "defaultMessage": "Fängelsehålor"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "Fraktioner"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "Gens"
+  },
+  "tag.category.media": {
+    "defaultMessage": "Media"
+  },
+  "tag.category.oneblock": {
+    "defaultMessage": "Ett kvarter"
+  },
+  "tag.category.op": {
+    "defaultMessage": "OP"
+  },
+  "tag.category.plots": {
+    "defaultMessage": "Tomter"
+  },
+  "tag.category.questing": {
+    "defaultMessage": "Uppdrag"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "Vitlistad"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Du har osparade ändringar som kommer att gå förlorade om du lämnar den här sidan."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "Du har osparade ändringar"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "Lämna sidan"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "Stanna kvar på sidan"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "Lämna sidan?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Avboka"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Tryck sedan på de tangenter du vill att den här genvägen ska använda."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Klicka här för att spela in"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Nuvarande genväg"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Tangentbord"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Mus"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Siffror"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Funktionstangenter"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Brev"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Knappar"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Navigeringsknappar"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Interpunktion"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Hjul"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Redan använd av {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Håll Ctrl/Cmd, Alt eller Shift nedtryckt, eller välj en funktions- eller navigeringstangent."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} är reserverad av startprogrammet."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Tryck på de tangenter du vill använda."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Lyssnande…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Det var en annan kombination, så inspelningen började om."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Modifierare"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Bakåtknapp"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Vidarebefordra-knapp"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Vänsterklick"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Mellanklick"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Högerklicka"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Ingen nyckel registrerades."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Återställ standard"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Spara"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Flytta"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Musknappar, hjulet och kombinationer med dem kan endast väljas här."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Ställ in en genväg"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Genväg för {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Inmatningar som en genväg kan använda"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Inte inställd"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Spela in en kombination istället"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Välj en inmatning på ett annat sätt"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Bekräftad. Spara för att använda den här genvägen."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Bekräftad"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Detta kontrollerar att kombinationen registrerades korrekt."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Tryck igen för att bekräfta"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Hjulet ner"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Hjula upp"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Scrolla till toppen"
+  },
+  "version.content.name": {
+    "defaultMessage": "Namn"
+  },
+  "version.content.version": {
+    "defaultMessage": "Version"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Utvecklarburk"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc-burk"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Valfritt resurspaket"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Primär"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Nödvändigt resurspaket"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Signaturfil"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Källburk"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Andra"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Ändringar"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Kompatibilitet"
+  },
+  "version.section.content": {
+    "defaultMessage": "Innehåll"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Sök innehåll..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Alla kompatibla versioner"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Vilken version som helst"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Otillgänglig version"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Den här versionen kan ha tagits bort eller granskas av moderatorer."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Den obligatoriska versionen kan ha tagits bort eller granskas av moderatorer."
+  },
+  "version.section.files": {
+    "defaultMessage": "Filer"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Inkluderat innehåll"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Kända inkompatibiliteter"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Ingen ändringslogg tillhandahölls."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Ingen mod-laddare"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Valfria beroenden"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Obligatoriskt innehåll"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Kompletterande resurser"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Visa version"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Fil"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Storlek"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Typ"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Uppladdad av"
   }
 }

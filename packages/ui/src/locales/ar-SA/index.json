@@ -519,13 +519,13 @@
     "defaultMessage": " Amazon Pay"
   },
   "payment-method.amex": {
-    "defaultMessage": "American Express"
+    "defaultMessage": "أمريكان إكسبريس"
   },
   "payment-method.card_display": {
     "defaultMessage": "{card_brand} ينتهي بـ {last_four}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "تطبيق كاش آب"
   },
   "payment-method.charity": {
     "defaultMessage": "صدقة"
@@ -534,13 +534,13 @@
     "defaultMessage": "الجمعيات الخيرية"
   },
   "payment-method.diners": {
-    "defaultMessage": "Diners Club"
+    "defaultMessage": "داينرز كلوب"
   },
   "payment-method.discover": {
     "defaultMessage": "يكتشف"
   },
   "payment-method.eftpos": {
-    "defaultMessage": "EFTPOS"
+    "defaultMessage": "نقاط البيع الإلكترونية"
   },
   "payment-method.gift-card": {
     "defaultMessage": "بطاقة هدايا"
@@ -552,10 +552,10 @@
     "defaultMessage": "JCB"
   },
   "payment-method.paypal": {
-    "defaultMessage": "PayPal"
+    "defaultMessage": "باي بال"
   },
   "payment-method.paypal_international": {
-    "defaultMessage": "PayPal International"
+    "defaultMessage": "باي بال العالمية"
   },
   "payment-method.unionpay": {
     "defaultMessage": "UnionPayUnionPay"
@@ -564,22 +564,22 @@
     "defaultMessage": "طريقة دفع غير معروفة"
   },
   "payment-method.venmo": {
-    "defaultMessage": "Venmo"
+    "defaultMessage": "فينمو"
   },
   "payment-method.virtual-visa": {
-    "defaultMessage": "Virtual Visa"
+    "defaultMessage": "تأشيرة افتراضية"
   },
   "payment-method.virtual-visa-plural": {
-    "defaultMessage": "Virtual Visas"
+    "defaultMessage": "التأشيرات الافتراضية"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "فيزا"
   },
   "project-type.all": {
     "defaultMessage": "الكل"
   },
   "project-type.datapack.capital": {
-    "defaultMessage": "{count, plural, one {Data Pack} other {Data Packs}}"
+    "defaultMessage": "{count, plural, one {حزمة البيانات} other {حزم البيانات}}"
   },
   "project-type.datapack.category": {
     "defaultMessage": "حزم بيانات"
@@ -592,5 +592,4355 @@
   },
   "project.about.compatibility.game.minecraftJava": {
     "defaultMessage": "ماينكرافت: إصدار جافا"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "يلغي"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "معترف به"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "فشل"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "منتظر"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "مسح"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "تم التخطي"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "معترف به {done} ل {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "مسح {count, plural, one {ملف #} other {ملفات #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "هذه الحالة مرتبطة بـ &quot;{path}&quot;ستؤثر التغييرات أيضًا على الملفات الأصلية.&quot;"
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "مثيل مشترك"
+  },
+  "badge.release": {
+    "defaultMessage": "يطلق"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "مسح البحث"
+  },
+  "browse.filter-results": {
+    "defaultMessage": "تصفية النتائج..."
+  },
+  "browse.no-results": {
+    "defaultMessage": "لم يتم العثور على نتائج لاستعلامك!"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "لا يوجد شيء هنا حتى الآن"
+  },
+  "browse.offline": {
+    "defaultMessage": "أنت غير متصل بالإنترنت حاليًا. اتصل بالإنترنت لتصفح Modrinth!"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "لا يوجد اتصال"
+  },
+  "browse.retry": {
+    "defaultMessage": "حاول ثانية"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "لم يكتمل البحث. تحقق من اتصالك أو فلاتر البحث وحاول مرة أخرى."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "يبحث {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "حدد الكل ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "تحديد {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.aria-label": {
+    "defaultMessage": "مشاريع مختارة"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "إخفاء المشاريع المختارة"
+  },
+  "browse.selected-projects-floating-bar.install": {
+    "defaultMessage": "ثَبَّتَ {count, plural, one {مشروع #} other {مشاريع #}}"
+  },
+  "browse.selected-projects-floating-bar.selected-count": {
+    "defaultMessage": "{count, plural, one {تم اختيار مشروع #} other {تم اختيار مشاريع #}}"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "يعرض {count, plural, one {المشروع المختار #} other {المشاريع المختارة #}}"
+  },
+  "browse.selected-projects-leave-modal.admonition-body": {
+    "defaultMessage": "لقد اخترت {count, plural, one {مشروع #} other {مشاريع #}} لتثبيتها. قم بتثبيتها الآن أو ارجع دون تثبيتها."
+  },
+  "browse.selected-projects-leave-modal.admonition-header": {
+    "defaultMessage": "لم يتم تثبيت المشاريع المختارة بعد"
+  },
+  "browse.selected-projects-leave-modal.discard": {
+    "defaultMessage": "ينبذ"
+  },
+  "browse.selected-projects-leave-modal.header": {
+    "defaultMessage": "لم يتم تثبيت المشاريع المختارة بعد"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "تاريخ النشر"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "تاريخ التحديث"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "التنزيلات"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "تم نشر الإصدار الأول"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "المتابعون"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "تم نشر أحدث إصدار"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "اللاعبون"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "تم إنشاء المشروع"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "تم تعديل المشروع"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "نُشر المشروع لأول مرة"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "الأهمية"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "عمليات تشغيل موثقة"
+  },
+  "browse.view-prefix": {
+    "defaultMessage": "منظر:"
+  },
+  "button.add-server-to-instance": {
+    "defaultMessage": "أضف الخادم إلى المثيل"
+  },
+  "button.collapse": {
+    "defaultMessage": "ينهار"
+  },
+  "button.confirm": {
+    "defaultMessage": "يتأكد"
+  },
+  "button.copy-full-path": {
+    "defaultMessage": "انسخ المسار الكامل"
+  },
+  "button.copy-link": {
+    "defaultMessage": "نسخ الوصلة"
+  },
+  "button.disable": {
+    "defaultMessage": "إبطال"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "تجاهل الإشعار"
+  },
+  "button.enable": {
+    "defaultMessage": "يُمكَِن"
+  },
+  "button.expand": {
+    "defaultMessage": "يوسع"
+  },
+  "button.extract": {
+    "defaultMessage": "يستخرج"
+  },
+  "button.install": {
+    "defaultMessage": "ثَبَّتَ"
+  },
+  "button.move": {
+    "defaultMessage": "يتحرك"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "افتح في المتصفح"
+  },
+  "button.open-in-folder": {
+    "defaultMessage": "افتح في المجلد"
+  },
+  "button.open-in-modrinth": {
+    "defaultMessage": "افتح في Modrinth"
+  },
+  "button.remove": {
+    "defaultMessage": "يزيل"
+  },
+  "button.rename": {
+    "defaultMessage": "إعادة تسمية"
+  },
+  "button.show-file": {
+    "defaultMessage": "عرض الملف"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "التبديل إلى الإصدار"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "منتقي الألوان"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "ألوان الصبغة"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "أسود"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "أزرق"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "بني"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "سماوي"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "رمادي"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "أخضر"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "أزرق فاتح"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "رمادي فاتح"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "ليمون"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "أرجواني"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "البرتقالي"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "لون القرنفل"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "أرجواني"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "أحمر"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "أبيض"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "أصفر"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "لون سداسي"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "لون"
+  },
+  "color-picker.open": {
+    "defaultMessage": "اختر اللون"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "مستخدمة مؤخراً"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "التشبع والسطوع"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "التشبع {saturation}%، السطوع {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "ينهار"
+  },
+  "console.action.expand": {
+    "defaultMessage": "يوسع"
+  },
+  "console.action.share": {
+    "defaultMessage": "يشارك"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "تم تعطيل إدخال الأوامر"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "أرسل أمرًا"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "الخادم لا يعمل"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "تصدير سياق العطل"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "قم بتثبيت أحدث إصدار من برنامج تشغيل بطاقة الرسومات AMD، ثم أعد المحاولة بدون استخدام طبقات الرسومات."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "تعطل برنامج تشغيل بطاقة الرسومات AMD"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "قم بإزالة أو استبدال تعديلات Fabric المذكورة في خطأ الموصل ببدائل متوافقة مع Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "تم العثور على موصل Sinytra غير متوافق مع تعديلات Fabric"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "قم بإزالة الملف المذكور في الدليل وإعادة تثبيته من مصدر موثوق."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "فشلت عملية التحقق من التوقيع في إحدى البرطمانات"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "قم بتحديث أو إزالة التعديل الذي تم تحديده بواسطة دليل برنامج التحميل Fabric بشكل مؤقت."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "حدد Fabric عطلًا محددًا في الوحدة"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "قم بتحديث أو إصلاح أو إزالة التعديل الذي تم تحديده من خلال الأدلة وملف jar المطابق مؤقتًا."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "تسبب تعديل معين في حدوث العطل"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "قم بإخلاء مساحة على القرص الذي يحتوي على البرنامج، ثم أعد محاولة التشغيل أو التثبيت."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "نفدت المساحة الحرة على القرص"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "احتفظ بنسخة واحدة متوافقة فقط من كل تعديل في مجلد التعديلات."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "تم تثبيت تعديلات مكررة"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "قم بإزالة الدليل المستخرج من مجلد التعديلات وقم بتثبيت ملف jar الأصلي."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "تم العثور على ملف Mod مستخرج"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "قم بتطبيق تغييرات التبعية المذكورة في الأدلة قبل إعادة التشغيل."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "عثر Fabric على وحدة غير متوافقة أو تبعية مفقودة"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "راجع الأدلة أدناه والتعديلات المطابقة من النسخة المحلية."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "تشخيص غير معروف: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "أغلق البرنامج المذكور في الدليل، بما في ذلك برامج التشغيل الأخرى، وأدوات النسخ الاحتياطي، أو عمليات فحص مكافحة الفيروسات، ثم أعد المحاولة."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "تتمثل إحدى العمليات الأخرى في استخدام ملف مطلوب"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "راجع أدلة فشل Forge واختبر الوحدة المحددة بدون تغييرات حديثة."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "أبلغ Forge عن خطأ في اللعبة"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "قم بإصلاح أو إعادة تثبيت برنامج التحميل Forge لهذه الحالة."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "عملية تثبيت Forge غير مكتملة"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "استخدم إصدار Java المتوقع من إصدار Forge هذا أو قم بتحديث Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "هذا الإصدار Forge غير متوافق مع وقت التشغيل Java المحدد"
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "اتبع تفاصيل التوافق في الدليل وقم بتحديث أو إزالة أو استبدال التعديلات المتعارضة."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "التعديلات المثبتة غير متوافقة"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "قم بتثبيت أحدث برنامج تشغيل لبطاقة رسومات Intel أو قم بتشغيل Minecraft على وحدة معالجة رسومات أخرى متاحة."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "تعطل برنامج تشغيل بطاقة الرسومات من إنتل"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "حدد Java 11 أو قم بتثبيت إصدار Mod متوافق مع إصدار Java المحدد."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "يتطلب التعديل Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "قم بتثبيت وتحديد وقت تشغيل Java 64 بت، ثم أعد محاولة التشغيل."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "لا يمكن لوقت تشغيل Java ذي 32 بت تخصيص الذاكرة المطلوبة"
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "استخدم وقت تشغيل Java متوافقًا أو قم بتثبيت إصدار من التعديل المذكور لهذا الإصدار Java."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "يتطلب التعديل إصدارًا مختلفًا من Java"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "حدد الإصدار الرئيسي Java المتوقع من قبل هذا الإصدار Minecraft وإصدار برنامج تحميل التعديلات."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "وقت تشغيل Java جديد جدًا بالنسبة لهذه النسخة"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "حدد وقت تشغيل HotSpot Java القياسي لهذا الإصدار Minecraft."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "تم اختيار بيئة تشغيل JDK بدلاً من JRE"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "قم بإزالة وسيطة JVM المخصصة التي تم الإبلاغ عنها، ثم قم بتشغيل المثيل مرة أخرى."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "وسائط JVM غير صالحة"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "راجع الأدلة وإصدارات Minecraft أو المحمل أو Java أو الرسومات أو التعديلات ذات الصلة قبل تغيير النسخة."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "تم رصد بصمة تحطم معروفة"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "قم بتعطيل حزمة الموارد أو استخدم نسخة ذات دقة أقل."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "حزمة الموارد النشطة كبيرة جدًا بالنسبة لإعدادات الرسومات"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "أعد تشغيل الجهاز وتجنب الضغط باستمرار على مجموعة مفاتيح تصحيح الأخطاء اليدوية."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "تم تفعيل اختصار تصحيح الأخطاء"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "التعديل المطابق: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "قم بتثبيت إصدار التبعية المطلوب أو استخدم إصدار Mod مطابقًا لإصدار Minecraft هذا."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "أحد تبعيات Mod مفقودة أو غير مدعومة"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "قم بتثبيت إصدار Embeddium المطلوب من قبل Oculus لهذا الإصدار Minecraft و Forge."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "يتطلب Oculus برنامج Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "قم بتثبيت إصدار الإنديوم المتوافق مع إصدار Fabric Loader والصوديوم المثبتين."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "يتطلب التعديل الإنديوم"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "قم بإصلاح تثبيت برنامج تحميل التعديلات وتأكد من أن كل تعديل يستهدف برنامج التحميل المثبت."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "برنامج Mixin bootstrap مفقود"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "قم بتحديث أو إزالة التعديل المطابق وتحقق من توافق إصدارات Minecraft وبرنامج التحميل الخاص به."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "فشل تطبيق مزيج التعديل"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "قم بعمل نسخة احتياطية من ملف التكوين المسمى ثم قم بإزالته حتى يتمكن التعديل من إعادة إنشائه."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "تعذر قراءة ملف تكوين التعديل"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "أعد تسمية ملف Mod jar أو أعد تثبيته باستخدام اسم ملف بسيط مكون من أحرف لاتينية."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "يحتوي اسم ملف التعديل على أحرف غير مدعومة"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "قم بإزالة التعديلات غير المستخدمة أو قسّم التثبيت إلى ملفات تعريف أصغر متوافقة."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "تجاوز عدد كبير جدًا من المشرفين الحد الأقصى للمعرفات"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "قم بتحديث التعديل المذكور وتأكد من تثبيت جميع التبعيات المطلوبة له."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "فشل أحد التعديلات في التهيئة"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "قم بإصلاح تثبيت برنامج التحميل وتأكد من أن ملفات التعديل المدرجة تتطابق مع إصدار اللعبة هذا."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "أبلغ مُحمّل التعديلات عن عطل"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "قم بإصلاح تركيب اللودر واتبع رسالة الخطأ الموضحة في الدليل."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "فشل برنامج تحميل التعديلات قبل التعرف على ملف التعديل."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "أصلح النسخة بحيث يحتوي ملف تعريف الإصدار الخاص بها على تثبيت واحد فقط من نوع Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "يحتوي ملف تعريف الإصدار على إصدارات متعددة من Forge"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "قم بعمل نسخة احتياطية من مجلد الإعدادات، ثم قم بإزالة الإعدادات التالفة، ودع التعديل يقوم بإعادة إنشائها."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "لم يتمكن برنامج NightConfig من قراءة ملف التكوين"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "قم بتثبيت أحدث إصدار من برنامج تشغيل بطاقة الرسومات NVIDIA من جديد، ثم أعد المحاولة بدون استخدام طبقات الرسومات."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "تعطل برنامج تشغيل بطاقة الرسومات NVIDIA"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "قم بتثبيت برنامج تشغيل الرسومات من الشركة المصنعة لوحدة معالجة الرسومات وتأكد من أن Minecraft يستخدم وحدة معالجة الرسومات المقصودة."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "لا يدعم برنامج تشغيل الرسومات النشط OpenGL"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "اختر وقت تشغيل Java قائم على HotSpot مثل Eclipse Temurin أو وقت تشغيل Minecraft المرفق."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "بيئة تشغيل OpenJ9 المختارة غير متوافقة"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "قم بتثبيت إصدار متوافق من OptiFine أو قم بإزالة OptiFine وتعديل التظليل المتعارض."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "يتعارض OptiFine مع برنامج التحميل أو التعديل المثبت"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "قم بإزالة OptiFine أو قم بتثبيت إصدار متوافق مع هذا الإصدار Minecraft و Forge."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "منع برنامج OptiFine تحميل العالم"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "قم بزيادة تخصيص الذاكرة للمثيل أو قم بإزالة التعديلات وحزم الموارد التي تستهلك الكثير من الذاكرة."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "نفدت ذاكرة Minecraft"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "قم بتحديث أو إعادة تثبيت برنامج تشغيل الرسومات وقم بتعطيل الطبقات المتعارضة قبل إعادة المحاولة."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "لم يتمكن برنامج تشغيل الرسومات من تحديد تنسيق البكسل"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "قم بتعطيل حزم التظليل والموارد النشطة، ثم أعد تمكينها واحدة تلو الأخرى."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "تسبب برنامج تظليل أو حزمة موارد في حدوث خطأ في الرسومات"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "قم بإزالة تعديل Shaders المنفصل لأن OptiFine يوفر بالفعل دعمًا للظلال."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "يتم تثبيت Shaders Mod و OptiFine معًا"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "أعد المحاولة مرة واحدة، ثم تحقق من Java، وتثبيت برنامج التحميل، ومخرجات برنامج التشغيل بحثًا عن خطأ سابق."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "توقفت اللعبة قبل إنشاء سجل مفيد"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "استخدم نسخة احتياطية للعالم أو محرر العالم لإزالة الكتلة عند الإحداثيات الموجودة في الأدلة."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "تسبب عطل محدد في وقوع الحادث"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "استخدم نسخة احتياطية للعالم أو محرر العالم لإزالة الكيان الموجود عند الإحداثيات الموجودة في الأدلة."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "تسبب كيان محدد في الحادث"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "قم بتحديث أو إزالة التعديل المطابق مؤقتًا، ثم اختبر النسخة مرة أخرى."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "يشير تتبع الأخطاء إلى وجود وحدة تعديل مثبتة"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "قم بتحديث أو إزالة التعديلات المشتبه بها والمتوافقة محليًا بشكل مؤقت، ثم أعد المحاولة."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "يشير تقرير الحادث إلى احتمال وجود واحد أو أكثر من التعديلات"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {نتيجة التشخيص المحلي #} other {نتائج التشخيص المحلي #}} من {sources, plural, one {ملف ذو صلة بـ #} other {الملفات ذات الصلة بـ #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "تمت الإضافة"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "معدل"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "تمت إزالته"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} وأضاف: {removed} تمت إزالته، {modified} معدل"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "تم تغيير ملفات التعديل منذ آخر عملية تشغيل ناجحة"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {تم اكتشاف مشكلة #} other {تم اكتشاف مشاكل في #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "أحداث تطبيق Windows ذات الصلة"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "لا يمكن التراجع عن حذف ملف السجل هذا. هل أنت متأكد من رغبتك في المتابعة؟"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "هذا أمر لا رجعة فيه"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "حذف ملف السجل"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "انقر على زر التشغيل لبدء تلقي السجلات المباشرة."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "لا توجد سجلات حتى الآن"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "انقر على زر البدء لتشغيل الخادم!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "أهلاً بك في خادم Modrinth الخاص بك!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "خطأ"
+  },
+  "console.filter.info": {
+    "defaultMessage": "معلومات"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "تحذير"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "انتقل إلى أسفل الصفحة"
+  },
+  "console.log.export": {
+    "defaultMessage": "حفظ السجل الكامل"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "تبديل التفاف السطر"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "طَوّق"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "فشل حذف ملف السجل"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "فشل في مشاركة السجلات"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "حجم السجل كبير جدًا، لذلك تم تحميل آخر 9 ميجابايت فقط."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "خطأ غير معروف."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "سجلات البحث"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "سجلات المشاركة"
+  },
+  "content-type.content.lowercase": {
+    "defaultMessage": "محتوى"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {غرض} other {أغراض}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "تحديث الكل"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "التبعية"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "تم تثبيت هذا التعديل {count, number} مرات."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "الوضع الصعب"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "لم يتم اللعب بعد"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "التبعية اليتيمة"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "يلزم التنزيل اليدوي"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "العودة إلى {fileName}"
+  },
+  "content.card.select-project": {
+    "defaultMessage": "يختار {project}"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "يمسح {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "تعذر حذف المحتوى المحدد. حاول مرة أخرى."
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "يمسح {itemType}"
+  },
+  "content.confirm-modpack-update.admonition-body": {
+    "defaultMessage": "{action, select, downgrade {تخفيض التصنيف} other {تحديث}} قد يتسبب ذلك في مشاكل في التوافق. سيتم الاحتفاظ بالتعديلات أو المحتوى الذي أضفته إلى حزمة التعديلات، ولكن قد لا يكون متوافقًا مع الإصدار الجديد."
+  },
+  "content.confirm-unlink.admonition-body": {
+    "defaultMessage": "سيتم دمج التعديلات والمحتوى مع ما أضفته فوق حزمة التعديلات، وسيتوقف عن تلقي التحديثات."
+  },
+  "content.confirm-unlink.admonition-header": {
+    "defaultMessage": "إلغاء ربط حزمة التعديلات"
+  },
+  "content.confirm-unlink.header": {
+    "defaultMessage": "حزمة تعديلات Unlink"
+  },
+  "content.confirm-unlink.unlink-button": {
+    "defaultMessage": "إلغاء الارتباط"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "هذا المحتوى مطلوب من قبل محتوى آخر"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "متأثر {count, plural, one {مشروع} other {المشاريع}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "يتم تثبيت بعض المشاريع المختارة كمتطلبات أساسية. قد يؤدي حذفها إلى تعطيل نظامك. {context} أو منع تحميل المحتوى التابع بشكل صحيح."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "مثال"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "خادم"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "حذف على أي حال"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "تعذر حذف المحتوى والتبعيات المحددة. حاول مرة أخرى."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "يمسح {count, number} {itemType} على أي حال"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "حذف"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "تعطيل المعالين بعد الحذف"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "قد يتعذر تحميل المحتوى التابع أو قد يتعطل تلقائيًا"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "لك {context} قد يتعطل، أو يرفض التشغيل، أو يتصرف بشكل غير متوقع"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "تحذير بشأن الاعتماد"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} يتم تثبيته كمتطلب أساسي. قد يؤدي حذفه إلى تعطيل نظامك {context} أو منع تحميل المحتوى التابع بشكل صحيح."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "ماذا يحدث؟"
+  },
+  "content.diff-modal.added-count": {
+    "defaultMessage": "{count} تمت الإضافة"
+  },
+  "content.diff-modal.diff-type.added": {
+    "defaultMessage": "تمت الإضافة (التبعية)"
+  },
+  "content.diff-modal.diff-type.removed": {
+    "defaultMessage": "عاجز"
+  },
+  "content.diff-modal.diff-type.updated": {
+    "defaultMessage": "تم التحديث"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} تمت إزالته"
+  },
+  "content.diff-modal.unknown-content-body": {
+    "defaultMessage": "قد يتعذر تحليل بعض المحتويات الموجودة على خادمك وقد تتأثر بهذا التغيير."
+  },
+  "content.diff-modal.updated-count": {
+    "defaultMessage": "{count} تم التحديث"
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "عاجز"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "نسخ مكررة"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "مُفعّل"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "يتوفر تحديث"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "مؤلف"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "واضح"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "بيئة"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "عميل"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "العميل والخادم"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "الخادم"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "لاعب واحد"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "ملفات خارجية"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "ملف خارجي"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "مشروع عبر الإنترنت"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "مصدر التثبيت"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "لودر"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "آخر"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "اضغط مطولاً لإعادة ضبط الفلاتر"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "المصادر المفتوحة"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "مصدر مغلق"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "المصادر المفتوحة"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "ملكية المحتوى"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "تم اكتشافه محلياً"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "تم إدارة الحزمة"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "أضاف المستخدم"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "يبحث..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "حدد الكل"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "أرشيف MC"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "كوكب Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "فلتر"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "تصفية ({count, number} نشيط)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "مجهول"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "تصفح المحتوى"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "تعذر تعطيل المحتوى التابع. حاول مرة أخرى لإكمال عملية الحذف."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} مطابقة · جميع النسخ: {updates} تحديثات · {disabled} عاجز · {missing} مفتقد · {installing} في تَقَدم"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "تصفح أو حمل {contentType} للبدء"
+  },
+  "content.page-layout.empty.no-content-installed": {
+    "defaultMessage": "لم يتم تثبيت أي محتوى"
+  },
+  "content.page-layout.failed-to-load": {
+    "defaultMessage": "فشل تحميل المحتوى"
+  },
+  "content.page-layout.no-content-found": {
+    "defaultMessage": "لم يتم العثور على أي محتوى."
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "تثبيت العرض الحالي"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "إعادة ضبط العرض"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "انتقل إلى أعلى الصفحة"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "يبحث {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "أسماء الملفات"
+  },
+  "content.page-layout.share.label": {
+    "defaultMessage": "يشارك"
+  },
+  "content.page-layout.share.markdown-links": {
+    "defaultMessage": "روابط Markdown"
+  },
+  "content.page-layout.share.project-links": {
+    "defaultMessage": "روابط المشروع"
+  },
+  "content.page-layout.share.project-names": {
+    "defaultMessage": "أسماء المشاريع"
+  },
+  "content.page-layout.sort.alphabetical": {
+    "defaultMessage": "أبجديًا"
+  },
+  "content.page-layout.sort.date-added-newest": {
+    "defaultMessage": "الأحدث أولاً"
+  },
+  "content.page-layout.sort.date-added-oldest": {
+    "defaultMessage": "الأقدم أولاً"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "اسم الملف AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "اسم الملف ZA"
+  },
+  "content.page-layout.sort.label": {
+    "defaultMessage": "فرز حسب {mode}"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "اسم المشروع AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "اسم المشروع ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "إلغاء تثبيت العرض الحالي"
+  },
+  "content.page-layout.update-all": {
+    "defaultMessage": "تحديث الكل"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "تحديثات المراجعة للجميع {count, number} نسخ"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "عرض التبعيات"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "خيارات العرض"
+  },
+  "content.selection-bar.all-already-disabled": {
+    "defaultMessage": "تم تعطيل جميع المحتويات المحددة بالفعل"
+  },
+  "content.selection-bar.all-already-enabled": {
+    "defaultMessage": "جميع المحتويات المحددة مفعلة بالفعل"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "حذف {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "حذف {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "حذف {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "تعطيل {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "تعطيل {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "تعطيل {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "التمكين {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "التمكين {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "التمكين {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "تحديث {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "تحديث {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "تحديث {contentType}..."
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} تم الاختيار"
+  },
+  "content.selection-bar.selected-count-simple": {
+    "defaultMessage": "{count, number} تم الاختيار"
+  },
+  "creation-flow.button.create-instance": {
+    "defaultMessage": "إنشاء مثيل"
+  },
+  "creation-flow.button.create-world": {
+    "defaultMessage": "إنشاء العالم"
+  },
+  "creation-flow.button.finish": {
+    "defaultMessage": "ينهي"
+  },
+  "creation-flow.button.import": {
+    "defaultMessage": "يستورد"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "يستورد {count, plural, one {مثيل #} other {مثيلات #}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "جارٍ التحقق من التوافق..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "فشل التحقق {loader} التوافق."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "سيتم اختيار إصدار متوافق قبل التنزيل."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "لوادر إضافية"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "فشل التحقق من توافق OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "يتطلب OptiFine برنامج OptiFabric، ولكن لا يوجد إصدار متوافق متاح."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "لا يدعم برنامج تحميل التعديلات المحدد إصدار اللعبة هذا."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "اختر إصدار اللعبة للتحقق من التوافق."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "لا يوجد توافق {loader} يتوفر إصدار خاص لهذا الإصدار من اللعبة."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "رقم البناء"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "حدد رقم البناء"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "ابحث عن رقم البناء..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "أداة تحميل المحتوى"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "دليل الألعاب"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "دليل الأكسولوتل"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "كذبة أبريل"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "عتيق"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "يطلق"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "لقطة سريعة"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "فشل تحميل إصدارات اللعبة"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "لا تدعم أي من إصدارات الألعاب هذا المحمل"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "اختر إصدار اللعبة"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "ابحث عن إصدار اللعبة..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "إزالة الأيقونة"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "حدد الأيقونة"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "أحدث"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.other": {
+    "defaultMessage": "مُعرَّف من قِبل المستخدم"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "مستقر"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "إصدار برنامج تحميل التعديلات"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "حدد إصدار المحمل"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "ابحث عن إصدار برنامج التحميل..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "فشل التحقق من توافق برنامج التحميل"
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "مُحمِّل التعديلات"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "لا توجد نسخ من هذا النوع متاحة"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "لا يدعم هذا المحمل إصدار اللعبة المحدد"
+  },
+  "creation-flow.modal.custom-setup.name.label": {
+    "defaultMessage": "اسم"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "أدخل اسم المثيل"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "لا توجد إصدارات متاحة"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "سيتم التثبيت: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "اسحب وأفلت مجلدات المشغل، أو ملفات حزمة التعديلات، أو مجلدات .minecraft لاستيراد نسخة بنقرة واحدة"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "حدد الملف المراد استيراده"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "استورد ملف حزمة التعديلات أو أرشيف المشغل"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "حدد المجلد المراد استيراده"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "استورد مجلد المشغل أو مجلد .minecraft"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "المثال هو إعداد Minecraft مع مُحمِّل وإصدار وتعديلات محددة."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "ابدأ من الصفر باختيار برنامج التحميل وإصدار اللعبة."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "إعداد مخصص"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "استورد نسخة من Prism أو CurseForge أو ما شابه ذلك."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "استيراد مثيل"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "تصفح حزم التعديلات على Modrinth أو استورد واحدة من ملف."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "قم بتثبيت حزمة التعديلات"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Minecraft الكلاسيكية بدون أي تعديلات أو إضافات."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "فانيليا Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "حدد نوع التثبيت"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "اختر نوع المثيل"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "حدد نوع العالم"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "اختر حزمة التعديلات"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "إنشاء مثيل"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "إنشاء العالم"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "استيراد مثيل"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "حزمة البيانات"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "قم بتثبيت حزمة بيانات لحفظها"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": "ماين كرافت"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "قم بمسح مجلد .minecraft لإنشاء مثيلات"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "مشغل HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "مثال"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "استورد مثيلات Minecraft من مشغل آخر"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "مشغل التطبيقات"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "مود"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "قم بتثبيت ملف JAR الخاص بالتعديل على نسخة Minecraft"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "حزمة تعديلات"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "أنشئ نسخة جديدة من حزمة تعديلات"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "حزمة الموارد"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "قم بتثبيت حزمة موارد على مثيل"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "تخطيطي"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "استيراد مخطط Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "حزمة تظليل"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "قم بتثبيت حزمة تظليل على مثيل"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "إنقاذ العالم"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "استورد ملف حفظ العالم إلى مثيل"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "يلغي"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "ما الذي يمكنني إسقاطه؟"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "نعم، أضف مجلدًا"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "لا، استيراد النسخ"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "يبدو هذا كمجلد .minecraft. هل ترغب بإضافته مباشرةً إلى المُشغّل؟"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "أضف مجلد .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "استورد هذا كشيء آخر"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "ما هو الاسم الذي ترغب في استيراده به؟"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "يلغي"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "إنشاء نسخة جديدة..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "ثَبَّتَ"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "لم يتم العثور على أي مثيلات للعبة"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "حالات البحث..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "ثَبَّتَ {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "استيراد الحالات"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "يلغي"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "قم بإلغاء تحديد الكل"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "يستورد ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "لم يتم العثور على أي مثيلات للعبة"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "حدد الكل"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} تم الاختيار"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "تم مسحه ضوئيًا {count} أمثلة في {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "استيراد الحالات من {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "يلغي"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "يتأكد"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "مُعرَّف من قِبل المستخدم"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "عادةً لا ينبغي عليك تخصيصه، إلا إذا كنت متأكدًا من أنه تم اكتشافه بشكل غير صحيح."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "جارٍ الكشف..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "لا يتوفر تقدير وقت التنزيل. يمكنك الاستيراد مع ذلك."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "إصدار اللعبة"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "مسار الإصدار"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "مسار الاستيراد"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "مثال"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "انتقل إلى {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "أحدث"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "لودر"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "لم يتم التعرف على برنامج التحميل. قد لا يتم تحميل التعديلات بشكل صحيح."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "إصدار المحمل"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "لم يتم الكشف عن إصدار برنامج التحميل. سيتم استخدام إصدار مخصص."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "مفتقد"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "لا يوجد مسار استيراد متاح"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "التالي"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "غير متاح"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "فشل تقدير الاستيراد"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "إعادة ضبط التغييرات"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "إعادة المحاولة"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "جذر"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "جذر وقت التشغيل"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "ابحث عن إصدارات اللعبة"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "ابحث عن إصدارات برنامج التحميل"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "اختر إصدار اللعبة"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "حدد مثيلًا"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "حدد إصدار المحمل"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "تخطَّ هذه الحالة"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "تقدير"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "مخبأ"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "مخبأ الأكسولوتل"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} ملفات"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "إعادة الاستخدام"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "إعادة الاستخدام المحلي"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "الهجرة"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "يحتاج إلى نقل البيانات"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "تحميل"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "يلزم التنزيل"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "الاستيراد {n} مثال (أو أمثلة)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "غير معروف"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "لا"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "رقم دائم"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "غير محدد الهوية"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "مع ذكر المصدر"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "مع ذكر المصدر والإسناد"
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "نعم"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "ملخص المقتطف"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "الكتابة فوق"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "سيتم استبدال الملف<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "سيتم استبدال أكثر من 100 ملف إذا تابعت عملية الاستخراج؛ إليك بعضها."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "ما يلي {count} توجد الملفات بالفعل على خادمك، وسيتم استبدالها إذا تابعت عملية الاستخراج."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} تمت الكتابة فوقها"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "سيتم استبدال الملفات"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "يخلق {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "إنشاء {type}"
+  },
+  "files.create-modal.placeholder-directory": {
+    "defaultMessage": "مثال: مجلدي"
+  },
+  "files.create-modal.placeholder-file": {
+    "defaultMessage": "مثال: config.yml"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "حذف عدة عناصر"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "سيتم حذف العناصر المحددة نهائياً. لا يمكن التراجع عن هذا الإجراء."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "حذف {count} أغراض"
+  },
+  "files.delete-modal.deleting-name": {
+    "defaultMessage": "حذف &quot;{name}\""
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "حذف الملف"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "أنت تقوم بتعديل الملفات في نسخة مشتركة مرتبطة بـ &quot;{path}ستؤثر التغييرات على النسخة الأصلية."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "مثيل مشترك"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "سيتم حذف هذا الملف نهائياً. لا يمكن التراجع عن هذا الإجراء."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "سيتم حذف هذا المجلد وجميع محتوياته نهائياً. لا يمكن التراجع عن هذا الإجراء."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "محرر الأكواد غير متاح"
+  },
+  "files.editor.failed-to-open-text": {
+    "defaultMessage": "تعذر تحميل محتويات الملف."
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "فشل فتح الملف"
+  },
+  "files.editor.failed-to-share-text": {
+    "defaultMessage": "تعذر مشاركة ملف السجل."
+  },
+  "files.editor.failed-to-share-title": {
+    "defaultMessage": "فشل في مشاركة الملف"
+  },
+  "files.editor.file-saved-text": {
+    "defaultMessage": "تم حفظ ملفك."
+  },
+  "files.editor.file-saved-title": {
+    "defaultMessage": "تم حفظ الملف"
+  },
+  "files.editor.find-close": {
+    "defaultMessage": "يغلق"
+  },
+  "files.editor.find-in-file": {
+    "defaultMessage": "يجد"
+  },
+  "files.editor.find-match-count": {
+    "defaultMessage": "{current} ل {total}"
+  },
+  "files.editor.find-next-match": {
+    "defaultMessage": "المباراة التالية"
+  },
+  "files.editor.find-no-results": {
+    "defaultMessage": "لا توجد نتائج"
+  },
+  "files.editor.find-previous-match": {
+    "defaultMessage": "المباراة السابقة"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "تبديل الاستبدال"
+  },
+  "files.editor.log-url-copied-text": {
+    "defaultMessage": "تم نسخ رابط ملف السجل الخاص بك إلى الحافظة."
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "تم نسخ عنوان URL للسجل"
+  },
+  "files.editor.replace": {
+    "defaultMessage": "يستبدل"
+  },
+  "files.editor.replace-all": {
+    "defaultMessage": "استبدل الكل"
+  },
+  "files.editor.replace-in-file": {
+    "defaultMessage": "يستبدل"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "تعذر حفظ الملف."
+  },
+  "files.editor.save-failed-title": {
+    "defaultMessage": "فشلت عملية الحفظ"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "ملف السجل كبير جدًا، لذلك تم تحميل آخر 9 ميجابايت فقط."
+  },
+  "files.error.go-to-home": {
+    "defaultMessage": "انتقل إلى المجلد الرئيسي"
+  },
+  "files.error.try-again": {
+    "defaultMessage": "حاول ثانية"
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "الصورة كبيرة جدًا بحيث لا يمكن عرضها (الحد الأقصى) {maxDimension}x{maxDimension} بكسل)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "ملف صورة غير صالح أو فارغ."
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "فشل تحميل الصورة"
+  },
+  "files.image_viewer.reset_zoom": {
+    "defaultMessage": "إعادة ضبط التكبير"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "الصورة المعروضة"
+  },
+  "files.image_viewer.zoom_in": {
+    "defaultMessage": "تكبير الصورة"
+  },
+  "files.image_viewer.zoom_out": {
+    "defaultMessage": "تصغير العرض"
+  },
+  "files.item-type.file": {
+    "defaultMessage": "ملف"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "ملفات"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "مجلد"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "المجلدات"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "حدث خطأ أثناء تشغيل التجربة الجافة"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "فشلت التجربة التجريبية"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "لا توجد ملفات أو مجلدات."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "هذا المجلد فارغ"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "قد لا يكون المجلد موجوداً."
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "تعذر تحميل الملفات"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "بدأ الاستخراج"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "لا توجد ملفات مطابقة لهذا العرض"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} تم الاختيار"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "لديك تغييرات غير محفوظة."
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "الموقع الحالي"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "مسار الوجهة"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "مثال: /my-folder"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "يتحرك {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "العودة إلى الصفحة الرئيسية"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "التنقل عبر مسارات التنقل"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "إنشاء جديد..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "تصفح الملفات"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "ابحث في الملف"
+  },
+  "files.navbar.home": {
+    "defaultMessage": "بيت"
+  },
+  "files.navbar.new-file": {
+    "defaultMessage": "ملف جديد"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "مجلد جديد"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "ملفات البحث"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "سجل المشاركة"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "إعادة تسمية {name}"
+  },
+  "files.rename-modal.new-name-label": {
+    "defaultMessage": "اسم جديد"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {العنصر #} other {عناصر #}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "المجلد الرئيسي"
+  },
+  "files.select-view": {
+    "defaultMessage": "حدد جميع الملفات في هذا العرض"
+  },
+  "files.table-header.created": {
+    "defaultMessage": "مخلوق"
+  },
+  "files.table-header.modified": {
+    "defaultMessage": "معدل"
+  },
+  "files.table-header.name": {
+    "defaultMessage": "اسم"
+  },
+  "files.table-header.size": {
+    "defaultMessage": "مقاس"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "لديك تغييرات غير محفوظة ستفقدها إذا غادرت. هل ترغب في حفظ التغييرات قبل المغادرة؟"
+  },
+  "files.unsaved-changes-modal.discard": {
+    "defaultMessage": "ينبذ"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "التغييرات غير المحفوظة"
+  },
+  "files.validation.name-invalid-directory": {
+    "defaultMessage": "يجب أن يحتوي الاسم على أحرف وأرقام فقط، أو شرطات، أو شرطات سفلية، أو نقاط، أو مسافات."
+  },
+  "files.validation.name-invalid-file": {
+    "defaultMessage": "يجب أن يحتوي الاسم على أحرف وأرقام فقط، أو شرطات، أو شرطات سفلية، أو نقاط، أو مسافات."
+  },
+  "files.validation.name-label": {
+    "defaultMessage": "اسم"
+  },
+  "files.validation.name-required": {
+    "defaultMessage": "الاسم مطلوب."
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {بايت #} other {بايتات #}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} كيلوبايت"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} رجال في الأسود"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} جيب"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} TiB"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "المزيد من فئات CurseForge"
+  },
+  "header.category.minecraft-server-community": {
+    "defaultMessage": "مجتمع"
+  },
+  "header.category.minecraft-server-features": {
+    "defaultMessage": "سمات"
+  },
+  "header.category.minecraft-server-gameplay": {
+    "defaultMessage": "أسلوب اللعب"
+  },
+  "header.category.minecraft-server-meta": {
+    "defaultMessage": "ميتا"
+  },
+  "header.category.resolutions": {
+    "defaultMessage": "دقة"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "معاينة النتائج المتحركة"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "استخدم الصورة"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "نسبة العرض إلى الارتفاع"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "الضغط التلقائي"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "تعذر فتح هذه الصورة. اختر صورة أخرى."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} بكسل"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "اسحب الصورة لإعادة وضعها."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "تعذر إنشاء الصورة المقصوصة. حاول مرة أخرى."
+  },
+  "image-crop.help": {
+    "defaultMessage": "اسحب الصورة لإعادة وضعها. مرر مؤشر الماوس فوق مساحة العمل أو استخدم أداة التكبير/التصغير للتكبير."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "حافظ على الأصل"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "جارٍ تحميل الصورة…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "المصدر هو {size} ميغابايت؛ الحد المعتاد هو {limit} ميجابايت. قد يؤدي الاستمرار إلى استهلاك الكثير من الذاكرة."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "يحافظ خيار &quot;الاحتفاظ بالأصل&quot; على دقة المصدر ومعدل الإطارات؛ وقد تستخدم الرسوم المتحركة المزيد من الذاكرة ووحدة المعالجة المركزية."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "الصورة هي {width} × {height} بكسل؛ الحد المعتاد هو {limit} ميجابكسل. قد يؤدي الاستمرار إلى استهلاك الكثير من الذاكرة."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "هذا الملف أكبر من الحد المعتاد"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "معاينة النتائج"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "معاينة النتائج بعد اقتصاصها، {width} بواسطة {height} بكسل"
+  },
+  "image-crop.title": {
+    "defaultMessage": "قص الصورة"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "هذه الصورة كبيرة جدًا بحيث لا يمكن قصها."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "مساحة عمل المحاصيل"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "تكبير"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "تكبير {percent}%, {width} × {height} بكسل"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "يغلق"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "يحرر"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "لون"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} بكسل"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "إعادة ضبط المحصول"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "حذف تعليق"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "منطقة"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "عنصر"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "وضع الممحاة"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "أدوات تحرير الصور"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "خيارات حفظ إضافية"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "الكتابة فوق"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "إعادة العمل"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "حفظ نسخة"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "حفظ الصورة"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "مقاس"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "سهم"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "الرقابة"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "اقتصاص"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "القطع الناقص"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "ممحاة"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "أبرز النقاط"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "قلم"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "المستطيل"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "يختار"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "نص"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "التراجع"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "عرض"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "ملائم"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "مناسب لمساحة العمل"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "تكبير الصورة"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "تصغير العرض"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} بكسل"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "الصورة التالية"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "الصورة السابقة"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "ابحث عن النسخة..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "اختر الإصدار"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "اختر إصدار اللعبة"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "يختار {loader} إصدار"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "اختر المنصة"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "يتأكد"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "التغيير إلى {gameVersion} سيتم تعديل المحتوى التالي على خادمك."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "مراجعة تغييرات المحتوى"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "تعديل التثبيت"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "لا ننصح بتعديل إعدادات التثبيت بعد تثبيت المحتوى. إذا كنت ترغب في تعديلها، فكن حذرًا فقد يتسبب ذلك في مشاكل."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "لا ننصح بتعديل إعدادات التثبيت بعد تثبيت المحتوى. إذا كنت ترغب في تعديلها، فأعد تشغيل الخادم."
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "التصحيح التلقائي"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "تغيير المحمل"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "تعارضات الإعاقة"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "عند تغيير إصدار اللعبة، يمكننا إما تعطيل المحتوى المثبت غير المتوافق أو محاولة حل مشكلات عدم التوافق."
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "تحذير من عدم التوافق"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "تم تثبيت محتوى غير متوافق"
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "عند تغيير أداة التحميل، سيتم تعطيل جميع المحتويات المثبتة. نوصي بإعادة ضبط الخادم بدلاً من ذلك."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "يُعد تغيير اللوادر عملية مدمرة"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "مرتبط {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "حزمة تعديلات"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "مشروع جانبي"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} إصدار"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "فشل تحميل إصدارات المحمل"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "لا يدعم هذا المحمل إصدار اللعبة المحدد"
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "ستحتاج إلى إعادة ضبط الخادم الخاص بك لتغيير برنامج التحميل."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "إعادة تثبيت حزمة التعديلات تعيد ضبط {type} إعادة المحتوى إلى حالته الأصلية، وإزالة أي تعديلات أو محتوى قمت بإضافته."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "أعد تثبيت حزمة التعديلات"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "إعادة تثبيت حزمة التعديلات"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "تمت إزالته (غير متوافق)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "يعيد تثبيت تبعيات Minecraft ويتحقق من وجود أي تلف. قد يحل هذا المشكلة إذا لم يتم تشغيل اللعبة بسبب أخطاء متعلقة بالمشغل."
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "إصلاح الحالة"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "يعيد تثبيت برنامج التحميل وتبعيات Minecraft دون حذف محتواك. قد يحل هذا المشكلة إذا لم يبدأ تشغيل خادمك بشكل صحيح."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "خادم الإصلاح"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "توفير..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "ابحث عن إصدار اللعبة..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "مثال"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "مثال"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "خادم"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "الخادم"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "إلغاء الارتباط"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "يؤدي إلغاء الربط إلى قطع الاتصال نهائياً {type} من {projectType} يسمح لك هذا المشروع بتغيير إصدار المحمل وMinecraft، ولكنك لن تتلقى تحديثات مستقبلية."
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "تحقق..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "ستؤدي إعادة التثبيت إلى إعادة ضبط جميع المحتويات المثبتة أو المعدلة إلى ما توفره حزمة التعديلات، مما يؤدي إلى إزالة أي تعديلات أو محتوى قمت بإضافته فوق التثبيت الأصلي."
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "تحذير إعادة التثبيت"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "أعد تثبيت حزمة التعديلات"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "أعد تثبيت حزمة التعديلات"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "يؤدي الإصلاح إلى إعادة تثبيت برنامج التحميل والتبعيات الخاصة بـ Minecraft دون حذف محتواك. قد يحل هذا المشكلة إذا لم يتم تشغيل لعبتك بسبب أخطاء متعلقة ببرنامج التشغيل."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "يؤدي الإصلاح إلى إعادة تثبيت برنامج التحميل والتبعيات الخاصة بـ Minecraft دون حذف المحتوى الخاص بك. قد يحل هذا المشكلات إذا لم يبدأ تشغيل الخادم بشكل صحيح."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "بصلح {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "مثال"
+  },
+  "instance.confirm-repair.repair-button": {
+    "defaultMessage": "بصلح"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "خادم"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "جارٍ تحميل المحرر..."
+  },
+  "instances.content-install.compatible-count": {
+    "defaultMessage": "{count} متناسق {count, plural, one {مثال} other {الحالات}}"
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "مثيل موجود"
+  },
+  "instances.content-install.game-version-placeholder": {
+    "defaultMessage": "اختر إصدار اللعبة"
+  },
+  "instances.content-install.header": {
+    "defaultMessage": "تثبيت المشروع"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "تستخدم هذه النسخة برنامج تحميل أو إصدار لعبة مختلفًا عن الإصدار الذي يدعمه هذا المشروع."
+  },
+  "instances.content-install.install-button": {
+    "defaultMessage": "ثَبَّتَ"
+  },
+  "instances.content-install.installed-badge": {
+    "defaultMessage": "تم التثبيت"
+  },
+  "instances.content-install.instance-type": {
+    "defaultMessage": "نوع المثيل"
+  },
+  "instances.content-install.loader-label": {
+    "defaultMessage": "لودر"
+  },
+  "instances.content-install.name-label": {
+    "defaultMessage": "اسم"
+  },
+  "instances.content-install.name-placeholder": {
+    "defaultMessage": "أدخل اسم المثيل"
+  },
+  "instances.content-install.new-tab": {
+    "defaultMessage": "نسخة جديدة"
+  },
+  "instances.content-install.no-instances": {
+    "defaultMessage": "لم يتم العثور على أي نسخ متوافقة"
+  },
+  "instances.content-install.remove-icon": {
+    "defaultMessage": "إزالة الأيقونة"
+  },
+  "instances.content-install.search-placeholder": {
+    "defaultMessage": "مثال البحث"
+  },
+  "instances.content-install.select-icon": {
+    "defaultMessage": "حدد الأيقونة"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "التخفيض إلى {version}"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "قم بتبديل إصدار حزمة التعديلات"
+  },
+  "instances.updater-modal.header-switch": {
+    "defaultMessage": "نسخة سويتش"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "هذا الإصدار غير متوافق مع هذه النسخة. لن يتم تثبيت التبعيات تلقائيًا."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "اختر الإصدار"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} هذا البرنامج غير متوافق مع هذا التثبيت. قد لا يتم تشغيله أو قد يتصرف بشكل غير متوقع."
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "هل تريد التحديث إلى إصدار غير متوافق؟"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "قم بالتحديث على أي حال"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "قم بالتثبيت على أي حال"
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "جارٍ تحميل سجل التغييرات..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "جارٍ تحميل المزيد من الإصدارات…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "جارٍ تحميل الإصدارات..."
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "ابحث عن إصدار متوافق"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "انتقل إلى {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "تحديث إلى {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "قد يؤدي التحديث إلى تعطيل نظامك. راجع سجلات تغييرات الإصدار وقم بعمل نسخة احتياطية أولاً."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "قد يؤدي التحديث إلى تعطيل نظامك. راجع سجل تغييرات الإصدار وقم بعمل نسخة احتياطية أولاً."
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "يعتمد هذا التعديل على تعديل من جانب العميل وقد يتسبب في مشاكل عند بدء تشغيل الخادم الخاص بك"
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "هذا تعديل من جانب العميل وقد يسبب مشاكل عند بدء تشغيل الخادم الخاص بك"
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "هذا تعديل من جانب العميل تم تثبيته كمتطلب وقد يتسبب في مشاكل عند بدء تشغيل الخادم الخاص بك"
+  },
+  "label.copied-filename": {
+    "defaultMessage": "اسم الملف المنسوخ"
+  },
+  "label.copied-path": {
+    "defaultMessage": "المسار المنسوخ"
+  },
+  "label.create-failed": {
+    "defaultMessage": "فشلت عملية الإنشاء"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "فشلت عملية الحذف"
+  },
+  "label.delete-immediately": {
+    "defaultMessage": "احذف فوراً"
+  },
+  "label.done": {
+    "defaultMessage": "منتهي"
+  },
+  "label.download-failed": {
+    "defaultMessage": "فشل التنزيل"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "فشلت عملية الاستخراج"
+  },
+  "label.filters": {
+    "defaultMessage": "الفلاتر"
+  },
+  "label.game-version": {
+    "defaultMessage": "إصدار اللعبة"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "إخفاء المحتوى المثبت مسبقًا"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "إخفاء المحتوى المحدد"
+  },
+  "label.installation-info": {
+    "defaultMessage": "معلومات التثبيت"
+  },
+  "label.installed": {
+    "defaultMessage": "تم التثبيت"
+  },
+  "label.installed-modpack": {
+    "defaultMessage": "حزمة التعديلات المثبتة"
+  },
+  "label.installing": {
+    "defaultMessage": "جارٍ التثبيت..."
+  },
+  "label.installing-content": {
+    "defaultMessage": "تثبيت المحتوى"
+  },
+  "label.modpack": {
+    "defaultMessage": "حزمة تعديلات"
+  },
+  "label.move-failed": {
+    "defaultMessage": "فشلت عملية النقل"
+  },
+  "label.plan-custom": {
+    "defaultMessage": "مُعرَّف من قِبل المستخدم"
+  },
+  "label.plan-large": {
+    "defaultMessage": "كبير"
+  },
+  "label.plan-medium": {
+    "defaultMessage": "واسطة"
+  },
+  "label.plan-small": {
+    "defaultMessage": "صغير"
+  },
+  "label.plan-unknown": {
+    "defaultMessage": "مجهول"
+  },
+  "label.platform": {
+    "defaultMessage": "منصة"
+  },
+  "label.played": {
+    "defaultMessage": "تم تشغيله {ago}"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "فشلت عملية إعادة التسمية"
+  },
+  "label.select-all": {
+    "defaultMessage": "حدد الكل"
+  },
+  "label.selected": {
+    "defaultMessage": "مختار"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "إجراءات التحديد"
+  },
+  "label.server-only": {
+    "defaultMessage": "للخادم فقط"
+  },
+  "label.sort-by": {
+    "defaultMessage": "الترتيب حسب: "
+  },
+  "label.unknown": {
+    "defaultMessage": "مجهول"
+  },
+  "label.updating": {
+    "defaultMessage": "جارٍ التحديث..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "فشل التحميل"
+  },
+  "label.validating": {
+    "defaultMessage": "التحقق من الصحة"
+  },
+  "label.view": {
+    "defaultMessage": "منظر"
+  },
+  "locale.cs-CZ": {
+    "defaultMessage": "التشيك"
+  },
+  "locale.da-DK": {
+    "defaultMessage": "دانماركي"
+  },
+  "locale.de-CH": {
+    "defaultMessage": "الألمانية (سويسرا)"
+  },
+  "locale.de-DE": {
+    "defaultMessage": "الألمانية (ألمانيا)"
+  },
+  "locale.en-US": {
+    "defaultMessage": "الإنجليزية (الولايات المتحدة)"
+  },
+  "locale.es-419": {
+    "defaultMessage": "الإسبانية (أمريكا اللاتينية)"
+  },
+  "locale.es-ES": {
+    "defaultMessage": "الإسبانية (إسبانيا)"
+  },
+  "locale.fi-FI": {
+    "defaultMessage": "الفنلندية"
+  },
+  "locale.fil-PH": {
+    "defaultMessage": "فلبيني"
+  },
+  "locale.fr-FR": {
+    "defaultMessage": "فرنسي"
+  },
+  "locale.he-IL": {
+    "defaultMessage": "العبرية"
+  },
+  "locale.hu-HU": {
+    "defaultMessage": "المجرية"
+  },
+  "locale.id-ID": {
+    "defaultMessage": "إندونيسيا"
+  },
+  "locale.it-IT": {
+    "defaultMessage": "إيطالي (إيطاليا)"
+  },
+  "locale.ja-JP": {
+    "defaultMessage": "اليابانية"
+  },
+  "locale.ko-KR": {
+    "defaultMessage": "كوري"
+  },
+  "locale.ms-MY": {
+    "defaultMessage": "الملايو"
+  },
+  "locale.nl-NL": {
+    "defaultMessage": "هولندي"
+  },
+  "locale.no-NO": {
+    "defaultMessage": "البوكمول النرويجية"
+  },
+  "locale.pl-PL": {
+    "defaultMessage": "بولندي"
+  },
+  "locale.pt-BR": {
+    "defaultMessage": "البرتغالية (البرازيل)"
+  },
+  "locale.pt-PT": {
+    "defaultMessage": "البرتغالية (البرتغال)"
+  },
+  "locale.ro-RO": {
+    "defaultMessage": "روماني"
+  },
+  "locale.ru-RU": {
+    "defaultMessage": "الروسية"
+  },
+  "locale.sr-CS": {
+    "defaultMessage": "الصربية (اللاتينية)"
+  },
+  "locale.sv-SE": {
+    "defaultMessage": "السويدية"
+  },
+  "locale.th-TH": {
+    "defaultMessage": "تايلاندي"
+  },
+  "locale.tr-TR": {
+    "defaultMessage": "تركي"
+  },
+  "locale.uk-UA": {
+    "defaultMessage": "الأوكرانية"
+  },
+  "locale.vi-VN": {
+    "defaultMessage": "الفيتناميين"
+  },
+  "locale.zh-CN": {
+    "defaultMessage": "الصينية (المبسطة)"
+  },
+  "locale.zh-TW": {
+    "defaultMessage": "الصينية (التقليدية)"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "لم يتم إكمال العملية. حاول مرة أخرى."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "اكتب هنا..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "لتأكيد رغبتك في المتابعة، اكتب<confirmation-text>{confirmationText}</confirmation-text>أقل:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "لم يتم تحديد عنوان"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "يتابع"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "يتطلب هذا الخادم محتوىً معدّلاً للتشغيل. وافق على تثبيت الملفات المطلوبة من Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "مثيل الخادم المشترك"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>شاركتُ هذه الحالة معكم اليوم."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "مثيل مشترك"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "قم بالتثبيت للعب"
+  },
+  "modal.open-in-app.benefit.install": {
+    "defaultMessage": "تثبيت المحتوى المطلوب تلقائيًا"
+  },
+  "modal.open-in-app.benefit.launch": {
+    "defaultMessage": "قم بتشغيل اللعبة مباشرة على الخادم"
+  },
+  "modal.open-in-app.benefit.update": {
+    "defaultMessage": "حافظ على تحديث الملفات عند تغيير الخادم"
+  },
+  "modal.open-in-app.get-app": {
+    "defaultMessage": "احصل على تطبيق Modrinth"
+  },
+  "modal.open-in-app.opening-automatically": {
+    "defaultMessage": "سيتم فتح تطبيق Modrinth تلقائيًا..."
+  },
+  "modal.open-in-app.title": {
+    "defaultMessage": "فتح تطبيق Modrinth"
+  },
+  "modal.open-in-app.why-use": {
+    "defaultMessage": "لماذا تستخدم تطبيق Modrinth"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} تم الاختيار"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {ظهور #} other {حالات ظهور #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "تم نسخ الرابط إلى الحافظة"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "تم نسخ رمز الاستجابة السريعة إلى الحافظة"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "تم نسخ النص إلى الحافظة"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "فشلت عملية النسخ"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "انسخ رمز الاستجابة السريعة"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "انسخ النص"
+  },
+  "modal.share.email": {
+    "defaultMessage": "أرسل عبر البريد الإلكتروني"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "شارك على ماستودون"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "افتح الرابط في المتصفح"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "افتح في علامة تبويب جديدة"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "شارك على ريديت"
+  },
+  "modal.share.share": {
+    "defaultMessage": "يشارك"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "شارك على X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "انسخ إلى الحافظة"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "انسخ تفاصيل الخطأ للحصول على الدعم"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "رفض"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "تصدير سجلات الأخطاء"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "عام"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "غير مدرج من قبل الموظفين"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "تحميل"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "الصفحة الأولى"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "انتقل إلى الصفحة"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "صفحة"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "تغطي قفزة واحدة ما يصل إلى {count, plural, one {صفحة #} other {صفحات #}} إلى الأمام."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "الصفحة الأخيرة"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "جارٍ تحميل الصفحة…"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "ماستر كارد"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "تم إنشاء المشروع {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "تم نشر الإصدار الأول {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "تم تعديل المشروع {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "نُشر المشروع لأول مرة {date}"
+  },
+  "project-card.date.published.tooltip": {
+    "defaultMessage": "نُشر {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "تم نشر أحدث إصدار {date}"
+  },
+  "project-card.date.updated.tooltip": {
+    "defaultMessage": "تم التحديث {date}"
+  },
+  "project-card.environment.client": {
+    "defaultMessage": "عميل"
+  },
+  "project-card.environment.client-and-server": {
+    "defaultMessage": "العميل والخادم"
+  },
+  "project-card.environment.client-or-server": {
+    "defaultMessage": "العميل أو الخادم"
+  },
+  "project-card.environment.server": {
+    "defaultMessage": "الخادم"
+  },
+  "project-type.datapack.lowercase": {
+    "defaultMessage": "{count, plural, one {حزمة البيانات} other {حزم البيانات}}"
+  },
+  "project-type.mod.capital": {
+    "defaultMessage": "{count, plural, one {مود} other {التعديلات}}"
+  },
+  "project-type.mod.lowercase": {
+    "defaultMessage": "{count, plural, one {مود} other {تعديلات}}"
+  },
+  "project-type.modpack.capital": {
+    "defaultMessage": "{count, plural, one {حزمة تعديلات} other {حزم التعديلات}}"
+  },
+  "project-type.modpack.lowercase": {
+    "defaultMessage": "{count, plural, one {حزمة تعديلات} other {حزم التعديلات}}"
+  },
+  "project-type.plugin.capital": {
+    "defaultMessage": "{count, plural, one {إضافة} other {الإضافات}}"
+  },
+  "project-type.plugin.category": {
+    "defaultMessage": "الإضافات"
+  },
+  "project-type.plugin.lowercase": {
+    "defaultMessage": "{count, plural, one {إضافة} other {الإضافات}}"
+  },
+  "project-type.project.capital": {
+    "defaultMessage": "{count, plural, one {مشروع} other {المشاريع}}"
+  },
+  "project-type.project.category": {
+    "defaultMessage": "المشاريع"
+  },
+  "project-type.project.lowercase": {
+    "defaultMessage": "{count, plural, one {مشروع} other {المشاريع}}"
+  },
+  "project-type.resourcepack.capital": {
+    "defaultMessage": "{count, plural, one {حزمة الموارد} other {حزم الموارد}}"
+  },
+  "project-type.resourcepack.category": {
+    "defaultMessage": "حزم الموارد"
+  },
+  "project-type.resourcepack.lowercase": {
+    "defaultMessage": "{count, plural, one {حزمة موارد} other {حزم الموارد}}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {تخطيطي} other {مخططات}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "مخططات"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {تخطيطي} other {مخططات}}"
+  },
+  "project-type.server.capital": {
+    "defaultMessage": "{count, plural, one {الخادم} other {الخوادم}}"
+  },
+  "project-type.server.category": {
+    "defaultMessage": "الخوادم"
+  },
+  "project-type.server.lowercase": {
+    "defaultMessage": "{count, plural, one {خادم} other {الخوادم}}"
+  },
+  "project-type.shader.capital": {
+    "defaultMessage": "{count, plural, one {تظليل} other {مؤثرات التظليل}}"
+  },
+  "project-type.shader.category": {
+    "defaultMessage": "مؤثرات التظليل"
+  },
+  "project-type.shader.lowercase": {
+    "defaultMessage": "{count, plural, one {تظليل} other {تظليل}}"
+  },
+  "project.about.compatibility.environments": {
+    "defaultMessage": "البيئات المدعومة"
+  },
+  "project.about.compatibility.environments.client-and-server": {
+    "defaultMessage": "العميل والخادم"
+  },
+  "project.about.compatibility.environments.client-side": {
+    "defaultMessage": "جانب العميل"
+  },
+  "project.about.compatibility.environments.dedicated-servers-only": {
+    "defaultMessage": "الخوادم المخصصة فقط"
+  },
+  "project.about.compatibility.environments.server-side": {
+    "defaultMessage": "جانب الخادم"
+  },
+  "project.about.compatibility.environments.singleplayer": {
+    "defaultMessage": "لاعب واحد"
+  },
+  "project.about.compatibility.environments.singleplayer-only": {
+    "defaultMessage": "وضع اللاعب الفردي فقط"
+  },
+  "project.about.compatibility.platforms": {
+    "defaultMessage": "المنصات"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {منصة} other {المنصات}}"
+  },
+  "project.about.compatibility.title": {
+    "defaultMessage": "التوافق"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "منظمة"
+  },
+  "project.about.creators.owner": {
+    "defaultMessage": "مالك المشروع"
+  },
+  "project.about.creators.title": {
+    "defaultMessage": "المبدعين"
+  },
+  "project.about.details.created": {
+    "defaultMessage": "مخلوق {date}"
+  },
+  "project.about.details.licensed": {
+    "defaultMessage": "مرخص {license}"
+  },
+  "project.about.details.published": {
+    "defaultMessage": "نُشر {date}"
+  },
+  "project.about.details.submitted": {
+    "defaultMessage": "مُقَدَّم {date}"
+  },
+  "project.about.details.updated": {
+    "defaultMessage": "تم التحديث {date}"
+  },
+  "project.about.links.discord": {
+    "defaultMessage": "انضم إلى خادم Discord"
+  },
+  "project.about.links.donate.bmac": {
+    "defaultMessage": "اشتر لي قهوة"
+  },
+  "project.about.links.donate.generic": {
+    "defaultMessage": "يتبرع"
+  },
+  "project.about.links.donate.github": {
+    "defaultMessage": "راعي على GitHub"
+  },
+  "project.about.links.donate.kofi": {
+    "defaultMessage": "تبرع عبر Ko-fi"
+  },
+  "project.about.links.donate.patreon": {
+    "defaultMessage": "تبرع عبر باتريون"
+  },
+  "project.about.links.donate.paypal": {
+    "defaultMessage": "تبرع عبر باي بال"
+  },
+  "project.about.links.issues": {
+    "defaultMessage": "الإبلاغ عن المشكلات"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.about.links.site": {
+    "defaultMessage": "قم بزيارة الموقع الإلكتروني"
+  },
+  "project.about.links.source": {
+    "defaultMessage": "عرض المصدر"
+  },
+  "project.about.links.store": {
+    "defaultMessage": "قم بزيارة صفحة المتجر"
+  },
+  "project.about.links.title": {
+    "defaultMessage": "روابط"
+  },
+  "project.about.links.wiki": {
+    "defaultMessage": "قم بزيارة ويكي"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "انسخ عنوان الخادم Java"
+  },
+  "project.about.server.copied": {
+    "defaultMessage": "تم النسخ!"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "تم نسخ عنوان الخادم إلى الحافظة"
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "قم بتنزيل حزمة التعديلات"
+  },
+  "project.about.server.languages": {
+    "defaultMessage": "اللغات"
+  },
+  "project.about.server.recommendedVersion": {
+    "defaultMessage": "(مُستَحسَن)"
+  },
+  "project.about.server.region": {
+    "defaultMessage": "منطقة"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "المحتوى المطلوب"
+  },
+  "project.about.server.title": {
+    "defaultMessage": "تفاصيل الخادم"
+  },
+  "project.about.tags.title": {
+    "defaultMessage": "الوسوم"
+  },
+  "project.download-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {تحميل} other {التنزيلات}}"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "غير متوفر"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "مجهول"
+  },
+  "project.follower-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {متابع} other {المتابعين}}"
+  },
+  "project.online-player-count": {
+    "defaultMessage": "{count, number} متصل"
+  },
+  "project.online-player-count.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {اللاعبون} other {اللاعبون}} متصل"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {اللعب الأخير} other {المسرحيات الحديثة}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {اللعب الأخير} other {المسرحيات الحديثة}} من Modrinth في الأسبوعين الماضيين"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "يستخدم هذا المشروع حزمة تعديلات مخصصة"
+  },
+  "project.server.language.af": {
+    "defaultMessage": "الأفريكانية"
+  },
+  "project.server.language.am": {
+    "defaultMessage": "الأمهرية"
+  },
+  "project.server.language.ar": {
+    "defaultMessage": "عربي"
+  },
+  "project.server.language.az": {
+    "defaultMessage": "الأذرية"
+  },
+  "project.server.language.be": {
+    "defaultMessage": "بيلاروسي"
+  },
+  "project.server.language.bg": {
+    "defaultMessage": "البلغارية"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "البنغالية"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "البوسني"
+  },
+  "project.server.language.ca": {
+    "defaultMessage": "الكاتالونية"
+  },
+  "project.server.language.cs": {
+    "defaultMessage": "التشيك"
+  },
+  "project.server.language.da": {
+    "defaultMessage": "دانماركي"
+  },
+  "project.server.language.de": {
+    "defaultMessage": "الألمانية"
+  },
+  "project.server.language.el": {
+    "defaultMessage": "اليونانية"
+  },
+  "project.server.language.en": {
+    "defaultMessage": "إنجليزي"
+  },
+  "project.server.language.eo": {
+    "defaultMessage": "الإسبرانتو"
+  },
+  "project.server.language.es": {
+    "defaultMessage": "الأسبانية"
+  },
+  "project.server.language.et": {
+    "defaultMessage": "الإستونية"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "الباسكية"
+  },
+  "project.server.language.fa": {
+    "defaultMessage": "الفارسية"
+  },
+  "project.server.language.fi": {
+    "defaultMessage": "الفنلندية"
+  },
+  "project.server.language.fr": {
+    "defaultMessage": "فرنسي"
+  },
+  "project.server.language.ga": {
+    "defaultMessage": "أيرلندي"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "الجاليكية"
+  },
+  "project.server.language.he": {
+    "defaultMessage": "العبرية"
+  },
+  "project.server.language.hi": {
+    "defaultMessage": "الهندية"
+  },
+  "project.server.language.hr": {
+    "defaultMessage": "الكرواتية"
+  },
+  "project.server.language.hu": {
+    "defaultMessage": "المجرية"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "الأرمنية"
+  },
+  "project.server.language.id": {
+    "defaultMessage": "إندونيسيا"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "أيسلندا"
+  },
+  "project.server.language.it": {
+    "defaultMessage": "إيطالي"
+  },
+  "project.server.language.ja": {
+    "defaultMessage": "اليابانية"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "جورجي"
+  },
+  "project.server.language.kk": {
+    "defaultMessage": "الكازاخستاني"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "الخمير"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "الكانادا"
+  },
+  "project.server.language.ko": {
+    "defaultMessage": "كوري"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "لاو"
+  },
+  "project.server.language.lt": {
+    "defaultMessage": "الليتواني"
+  },
+  "project.server.language.lv": {
+    "defaultMessage": "اللاتفية"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "المقدوني"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "المالايالامية"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "المنغولي"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "الماراثية"
+  },
+  "project.server.language.ms": {
+    "defaultMessage": "الملايو"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "البورميين"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "النيبالية"
+  },
+  "project.server.language.nl": {
+    "defaultMessage": "هولندي"
+  },
+  "project.server.language.no": {
+    "defaultMessage": "النرويجية"
+  },
+  "project.server.language.pa": {
+    "defaultMessage": "البنجابية"
+  },
+  "project.server.language.pl": {
+    "defaultMessage": "بولندي"
+  },
+  "project.server.language.pt": {
+    "defaultMessage": "البرتغالية"
+  },
+  "project.server.language.ro": {
+    "defaultMessage": "روماني"
+  },
+  "project.server.language.ru": {
+    "defaultMessage": "الروسية"
+  },
+  "project.server.language.si": {
+    "defaultMessage": "السنهالية"
+  },
+  "project.server.language.sk": {
+    "defaultMessage": "سلوفاكيا"
+  },
+  "project.server.language.sl": {
+    "defaultMessage": "السلوفيني"
+  },
+  "project.server.language.sq": {
+    "defaultMessage": "الألبانية"
+  },
+  "project.server.language.sr": {
+    "defaultMessage": "الصربية"
+  },
+  "project.server.language.sv": {
+    "defaultMessage": "السويدية"
+  },
+  "project.server.language.sw": {
+    "defaultMessage": "السواحيلية"
+  },
+  "project.server.language.ta": {
+    "defaultMessage": "التاميل"
+  },
+  "project.server.language.te": {
+    "defaultMessage": "التيلجو"
+  },
+  "project.server.language.th": {
+    "defaultMessage": "تايلاندي"
+  },
+  "project.server.language.tl": {
+    "defaultMessage": "فلبيني"
+  },
+  "project.server.language.tr": {
+    "defaultMessage": "تركي"
+  },
+  "project.server.language.uk": {
+    "defaultMessage": "الأوكرانية"
+  },
+  "project.server.language.ur": {
+    "defaultMessage": "الأردية"
+  },
+  "project.server.language.uz": {
+    "defaultMessage": "أوزبكي"
+  },
+  "project.server.language.vi": {
+    "defaultMessage": "الفيتناميين"
+  },
+  "project.server.language.yo": {
+    "defaultMessage": "اليوروبا"
+  },
+  "project.server.language.zh": {
+    "defaultMessage": "الصينية"
+  },
+  "project.server.language.zu": {
+    "defaultMessage": "الزولو"
+  },
+  "project.server.ping.ms": {
+    "defaultMessage": "{ping, number} آنسة"
+  },
+  "project.server.region.asia": {
+    "defaultMessage": "آسيا"
+  },
+  "project.server.region.australia": {
+    "defaultMessage": "أستراليا"
+  },
+  "project.server.region.europe": {
+    "defaultMessage": "أوروبا"
+  },
+  "project.server.region.middle_east": {
+    "defaultMessage": "الشرق الأوسط"
+  },
+  "project.server.region.russia": {
+    "defaultMessage": "روسيا"
+  },
+  "project.server.region.south_america": {
+    "defaultMessage": "أمريكا الجنوبية"
+  },
+  "project.server.region.tooltip": {
+    "defaultMessage": "الخادم مُستضاف في {regionName}"
+  },
+  "project.server.region.us_east": {
+    "defaultMessage": "شرق الولايات المتحدة"
+  },
+  "project.server.region.us_west": {
+    "defaultMessage": "غرب الولايات المتحدة"
+  },
+  "project.server.status.offline": {
+    "defaultMessage": "غير متصل بالإنترنت"
+  },
+  "project.server.status.offline.tooltip": {
+    "defaultMessage": "الخادم غير متصل بالإنترنت"
+  },
+  "project.server.status.online": {
+    "defaultMessage": "متصل"
+  },
+  "project.settings.analytics.title": {
+    "defaultMessage": "التحليلات"
+  },
+  "project.settings.content.title": {
+    "defaultMessage": "محتوى"
+  },
+  "project.settings.description.title": {
+    "defaultMessage": "وصف"
+  },
+  "project.settings.environment.title": {
+    "defaultMessage": "بيئة"
+  },
+  "project.settings.gallery.title": {
+    "defaultMessage": "معرض"
+  },
+  "project.settings.general.title": {
+    "defaultMessage": "عام"
+  },
+  "project.settings.license.title": {
+    "defaultMessage": "رخصة"
+  },
+  "project.settings.links.title": {
+    "defaultMessage": "روابط"
+  },
+  "project.settings.members.title": {
+    "defaultMessage": "أعضاء"
+  },
+  "project.settings.notice.no-permission.description": {
+    "defaultMessage": "ليس لديك إذن لتعديل هذا."
+  },
+  "project.settings.notice.no-permission.title": {
+    "defaultMessage": "لا يوجد إذن"
+  },
+  "project.settings.server.title": {
+    "defaultMessage": "الخادم"
+  },
+  "project.settings.tags.title": {
+    "defaultMessage": "الوسوم"
+  },
+  "project.settings.upload.title": {
+    "defaultMessage": "رفع"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "الأذونات"
+  },
+  "project.settings.versions.title": {
+    "defaultMessage": "الإصدارات"
+  },
+  "project.settings.view.title": {
+    "defaultMessage": "منظر"
+  },
+  "project.versions.channel.alpha.symbol": {
+    "defaultMessage": "أ"
+  },
+  "project.versions.channel.beta.symbol": {
+    "defaultMessage": "ب"
+  },
+  "project.versions.channel.release.symbol": {
+    "defaultMessage": "R"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "إصدارات اللعبة"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "القنوات"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "قم بتبديل الفلتر لـ {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "لا توجد إصدارات مطابقة للفلاتر المحددة."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "مُحمِّل التعديلات"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "التنزيلات"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "بيئة"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "إصدار اللعبة"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "منصة"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "نُشر"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "إصدار"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "محجوب"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "تم حجب النسخة بسبب نقص الأذونات"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "حل"
+  },
+  "project.visibility.archived": {
+    "defaultMessage": "مؤرشف"
+  },
+  "project.visibility.draft": {
+    "defaultMessage": "مسودة"
+  },
+  "project.visibility.private": {
+    "defaultMessage": "خاص"
+  },
+  "project.visibility.public": {
+    "defaultMessage": "عام"
+  },
+  "project.visibility.rejected": {
+    "defaultMessage": "مرفوض"
+  },
+  "project.visibility.scheduled": {
+    "defaultMessage": "مُجدول"
+  },
+  "project.visibility.under-review": {
+    "defaultMessage": "قيد المراجعة"
+  },
+  "project.visibility.unknown": {
+    "defaultMessage": "مجهول"
+  },
+  "project.visibility.unlisted": {
+    "defaultMessage": "غير مدرج"
+  },
+  "project.visibility.unlisted-by-staff": {
+    "defaultMessage": "غير مدرج من قبل الموظفين"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "محتوى"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "مشروع"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "مستخدم"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "إصدار"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "مغروس"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "خياري"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "مطلوب"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "يعتمد على: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "ابحث عن مشروع..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "لا يشمل: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "إزالة المشروع"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "ابحث عن المحتوى..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "يشمل: {projects}"
+  },
+  "search.filter.locked.default": {
+    "defaultMessage": "تم قفل الفلتر"
+  },
+  "search.filter.locked.default.description": {
+    "defaultMessage": "قد يسمح لك إلغاء قفل هذا الفلتر بتثبيت محتوى غير متوافق."
+  },
+  "search.filter.locked.default.sync": {
+    "defaultMessage": "فلتر المزامنة"
+  },
+  "search.filter.locked.default.title": {
+    "defaultMessage": "{type} مغلق"
+  },
+  "search.filter.locked.default.unlock": {
+    "defaultMessage": "فتح فلتر"
+  },
+  "search.filter.option.exclusion.add.tooltip": {
+    "defaultMessage": "استبعاد"
+  },
+  "search.filter.option.search.clear.aria_label": {
+    "defaultMessage": "مسح البحث"
+  },
+  "search.filter.option.search.placeholder": {
+    "defaultMessage": "يبحث..."
+  },
+  "search.filter.option.show_fewer": {
+    "defaultMessage": "عرض عدد أقل"
+  },
+  "search.filter.option.show_more": {
+    "defaultMessage": "عرض المزيد"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "متقدم"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "استبعاد حزم البيانات"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "استبعاد التعديلات"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "استبعاد الإضافات"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "يعتمد على"
+  },
+  "search.filter_type.environment": {
+    "defaultMessage": "بيئة"
+  },
+  "search.filter_type.environment.client": {
+    "defaultMessage": "عميل"
+  },
+  "search.filter_type.environment.server": {
+    "defaultMessage": "الخادم"
+  },
+  "search.filter_type.game_version": {
+    "defaultMessage": "إصدار اللعبة"
+  },
+  "search.filter_type.game_version.all_versions": {
+    "defaultMessage": "عرض جميع الإصدارات"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "المحتوى المضمن"
+  },
+  "search.filter_type.license": {
+    "defaultMessage": "رخصة"
+  },
+  "search.filter_type.license.open_source": {
+    "defaultMessage": "المصادر المفتوحة"
+  },
+  "search.filter_type.mod_loader": {
+    "defaultMessage": "لودر"
+  },
+  "search.filter_type.modpack_loader": {
+    "defaultMessage": "لودر"
+  },
+  "search.filter_type.plugin_loader": {
+    "defaultMessage": "لودر"
+  },
+  "search.filter_type.plugin_platform": {
+    "defaultMessage": "منصة"
+  },
+  "search.filter_type.project_id": {
+    "defaultMessage": "معرف المشروع"
+  },
+  "search.filter_type.server_content_type": {
+    "defaultMessage": "يكتب"
+  },
+  "search.filter_type.server_language": {
+    "defaultMessage": "لغة"
+  },
+  "search.filter_type.server_region": {
+    "defaultMessage": "منطقة"
+  },
+  "search.filter_type.server_status": {
+    "defaultMessage": "حالة"
+  },
+  "search.filter_type.shader_loader": {
+    "defaultMessage": "لودر"
+  },
+  "search.server_content_type.modpack": {
+    "defaultMessage": "معدل"
+  },
+  "search.server_content_type.vanilla": {
+    "defaultMessage": "فانيليا"
+  },
+  "servers.notice.dismissable": {
+    "defaultMessage": "قابل للفصل"
+  },
+  "servers.notice.level.critical.name": {
+    "defaultMessage": "شديد الأهمية"
+  },
+  "servers.notice.level.info.name": {
+    "defaultMessage": "معلومات"
+  },
+  "servers.notice.level.survey.name": {
+    "defaultMessage": "استطلاع"
+  },
+  "servers.notice.level.warn.name": {
+    "defaultMessage": "تحذير"
+  },
+  "servers.notice.undismissable": {
+    "defaultMessage": "لا يمكن تجاهله"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "أستراليا"
+  },
+  "servers.region.central-europe": {
+    "defaultMessage": "أوروبا الوسطى"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "أمريكا الشمالية الوسطى"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "شرق أمريكا الشمالية"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "غرب أمريكا الشمالية"
+  },
+  "servers.region.southeast-asia": {
+    "defaultMessage": "جنوب شرق آسيا"
+  },
+  "servers.region.western-europe": {
+    "defaultMessage": "أوروبا الغربية"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "يرجى عدم إغلاق هذه الصفحة أثناء التحميل."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "جارٍ تحميل حزمة التعديلات"
+  },
+  "settings.account.title": {
+    "defaultMessage": "الحساب والأمان"
+  },
+  "settings.appearance.title": {
+    "defaultMessage": "مظهر"
+  },
+  "settings.applications.title": {
+    "defaultMessage": "طلباتك"
+  },
+  "settings.authorized-apps.title": {
+    "defaultMessage": "التطبيقات المعتمدة"
+  },
+  "settings.display.theme.dark": {
+    "defaultMessage": "مظلم"
+  },
+  "settings.display.theme.description": {
+    "defaultMessage": "اختر سمة الألوان المفضلة لديك لـ Modrinth على هذا الجهاز."
+  },
+  "settings.display.theme.light": {
+    "defaultMessage": "ضوء"
+  },
+  "settings.display.theme.oled": {
+    "defaultMessage": "OLED"
+  },
+  "settings.display.theme.preferred-dark-theme": {
+    "defaultMessage": "يفضل الوضع الداكن"
+  },
+  "settings.display.theme.preferred-light-theme": {
+    "defaultMessage": "الوضع الفاتح المفضل"
+  },
+  "settings.display.theme.retro": {
+    "defaultMessage": "ريترو"
+  },
+  "settings.display.theme.system": {
+    "defaultMessage": "المزامنة مع النظام"
+  },
+  "settings.display.theme.title": {
+    "defaultMessage": "نظام الألوان"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "ميزات مميزة"
+  },
+  "settings.language.description": {
+    "defaultMessage": "اختر لغتك المفضلة لـ {platform}تتم الترجمة بواسطة متطوعين.<crowdin-link> على كراودين</crowdin-link> ."
+  },
+  "settings.language.languages.search-field.placeholder": {
+    "defaultMessage": "ابحث عن لغة..."
+  },
+  "settings.language.platform.app": {
+    "defaultMessage": "برنامج"
+  },
+  "settings.language.title": {
+    "defaultMessage": "لغة"
+  },
+  "settings.language.warning": {
+    "defaultMessage": "تغيير {platform} قد يؤدي عدم توفر ترجمة إلى ظهور بعض المحتوى باللغة الإنجليزية. {platform} لم تتم ترجمته بالكامل بعد، لذا قد يبقى بعض المحتوى باللغة الإنجليزية لبعض اللغات."
+  },
+  "settings.pats.title": {
+    "defaultMessage": "رموز الوصول الشخصية"
+  },
+  "settings.profile.title": {
+    "defaultMessage": "الملف الشخصي العام"
+  },
+  "settings.sessions.title": {
+    "defaultMessage": "الجلسات"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "مادة الدروع"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "درع سلسلة"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "نحاس"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "الماس"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "ذهب"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "حديد"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "جلد"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "النذرية"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "صدفة السلحفاة"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "الدروع والزخارف"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "قطعة درع"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "يزيل {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "لا يوجد زخارف دروع"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "بوتس"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "درع الصدر"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "خوذة"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "طماق"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "مادة التشطيب"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "جمشت"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "الزمرد"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "اللازورد"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "كوارتز"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "ريدستون"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "طوب راتنجي"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "نمط الزخرفة"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "غطاء درع الترباس"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "تقليم كوست أرمور"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "زخارف درع الكثبان الرملية"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "حواف حماية العين"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "تقليم فلو أرمور"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "زينة درع المضيف"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "حواف درع رايزر"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "حواف درع الأضلاع"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "زينة درع الحارس"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "حواف درع التشكيل"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "حواف درع الصمت"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "زينة درع الأنف"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "زخارف درع سباير"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "تايد أرمور تريم"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "زينة درع فيكس"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "زينة درع الحماية"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "حواف درع واي فايندر"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "زخارف الدروع البرية"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "غير مجهز"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "اسحب للتدوير"
+  },
+  "tag.category.128x": {
+    "defaultMessage": "128x"
+  },
+  "tag.category.16x": {
+    "defaultMessage": "16x"
+  },
+  "tag.category.256x": {
+    "defaultMessage": "256x"
+  },
+  "tag.category.32x": {
+    "defaultMessage": "32x"
+  },
+  "tag.category.48x": {
+    "defaultMessage": "48x"
+  },
+  "tag.category.512x+": {
+    "defaultMessage": "512x أو أعلى"
+  },
+  "tag.category.64x": {
+    "defaultMessage": "64x"
+  },
+  "tag.category.8x-": {
+    "defaultMessage": "8x أو أقل"
+  },
+  "tag.category.adventure": {
+    "defaultMessage": "مفامرة"
+  },
+  "tag.category.adventure-mode": {
+    "defaultMessage": "وضع المغامرة"
+  },
+  "tag.category.anarchy": {
+    "defaultMessage": "الفوضى"
+  },
+  "tag.category.atmosphere": {
+    "defaultMessage": "أَجواء"
+  },
+  "tag.category.audio": {
+    "defaultMessage": "صوتي"
+  },
+  "tag.category.battle-royale": {
+    "defaultMessage": "معركة ملكية"
+  },
+  "tag.category.bedwars": {
+    "defaultMessage": "حرب الأسرة"
+  },
+  "tag.category.blocks": {
+    "defaultMessage": "مكعبات"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "يزدهر"
+  },
+  "tag.category.bosses": {
+    "defaultMessage": "الرؤساء"
+  },
+  "tag.category.cartoon": {
+    "defaultMessage": "رسوم متحركة"
+  },
+  "tag.category.challenging": {
+    "defaultMessage": "تحدي"
+  },
+  "tag.category.classes": {
+    "defaultMessage": "الصفوف الدراسية"
+  },
+  "tag.category.colored-lighting": {
+    "defaultMessage": "إضاءة ملونة"
+  },
+  "tag.category.combat": {
+    "defaultMessage": "القتال"
+  },
+  "tag.category.competitive": {
+    "defaultMessage": "تنافسي"
+  },
+  "tag.category.core-shaders": {
+    "defaultMessage": "معالجات التظليل الأساسية"
+  },
+  "tag.category.creative-mode": {
+    "defaultMessage": "الوضع الإبداعي"
+  },
+  "tag.category.creator-community": {
+    "defaultMessage": "مجتمع المبدعين"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "اللعب المشترك"
+  },
+  "tag.category.cursed": {
+    "defaultMessage": "ملعون"
+  },
+  "tag.category.custom-content": {
+    "defaultMessage": "محتوى مخصص"
+  },
+  "tag.category.decoration": {
+    "defaultMessage": "زخرفة"
+  },
+  "tag.category.dungeons": {
+    "defaultMessage": "الأبراج المحصنة"
+  },
+  "tag.category.economy": {
+    "defaultMessage": "اقتصاد"
+  },
+  "tag.category.entities": {
+    "defaultMessage": "الكيانات"
+  },
+  "tag.category.environment": {
+    "defaultMessage": "بيئة"
+  },
+  "tag.category.equipment": {
+    "defaultMessage": "معدات"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "الفصائل"
+  },
+  "tag.category.fantasy": {
+    "defaultMessage": "خيالي"
+  },
+  "tag.category.foliage": {
+    "defaultMessage": "أوراق الشجر"
+  },
+  "tag.category.fonts": {
+    "defaultMessage": "الخطوط"
+  },
+  "tag.category.food": {
+    "defaultMessage": "طعام"
+  },
+  "tag.category.game-mechanics": {
+    "defaultMessage": "آليات اللعبة"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "جينس"
+  },
+  "tag.category.gui": {
+    "defaultMessage": "واجهة المستخدم الرسومية"
+  },
+  "tag.category.hardcore-mode": {
+    "defaultMessage": "الوضع الصعب"
+  },
+  "tag.category.high": {
+    "defaultMessage": "عالي"
+  },
+  "tag.category.items": {
+    "defaultMessage": "أغراض"
+  },
+  "tag.category.keep-inventory": {
+    "defaultMessage": "احتفظ بجرد"
+  },
+  "tag.category.kitchen-sink": {
+    "defaultMessage": "حوض المطبخ"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "مجموعة PvP"
+  },
+  "tag.category.library": {
+    "defaultMessage": "مكتبة النسخ"
+  },
+  "tag.category.lifesteal": {
+    "defaultMessage": "استنزاف الحياة"
+  },
+  "tag.category.lightweight": {
+    "defaultMessage": "خفيف الوزن"
+  },
+  "tag.category.locale": {
+    "defaultMessage": "الموقع"
+  },
+  "tag.category.low": {
+    "defaultMessage": "قليل"
+  },
+  "tag.category.magic": {
+    "defaultMessage": "سحر"
+  },
+  "tag.category.management": {
+    "defaultMessage": "إدارة"
+  },
+  "tag.category.media": {
+    "defaultMessage": "وسائط"
+  },
+  "tag.category.medium": {
+    "defaultMessage": "واسطة"
+  },
+  "tag.category.microgames": {
+    "defaultMessage": "الألعاب المصغرة"
+  },
+  "tag.category.minigame": {
+    "defaultMessage": "لعبة مصغرة"
+  },
+  "tag.category.minigames": {
+    "defaultMessage": "الألعاب المصغرة"
+  },
+  "tag.category.mmo": {
+    "defaultMessage": "لعبة تقمص الأدوار الجماعية عبر الإنترنت"
+  },
+  "tag.category.mobs": {
+    "defaultMessage": "الوحوش"
+  },
+  "tag.category.modded": {
+    "defaultMessage": "معدل"
+  },
+  "tag.category.models": {
+    "defaultMessage": "نماذج"
+  },
+  "tag.category.multiplayer": {
+    "defaultMessage": "متعدد اللاعبين"
+  },
+  "tag.category.network": {
+    "defaultMessage": "شبكة"
+  },
+  "tag.category.offline-mode": {
+    "defaultMessage": "وضع عدم الاتصال"
+  },
+  "tag.category.oneblock": {
+    "defaultMessage": "مبنى واحد"
+  },
+  "tag.category.op": {
+    "defaultMessage": "صاحب المنشور"
+  },
+  "tag.category.optimization": {
+    "defaultMessage": "تحسين"
+  },
+  "tag.category.parkour": {
+    "defaultMessage": "باركور"
+  },
+  "tag.category.path-tracing": {
+    "defaultMessage": "تتبع المسار"
+  },
+  "tag.category.pbr": {
+    "defaultMessage": "PBR"
+  },
+  "tag.category.personal-worlds": {
+    "defaultMessage": "عوالم شخصية"
+  },
+  "tag.category.plots": {
+    "defaultMessage": "مخططات"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "بوكيمون"
+  },
+  "tag.category.potato": {
+    "defaultMessage": "البطاطس"
+  },
+  "tag.category.prison": {
+    "defaultMessage": "سجن"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "لاعب ضد البيئة"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "لاعب ضد لاعب"
+  },
+  "tag.category.questing": {
+    "defaultMessage": "البحث"
+  },
+  "tag.category.quests": {
+    "defaultMessage": "المهام"
+  },
+  "tag.category.racing": {
+    "defaultMessage": "سباق"
+  },
+  "tag.category.realistic": {
+    "defaultMessage": "حقيقي"
+  },
+  "tag.category.recording-smp": {
+    "defaultMessage": "تسجيل SMP"
+  },
+  "tag.category.reflections": {
+    "defaultMessage": "تأملات"
+  },
+  "tag.category.roleplay": {
+    "defaultMessage": "لعب الأدوار"
+  },
+  "tag.category.rpg": {
+    "defaultMessage": "لعبة تقمص الأدوار"
+  },
+  "tag.category.screenshot": {
+    "defaultMessage": "لقطة شاشة"
+  },
+  "tag.category.semi-realistic": {
+    "defaultMessage": "شبه واقعي"
+  },
+  "tag.category.shadows": {
+    "defaultMessage": "الظلال"
+  },
+  "tag.category.simplistic": {
+    "defaultMessage": "تبسيطي"
+  },
+  "tag.category.skyblock": {
+    "defaultMessage": "سكاي بلوك"
+  },
+  "tag.category.smp": {
+    "defaultMessage": "SMP"
+  },
+  "tag.category.social": {
+    "defaultMessage": "اجتماعي"
+  },
+  "tag.category.storage": {
+    "defaultMessage": "تخزين"
+  },
+  "tag.category.survival-mode": {
+    "defaultMessage": "وضع البقاء على قيد الحياة"
+  },
+  "tag.category.teams": {
+    "defaultMessage": "الفرق"
+  },
+  "tag.category.technical": {
+    "defaultMessage": "اِصطِلاحِيّ"
+  },
+  "tag.category.technology": {
+    "defaultMessage": "تكنولوجيا"
+  },
+  "tag.category.themed": {
+    "defaultMessage": "موضوعي"
+  },
+  "tag.category.towns": {
+    "defaultMessage": "المدن"
+  },
+  "tag.category.transportation": {
+    "defaultMessage": "مواصلات"
+  },
+  "tag.category.tweaks": {
+    "defaultMessage": "تعديلات"
+  },
+  "tag.category.utility": {
+    "defaultMessage": "جدوى"
+  },
+  "tag.category.vanilla-like": {
+    "defaultMessage": "فانيليا لايك"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "مدرج في القائمة البيضاء"
+  },
+  "tag.category.world-resets": {
+    "defaultMessage": "إعادة ضبط العالم"
+  },
+  "tag.category.worldgen": {
+    "defaultMessage": "جيل العالم"
+  },
+  "tag.loader.babric": {
+    "defaultMessage": "بابريك"
+  },
+  "tag.loader.bta-babric": {
+    "defaultMessage": "بي تي إيه (القماش)"
+  },
+  "tag.loader.bukkit": {
+    "defaultMessage": "بوكيت"
+  },
+  "tag.loader.bungeecord": {
+    "defaultMessage": "حبل مطاطي"
+  },
+  "tag.loader.canvas": {
+    "defaultMessage": "قماش"
+  },
+  "tag.loader.datapack": {
+    "defaultMessage": "حزمة البيانات"
+  },
+  "tag.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "tag.loader.folia": {
+    "defaultMessage": "فوليا"
+  },
+  "tag.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "tag.loader.geyser": {
+    "defaultMessage": "امتداد السخان"
+  },
+  "tag.loader.iris": {
+    "defaultMessage": "قزحية"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "وكيل Java"
+  },
+  "tag.loader.legacy-fabric": {
+    "defaultMessage": "الرمز القديم Fabric"
+  },
+  "tag.loader.liteloader": {
+    "defaultMessage": "لايت لودر"
+  },
+  "tag.loader.minecraft": {
+    "defaultMessage": "حزمة الموارد"
+  },
+  "tag.loader.modloader": {
+    "defaultMessage": "برنامج تحميل التعديلات من ريسوغامي"
+  },
+  "tag.loader.mrpack": {
+    "defaultMessage": "حزمة تعديلات"
+  },
+  "tag.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "tag.loader.nilloader": {
+    "defaultMessage": "محمل فارغ"
+  },
+  "tag.loader.optifine": {
+    "defaultMessage": "أوبتيفاين"
+  },
+  "tag.loader.ornithe": {
+    "defaultMessage": "أورنيث"
+  },
+  "tag.loader.paper": {
+    "defaultMessage": "ورق"
+  },
+  "tag.loader.purpur": {
+    "defaultMessage": "بوربور"
+  },
+  "tag.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "tag.loader.rift": {
+    "defaultMessage": "صدع"
+  },
+  "tag.loader.spigot": {
+    "defaultMessage": "حنفية"
+  },
+  "tag.loader.sponge": {
+    "defaultMessage": "إسفنجة"
+  },
+  "tag.loader.vanilla": {
+    "defaultMessage": "تظليل الفانيليا"
+  },
+  "tag.loader.velocity": {
+    "defaultMessage": "سرعة"
+  },
+  "tag.loader.waterfall": {
+    "defaultMessage": "شلال"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "لديك تغييرات غير محفوظة ستفقدها إذا غادرت هذه الصفحة."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "لديك تغييرات غير محفوظة"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "صفحة المغادرة"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "ابقَ على الصفحة"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "هل تريد مغادرة الصفحة؟"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "يلغي"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "ثم اضغط على المفاتيح التي تريد أن يستخدمها هذا الاختصار."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "انقر هنا للتسجيل"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "الاختصار الحالي"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "لوحة المفاتيح"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "فأرة"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "أرقام"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "مفاتيح الوظائف"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "رسائل"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "أزرار"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "مفاتيح التنقل"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "علامات الترقيم"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "عجلة"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "مستخدمة بالفعل من قبل {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "اضغط باستمرار على مفتاح Ctrl/Cmd أو Alt أو Shift أيضًا، أو اختر مفتاح وظيفة أو مفتاح تنقل."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} محجوزة من قبل المشغل."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "اضغط على المفاتيح التي تريد استخدامها."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "الاستماع…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "كان ذلك مزيجًا مختلفًا، لذا بدأ التسجيل مرة أخرى."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "المُعدِّلات"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "زر الرجوع"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "زر التقديم"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "انقر بزر الفأرة الأيسر"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "انقر بالزر الأوسط"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "انقر بزر الماوس الأيمن"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "لم يتم تسجيل أي مفتاح."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "استعادة الإعدادات الافتراضية"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "يحفظ"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "يحول"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "لا يمكن اختيار أزرار الماوس والعجلة والتركيبات الخاصة بها إلا هنا."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "قم بتعيين اختصار"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "اختصار لـ {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "المدخلات التي يمكن أن يستخدمها اختصار"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "غير محدد"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "سجل تركيبة بدلاً من ذلك"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "اختر مدخلاً بطريقة أخرى"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "تم التأكيد. احفظ لاستخدام هذا الاختصار."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "مؤكد"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "يتحقق هذا من تسجيل التركيبة بشكل صحيح."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "اضغط عليه مرة أخرى للتأكيد"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "هبوط العجلة"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "ارفع العجلة"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "انتقل إلى أعلى الصفحة"
+  },
+  "version.content.name": {
+    "defaultMessage": "اسم"
+  },
+  "version.content.version": {
+    "defaultMessage": "إصدار"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "ملف تطوير"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "ملف جافا دوك"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "حزمة موارد اختيارية"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "أساسي"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "حزمة الموارد المطلوبة"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "ملف التوقيع"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "مصدر أرشيف"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "آخر"
+  },
+  "version.section.changes": {
+    "defaultMessage": "التغييرات"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "التوافق"
+  },
+  "version.section.content": {
+    "defaultMessage": "محتوى"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "ابحث عن المحتوى..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "أي إصدار متوافق"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "أي إصدار"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "نسخة غير متوفرة"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "ربما تم حذف هذه النسخة أو أنها قيد المراجعة من قبل المشرفين."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "ربما تم حذف النسخة المطلوبة أو أنها قيد المراجعة من قبل المشرفين."
+  },
+  "version.section.files": {
+    "defaultMessage": "الملفات"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "المحتوى المضمن"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "أوجه عدم التوافق المعروفة"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "لم يتم تقديم سجل التغييرات."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "لا يوجد مُحمِّل تعديلات"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "التبعيات الاختيارية"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "المحتوى المطلوب"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "موارد إضافية"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "عرض النسخة"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "ملف"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "مقاس"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "يكتب"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "تم التحميل بواسطة"
   }
 }

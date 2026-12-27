@@ -7,7 +7,6 @@ import { PlusIcon } from '@modrinth/assets'
 import { Button, defineMessages, injectNotificationManager, NavTabs, useVIntl } from '@modrinth/ui'
 import { useRoute, useRouter } from 'vue-router'
 
-import { NewInstanceImage } from '@/assets/icons'
 import { useInstanceList } from '@/composables/instances/use-instance-list'
 import { useBreadcrumbs } from '@/store/breadcrumbs.js'
 
@@ -59,9 +58,6 @@ if (!instances.value) await load().catch(() => {})
             v-else-if="instances"
             class="no-instance flex flex-col items-center justify-center h-full gap-3"
         >
-            <div class="icon">
-                <NewInstanceImage />
-            </div>
             <h3>{{ formatMessage(messages.noInstances) }}</h3>
             <Button type="colored" color="brand" @click="router.push('/create')"
                 ><PlusIcon />
@@ -76,13 +72,6 @@ if (!instances.value) await load().catch(() => {})
     p,
     h3 {
         margin: 0;
-    }
-
-    .icon {
-        svg {
-            width: 10rem;
-            height: 10rem;
-        }
     }
 }
 </style>

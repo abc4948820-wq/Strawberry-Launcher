@@ -537,10 +537,10 @@
     "defaultMessage": "העתק קוד אל הלוח"
   },
   "payment-method.amazon_pay": {
-    "defaultMessage": "Amazon Pay"
+    "defaultMessage": "אמזון פיי"
   },
   "payment-method.amex": {
-    "defaultMessage": "American Express"
+    "defaultMessage": "אָמֶרִיקָן אֶקספּרֶס"
   },
   "payment-method.charity": {
     "defaultMessage": "צדקה"
@@ -555,7 +555,7 @@
     "defaultMessage": "כרטיסי מתנה"
   },
   "payment-method.paypal": {
-    "defaultMessage": "PayPal"
+    "defaultMessage": "פייפאל"
   },
   "payment-method.virtual-visa": {
     "defaultMessage": "ויזה וירטואלית"
@@ -672,7 +672,7 @@
     "defaultMessage": "הצטרף לשרת הדיסקורד"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "תקנה לי קפה"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "תרום"
@@ -945,16 +945,16 @@
     "defaultMessage": "טכנולוגיה"
   },
   "tag.loader.babric": {
-    "defaultMessage": "Babric"
+    "defaultMessage": "באבריק"
   },
   "tag.loader.bta-babric": {
-    "defaultMessage": "BTA (Babric)"
+    "defaultMessage": "BTA (בבריק)"
   },
   "tag.loader.bukkit": {
-    "defaultMessage": "Bukkit"
+    "defaultMessage": "בוקיט"
   },
   "tag.loader.bungeecord": {
-    "defaultMessage": "BungeeCord"
+    "defaultMessage": "באנג&#39;י-קורד"
   },
   "tag.loader.datapack": {
     "defaultMessage": "חבילת נתונים"
@@ -963,22 +963,22 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "פוליה"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "קַשׁתִית"
   },
   "tag.loader.liteloader": {
-    "defaultMessage": "LiteLoader"
+    "defaultMessage": "לייטלודר"
   },
   "tag.loader.minecraft": {
     "defaultMessage": "חבילת משאבים"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "טוען המודים של ריסוגאמי"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "חבילת מודים"
@@ -987,36 +987,3960 @@
     "defaultMessage": "NeoForge"
   },
   "tag.loader.nilloader": {
-    "defaultMessage": "NilLoader"
+    "defaultMessage": "ניל-לודר"
   },
   "tag.loader.optifine": {
-    "defaultMessage": "OptiFine"
+    "defaultMessage": "אופטיפיין"
   },
   "tag.loader.ornithe": {
-    "defaultMessage": "Ornithe"
+    "defaultMessage": "אורנית"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "נְיָר"
   },
   "tag.loader.purpur": {
-    "defaultMessage": "Purpur"
+    "defaultMessage": "פורפור"
   },
   "tag.loader.quilt": {
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "קֶרַע"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "בֶּרֶז"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "סְפוֹג"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "מְהִירוּת"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "מַפַּל מַיִם"
+  },
+  "action.no-permission": {
+    "defaultMessage": "אין לך אישור."
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "לְבַטֵל"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "מוּכָּר"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "נִכשָׁל"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "הַמתָנָה"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "סריקה"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "דילג"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "מוּכָּר {done} שֶׁל {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "סריקה {count, plural, one {קובץ #} other {קבצי #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "מופע זה מקושר אל &quot;{path}&quot;. שינויים ישפיעו גם על הקבצים המקוריים."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "מופע משותף"
+  },
+  "badge.alpha": {
+    "defaultMessage": "אלפא"
+  },
+  "badge.release": {
+    "defaultMessage": "לְשַׁחְרֵר"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "נקה חיפוש"
+  },
+  "browse.filter-results": {
+    "defaultMessage": "סנן תוצאות..."
+  },
+  "browse.no-results": {
+    "defaultMessage": "לא נמצאו תוצאות עבור שאילתתך!"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "עדיין אין כאן כלום"
+  },
+  "browse.offline": {
+    "defaultMessage": "אתה לא מחובר כרגע. התחבר לאינטרנט כדי לגלוש ב-Modrinth!"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "אין קשר"
+  },
+  "browse.retry": {
+    "defaultMessage": "נסה שוב"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "לא ניתן היה להשלים את החיפוש. בדוק את החיבור או המסננים ונסה שוב."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "לְחַפֵּשׂ {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "בחר הכל ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "בחירה {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.aria-label": {
+    "defaultMessage": "פרויקטים נבחרים"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "הסתר את הפרויקטים שנבחרו"
+  },
+  "browse.selected-projects-floating-bar.install": {
+    "defaultMessage": "לְהַתְקִין {count, plural, one {פרויקט #} other {פרויקטים של #}}"
+  },
+  "browse.selected-projects-floating-bar.selected-count": {
+    "defaultMessage": "{count, plural, one {פרויקט # נבחר} other {פרויקטים של # שנבחרו}}"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "לְהַצִיג {count, plural, one {הפרויקט שנבחר של #} other {פרויקטים נבחרים של #}}"
+  },
+  "browse.selected-projects-leave-modal.admonition-body": {
+    "defaultMessage": "בחרת {count, plural, one {פרויקט #} other {פרויקטים של #}} להתקנה. התקן אותם עכשיו או חזור מבלי להתקין אותם."
+  },
+  "browse.selected-projects-leave-modal.admonition-header": {
+    "defaultMessage": "הפרויקטים שנבחרו טרם הותקנו"
+  },
+  "browse.selected-projects-leave-modal.discard": {
+    "defaultMessage": "לְהַשְׁלִיך"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "תאריך פרסום"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "תאריך עדכון"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "הורדות"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "מהדורה ראשונה שפורסמה"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "עוקבים"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "הגרסה האחרונה שפורסמה"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "שחקנים"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "הפרויקט נוצר"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "הפרויקט שונה"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "הפרויקט פורסם לראשונה"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "רלוונטיות"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "הצגות מאומתות"
+  },
+  "button.add-server-to-instance": {
+    "defaultMessage": "הוסף שרת למופע"
+  },
+  "button.collapse": {
+    "defaultMessage": "הִתמוֹטְטוּת"
+  },
+  "button.confirm": {
+    "defaultMessage": "לְאַשֵׁר"
+  },
+  "button.copy-filename": {
+    "defaultMessage": "העתקת שם הקובץ"
+  },
+  "button.copy-full-path": {
+    "defaultMessage": "העתקת נתיב מלא"
+  },
+  "button.copy-link": {
+    "defaultMessage": "העתקת קישור"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "סגור את ההתראה"
+  },
+  "button.expand": {
+    "defaultMessage": "לְהַרְחִיב"
+  },
+  "button.install": {
+    "defaultMessage": "לְהַתְקִין"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "פתח בדפדפן"
+  },
+  "button.open-in-modrinth": {
+    "defaultMessage": "פתח ב-Modrinth"
+  },
+  "button.remove": {
+    "defaultMessage": "לְהַסִיר"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "מעבר לגרסה"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "בורר צבעים"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "צבעי צבע"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "שָׁחוֹר"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "כְּחוֹל"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "חוּם"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "ציאן"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "אָפוֹר"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "יָרוֹק"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "תכלת"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "אפור בהיר"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "סִיד"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "מַגֶנטָה"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "כָּתוֹם"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "וָרוֹד"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "סָגוֹל"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "אָדוֹם"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "לָבָן"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "צָהוֹב"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "צבע הקסדצימלי"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "צֶבַע"
+  },
+  "color-picker.open": {
+    "defaultMessage": "בחר צבע"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "בשימוש לאחרונה"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "רוויה ובהירות"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "רִוּוּי {saturation}%, בהירות {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "הִתמוֹטְטוּת"
+  },
+  "console.action.expand": {
+    "defaultMessage": "לְהַרְחִיב"
+  },
+  "console.action.share": {
+    "defaultMessage": "לַחֲלוֹק"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "קלט פקודה מושבת"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "שלח פקודה"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "השרת לא פועל"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "ייצוא הקשר של קריסה"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "התקנה נקייה של מנהל התקן גרפי עדכני של AMD ונסה שוב ללא שכבות גרפיות."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "מנהל ההתקן של הגרפיקה של AMD קרס"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "הסר או החלף את מודי Fabric המוזכרים בשגיאת המחבר בחלופות תואמות Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "מחבר Sinytra נמצא לא תואם למודים של Fabric"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "הסר והתקן מחדש את הקובץ ששמו מופיע בראיות ממקור מהימן."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "אימות חתימה נכשל ב-jar"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "עדכן או הסר זמנית את המוד שזוהה על ידי ראיות טוען Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric זיהה כשל ספציפי במוד"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "עדכן, תקן או הסר זמנית את המוד שזוהה על ידי הראיות וקובץ ה-Jar התואם."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "מוד ספציפי גרם לקריסה"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "פנה מקום בכונן המכיל את המופע, לאחר מכן נסה שוב את ההפעלה או ההתקנה."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "אזל המקום הפנוי בדיסק"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "שמור רק גרסה תואמת אחת של כל מוד בתיקיית המודים."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "מודים כפולים מותקנים"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "הסר את הספרייה שחולצה מתיקיית המודים והתקן את קובץ ה-jar המקורי."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "נמצא מוד שחולץ"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "יש ליישם את שינויי התלות המפורטים בראיות לפני הפעלה חוזרת."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric מצא Mod לא תואם או תלות חסרה"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "סקור את הראיות שלהלן ואת המודים שתואמים מהמופע המקומי."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "אבחנה לא ידועה: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "סגור את התוכנית הרשומה בראיות, כולל משגרים אחרים, כלי גיבוי או סריקות אנטי-וירוס, ולאחר מכן נסה שוב."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "תהליך נוסף הוא שימוש בקובץ נדרש"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "סקור את ראיות הכשל של Forge ובדוק את ה-Mod ששמו נקוב ללא שינויים אחרונים."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge דיווח על שגיאת משחק"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "תקן או התקן מחדש את טוען Forge עבור מופע זה."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "התקנת Forge לא הושלמה"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "השתמש בגרסת Java הצפויה על ידי גרסת Forge זו או עדכן את Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "גרסת Forge זו אינה תואמת לזמן הריצה של Java שנבחר"
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "יש לפעול לפי פרטי התאימות בראיות ולעדכן, להסיר או להחליף את המודים הסותרים."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "המודים המותקנים אינם תואמים"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "התקן מנהל התקן גרפי מעודכן של Intel או הפעל את Minecraft על כרטיס מסך זמין אחר."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "מנהל ההתקן של הגרפיקה של אינטל קרס"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "בחר Java 11 או התקן בניית מוד התואמת לגרסת Java שנבחרה."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "מוד דורש Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "התקן ובחר זמן ריצה של Java של 64 סיביות, ולאחר מכן נסה שוב את ההפעלה."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "זמן ריצה של Java של 32 סיביות אינו יכול להקצות את הזיכרון המבוקש"
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "השתמש בזמן ריצה תואם של Java או התקן גירסת build של המוד המדווח עבור גרסת Java זו."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "מוד דורש גרסת Java שונה"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "בחר את הגרסה העיקרית של Java הצפויה על ידי גרסת Minecraft זו וגרסת טוען המודים."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "זמן הריצה של Java חדש מדי עבור מופע זה"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "בחר זמן ריצה סטנדרטי של HotSpot Java עבור גרסת Minecraft זו."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "נבחר זמן ריצה של JDK במקום JRE"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "הסר את ארגומנט ה-JVM המותאם אישית שדווח, ולאחר מכן הפעל את המופע שוב."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "ארגומנטים לא חוקיים של JVM"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "סקור את הראיות ואת גרסאות ה-Minecraft, ה-loader, ה-Java, הגרפיקה או ה-Mod הרלוונטיות לפני שינוי המופע."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "זוהתה חתימת קריסה ידועה"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "השבת את חבילת המשאבים או השתמש בגרסה ברזולוציה נמוכה יותר."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "חבילת המשאבים הפעילה גדולה מדי עבור תצורת הגרפיקה"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "הפעל שוב והימנע מלחיצה ממושכת על צירוף המקשים הידני של ניפוי שגיאות-קריסה."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "קיצור הדרך לקריסה של ניפוי שגיאות הופעל"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "מוד תואם: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "התקן את גרסת התלות הנדרשת או השתמש בבניית Mod התואמת לגרסת Minecraft זו."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "תלות במוד חסרה או אינה נתמכת"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "התקן את גרסת Embeddium הנדרשת על ידי Oculus עבור גרסאות Minecraft ו-Forge אלו."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus דורש Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "התקן את גרסת האינדיום התואמת לגרסת Fabric Loader ולגרסת הסודיום המותקנת."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "מוד דורש אינדיום"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "תקן את התקנת טוען המודים וודא שכל מוד מכוון לטוען המותקן."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "חסר אתחול ה-Mixin"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "עדכן או הסר את המוד התואם ובדוק שגרסאות ה-Minecraft והמטען שלו תואמות."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "יישום של מיקס מוד נכשל"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "גבה והסר את קובץ התצורה בעל השם כדי שהמוד יוכל ליצור אותו מחדש."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "לא ניתן היה לקרוא קובץ תצורה של Mod"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "שנה את שם קובץ ה-Mod או התקן מחדש אותו באמצעות שם קובץ פשוט באותיות לטיניות."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "שם קובץ של Mod מכיל תווים שאינם נתמכים"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "הסר מודים שאינם בשימוש או פצל את ההתקנה לפרופילים תואמים קטנים יותר."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "יותר מדי מודים חרגו ממגבלת הזיהוי"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "עדכן את ה-Mod בעל השם וודא שכל התלויות הנדרשות שלו מותקנות."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "מוד נכשל באתחול"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "תקן את התקנת ה-Mod וודא שקבצי ה-Mod המפורטים תואמים לגרסת המשחק הזו."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "טוען המודים דיווח על כשל"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "תקן את התקנת המטען ופעל לפי הודעת הכשל המוצגת בחומר הראיות."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "טוען המודים נכשל לפני זיהוי קובץ המוד"
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "תקן את המופע כך שפרופיל הגרסה שלו יכיל רק התקנה אחת של Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "פרופיל הגרסה מכיל מספר גרסאות Forge"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "גבה את תיקיית ההגדרות, הסר את ההגדרות הפגומות ותן למוד ליצור אותה מחדש."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig לא הצליח לקרוא את קובץ התצורה"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "התקנה נקייה של מנהל התקן כרטיס מסך עדכני של NVIDIA ונסה שוב ללא שכבות גרפיות."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "מנהל ההתקן של הגרפיקה של NVIDIA קרס"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "התקן את מנהל ההתקן הגרפי מיצרן ה-GPU וודא ש-Minecraft משתמש ב-GPU המיועד."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL אינו נתמך על ידי מנהל ההתקן הגרפי הפעיל"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "בחר זמן ריצה של Java מבוסס HotSpot כגון Eclipse Temurin או זמן הריצה של Minecraft הכלול בחבילה."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "זמן הריצה של OpenJ9 שנבחר אינו תואם"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "התקן גירסת OptiFine תואמת או הסר את OptiFine ואת מוד השיידר המתנגש."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine מתנגש עם ה-loader או ה-Mod המותקנים"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "הסר את OptiFine או התקן גרסה תואמת לגרסת Minecraft ו-Forge זו."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine מנע מהעולם להיטען"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "הגדל את הקצאת הזיכרון של המופע או הסר מודים וחבילות משאבים הדורשים זיכרון רב."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "נגמר הזיכרון של Minecraft"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "עדכן או התקן מחדש את מנהל ההתקן הגרפי והשבת שכבות-על מתנגשות לפני ניסיון חוזר."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "מנהל ההתקן הגרפי לא הצליח להגדיר פורמט פיקסלים"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "השבת את השיידר הפעיל ואת חבילות המשאבים, ולאחר מכן הפעל אותם מחדש אחד בכל פעם."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "שיידר או חבילת משאבים גרמו לשגיאת גרפיקה"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "הסר את מוד ה-Shaders הנפרד מכיוון ש-OptiFine כבר מספק תמיכה ב-Shaders."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod ו-OptiFine מותקנים יחד"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "נסה שוב פעם אחת, לאחר מכן ודא את Java, את התקנת הטעינה ואת פלט ההפעלה עבור שגיאה קודמת."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "המשחק נעצר לפני שיצר יומן שימושי"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "השתמש בגיבוי עולם או בעורך עולם כדי להסיר את החסימה בקואורדינטות שבראיות."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "חסימה ספציפית גרמה לקריסה"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "השתמש בגיבוי עולם או בעורך עולם כדי להסיר את הישות בקואורדינטות שבראיות."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "ישות ספציפית גרמה להתרסקות"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "עדכן או הסר זמנית את המוד התואם, ולאחר מכן בדוק את המופע שוב."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "מעקב המחסנית מצביע על מוד מותקן"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "עדכן או הסר זמנית את המודים החשודים והתואמים מקומית, ולאחר מכן נסה שוב."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "דוח הקריסה חושד במוד אחד או יותר"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {תוצאת אבחון מקומית #} other {תוצאות אבחון מקומיות של #}} מִן {sources, plural, one {קובץ קשור ל-#} other {קבצים קשורים ל-#}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "נוסף"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "שונה"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "הוסר"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} הוסיף, {removed} הוסר, {modified} שונה"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "קבצי המוד השתנו מאז ההפעלה המוצלחת האחרונה"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {זוהתה בעיית #} other {זוהו בעיות #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "אירועי יישום Windows קשורים"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "לא ניתן לבטל את מחיקת קובץ היומן הזה. האם אתה בטוח שברצונך להמשיך?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "זה בלתי הפיך"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "מחיקת קובץ יומן"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "לחץ על כפתור ההפעלה כדי להתחיל לקבל יומני רישום בזמן אמת."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "אין עדיין יומנים"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "לחצו על כפתור התחל כדי להפעיל את השרת!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "ברוכים הבאים לשרת Modrinth שלכם!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "שְׁגִיאָה"
+  },
+  "console.filter.info": {
+    "defaultMessage": "מידע"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "לְהַזהִיר"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "גלילה לתחתית"
+  },
+  "console.log.export": {
+    "defaultMessage": "שמור יומן מלא"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "הפעל/הפעל גלישת שורה"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "לַעֲטוֹף"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "נכשלה מחיקת קובץ היומן"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "שיתוף יומנים נכשל"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "היומן גדול מדי, לכן רק 9 המבייט האחרונים הועלו."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "שגיאה לא ידועה."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "יומני חיפוש"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "שתף יומנים"
+  },
+  "content-type.content.lowercase": {
+    "defaultMessage": "תוֹכֶן"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {פָּרִיט} other {פריטים}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "עדכן הכל"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "תלות"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "מוד זה מותקן {count, number} פִּי."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "מצב הארדקור"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "עדיין לא שיחק"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "תלות יתומה"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "נדרשת הורדה ידנית"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "חזרה ל {fileName}"
+  },
+  "content.card.select-project": {
+    "defaultMessage": "לִבחוֹר {project}"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "לִמְחוֹק {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "לא ניתן היה למחוק את התוכן שנבחר. נסה שוב."
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "לִמְחוֹק {itemType}"
+  },
+  "content.confirm-modpack-update.admonition-body": {
+    "defaultMessage": "{action, select, downgrade {הורדת דירוג} other {עִדכּוּן}} עלול לגרום לבעיות תאימות. מודים או תוכן שהוספת מעל חבילת המודים יישמרו, אך ייתכן שלא יהיו תואמים לגרסה החדשה."
+  },
+  "content.confirm-modpack-update.admonition-header": {
+    "defaultMessage": "{action, select, downgrade {לְהוֹרִיד בְּדַרגָה} other {לְעַדְכֵּן}} אַזהָרָה"
+  },
+  "content.confirm-modpack-update.confirm-button": {
+    "defaultMessage": "{action, select, downgrade {לְהוֹרִיד בְּדַרגָה} other {לְעַדְכֵּן}} מודפאק"
+  },
+  "content.confirm-modpack-update.header": {
+    "defaultMessage": "{action, select, downgrade {לְהוֹרִיד בְּדַרגָה} other {לְעַדְכֵּן}} מודפאק"
+  },
+  "content.confirm-unlink.admonition-body": {
+    "defaultMessage": "מודים ותוכן ימוזגו עם מה שהוספת מעל חבילת המודים, והיא תפסיק לקבל עדכונים."
+  },
+  "content.confirm-unlink.admonition-header": {
+    "defaultMessage": "ניתוק קישור של חבילת המודים"
+  },
+  "content.confirm-unlink.header": {
+    "defaultMessage": "ניתוק קישור של חבילת המודים"
+  },
+  "content.confirm-unlink.unlink-button": {
+    "defaultMessage": "ניתוק קישור"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "תוכן זה נדרש על ידי תוכן אחר"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "מושפע {count, plural, one {פּרוֹיֶקט} other {פרויקטים}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "חלק מהפרויקטים שנבחרו מותקנים כתלות. מחיקתם עלולה לשבש את {context} או לעצור טעינה נכונה של תוכן תלוי."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "דוּגמָה"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "שרת"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "מחק בכל זאת"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "לא ניתן היה למחוק את התוכן והתלויות שנבחרו. נסה שוב."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "לִמְחוֹק {count, number} {itemType} בכל מקרה"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "מחיקה"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "השבתת תלויים לאחר מחיקה"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "ייתכן שתוכן תלוי לא ייטען או יבטל את עצמו"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "שֶׁלְךָ {context} עלול לקרוס, לסרב להתניע או להתנהג באופן בלתי צפוי"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "אזהרת תלות"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} מותקן כתלות. מחיקתו עלולה לשבש את {context} או לעצור טעינה נכונה של תוכן תלוי."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "מה קורה?"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} הוסר"
+  },
+  "content.diff-modal.unknown-content-body": {
+    "defaultMessage": "לא ניתן היה לנתח חלק מהתוכן בשרת שלך וייתכן שהוא מושפע משינוי זה."
+  },
+  "content.diff-modal.updated-count": {
+    "defaultMessage": "{count} מְעוּדכָּן"
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "נָכֶה"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "כפילויות"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "מופעל"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "עדכון זמין"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "מְחַבֵּר"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "בָּרוּר"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "סְבִיבָה"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "לָקוּחַ"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "לקוח ושרת"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "שרת"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "שחקן יחיד"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "קבצים חיצוניים"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "קובץ חיצוני"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "פרויקט מקוון"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "מקור ההתקנה"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "טוען"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "אַחֵר"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "לחיצה ארוכה לאיפוס מסננים"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "קוד פתוח"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "מקור סגור"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "קוד פתוח"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "בעלות על תוכן"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "התגלה באופן מקומי"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "חבילת ניהול"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "משתמש נוסף"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "לְחַפֵּשׂ..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "בחר הכל"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "ארכיון MC"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "כוכב הלכת Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "לְסַנֵן"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "סנן ({count, number} פָּעִיל)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "לֹא יְדוּעַ"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "עיון בתוכן"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "לא ניתן היה להשבית תוכן תלוי. נסה שוב לסיים את המחיקה."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} תואם · כל העותקים: {updates} עדכונים · {disabled} נכה · {missing} חסר · {installing} בתהליך"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "דפדוף או העלאה {contentType} כדי להתחיל"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "הצמדת התצוגה הנוכחית"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "איפוס תצוגה"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "גלול למעלה"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "לְחַפֵּשׂ {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "שמות קבצים"
+  },
+  "content.page-layout.share.markdown-links": {
+    "defaultMessage": "קישורי Markdown"
+  },
+  "content.page-layout.share.project-links": {
+    "defaultMessage": "קישורים לפרויקט"
+  },
+  "content.page-layout.share.project-names": {
+    "defaultMessage": "שמות הפרויקטים"
+  },
+  "content.page-layout.sort.alphabetical": {
+    "defaultMessage": "אָלֶף בֵּיתִי"
+  },
+  "content.page-layout.sort.date-added-newest": {
+    "defaultMessage": "החדש ביותר תחילה"
+  },
+  "content.page-layout.sort.date-added-oldest": {
+    "defaultMessage": "הישן ביותר תחילה"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "שם הקובץ AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "שם הקובץ ZA"
+  },
+  "content.page-layout.sort.label": {
+    "defaultMessage": "מיין לפי {mode}"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "שם הפרויקט AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "שם הפרויקט ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "ביטול הצמדה של התצוגה הנוכחית"
+  },
+  "content.page-layout.update-all": {
+    "defaultMessage": "עדכן הכל"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "סקירת עדכונים עבור כולם {count, number} עותקים"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "הצג תלויות"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "אפשרויות צפייה"
+  },
+  "content.selection-bar.all-already-disabled": {
+    "defaultMessage": "כל התוכן שנבחר כבר מושבת"
+  },
+  "content.selection-bar.all-already-enabled": {
+    "defaultMessage": "כל התוכן שנבחר כבר מופעל"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "מחיקה {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "מחיקה {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "מחיקה {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "השבתה {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "השבתה {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "השבתה {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "מאפשר {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "מאפשר {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "מאפשר {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "עִדכּוּן {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "עִדכּוּן {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "עִדכּוּן {contentType}..."
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} נִבחָר"
+  },
+  "content.selection-bar.selected-count-simple": {
+    "defaultMessage": "{count, number} נִבחָר"
+  },
+  "creation-flow.button.create-instance": {
+    "defaultMessage": "צור מופע"
+  },
+  "creation-flow.button.create-world": {
+    "defaultMessage": "צור עולם"
+  },
+  "creation-flow.button.finish": {
+    "defaultMessage": "סִיוּם"
+  },
+  "creation-flow.button.import": {
+    "defaultMessage": "יְבוּא"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "יְבוּא {count, plural, one {מופע #} other {מופעי #}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "בודק תאימות..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "אימות נכשל {loader} תְאִימוּת."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "גרסה תואמת תיבחר לפני ההורדה."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "מעמיסים נוספים"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "נכשל אימות התאימות של OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine דורש את OptiFabric, אך אין גרסה תואמת זמינה."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "טוען המודים שנבחר אינו תומך בגרסת משחק זו."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "בחר גרסת משחק כדי לבדוק תאימות."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "אין תואם {loader} גרסה זמינה עבור גרסת משחק זו."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "מספר בנייה"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "בחר מספר בנייה"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "חיפוש מספר בנייה..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "טוען תוכן"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "מדריך משחקים"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "ספריית האקסולוטל"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "אחד באפריל"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "עַתִיק"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "לְשַׁחְרֵר"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "תמונת מצב"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "טעינת גרסאות המשחק נכשלה"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "אף גרסת משחק לא תומכת בטוען הזה"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "בחר גרסת משחק"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "חיפוש גרסת משחק..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "הסר סמל"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "בחירת סמל"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "אחרון"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.other": {
+    "defaultMessage": "מוגדר על ידי המשתמש"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "יַצִיב"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "גרסת טוען המוד"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "בחר גרסת טוען"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "חיפוש גרסת טוען..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "נכשל אימות תאימות הטעינה"
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "טוען מודים"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "אין גרסאות כאלה זמינות"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "טוען זה אינו תומך בגרסת המשחק שנבחרה"
+  },
+  "creation-flow.modal.custom-setup.name.label": {
+    "defaultMessage": "שֵׁם"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "הזן שם מופע"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "אין גרסאות זמינות"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "יתקין: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "גרור ושחרר תיקיות משגר, קבצי modpack או תיקיות .minecraft כדי לייבא מופע בלחיצה אחת"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "בחר קובץ לייבוא"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "ייבוא ​​קובץ modpack או ארכיון משגר"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "בחר תיקייה לייבוא"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "ייבוא ​​תיקיית משגר או תיקיית .minecraft"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "מופע הוא הגדרת Minecraft עם טוען, גרסה ומודים ספציפיים."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "התחל מאפס על ידי בחירת טוען וגרסת משחק."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "הגדרה מותאמת אישית"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "ייבא מופע מ-Prism, CurseForge או דומה."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "ייבוא ​​מופע"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "עיין בחבילות מודים ב-Modrinth או ייבא אחת מקובץ."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "התקנת מודפאק"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Minecraft קלאסי ללא מודים או תוספים."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "וניל Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "בחר סוג התקנה"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "בחר סוג מופע"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "בחר סוג עולם"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "בחר חבילת מוד"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "צור מופע"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "צור עולם"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "ייבוא ​​מופע"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "חבילת נתונים"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "התקן חבילת נתונים כדי לשמור"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": "מיינקראפט"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "סרוק תיקיית .minecraft כדי ליצור מופעים"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "משגר HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "דוּגמָה"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "ייבא מופעי Minecraft ממשגר אחר"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "מַשׁגֵר"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "מוד"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "התקנת קובץ JAR של mod למופע Minecraft"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "מודפק"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "צור מופע חדש מחבילת מודים"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "חבילת משאבים"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "התקנת חבילת משאבים למופע"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "סכמטי"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "ייבוא ​​סכמת Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "חבילת שיידר"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "התקנת חבילת שיידר למופע"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "שמירת העולם"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "ייבוא ​​שמירת עולם לתוך מופע"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "לְבַטֵל"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "מה אני יכול להפיל?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "כן, הוסף תיקייה"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "לא, ייבוא ​​מופעים"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "זה נראה כמו תיקיית .minecraft. האם תרצה להוסיף אותה ישירות למשגר?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "הוסף תיקיית .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "ייבא את זה כמשהו אחר"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "בתור מה תרצה לייבא את זה?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "לְבַטֵל"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "צור מופע חדש..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "לְהַתְקִין"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "לא נמצאו מופעי משחק"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "חיפוש מופעים..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "לְהַתְקִין {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "ייבוא ​​מופעים"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "לְבַטֵל"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "בטל את הבחירה של הכל"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "ייבוא ​​({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "לא נמצאו מופעי משחק"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "בחר הכל"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} נִבחָר"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "נסרק {count} מקרים ב {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "ייבוא ​​מופעים מ {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "לְבַטֵל"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "לְאַשֵׁר"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "מוגדר על ידי המשתמש"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "בדרך כלל לא כדאי להתאים אותו אישית, אלא אם כן אתה בטוח שהוא זוהה באופן שגוי."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "מזהה..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "הערכת ההורדה אינה זמינה. עדיין ניתן לייבא."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "גרסת המשחק"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "נתיב הגרסה"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "נתיב ייבוא"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "דוּגמָה"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "עבור אל {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "אחרון"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "טוען"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "טוען לא מזוהה. ייתכן שהמודים לא ייטענו כראוי."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "גרסת טוען"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "גרסת הטוען לא זוהתה. ייעשה שימוש בגרסה מותאמת אישית."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "חָסֵר"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "אין נתיב ייבוא ​​זמין"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "הַבָּא"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "לא זמין"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "אומדן הייבוא ​​נכשל"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "איפוס שינויים"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "נסה שוב"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "שׁוֹרֶשׁ"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "שורש זמן ריצה"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "חיפוש גרסאות משחק"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "חיפוש גרסאות של טוען"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "בחר גרסת משחק"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "בחר מופע"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "בחר גרסת טוען"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "דלג על מופע זה"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "לְהַעֲרִיך"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "מטמון"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "מטמון אקסולוטל"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} קבצים"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "שימוש חוזר"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "שימוש חוזר מקומי"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "לְהַגֵר"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "זקוק להגירה"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "הורדה"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "צריך להוריד"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "ייבוא {n} מופע(ים)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "לא מזוהה"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "לֹא"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "לא קבוע"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "לא מזוהה"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "עם ייחוס"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "עם ייחוס ומקור"
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "כֵּן"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "סיכום תמצית"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "החלפה"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "יחליף<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "מעל 100 קבצים יימחקו אם תמשיך בחילוץ; הנה כמה מהם."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "הבא {count} קבצים כבר קיימים בשרת שלך, והם יימחקו אם תמשיך בחילוץ."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} מוחלף"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "הקבצים יוחלפו"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "לִיצוֹר {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "צור {type}"
+  },
+  "files.create-modal.placeholder-directory": {
+    "defaultMessage": "לדוגמה, התיקייה שלי"
+  },
+  "files.create-modal.placeholder-file": {
+    "defaultMessage": "לדוגמה config.yml"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "מחיקת פריטים מרובים"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "הפריטים שנבחרו יימחקו לצמיתות. לא ניתן לבטל פעולה זו."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "מחיקה {count} פריטים"
+  },
+  "files.delete-modal.deleting-name": {
+    "defaultMessage": "מחיקת &quot;{name}\""
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "מחיקת קובץ"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "אתה משנה קבצים במופע משותף המקושר אל &quot;{path}&quot;. שינויים ישפיעו על המופע המקורי."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "מופע משותף"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "קובץ זה יימחק לצמיתות. לא ניתן לבטל פעולה זו."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "תיקייה זו וכל תוכנה יימחקו לצמיתות. פעולה זו אינה ניתנת לביטול."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "עורך הקוד אינו זמין"
+  },
+  "files.editor.failed-to-open-text": {
+    "defaultMessage": "לא ניתן היה לטעון את תוכן הקובץ."
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "פתיחת הקובץ נכשלה"
+  },
+  "files.editor.failed-to-share-text": {
+    "defaultMessage": "לא ניתן היה לשתף את קובץ היומן."
+  },
+  "files.editor.failed-to-share-title": {
+    "defaultMessage": "שיתוף הקובץ נכשל"
+  },
+  "files.editor.file-saved-text": {
+    "defaultMessage": "הקובץ שלך נשמר."
+  },
+  "files.editor.file-saved-title": {
+    "defaultMessage": "הקובץ נשמר"
+  },
+  "files.editor.find-close": {
+    "defaultMessage": "לִסְגוֹר"
+  },
+  "files.editor.find-in-file": {
+    "defaultMessage": "לִמצוֹא"
+  },
+  "files.editor.find-match-count": {
+    "defaultMessage": "{current} שֶׁל {total}"
+  },
+  "files.editor.find-next-match": {
+    "defaultMessage": "המשחק הבא"
+  },
+  "files.editor.find-no-results": {
+    "defaultMessage": "אין תוצאות"
+  },
+  "files.editor.find-previous-match": {
+    "defaultMessage": "המשחק הקודם"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "החלפה"
+  },
+  "files.editor.log-url-copied-text": {
+    "defaultMessage": "כתובת ה-URL של קובץ היומן שלך הועתקה ללוח שלך."
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "כתובת ה-URL של יומן הועתקה"
+  },
+  "files.editor.replace": {
+    "defaultMessage": "לְהַחלִיף"
+  },
+  "files.editor.replace-all": {
+    "defaultMessage": "החלף הכל"
+  },
+  "files.editor.replace-in-file": {
+    "defaultMessage": "לְהַחלִיף"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "לא ניתן היה לשמור את הקובץ."
+  },
+  "files.editor.save-failed-title": {
+    "defaultMessage": "השמירה נכשלה"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "קובץ היומן גדול מדי, לכן רק 9 המ&quot;ב האחרונים הועלו."
+  },
+  "files.error.go-to-home": {
+    "defaultMessage": "עבור לתיקיית הבית"
+  },
+  "files.error.try-again": {
+    "defaultMessage": "נסה שוב"
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "התמונה גדולה מדי לצפייה (מקסימום {maxDimension}איקס{maxDimension} פיקסלים)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "קובץ תמונה לא חוקי או ריק."
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "טעינת התמונה נכשלה"
+  },
+  "files.image_viewer.reset_zoom": {
+    "defaultMessage": "איפוס זום"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "תמונה שנצפו"
+  },
+  "files.image_viewer.zoom_in": {
+    "defaultMessage": "לְהִתְמַקֵד"
+  },
+  "files.image_viewer.zoom_out": {
+    "defaultMessage": "התרחקות"
+  },
+  "files.item-type.file": {
+    "defaultMessage": "קוֹבֶץ"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "קבצים"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "תיקייה"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "תיקיות"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "שגיאה בהפעלת הפעלה יבשה"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "ריצה יבשה נכשלה"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "אין קבצים או תיקיות."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "תיקייה זו ריקה"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "ייתכן שהתיקייה אינה קיימת."
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "לא ניתן לטעון קבצים"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "החילוץ התחיל"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "אין קבצים התואמים לתצוגה זו"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} נִבחָר"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "יש לך שינויים שלא נשמרו."
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "נתיב היעד"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "לדוגמה /התיקייה-שלי"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "מַהֲלָך {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "חזרה הביתה"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "ניווט פירורי לחם"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "צור חדש..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "ניווט בקבצים"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "חיפוש בקובץ"
+  },
+  "files.navbar.home": {
+    "defaultMessage": "בַּיִת"
+  },
+  "files.navbar.new-file": {
+    "defaultMessage": "קובץ חדש"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "תיקייה חדשה"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "חיפוש קבצים"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "שיתוף יומן"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "שינוי שם {name}"
+  },
+  "files.rename-modal.new-name-label": {
+    "defaultMessage": "שם חדש"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {פריט #} other {פריטים #}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "תיקיית אב"
+  },
+  "files.select-view": {
+    "defaultMessage": "בחר את כל הקבצים בתצוגה זו"
+  },
+  "files.table-header.created": {
+    "defaultMessage": "נוצר"
+  },
+  "files.table-header.modified": {
+    "defaultMessage": "שונה"
+  },
+  "files.table-header.name": {
+    "defaultMessage": "שֵׁם"
+  },
+  "files.table-header.size": {
+    "defaultMessage": "גוֹדֶל"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "יש לך שינויים שלא נשמרו שיאבדו אם תעזוב. האם תרצה לשמור לפני שתעזוב?"
+  },
+  "files.unsaved-changes-modal.discard": {
+    "defaultMessage": "לְהַשְׁלִיך"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "שינויים שלא נשמרו"
+  },
+  "files.validation.name-invalid-directory": {
+    "defaultMessage": "השם חייב להכיל רק תווים אלפאנומריים, מקפים, קווים תחתונים, נקודות או רווחים."
+  },
+  "files.validation.name-invalid-file": {
+    "defaultMessage": "השם חייב להכיל רק תווים אלפאנומריים, מקפים, קווים תחתונים, נקודות או רווחים."
+  },
+  "files.validation.name-label": {
+    "defaultMessage": "שֵׁם"
+  },
+  "files.validation.name-required": {
+    "defaultMessage": "שם נדרש."
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {בייט #} other {# בתים}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} KiB"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} MiB"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} GiB"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} TiB"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "עוד קטגוריות CurseForge"
+  },
+  "header.category.minecraft-server-community": {
+    "defaultMessage": "קהילה"
+  },
+  "header.category.minecraft-server-features": {
+    "defaultMessage": "תכונות"
+  },
+  "header.category.minecraft-server-gameplay": {
+    "defaultMessage": "משחקיות"
+  },
+  "header.category.minecraft-server-meta": {
+    "defaultMessage": "מטא"
+  },
+  "header.category.resolutions": {
+    "defaultMessage": "הַחְלָטָה"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "תצוגה מקדימה מונפשת של תוצאות"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "השתמש בתמונה"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "יחס גובה-רוחב"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "דחיסה אוטומטית"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "לא ניתן היה לפתוח תמונה זו. בחר תמונה אחרת."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} פיקסלים"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "גרור את התמונה כדי למקם אותה מחדש."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "לא ניתן היה ליצור את התמונה החתוכה. נסה שוב."
+  },
+  "image-crop.help": {
+    "defaultMessage": "גרור את התמונה כדי למקם אותה מחדש. גלול מעל סביבת העבודה או השתמש בבקרת הזום כדי להגדיל."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "שמור את המקור"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "טוען תמונה…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "המקור הוא {size} מגה-בייט; המגבלה הרגילה היא {limit} מגה-בייט. המשך פעולה עלול להשתמש בזיכרון רב."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "&quot;שמור את הרזולוציה וקצב הפריימים של המקור&quot;; ייתכן שהאנימציה תשתמש ביותר זיכרון ומעבד."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "התמונה היא {width} × {height} פיקסלים; המגבלה הרגילה היא {limit} מגה פיקסל. המשך פעולה עלול להשתמש בזיכרון רב."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "קובץ זה גדול מהמגבלה הרגילה"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "תצוגה מקדימה של התוצאה"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "תצוגה מקדימה של תוצאה חתוכה, {width} עַל יְדֵי {height} פיקסלים"
+  },
+  "image-crop.title": {
+    "defaultMessage": "חיתוך התמונה"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "תמונה זו גדולה מדי לחיתוך."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "סביבת עבודה לחיתוך"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "זום"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "זום {percent}%, {width} × {height} פיקסלים"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "לִסְגוֹר"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "לַעֲרוֹך"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "צֶבַע"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} פיקסלים"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "איפוס חיתוך"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "מחיקת ההערה שנבחרה"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "אֵזוֹר"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "אֵלֵמֶנט"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "מצב מחק"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "כלי עריכת תמונות"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "אפשרויות שמירה נוספות"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "החלפה"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "לַעֲשׂוֹת שׁוּב"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "שמור עותק"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "שמור תמונה"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "גוֹדֶל"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "חֵץ"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "צֶנזוֹר"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "יְבוּל"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "אֶלִיפְּסָה"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "מַחַק"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "שִׂיא"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "עֵט"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "מַלבֵּן"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "לִבחוֹר"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "טֶקסט"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "לְבַטֵל"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "רוֹחַב"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "לְהַתְאִים"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "התאמה לסביבת עבודה"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "לְהִתְמַקֵד"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "התרחקות"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} פיקסלים"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "התמונה הבאה"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "תמונה קודמת"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "חיפוש גרסה..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "בחר גרסה"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "בחר גרסת משחק"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "לִבחוֹר {loader} גִרְסָה"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "בחר פלטפורמה"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "לְאַשֵׁר"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "שינוי ל {gameVersion} ישנה את התוכן הבא בשרת שלך."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "סקירת שינויי תוכן"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "עריכת התקנה"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "איננו ממליצים לערוך את הגדרות ההתקנה לאחר התקנת תוכן. אם ברצונך לערוך אותן, היזהר מכיוון שהדבר עלול לגרום לבעיות."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "איננו ממליצים לערוך את הגדרות ההתקנה לאחר התקנת תוכן. אם ברצונך לערוך אותן, אפס את השרת."
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "תיקון אוטומטי"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "שנה את הטעינה"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "השבתת התנגשויות"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "בעת שינוי גרסת המשחק, נוכל להשבית תוכן מותקן שאינו תואם או לנסות לפתור את חוסר התאימות."
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "אזהרת אי-תאימות"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "הותקן תוכן לא תואם"
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "בעת החלפת טוען הקבצים, כל התוכן המותקן יושבת. אנו ממליצים לאפס את השרת במקום זאת."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "החלפת מעמיסים היא הרסנית"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "צָמוּד {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "מודפאק"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "פרויקט שרת"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} גִרְסָה"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "טעינת גרסאות הטעינה נכשלה"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "טוען זה אינו תומך בגרסת המשחק שנבחרה"
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "תצטרך לאפס את השרת שלך כדי להחליף טוען."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "התקנה מחדש של חבילת המודים מאפסת את {type} התוכן למצבו המקורי, תוך הסרת כל מוד או תוכן שהוספת."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "התקן מחדש את חבילת המודים"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "התקנה מחדש של מודפאק"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "הוסר (לא תואם)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "מתקין מחדש את התלויות של Minecraft ובודק אם יש פגמים. פעולה זו עשויה לפתור בעיות אם המשחק שלך אינו מופעל עקב שגיאות הקשורות למפעיל."
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "תיקון מופע"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "מתקין מחדש את ה-loader ואת תלויות ה-Minecraft מבלי למחוק את התוכן שלך. פעולה זו עשויה לפתור בעיות אם השרת שלך אינו מופעל כהלכה."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "תיקון שרת"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "חִסָכוֹן..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "חיפוש גרסת משחק..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "דוּגמָה"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "של המופע"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "שרת"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "של השרת"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "ניתוק קישור"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "ניתוק הקישור יבטל את זה לצמיתות {type} מה- {projectType} הפרויקט, שיאפשר לך לשנות את המטען ואת גרסת ה-Minecraft, אך לא תקבל עדכונים עתידיים."
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "מאמת..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "התקנה מחדש תאפס את כל התוכן שהותקן או שונה למה שסופק על ידי חבילת המודים, ותסיר כל מודים או תוכן שהוספת בנוסף להתקנה המקורית."
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "אזהרת התקנה מחדש"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "התקן מחדש את חבילת המודים"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "התקן מחדש את חבילת המודים"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "תיקון מתקין מחדש את התלויות של ה-loader ו-Minecraft מבלי למחוק את התוכן שלך. פעולה זו עשויה לפתור בעיות אם המשחק שלך אינו מופעל עקב שגיאות הקשורות ל-launcher."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "תיקון מתקין מחדש את התלויות של ה-loader וה-Minecraft מבלי למחוק את התוכן שלך. פעולה זו עשויה לפתור בעיות אם השרת שלך אינו מופעל כהלכה."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "לְתַקֵן {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "דוּגמָה"
+  },
+  "instance.confirm-repair.repair-button": {
+    "defaultMessage": "לְתַקֵן"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "שרת"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "טוען את העורך..."
+  },
+  "instances.content-install.compatible-count": {
+    "defaultMessage": "{count} תוֹאֵם {count, plural, one {דוּגמָה} other {מקרים}}"
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "מופע קיים"
+  },
+  "instances.content-install.game-version-placeholder": {
+    "defaultMessage": "בחר גרסת משחק"
+  },
+  "instances.content-install.header": {
+    "defaultMessage": "התקנת פרויקט"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "מופע זה משתמש במטען או בגרסת משחק שונה מזו שפרויקט זה תומך בה."
+  },
+  "instances.content-install.install-button": {
+    "defaultMessage": "לְהַתְקִין"
+  },
+  "instances.content-install.installed-badge": {
+    "defaultMessage": "מוּתקָן"
+  },
+  "instances.content-install.instance-type": {
+    "defaultMessage": "סוג מופע"
+  },
+  "instances.content-install.loader-label": {
+    "defaultMessage": "טוען"
+  },
+  "instances.content-install.name-label": {
+    "defaultMessage": "שֵׁם"
+  },
+  "instances.content-install.name-placeholder": {
+    "defaultMessage": "הזן שם מופע"
+  },
+  "instances.content-install.new-tab": {
+    "defaultMessage": "מופע חדש"
+  },
+  "instances.content-install.no-instances": {
+    "defaultMessage": "לא נמצאו מופעים תואמים"
+  },
+  "instances.content-install.remove-icon": {
+    "defaultMessage": "הסר סמל"
+  },
+  "instances.content-install.search-placeholder": {
+    "defaultMessage": "חיפוש מופע"
+  },
+  "instances.content-install.select-icon": {
+    "defaultMessage": "בחירת סמל"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "שדרגו לאחור ל {version}"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "גרסת חבילת המוד של החלפת החלפה"
+  },
+  "instances.updater-modal.header-switch": {
+    "defaultMessage": "גרסת החלפה"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "גרסה זו אינה מסומנת כתואמת למופע זה. תלויות לא יותקנו אוטומטית."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "בחר גרסה"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} אינו מסומן כתואם להתקנה זו. ייתכן שהוא ייכשל בהפעלה או יתנהג באופן בלתי צפוי."
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "לעדכן לגרסה לא תואמת?"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "עדכן בכל זאת"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "התקן בכל זאת"
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "טוען יומן שינויים..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "טוען גרסאות נוספות…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "טוען גרסאות..."
+  },
+  "instances.updater-modal.no-changelog": {
+    "defaultMessage": "לא סופק יומן שינויים עבור גרסה זו."
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "מצא גרסה תואמת"
+  },
+  "instances.updater-modal.select-version": {
+    "defaultMessage": "בחר גרסה כדי לצפות ביומן השינויים שלה"
+  },
+  "instances.updater-modal.show-incompatible": {
+    "defaultMessage": "הצג אי-תאימות"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "עבור אל {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "עדכון ל {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "עדכון עלול לשבש את המופע שלך. עיין ביומני שינויי הגרסאות ובצע גיבוי תחילה."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "עדכון יכול להרוס לכם את העולם. עברו על יומני שינויי הגרסאות וגבו קודם."
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "מוד זה תלוי במוד בצד הלקוח ועשוי לגרום לבעיות בעת הפעלת השרת."
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "זהו מוד בצד הלקוח ועלול לגרום לבעיות בעת הפעלת השרת."
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "זהו מוד בצד הלקוח שהותקן כתלות ועשוי לגרום לבעיות בעת הפעלת השרת."
+  },
+  "label.copied-filename": {
+    "defaultMessage": "שם הקובץ הועתק"
+  },
+  "label.copied-path": {
+    "defaultMessage": "נתיב הועתק"
+  },
+  "label.create-failed": {
+    "defaultMessage": "היצירה נכשלה"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "המחיקה נכשלה"
+  },
+  "label.delete-immediately": {
+    "defaultMessage": "מחק באופן מיידי"
+  },
+  "label.done": {
+    "defaultMessage": "נַעֲשָׂה"
+  },
+  "label.download-failed": {
+    "defaultMessage": "ההורדה נכשלה"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "החילוץ נכשל"
+  },
+  "label.filters": {
+    "defaultMessage": "מסננים"
+  },
+  "label.game-version": {
+    "defaultMessage": "גרסת המשחק"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "הסתר תוכן שכבר מותקן"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "הסתר את התוכן שנבחר"
+  },
+  "label.installation-info": {
+    "defaultMessage": "מידע על התקנה"
+  },
+  "label.installed": {
+    "defaultMessage": "מוּתקָן"
+  },
+  "label.installed-modpack": {
+    "defaultMessage": "חבילת מודים מותקנת"
+  },
+  "label.installing": {
+    "defaultMessage": "מתקין..."
+  },
+  "label.installing-content": {
+    "defaultMessage": "התקנת תוכן"
+  },
+  "label.modpack": {
+    "defaultMessage": "מודפק"
+  },
+  "label.move-failed": {
+    "defaultMessage": "ההעברה נכשלה"
+  },
+  "label.plan-custom": {
+    "defaultMessage": "מוגדר על ידי המשתמש"
+  },
+  "label.plan-large": {
+    "defaultMessage": "גָדוֹל"
+  },
+  "label.plan-medium": {
+    "defaultMessage": "בֵּינוֹנִי"
+  },
+  "label.plan-small": {
+    "defaultMessage": "קָטָן"
+  },
+  "label.plan-unknown": {
+    "defaultMessage": "לֹא יְדוּעַ"
+  },
+  "label.platform": {
+    "defaultMessage": "פּלַטפוֹרמָה"
+  },
+  "label.played": {
+    "defaultMessage": "שיחק {ago}"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "שינוי השם נכשל"
+  },
+  "label.rewards-program-terms-agreement": {
+    "defaultMessage": "אני מסכים ל-<terms-link> תנאי תוכנית התגמולים</terms-link>"
+  },
+  "label.select-all": {
+    "defaultMessage": "בחר הכל"
+  },
+  "label.selected": {
+    "defaultMessage": "נִבחָר"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "פעולות בחירה"
+  },
+  "label.server-only": {
+    "defaultMessage": "שרת בלבד"
+  },
+  "label.sort-by": {
+    "defaultMessage": "מיין לפי: "
+  },
+  "label.unknown": {
+    "defaultMessage": "לֹא יְדוּעַ"
+  },
+  "label.updating": {
+    "defaultMessage": "עִדכּוּן..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "ההעלאה נכשלה"
+  },
+  "label.validating": {
+    "defaultMessage": "אימות"
+  },
+  "label.view": {
+    "defaultMessage": "נוֹף"
+  },
+  "locale.cs-CZ": {
+    "defaultMessage": "צ&#39;כית"
+  },
+  "locale.da-DK": {
+    "defaultMessage": "דַנִי"
+  },
+  "locale.de-CH": {
+    "defaultMessage": "גרמנית (שוויץ)"
+  },
+  "locale.de-DE": {
+    "defaultMessage": "גרמנית (גרמניה)"
+  },
+  "locale.en-US": {
+    "defaultMessage": "אנגלית (ארצות הברית)"
+  },
+  "locale.es-419": {
+    "defaultMessage": "ספרדית (אמריקה הלטינית)"
+  },
+  "locale.es-ES": {
+    "defaultMessage": "ספרדית (ספרד)"
+  },
+  "locale.fi-FI": {
+    "defaultMessage": "פִינִית"
+  },
+  "locale.fil-PH": {
+    "defaultMessage": "פיליפינית"
+  },
+  "locale.fr-FR": {
+    "defaultMessage": "צָרְפָתִית"
+  },
+  "locale.he-IL": {
+    "defaultMessage": "עִברִית"
+  },
+  "locale.hu-HU": {
+    "defaultMessage": "הוּנגָרִי"
+  },
+  "locale.id-ID": {
+    "defaultMessage": "אינדונזית"
+  },
+  "locale.it-IT": {
+    "defaultMessage": "איטלקית (איטליה)"
+  },
+  "locale.ja-JP": {
+    "defaultMessage": "יַפָּנִית"
+  },
+  "locale.ko-KR": {
+    "defaultMessage": "קוריאנית"
+  },
+  "locale.ms-MY": {
+    "defaultMessage": "מלאית"
+  },
+  "locale.nl-NL": {
+    "defaultMessage": "הוֹלַנדִי"
+  },
+  "locale.no-NO": {
+    "defaultMessage": "נורווגית ספרותית"
+  },
+  "locale.pl-PL": {
+    "defaultMessage": "פּוֹלָנִית"
+  },
+  "locale.pt-BR": {
+    "defaultMessage": "פורטוגזית (ברזיל)"
+  },
+  "locale.pt-PT": {
+    "defaultMessage": "פורטוגזית (פורטוגל)"
+  },
+  "locale.ro-RO": {
+    "defaultMessage": "רומנית"
+  },
+  "locale.ru-RU": {
+    "defaultMessage": "רוּסִי"
+  },
+  "locale.sr-CS": {
+    "defaultMessage": "סרבית (לטינית)"
+  },
+  "locale.sv-SE": {
+    "defaultMessage": "שוודית"
+  },
+  "locale.th-TH": {
+    "defaultMessage": "תאילנדי"
+  },
+  "locale.tr-TR": {
+    "defaultMessage": "טוּרקִית"
+  },
+  "locale.uk-UA": {
+    "defaultMessage": "אוקראינית"
+  },
+  "locale.vi-VN": {
+    "defaultMessage": "וייטנאמית"
+  },
+  "locale.zh-CN": {
+    "defaultMessage": "סינית (פשוטה)"
+  },
+  "locale.zh-TW": {
+    "defaultMessage": "סינית (מסורתית)"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "לא ניתן היה להשלים את הפעולה. נסה שוב."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "הקלד כאן..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "כדי לאשר שברצונך להמשיך, הקלד<confirmation-text>{confirmationText}</confirmation-text>לְהַלָן:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "לא הוגדרה כותרת"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "לְהִתְקַדֵם"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "שרת זה דורש תוכן משופר כדי להפעילו. אשר את התקנת הקבצים הדרושים מ-Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "מופע שרת משותף"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>שיתפתי אתכם היום במקרה הזה."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "מופע משותף"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "התקן כדי לשחק"
+  },
+  "modal.open-in-app.benefit.install": {
+    "defaultMessage": "התקנה אוטומטית של תוכן נדרש"
+  },
+  "modal.open-in-app.benefit.launch": {
+    "defaultMessage": "הפעל את המשחק ישירות לשרת"
+  },
+  "modal.open-in-app.benefit.update": {
+    "defaultMessage": "שמור על קבצים מעודכנים כאשר השרת משתנה"
+  },
+  "modal.open-in-app.get-app": {
+    "defaultMessage": "הורד את אפליקציית Modrinth"
+  },
+  "modal.open-in-app.opening-automatically": {
+    "defaultMessage": "אפליקציית Modrinth תיפתח אוטומטית..."
+  },
+  "modal.open-in-app.title": {
+    "defaultMessage": "פתיחת אפליקציית Modrinth"
+  },
+  "modal.open-in-app.why-use": {
+    "defaultMessage": "למה להשתמש באפליקציית Modrinth"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} נִבחָר"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {התרחשות #} other {מופעי #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "קישור הועתק ללוח"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "קוד QR הועתק ללוח"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "טקסט שהועתק ללוח"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "ההעתקה נכשלה"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "העתקת קוד QR"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "העתקת טקסט"
+  },
+  "modal.share.email": {
+    "defaultMessage": "שלח כמייל"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "שתף ב-Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "פתח קישור בדפדפן"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "פתח בכרטיסייה חדשה"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "שתף ברדיט"
+  },
+  "modal.share.share": {
+    "defaultMessage": "לַחֲלוֹק"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "שתף ב-X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "העתק ללוח"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "העתקת פרטי שגיאה עבור תמיכה"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "לְפַטֵר"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "ייצוא יומני שגיאות"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "פּוּמְבֵּי"
+  },
+  "omorphia.component.badge.label.safe": {
+    "defaultMessage": "לַעֲבוֹר"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "לא רשום על ידי הצוות"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "טְעִינָה"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "עמוד ראשון"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "עבור לדף"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "עַמוּד"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "קפיצה אחת מכסה עד {count, plural, one {דף #} other {דפי #}} קָדִימָה."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "עמוד אחרון"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "טוען דף…"
+  },
+  "payment-method.card_display": {
+    "defaultMessage": "{card_brand} מסתיים ב {last_four}"
+  },
+  "payment-method.cashapp": {
+    "defaultMessage": "אפליקציית מזומן"
+  },
+  "payment-method.diners": {
+    "defaultMessage": "דיינרס קלאב"
+  },
+  "payment-method.discover": {
+    "defaultMessage": "לְגַלוֹת"
+  },
+  "payment-method.eftpos": {
+    "defaultMessage": "קופה של חשבונות (EFTPOS)"
+  },
+  "payment-method.jcb": {
+    "defaultMessage": "JCB"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "מאסטרקארד"
+  },
+  "payment-method.paypal_international": {
+    "defaultMessage": "פייפאל הבינלאומי"
+  },
+  "payment-method.unionpay": {
+    "defaultMessage": "יוניון פיי"
+  },
+  "payment-method.unknown": {
+    "defaultMessage": "אמצעי תשלום לא ידוע"
+  },
+  "payment-method.venmo": {
+    "defaultMessage": "ונמו"
+  },
+  "payment-method.virtual-visa-plural": {
+    "defaultMessage": "ויזות וירטואליות"
+  },
+  "payment-method.visa": {
+    "defaultMessage": "וִיזָה"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "הפרויקט נוצר {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "מהדורה ראשונה שפורסמה {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "הפרויקט שונה {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "הפרויקט פורסם לראשונה {date}"
+  },
+  "project-card.date.published.tooltip": {
+    "defaultMessage": "פורסם {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "הגרסה האחרונה שפורסמה {date}"
+  },
+  "project-card.date.updated.tooltip": {
+    "defaultMessage": "מְעוּדכָּן {date}"
+  },
+  "project-card.environment.client": {
+    "defaultMessage": "לָקוּחַ"
+  },
+  "project-card.environment.client-and-server": {
+    "defaultMessage": "לקוח ושרת"
+  },
+  "project-card.environment.client-or-server": {
+    "defaultMessage": "לקוח או שרת"
+  },
+  "project-type.project.lowercase": {
+    "defaultMessage": "{count, plural, one {פּרוֹיֶקט} other {פרויקטים}}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {סכמטי} other {סכמות}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "סכמות"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {סכמטי} other {סכמות}}"
+  },
+  "project-type.server.capital": {
+    "defaultMessage": "{count, plural, one {שרת} other {שרתים}}"
+  },
+  "project-type.server.lowercase": {
+    "defaultMessage": "{count, plural, one {שרת} other {שרתים}}"
+  },
+  "project.about.compatibility.environments.client-and-server": {
+    "defaultMessage": "לקוח ושרת"
+  },
+  "project.about.compatibility.environments.client-side": {
+    "defaultMessage": "צד הלקוח"
+  },
+  "project.about.compatibility.environments.dedicated-servers-only": {
+    "defaultMessage": "שרתים ייעודיים בלבד"
+  },
+  "project.about.compatibility.environments.server-side": {
+    "defaultMessage": "צד השרת"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {פּלַטפוֹרמָה} other {פלטפורמות}}"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "אִרגוּן"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.about.links.site": {
+    "defaultMessage": "בקרו באתר"
+  },
+  "project.about.links.store": {
+    "defaultMessage": "בקר בדף החנות"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "העתק את כתובת השרת Java"
+  },
+  "project.about.server.copied": {
+    "defaultMessage": "מוּעֲתָק!"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "כתובת השרת הועתקה ללוח"
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "הורד חבילת מודים"
+  },
+  "project.about.server.languages": {
+    "defaultMessage": "שפות"
+  },
+  "project.about.server.recommendedVersion": {
+    "defaultMessage": "(מוּמלָץ)"
+  },
+  "project.about.server.region": {
+    "defaultMessage": "אֵזוֹר"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "תוכן נדרש"
+  },
+  "project.about.server.title": {
+    "defaultMessage": "פרטי השרת"
+  },
+  "project.about.tags.title": {
+    "defaultMessage": "תגיות"
+  },
+  "project.download-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {הורדה} other {הורדות}}"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "לא רלוונטי"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "לֹא יְדוּעַ"
+  },
+  "project.follower-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {חָסִיד} other {עוקבים}}"
+  },
+  "project.online-player-count": {
+    "defaultMessage": "{count, number} באינטרנט"
+  },
+  "project.online-player-count.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {נַגָן} other {שחקנים}} באינטרנט"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {משחק אחרון} other {מחזות אחרונים}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {משחק אחרון} other {מחזות אחרונים}} מ-Modrinth בשבועיים האחרונים"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "פרויקט זה משתמש בחבילת מודים מותאמת אישית"
+  },
+  "project.server.language.af": {
+    "defaultMessage": "אפריקאנס"
+  },
+  "project.server.language.am": {
+    "defaultMessage": "אמהרית"
+  },
+  "project.server.language.ar": {
+    "defaultMessage": "עֲרָבִית"
+  },
+  "project.server.language.az": {
+    "defaultMessage": "אזרבייג&#39;נית"
+  },
+  "project.server.language.be": {
+    "defaultMessage": "בלארוסית"
+  },
+  "project.server.language.bg": {
+    "defaultMessage": "בולגרית"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "בנגלית"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "בוסנית"
+  },
+  "project.server.language.ca": {
+    "defaultMessage": "קטלאנית"
+  },
+  "project.server.language.cs": {
+    "defaultMessage": "צ&#39;כית"
+  },
+  "project.server.language.da": {
+    "defaultMessage": "דַנִי"
+  },
+  "project.server.language.de": {
+    "defaultMessage": "גֶרמָנִיָת"
+  },
+  "project.server.language.el": {
+    "defaultMessage": "יוונית"
+  },
+  "project.server.language.en": {
+    "defaultMessage": "אַנגְלִית"
+  },
+  "project.server.language.eo": {
+    "defaultMessage": "אֶסְפֵּרַנְטוֹ"
+  },
+  "project.server.language.es": {
+    "defaultMessage": "סְפָרַדִית"
+  },
+  "project.server.language.et": {
+    "defaultMessage": "אסטונית"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "באסקית"
+  },
+  "project.server.language.fa": {
+    "defaultMessage": "פַּרסִית"
+  },
+  "project.server.language.fi": {
+    "defaultMessage": "פִינִית"
+  },
+  "project.server.language.fr": {
+    "defaultMessage": "צָרְפָתִית"
+  },
+  "project.server.language.ga": {
+    "defaultMessage": "אִירִית"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "גליציאנית"
+  },
+  "project.server.language.he": {
+    "defaultMessage": "עִברִית"
+  },
+  "project.server.language.hi": {
+    "defaultMessage": "הינדי"
+  },
+  "project.server.language.hr": {
+    "defaultMessage": "קרואטית"
+  },
+  "project.server.language.hu": {
+    "defaultMessage": "הוּנגָרִי"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "אַרְמֶנִי"
+  },
+  "project.server.language.id": {
+    "defaultMessage": "אינדונזית"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "איסלנדית"
+  },
+  "project.server.language.it": {
+    "defaultMessage": "אִיטַלְקִית"
+  },
+  "project.server.language.ja": {
+    "defaultMessage": "יַפָּנִית"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "גרוזיני"
+  },
+  "project.server.language.kk": {
+    "defaultMessage": "קזחית"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "חמר"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "קאנדה"
+  },
+  "project.server.language.ko": {
+    "defaultMessage": "קוריאנית"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "לאו"
+  },
+  "project.server.language.lt": {
+    "defaultMessage": "ליטאי"
+  },
+  "project.server.language.lv": {
+    "defaultMessage": "לטבית"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "מקדונית"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "מלאיאלאם"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "מוֹנגוֹלִי"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "מרטהי"
+  },
+  "project.server.language.ms": {
+    "defaultMessage": "מלאית"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "בורמזי"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "נפאלית"
+  },
+  "project.server.language.nl": {
+    "defaultMessage": "הוֹלַנדִי"
+  },
+  "project.server.language.no": {
+    "defaultMessage": "נורווגית"
+  },
+  "project.server.language.pa": {
+    "defaultMessage": "פנג&#39;אבי"
+  },
+  "project.server.language.pl": {
+    "defaultMessage": "פּוֹלָנִית"
+  },
+  "project.server.language.pt": {
+    "defaultMessage": "פורטוגזית"
+  },
+  "project.server.language.ro": {
+    "defaultMessage": "רומנית"
+  },
+  "project.server.language.ru": {
+    "defaultMessage": "רוּסִי"
+  },
+  "project.server.language.si": {
+    "defaultMessage": "סינהלה"
+  },
+  "project.server.language.sk": {
+    "defaultMessage": "סלובקית"
+  },
+  "project.server.language.sl": {
+    "defaultMessage": "סלובנית"
+  },
+  "project.server.language.sq": {
+    "defaultMessage": "אלבני"
+  },
+  "project.server.language.sr": {
+    "defaultMessage": "סרבית"
+  },
+  "project.server.language.sv": {
+    "defaultMessage": "שוודית"
+  },
+  "project.server.language.sw": {
+    "defaultMessage": "סוואהילית"
+  },
+  "project.server.language.ta": {
+    "defaultMessage": "טמילית"
+  },
+  "project.server.language.te": {
+    "defaultMessage": "טלוגו"
+  },
+  "project.server.language.th": {
+    "defaultMessage": "תאילנדי"
+  },
+  "project.server.language.tl": {
+    "defaultMessage": "פיליפינית"
+  },
+  "project.server.language.tr": {
+    "defaultMessage": "טוּרקִית"
+  },
+  "project.server.language.uk": {
+    "defaultMessage": "אוקראינית"
+  },
+  "project.server.language.ur": {
+    "defaultMessage": "אורדו"
+  },
+  "project.server.language.uz": {
+    "defaultMessage": "אוזבקי"
+  },
+  "project.server.language.vi": {
+    "defaultMessage": "וייטנאמית"
+  },
+  "project.server.language.yo": {
+    "defaultMessage": "יורובה"
+  },
+  "project.server.language.zh": {
+    "defaultMessage": "סִינִית"
+  },
+  "project.server.language.zu": {
+    "defaultMessage": "זולו"
+  },
+  "project.server.ping.ms": {
+    "defaultMessage": "{ping, number} גְבֶרֶת"
+  },
+  "project.server.region.asia": {
+    "defaultMessage": "אַסְיָה"
+  },
+  "project.server.region.australia": {
+    "defaultMessage": "אוֹסטְרַלִיָה"
+  },
+  "project.server.region.europe": {
+    "defaultMessage": "אֵירוֹפָּה"
+  },
+  "project.server.region.middle_east": {
+    "defaultMessage": "המזרח התיכון"
+  },
+  "project.server.region.russia": {
+    "defaultMessage": "רוּסִיָה"
+  },
+  "project.server.region.south_america": {
+    "defaultMessage": "דרום אמריקה"
+  },
+  "project.server.region.tooltip": {
+    "defaultMessage": "שרת מאוחסן ב {regionName}"
+  },
+  "project.server.region.us_east": {
+    "defaultMessage": "מזרח ארה&quot;ב"
+  },
+  "project.server.region.us_west": {
+    "defaultMessage": "מערב ארה&quot;ב"
+  },
+  "project.server.status.offline": {
+    "defaultMessage": "לא מקוון"
+  },
+  "project.server.status.offline.tooltip": {
+    "defaultMessage": "השרת לא מקוון"
+  },
+  "project.server.status.online": {
+    "defaultMessage": "באינטרנט"
+  },
+  "project.settings.content.title": {
+    "defaultMessage": "תוֹכֶן"
+  },
+  "project.settings.server.title": {
+    "defaultMessage": "שרת"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "הרשאות"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "גרסאות משחק"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "ערוצים"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "החלף/הפעל סינון עבור {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "אין גרסאות התואמות את המסננים שנבחרו."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "טוען מוד"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "הורדות"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "סְבִיבָה"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "גרסת המשחק"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "פּלַטפוֹרמָה"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "פורסם"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "גִרְסָה"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "עיכב"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "גרסה נשמרה עקב הרשאות חסרות"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "לִפְתוֹר"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "תוֹכֶן"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "פּרוֹיֶקט"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "מִשׁתַמֵשׁ"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "גִרְסָה"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "מוטמע"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "אופציונלי"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "דָרוּשׁ"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "תלוי ב: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "חפש פרויקט..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "לא כולל: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "הסר פרויקט"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "חיפוש תוכן..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "כולל: {projects}"
+  },
+  "search.filter.option.exclusion.add.tooltip": {
+    "defaultMessage": "לא לכלול"
+  },
+  "search.filter.option.search.clear.aria_label": {
+    "defaultMessage": "נקה חיפוש"
+  },
+  "search.filter.option.search.placeholder": {
+    "defaultMessage": "לְחַפֵּשׂ..."
+  },
+  "search.filter.option.show_fewer": {
+    "defaultMessage": "הצג פחות"
+  },
+  "search.filter.option.show_more": {
+    "defaultMessage": "הצג עוד"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "מִתקַדֵם"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "אל תכלול חבילות נתונים"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "אל תכלול מודים"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "אי הכללת תוספים"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "תלוי ב"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "תוכן כלול"
+  },
+  "search.filter_type.server_content_type": {
+    "defaultMessage": "סוּג"
+  },
+  "search.filter_type.server_language": {
+    "defaultMessage": "שָׂפָה"
+  },
+  "search.filter_type.server_region": {
+    "defaultMessage": "אֵזוֹר"
+  },
+  "search.filter_type.server_status": {
+    "defaultMessage": "סטָטוּס"
+  },
+  "search.server_content_type.modpack": {
+    "defaultMessage": "משודרג"
+  },
+  "search.server_content_type.vanilla": {
+    "defaultMessage": "וָנִיל"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "אוֹסטְרַלִיָה"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "מרכז צפון אמריקה"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "מזרח צפון אמריקה"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "מערב צפון אמריקה"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "אנא אל תסגרו דף זה בזמן ההעלאה."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "מעלה חבילת מודים"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "דגלי תכונה"
+  },
+  "settings.language.description": {
+    "defaultMessage": "בחר את השפה המועדפת עליך עבור {platform}התרגומים נתרמים על ידי מתנדבים<crowdin-link> על קראודין</crowdin-link> ."
+  },
+  "settings.language.languages.search-field.placeholder": {
+    "defaultMessage": "חפש שפה..."
+  },
+  "settings.language.platform.app": {
+    "defaultMessage": "אפליקציה"
+  },
+  "settings.language.warning": {
+    "defaultMessage": "שינוי ה {platform} השפה עלולה לגרום לתוכן מסוים להופיע באנגלית אם תרגום אינו זמין. {platform} עדיין לא מתורגם במלואו, כך שייתכן שחלק מהתוכן יישאר באנגלית עבור שפות מסוימות."
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "חומר שריון"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "דואר שרשרת"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "נְחוֹשֶׁת"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "יַהֲלוֹם"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "זָהָב"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "בַּרזֶל"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "עוֹר"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "נתריטי"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "שריון צב"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "שריון וגימורים"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "חתיכת שריון"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "לְהַסִיר {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "ללא גימור שריון"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "מגפיים"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "חזה"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "קַסדָה"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "חוֹתָלוֹת"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "חומר גימור"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "אַחלָמָה"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "בַּרֶקֶת"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "לפיס לזולי"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "קְוָרץ"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "רדסטון"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "לבני שרף"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "תבנית חיתוך"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "גימור שריון בולט"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "גימור שריון החוף"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "גימור שריון חולית"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "גימור שריון עיניים"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "גימור שריון זרימה"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "גימור שריון מארח"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "גימור שריון גימור"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "גימור צלעות"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "גימור שריון זקיף"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "גימור שריון מעצבים"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "גימור שריון שתיקה"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "גימור שריון חוטם"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "גימור שריון ספיר"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "גימור שריון גאות"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "גימור שריון וקס"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "גימור שריון מחלקה"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "גימור שריון Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "גימור שריון פראי"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "לא מצויד"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "גרור כדי לסובב"
+  },
+  "tag.category.512x+": {
+    "defaultMessage": "512x ומעלה"
+  },
+  "tag.category.8x-": {
+    "defaultMessage": "פי 8 או פחות"
+  },
+  "tag.category.adventure": {
+    "defaultMessage": "הַרפַּתקָה"
+  },
+  "tag.category.adventure-mode": {
+    "defaultMessage": "מצב הרפתקה"
+  },
+  "tag.category.anarchy": {
+    "defaultMessage": "אֲנַרכִיָה"
+  },
+  "tag.category.atmosphere": {
+    "defaultMessage": "אַטמוֹספֵרָה"
+  },
+  "tag.category.audio": {
+    "defaultMessage": "שֶׁמַע"
+  },
+  "tag.category.battle-royale": {
+    "defaultMessage": "באטל רויאל"
+  },
+  "tag.category.bedwars": {
+    "defaultMessage": "מלחמות מיטות"
+  },
+  "tag.category.blocks": {
+    "defaultMessage": "בלוקים"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "לִפְרוֹחַ"
+  },
+  "tag.category.bosses": {
+    "defaultMessage": "בוסים"
+  },
+  "tag.category.cartoon": {
+    "defaultMessage": "קָרִיקָטוּרָה"
+  },
+  "tag.category.challenging": {
+    "defaultMessage": "מאתגר"
+  },
+  "tag.category.classes": {
+    "defaultMessage": "שיעורים"
+  },
+  "tag.category.colored-lighting": {
+    "defaultMessage": "תאורה צבעונית"
+  },
+  "tag.category.combat": {
+    "defaultMessage": "לְחִימָה"
+  },
+  "tag.category.competitive": {
+    "defaultMessage": "תַחֲרוּתִי"
+  },
+  "tag.category.core-shaders": {
+    "defaultMessage": "שיידרים ליבה"
+  },
+  "tag.category.creative-mode": {
+    "defaultMessage": "מצב יצירתי"
+  },
+  "tag.category.creator-community": {
+    "defaultMessage": "קהילת היוצרים"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "קרוספליי"
+  },
+  "tag.category.cursed": {
+    "defaultMessage": "אָרוּר"
+  },
+  "tag.category.custom-content": {
+    "defaultMessage": "תוכן מותאם אישית"
+  },
+  "tag.category.decoration": {
+    "defaultMessage": "תַפאוּרָה"
+  },
+  "tag.category.dungeons": {
+    "defaultMessage": "מבוכים"
+  },
+  "tag.category.economy": {
+    "defaultMessage": "כַּלְכָּלָה"
+  },
+  "tag.category.entities": {
+    "defaultMessage": "ישויות"
+  },
+  "tag.category.environment": {
+    "defaultMessage": "סְבִיבָה"
+  },
+  "tag.category.equipment": {
+    "defaultMessage": "צִיוּד"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "סיעות"
+  },
+  "tag.category.fantasy": {
+    "defaultMessage": "פַנטָזִיָה"
+  },
+  "tag.category.foliage": {
+    "defaultMessage": "עָלִים"
+  },
+  "tag.category.fonts": {
+    "defaultMessage": "גופנים"
+  },
+  "tag.category.food": {
+    "defaultMessage": "מָזוֹן"
+  },
+  "tag.category.game-mechanics": {
+    "defaultMessage": "מכניקת המשחק"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "גנס"
+  },
+  "tag.category.gui": {
+    "defaultMessage": "ממשק משתמש גרפי"
+  },
+  "tag.category.hardcore-mode": {
+    "defaultMessage": "מצב הארדקור"
+  },
+  "tag.category.high": {
+    "defaultMessage": "גָבוֹהַ"
+  },
+  "tag.category.items": {
+    "defaultMessage": "פריטים"
+  },
+  "tag.category.keep-inventory": {
+    "defaultMessage": "שמור מלאי"
+  },
+  "tag.category.kitchen-sink": {
+    "defaultMessage": "כיור מטבח"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "ערכת PvP"
+  },
+  "tag.category.library": {
+    "defaultMessage": "ספריית מופעים"
+  },
+  "tag.category.lifesteal": {
+    "defaultMessage": "גניבת חיים"
+  },
+  "tag.category.lightweight": {
+    "defaultMessage": "קַל מִשְׁקָל"
+  },
+  "tag.category.locale": {
+    "defaultMessage": "מקום"
+  },
+  "tag.category.low": {
+    "defaultMessage": "נָמוּך"
+  },
+  "tag.category.magic": {
+    "defaultMessage": "קֶסֶם"
+  },
+  "tag.category.management": {
+    "defaultMessage": "הַנהָלָה"
+  },
+  "tag.category.media": {
+    "defaultMessage": "כְּלֵי תִקְשׁוֹרֶת"
+  },
+  "tag.category.medium": {
+    "defaultMessage": "בֵּינוֹנִי"
+  },
+  "tag.category.microgames": {
+    "defaultMessage": "מיקרוגיימס"
+  },
+  "tag.category.minigame": {
+    "defaultMessage": "מיני-משחק"
+  },
+  "tag.category.minigames": {
+    "defaultMessage": "מיני-משחקים"
+  },
+  "tag.category.mmo": {
+    "defaultMessage": "משחק תפקידים רב-תכליתי (MMO)"
+  },
+  "tag.category.modded": {
+    "defaultMessage": "משודרג"
+  },
+  "tag.category.models": {
+    "defaultMessage": "מודלים"
+  },
+  "tag.category.network": {
+    "defaultMessage": "רֶשֶׁת"
+  },
+  "tag.category.offline-mode": {
+    "defaultMessage": "מצב לא מקוון"
+  },
+  "tag.category.oneblock": {
+    "defaultMessage": "בלוק אחד"
+  },
+  "tag.category.op": {
+    "defaultMessage": "פותח"
+  },
+  "tag.category.optimization": {
+    "defaultMessage": "אופטימיזציה"
+  },
+  "tag.category.parkour": {
+    "defaultMessage": "פארקור"
+  },
+  "tag.category.path-tracing": {
+    "defaultMessage": "מעקב אחר נתיבים"
+  },
+  "tag.category.pbr": {
+    "defaultMessage": "PBR"
+  },
+  "tag.category.personal-worlds": {
+    "defaultMessage": "עולמות אישיים"
+  },
+  "tag.category.plots": {
+    "defaultMessage": "מגרשים"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "פוקימון"
+  },
+  "tag.category.potato": {
+    "defaultMessage": "תַפּוּחַ אַדֲמָה"
+  },
+  "tag.category.prison": {
+    "defaultMessage": "כֵּלֵא"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "PvE"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "PvP"
+  },
+  "tag.category.questing": {
+    "defaultMessage": "קווסטינג"
+  },
+  "tag.category.quests": {
+    "defaultMessage": "משימות"
+  },
+  "tag.category.racing": {
+    "defaultMessage": "מרוצים"
+  },
+  "tag.category.realistic": {
+    "defaultMessage": "מְצִיאוּתִי"
+  },
+  "tag.category.recording-smp": {
+    "defaultMessage": "הקלטת SMP"
+  },
+  "tag.category.reflections": {
+    "defaultMessage": "השתקפויות"
+  },
+  "tag.category.roleplay": {
+    "defaultMessage": "משחק תפקידים"
+  },
+  "tag.category.rpg": {
+    "defaultMessage": "תפקידי תפקידים"
+  },
+  "tag.category.screenshot": {
+    "defaultMessage": "צילום מסך"
+  },
+  "tag.category.semi-realistic": {
+    "defaultMessage": "חצי מציאותי"
+  },
+  "tag.category.shadows": {
+    "defaultMessage": "צללים"
+  },
+  "tag.category.simplistic": {
+    "defaultMessage": "פשטני"
+  },
+  "tag.category.skyblock": {
+    "defaultMessage": "סקייבלוק"
+  },
+  "tag.category.smp": {
+    "defaultMessage": "SMP"
+  },
+  "tag.category.social": {
+    "defaultMessage": "חֶברָתִי"
+  },
+  "tag.category.survival-mode": {
+    "defaultMessage": "מצב הישרדות"
+  },
+  "tag.category.teams": {
+    "defaultMessage": "קבוצות"
+  },
+  "tag.category.technical": {
+    "defaultMessage": "טֶכנִי"
+  },
+  "tag.category.themed": {
+    "defaultMessage": "נושא"
+  },
+  "tag.category.towns": {
+    "defaultMessage": "עיירות"
+  },
+  "tag.category.transportation": {
+    "defaultMessage": "הוֹבָלָה"
+  },
+  "tag.category.tweaks": {
+    "defaultMessage": "שינויים"
+  },
+  "tag.category.utility": {
+    "defaultMessage": "תוֹעֶלֶת"
+  },
+  "tag.category.vanilla-like": {
+    "defaultMessage": "דמוי וניל"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "ברשימה הלבנה"
+  },
+  "tag.category.world-resets": {
+    "defaultMessage": "איפוסים עולמיים"
+  },
+  "tag.category.worldgen": {
+    "defaultMessage": "דור העולם"
+  },
+  "tag.loader.canvas": {
+    "defaultMessage": "בַּד"
+  },
+  "tag.loader.geyser": {
+    "defaultMessage": "הרחבת גייזר"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "סוכן Java"
+  },
+  "tag.loader.legacy-fabric": {
+    "defaultMessage": "Fabric מדור קודם"
+  },
+  "tag.loader.vanilla": {
+    "defaultMessage": "וניל שיידר"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "יש לך שינויים שלא נשמרו, שיאבדו אם תעזוב את הדף הזה."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "יש לך שינויים שלא נשמרו"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "עזוב את הדף"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "הישאר בדף"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "לעזוב את הדף?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "אלט"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "לְבַטֵל"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "לאחר מכן לחץ על המקשים שברצונך להשתמש בקיצור דרך זה."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "לחץ כאן כדי להקליט"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "קיצור הדרך הנוכחי"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "מִקלֶדֶת"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "עַכְבָּר"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "ספרות"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "מקשי פונקציה"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "מכתבים"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "כפתורים"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "מקשי ניווט"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "פיסוק"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "גַלגַל"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "כבר בשימוש על ידי {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "החזיקו את מקש Ctrl/Cmd, Alt או Shift, או בחרו מקש פונקציה או מקש ניווט."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} שמור על ידי המשגר."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "לחץ על המקשים שברצונך להשתמש בהם."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "הַקשָׁבָה…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "זה היה שילוב שונה, אז ההקלטה התחילה שוב."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "מכפיליורים"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "כפתור חזרה"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "כפתור קדימה"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "לחיצה שמאלית"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "לחיצה אמצעית"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "קליק ימני"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "לא נרשם מפתח."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "שחזור ברירת מחדל"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "לְהַצִיל"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "מִשׁמֶרֶת"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "ניתן לבחור רק כאן את כפתורי העכבר, את הגלגל ואת השילובים איתם."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "הגדר קיצור דרך"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "קיצור דרך עבור {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "קלטים שקיצור דרך יכול להשתמש בהם"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "לא מוגדר"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "הקלט שילוב במקום זאת"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "בחר קלט בדרך אחרת"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "אושר. שמור כדי להשתמש בקיצור דרך זה."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "מְאוּשָׁר"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "זה בודק שהשילוב נרשם כהלכה."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "לחץ שוב כדי לאשר"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "גלגל למטה"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "גלגל למעלה"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "גלול למעלה"
+  },
+  "version.content.name": {
+    "defaultMessage": "שֵׁם"
+  },
+  "version.content.version": {
+    "defaultMessage": "גִרְסָה"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "jar פיתוח"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "ג&#39;אווהדוק jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "חבילת משאבים אופציונלית"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "יְסוֹדִי"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "חבילת משאבים נדרשת"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "קובץ חתימה"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "צנצנת מקור"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "אַחֵר"
+  },
+  "version.section.changes": {
+    "defaultMessage": "שינויים"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "תְאִימוּת"
+  },
+  "version.section.content": {
+    "defaultMessage": "תוֹכֶן"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "חיפוש תוכן..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "כל גרסה תואמת"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "כל גרסה"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "גרסה לא זמינה"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "ייתכן שגרסה זו נמחקה או שנבדקת על ידי מנהלים."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "ייתכן שהגרסה הנדרשת נמחקה או שנבדקת על ידי מנהלים."
+  },
+  "version.section.files": {
+    "defaultMessage": "קבצים"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "תוכן כלול"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "אי-התאמות ידועות"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "לא סופק יומן שינויים."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "אין טוען מודים"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "תלויות אופציונליות"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "תוכן נדרש"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "משאבים משלימים"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "הצג גרסה"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "קוֹבֶץ"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "גוֹדֶל"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "סוּג"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "הועלה על ידי"
   }
 }

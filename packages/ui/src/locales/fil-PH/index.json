@@ -6,7 +6,7 @@
     "defaultMessage": "Beta"
   },
   "badge.beta-release": {
-    "defaultMessage": "Beta Release"
+    "defaultMessage": "Paglabas ng Beta"
   },
   "badge.new": {
     "defaultMessage": "Bago"
@@ -75,7 +75,7 @@
     "defaultMessage": "Sundan"
   },
   "button.max": {
-    "defaultMessage": "Max"
+    "defaultMessage": "Pinakamataas"
   },
   "button.more-options": {
     "defaultMessage": "Ibang mga opsiyon"
@@ -300,7 +300,7 @@
     "defaultMessage": "Pangalan"
   },
   "form.label.address-line": {
-    "defaultMessage": "Address line"
+    "defaultMessage": "Linya ng address"
   },
   "form.label.address-line-2": {
     "defaultMessage": "Address line 2 (di-sapilitan)"
@@ -324,7 +324,7 @@
     "defaultMessage": "Petsa ng kapanganakan"
   },
   "form.label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "I-email"
   },
   "form.label.first-name": {
     "defaultMessage": "Unang pangalan"
@@ -342,7 +342,7 @@
     "defaultMessage": "Ilagay ang address"
   },
   "form.placeholder.address-2": {
-    "defaultMessage": "Apartment, suite, etc."
+    "defaultMessage": "Apartment, suite, atbp."
   },
   "form.placeholder.amount": {
     "defaultMessage": "Ilagay ang halaga"
@@ -474,7 +474,7 @@
     "defaultMessage": "I-install"
   },
   "instances.content-install.loader-label": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Kargador"
   },
   "instances.content-install.name-label": {
     "defaultMessage": "Pangalan"
@@ -528,7 +528,7 @@
     "defaultMessage": "{amount} na magagamit."
   },
   "label.changelog": {
-    "defaultMessage": "Changelog"
+    "defaultMessage": "Talaan ng Pagbabago"
   },
   "label.changes-saved": {
     "defaultMessage": "Na-save ang mga pagbabago"
@@ -564,13 +564,13 @@
     "defaultMessage": "Tapos"
   },
   "label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "I-email"
   },
   "label.email-username": {
     "defaultMessage": "Email o username"
   },
   "label.error": {
-    "defaultMessage": "Error"
+    "defaultMessage": "Mali"
   },
   "label.filter-by": {
     "defaultMessage": "Salain ayon sa"
@@ -603,16 +603,16 @@
     "defaultMessage": "Password"
   },
   "label.plan-custom": {
-    "defaultMessage": "Custom"
+    "defaultMessage": "Tinukoy ng gumagamit"
   },
   "label.plan-large": {
-    "defaultMessage": "Large"
+    "defaultMessage": "Malaki"
   },
   "label.plan-medium": {
-    "defaultMessage": "Medium"
+    "defaultMessage": "Katamtaman"
   },
   "label.plan-small": {
-    "defaultMessage": "Small"
+    "defaultMessage": "Maliit"
   },
   "label.plan-unknown": {
     "defaultMessage": "Hindi kilala"
@@ -645,7 +645,7 @@
     "defaultMessage": "Maghanap"
   },
   "label.server": {
-    "defaultMessage": "Server"
+    "defaultMessage": "Tagapaglingkod"
   },
   "label.servers": {
     "defaultMessage": "Mga server"
@@ -669,13 +669,13 @@
     "defaultMessage": "Hindi kilala"
   },
   "label.unlisted": {
-    "defaultMessage": "Unlisted"
+    "defaultMessage": "Hindi nakalista"
   },
   "label.update-available": {
     "defaultMessage": "May bagong update"
   },
   "label.username": {
-    "defaultMessage": "Username"
+    "defaultMessage": "Pangalan ng Gumagamit"
   },
   "label.version": {
     "defaultMessage": "Bersiyon"
@@ -717,7 +717,7 @@
     "defaultMessage": "Finlandes"
   },
   "locale.fil-PH": {
-    "defaultMessage": "Filipino"
+    "defaultMessage": "Pilipino"
   },
   "locale.fr-FR": {
     "defaultMessage": "Pranses"
@@ -834,7 +834,7 @@
     "defaultMessage": "Nabigo"
   },
   "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderator"
+    "defaultMessage": "Tagapamagitan"
   },
   "omorphia.component.badge.label.modrinth-team": {
     "defaultMessage": "Koponan ng Modrinth"
@@ -864,7 +864,7 @@
     "defaultMessage": "Sinusuri"
   },
   "omorphia.component.badge.label.unlisted": {
-    "defaultMessage": "Unlisted"
+    "defaultMessage": "Hindi nakalista"
   },
   "omorphia.component.badge.label.unsafe": {
     "defaultMessage": "Bumigo"
@@ -885,25 +885,25 @@
     "defaultMessage": "Cash App"
   },
   "payment-method.charity": {
-    "defaultMessage": "Charity"
+    "defaultMessage": "Kawanggawa"
   },
   "payment-method.charity-plural": {
-    "defaultMessage": "Charities"
+    "defaultMessage": "Mga Kawanggawa"
   },
   "payment-method.diners": {
     "defaultMessage": "Diners Club"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "Tuklasin"
   },
   "payment-method.eftpos": {
     "defaultMessage": "EFTPOS"
   },
   "payment-method.gift-card": {
-    "defaultMessage": "Gift card"
+    "defaultMessage": "Kard ng regalo"
   },
   "payment-method.gift-card-plural": {
-    "defaultMessage": "Gift cards"
+    "defaultMessage": "Mga gift card"
   },
   "payment-method.jcb": {
     "defaultMessage": "JCB"
@@ -924,13 +924,13 @@
     "defaultMessage": "Venmo"
   },
   "payment-method.virtual-visa": {
-    "defaultMessage": "Virtual Visa"
+    "defaultMessage": "Birtwal na Visa"
   },
   "payment-method.virtual-visa-plural": {
-    "defaultMessage": "Virtual Visas"
+    "defaultMessage": "Mga Virtual Visa"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "Bisa"
   },
   "project-card.date.published.tooltip": {
     "defaultMessage": "Inilathala {date}"
@@ -939,7 +939,7 @@
     "defaultMessage": "In-update {date}"
   },
   "project-card.environment.client": {
-    "defaultMessage": "Client"
+    "defaultMessage": "Kliyente"
   },
   "project-card.environment.client-and-server": {
     "defaultMessage": "Client at server"
@@ -948,7 +948,7 @@
     "defaultMessage": "Client o server"
   },
   "project-card.environment.server": {
-    "defaultMessage": "Server"
+    "defaultMessage": "Tagapaglingkod"
   },
   "project-type.all": {
     "defaultMessage": "Lahat"
@@ -1011,7 +1011,7 @@
     "defaultMessage": "{count, plural, one {Server} other {na Server}}"
   },
   "project-type.server.category": {
-    "defaultMessage": "Servers"
+    "defaultMessage": "Mga Server"
   },
   "project-type.server.lowercase": {
     "defaultMessage": "{count, plural, one {server} other {na server}}"
@@ -1047,7 +1047,7 @@
     "defaultMessage": "Pang-isahang laro lamang"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Edisyong Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Mga plataporma"
@@ -1344,7 +1344,7 @@
     "defaultMessage": "Taylandes"
   },
   "project.server.language.tl": {
-    "defaultMessage": "Filipino"
+    "defaultMessage": "Pilipino"
   },
   "project.server.language.tr": {
     "defaultMessage": "Turko"
@@ -1371,7 +1371,7 @@
     "defaultMessage": "Zulu"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} MS"
   },
   "project.server.region.asia": {
     "defaultMessage": "Asya"
@@ -1416,13 +1416,13 @@
     "defaultMessage": "Paglalarawan"
   },
   "project.settings.environment.title": {
-    "defaultMessage": "Environment"
+    "defaultMessage": "Kapaligiran"
   },
   "project.settings.gallery.title": {
     "defaultMessage": "Galeriya"
   },
   "project.settings.general.title": {
-    "defaultMessage": "General"
+    "defaultMessage": "Heneral"
   },
   "project.settings.license.title": {
     "defaultMessage": "Lisensiya"
@@ -1440,13 +1440,13 @@
     "defaultMessage": "Walang pahintulot"
   },
   "project.settings.server.title": {
-    "defaultMessage": "Server"
+    "defaultMessage": "Tagapaglingkod"
   },
   "project.settings.tags.title": {
     "defaultMessage": "Mga tag"
   },
   "project.settings.upload.title": {
-    "defaultMessage": "Upload"
+    "defaultMessage": "Mag-upload"
   },
   "project.settings.versions.title": {
     "defaultMessage": "Mga bersiyon"
@@ -1455,7 +1455,7 @@
     "defaultMessage": "Tingnan"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "Isang"
   },
   "project.versions.channel.beta.symbol": {
     "defaultMessage": "B"
@@ -1488,7 +1488,7 @@
     "defaultMessage": "Hindi kilala"
   },
   "project.visibility.unlisted": {
-    "defaultMessage": "Unlisted"
+    "defaultMessage": "Hindi nakalista"
   },
   "project.visibility.unlisted-by-staff": {
     "defaultMessage": "Pina-unlisted ng staff"
@@ -1527,13 +1527,13 @@
     "defaultMessage": "Magpakita nang higit pa"
   },
   "search.filter_type.environment": {
-    "defaultMessage": "Environment"
+    "defaultMessage": "Kapaligiran"
   },
   "search.filter_type.environment.client": {
-    "defaultMessage": "Client"
+    "defaultMessage": "Kliyente"
   },
   "search.filter_type.environment.server": {
-    "defaultMessage": "Server"
+    "defaultMessage": "Tagapaglingkod"
   },
   "search.filter_type.game_version": {
     "defaultMessage": "Berisyon ng laro"
@@ -1545,16 +1545,16 @@
     "defaultMessage": "Lisensiya"
   },
   "search.filter_type.license.open_source": {
-    "defaultMessage": "Open source"
+    "defaultMessage": "Bukas na pinagmulan"
   },
   "search.filter_type.mod_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Kargador"
   },
   "search.filter_type.modpack_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Kargador"
   },
   "search.filter_type.plugin_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Kargador"
   },
   "search.filter_type.plugin_platform": {
     "defaultMessage": "Plataporma"
@@ -1575,13 +1575,13 @@
     "defaultMessage": "Estado"
   },
   "search.filter_type.shader_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Kargador"
   },
   "search.server_content_type.modpack": {
-    "defaultMessage": "Modded"
+    "defaultMessage": "Binago"
   },
   "search.server_content_type.vanilla": {
-    "defaultMessage": "Vanilla"
+    "defaultMessage": "Banilya"
   },
   "servers.notice.dismissable": {
     "defaultMessage": "Maaaring maalis"
@@ -1659,7 +1659,7 @@
     "defaultMessage": "Maghanap ng wika..."
   },
   "settings.language.platform.app": {
-    "defaultMessage": "app"
+    "defaultMessage": "aplikasyon"
   },
   "settings.language.title": {
     "defaultMessage": "Wika"
@@ -1713,25 +1713,25 @@
     "defaultMessage": "Kapaligiran"
   },
   "tag.category.audio": {
-    "defaultMessage": "Audio"
+    "defaultMessage": "Tunog"
   },
   "tag.category.battle-royale": {
-    "defaultMessage": "Battle Royale"
+    "defaultMessage": "Labanan Royale"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Mga Digmaan sa Kama"
   },
   "tag.category.blocks": {
     "defaultMessage": "Bloke"
   },
   "tag.category.bloom": {
-    "defaultMessage": "Bloom"
+    "defaultMessage": "Namumulaklak"
   },
   "tag.category.bosses": {
     "defaultMessage": "Mga Boss"
   },
   "tag.category.cartoon": {
-    "defaultMessage": "Cartoon"
+    "defaultMessage": "Kartun"
   },
   "tag.category.challenging": {
     "defaultMessage": "Mapanghamon"
@@ -1749,7 +1749,7 @@
     "defaultMessage": "Mapagkumpetensiya"
   },
   "tag.category.core-shaders": {
-    "defaultMessage": "Core Shaders"
+    "defaultMessage": "Mga Core Shader"
   },
   "tag.category.creative-mode": {
     "defaultMessage": "Modong Kalikhaan"
@@ -1758,7 +1758,7 @@
     "defaultMessage": "Komunidad ng Tagagawa"
   },
   "tag.category.crossplay": {
-    "defaultMessage": "Crossplay"
+    "defaultMessage": "Paglalaro nang sabay-sabay"
   },
   "tag.category.cursed": {
     "defaultMessage": "Nakababagabag"
@@ -1794,7 +1794,7 @@
     "defaultMessage": "Yabong"
   },
   "tag.category.fonts": {
-    "defaultMessage": "Fonts"
+    "defaultMessage": "Mga Font"
   },
   "tag.category.food": {
     "defaultMessage": "Pagkain"
@@ -1803,7 +1803,7 @@
     "defaultMessage": "Mekaniks ng Laro"
   },
   "tag.category.gens": {
-    "defaultMessage": "Gens"
+    "defaultMessage": "Mga Heneral"
   },
   "tag.category.gui": {
     "defaultMessage": "GUI"
@@ -1836,7 +1836,7 @@
     "defaultMessage": "Magaan"
   },
   "tag.category.locale": {
-    "defaultMessage": "Locale"
+    "defaultMessage": "Lokal"
   },
   "tag.category.low": {
     "defaultMessage": "Mababa"
@@ -1854,22 +1854,22 @@
     "defaultMessage": "Katamtaman"
   },
   "tag.category.microgames": {
-    "defaultMessage": "Microgames"
+    "defaultMessage": "Mga Microgame"
   },
   "tag.category.minigame": {
     "defaultMessage": "Minigame"
   },
   "tag.category.minigames": {
-    "defaultMessage": "Minigames"
+    "defaultMessage": "Mga Minigame"
   },
   "tag.category.mmo": {
     "defaultMessage": "MMO"
   },
   "tag.category.mobs": {
-    "defaultMessage": "Mobs"
+    "defaultMessage": "Mga mandurumog"
   },
   "tag.category.modded": {
-    "defaultMessage": "Modded"
+    "defaultMessage": "Binago"
   },
   "tag.category.models": {
     "defaultMessage": "Modelo"
@@ -1884,7 +1884,7 @@
     "defaultMessage": "Modong Offline"
   },
   "tag.category.oneblock": {
-    "defaultMessage": "One Block"
+    "defaultMessage": "Isang Bloke"
   },
   "tag.category.op": {
     "defaultMessage": "OP"
@@ -1896,7 +1896,7 @@
     "defaultMessage": "Parkour"
   },
   "tag.category.path-tracing": {
-    "defaultMessage": "Path Tracing"
+    "defaultMessage": "Pagsubaybay sa Landas"
   },
   "tag.category.pbr": {
     "defaultMessage": "PBR"
@@ -1905,7 +1905,7 @@
     "defaultMessage": "Mga Personal na Mundo"
   },
   "tag.category.plots": {
-    "defaultMessage": "Plots"
+    "defaultMessage": "Mga Plot"
   },
   "tag.category.pokemon": {
     "defaultMessage": "Pokémon"
@@ -1935,13 +1935,13 @@
     "defaultMessage": "Makatotohanan"
   },
   "tag.category.recording-smp": {
-    "defaultMessage": "Recording SMP"
+    "defaultMessage": "Pagre-record ng SMP"
   },
   "tag.category.reflections": {
     "defaultMessage": "Repleksiyon"
   },
   "tag.category.roleplay": {
-    "defaultMessage": "Roleplay"
+    "defaultMessage": "Paglalaro"
   },
   "tag.category.rpg": {
     "defaultMessage": "RPG"
@@ -2022,10 +2022,10 @@
     "defaultMessage": "BungeeCord"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Kanbas"
   },
   "tag.loader.datapack": {
-    "defaultMessage": "Data Pack"
+    "defaultMessage": "Pakete ng Datos"
   },
   "tag.loader.fabric": {
     "defaultMessage": "Fabric"
@@ -2037,25 +2037,25 @@
     "defaultMessage": "Forge"
   },
   "tag.loader.geyser": {
-    "defaultMessage": "Geyser Extension"
+    "defaultMessage": "Ekstensyon ng Geyser"
   },
   "tag.loader.iris": {
     "defaultMessage": "Iris"
   },
   "tag.loader.java-agent": {
-    "defaultMessage": "Java Agent"
+    "defaultMessage": "Ahente ng Java"
   },
   "tag.loader.legacy-fabric": {
-    "defaultMessage": "Legacy Fabric"
+    "defaultMessage": "Pamana Fabric"
   },
   "tag.loader.liteloader": {
     "defaultMessage": "LiteLoader"
   },
   "tag.loader.minecraft": {
-    "defaultMessage": "Resource Pack"
+    "defaultMessage": "Pakete ng Mapagkukunan"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "ModLoader ni Risugami"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Modpack"
@@ -2073,7 +2073,7 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Papel"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2088,15 +2088,2859 @@
     "defaultMessage": "Spigot"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Espongha"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "Vanilla Shader"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Bilis"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Talon"
+  },
+  "action.no-permission": {
+    "defaultMessage": "Wala kang pahintulot."
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Kanselahin"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Kinilala"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Nabigo"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Naghihintay"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Pag-scan"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Nilaktawan"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Kinilala {done} ng {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Pag-scan {count, plural, one {# file} other {Mga file na #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Ang pagkakataong ito ay nakaugnay sa &quot;{path}&quot;. Makakaapekto rin ang mga pagbabago sa mga orihinal na file."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Ibinahaging instance"
+  },
+  "badge.release": {
+    "defaultMessage": "Paglabas"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "I-clear ang paghahanap"
+  },
+  "browse.filter-results": {
+    "defaultMessage": "I-filter ang mga resulta..."
+  },
+  "browse.no-results": {
+    "defaultMessage": "Walang nakitang resulta para sa iyong query!"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Wala pa rito"
+  },
+  "browse.offline": {
+    "defaultMessage": "Kasalukuyan kang offline. Kumonekta sa internet para mag-browse sa Modrinth!"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Walang koneksyon"
+  },
+  "browse.retry": {
+    "defaultMessage": "Subukan muli"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Hindi makumpleto ang paghahanap. Suriin ang iyong koneksyon o mga filter at subukang muli."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "Maghanap {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Piliin lahat ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Pagpili {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.aria-label": {
+    "defaultMessage": "Mga piling proyekto"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Itago ang mga napiling proyekto"
+  },
+  "browse.selected-projects-floating-bar.install": {
+    "defaultMessage": "I-install {count, plural, one {Proyekto ng #} other {Mga proyektong #}}"
+  },
+  "browse.selected-projects-floating-bar.selected-count": {
+    "defaultMessage": "{count, plural, one {Napili ang proyektong #} other {Mga napiling proyekto ng #}}"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Ipakita {count, plural, one {Piniling proyekto ng #} other {Mga piling proyekto ng #}}"
+  },
+  "browse.selected-projects-leave-modal.admonition-body": {
+    "defaultMessage": "Pinili mo {count, plural, one {Proyekto ng #} other {Mga proyektong #}} para i-install. I-install ang mga ito ngayon o bumalik nang hindi ini-install ang mga ito."
+  },
+  "browse.selected-projects-leave-modal.admonition-header": {
+    "defaultMessage": "Hindi pa naka-install ang mga piling proyekto"
+  },
+  "browse.selected-projects-leave-modal.discard": {
+    "defaultMessage": "Itapon"
+  },
+  "browse.selected-projects-leave-modal.header": {
+    "defaultMessage": "Hindi pa naka-install ang mga piling proyekto"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Petsa ng paglalathala"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Petsa ng pag-update"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Mga Download"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Na-publish ang unang paglabas"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Mga Tagasunod"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Nailathala ang pinakabagong release"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Mga Manlalaro"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Nagawa ang proyekto"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Binago ang proyekto"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Unang inilathala ang proyekto"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Kaugnayan"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Mga na-verify na pag-play"
+  },
+  "button.add-server-to-instance": {
+    "defaultMessage": "Magdagdag ng server sa instance"
+  },
+  "button.change-version": {
+    "defaultMessage": "Baguhin ang bersyon"
+  },
+  "button.collapse": {
+    "defaultMessage": "I-collapse"
+  },
+  "button.confirm": {
+    "defaultMessage": "Kumpirmahin"
+  },
+  "button.copy-filename": {
+    "defaultMessage": "Kopyahin ang pangalan ng file"
+  },
+  "button.copy-full-path": {
+    "defaultMessage": "Kopyahin ang buong landas"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "I-dismiss ang notification"
+  },
+  "button.expand": {
+    "defaultMessage": "Palawakin"
+  },
+  "button.hide-snapshots": {
+    "defaultMessage": "Itago ang mga snapshot"
+  },
+  "button.install": {
+    "defaultMessage": "I-install"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Buksan sa browser"
+  },
+  "button.open-in-folder": {
+    "defaultMessage": "Buksan sa folder"
+  },
+  "button.open-in-modrinth": {
+    "defaultMessage": "Buksan sa Modrinth"
+  },
+  "button.reinstall-modpack": {
+    "defaultMessage": "I-install muli ang modpack"
+  },
+  "button.remove": {
+    "defaultMessage": "Alisin"
+  },
+  "button.repairing": {
+    "defaultMessage": "Nagkukumpuni..."
+  },
+  "button.show-all-versions": {
+    "defaultMessage": "Ipakita ang lahat ng bersyon"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Lumipat sa bersyon"
+  },
+  "button.switch-version": {
+    "defaultMessage": "Palitan ang bersyon"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Tagapili ng kulay"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Mga kulay ng pangkulay"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Itim"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Asul"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Kayumanggi"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Cyan"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Kulay abo"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Berde"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Banayad na asul"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Banayad na kulay abo"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Dayap"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Magenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Kahel"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Rosas"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Lila"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Pula"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Puti"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Dilaw"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Kulay heksagonal"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Kulay"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Pumili ng kulay"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Kamakailang ginamit"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Saturation at liwanag"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Saturasyon {saturation}%, liwanag {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "I-collapse"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Palawakin"
+  },
+  "console.action.share": {
+    "defaultMessage": "Ibahagi"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Hindi pinagana ang input ng command"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Magpadala ng utos"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Hindi tumatakbo ang server"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Konteksto ng pag-crash sa pag-export"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "I-clean-install ang kasalukuyang AMD graphics driver at subukang muli nang walang graphics overlays."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Nag-crash ang AMD graphics driver"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Alisin o palitan ang mga Fabric Mod na nakapangalan sa error na Connector ng mga alternatibong tugma sa Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Natagpuang hindi tugma ang Sinytra Connector sa Fabric Mods"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Alisin at muling i-install ang file na nakapangalan sa ebidensya mula sa isang mapagkakatiwalaang pinagmulan."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Nabigo ang pag-verify ng lagda sa isang garapon"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "I-update o pansamantalang alisin ang Mod na natukoy ng ebidensya ng Fabric loader."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Natukoy ng Fabric ang isang partikular na pagkabigo sa Mod"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "I-update, kumpunihin, o pansamantalang alisin ang Mod na natukoy ng ebidensya at katugmang garapon."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Isang partikular na Mod ang nagdulot ng pag-crash"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Maglaan ng libreng espasyo sa drive na naglalaman ng instance, pagkatapos ay subukang muli ang paglulunsad o pag-install."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Naubusan ng libreng espasyo ang disk"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Magtago lamang ng isang tugmang bersyon ng bawat Mod sa folder ng mods."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Naka-install na ang mga Duplicate na Mod"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Alisin ang nakuha na direktoryo mula sa folder ng mods at i-install ang orihinal na jar file."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Natagpuan ang isang nakuha na Mod"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Ilapat ang mga pagbabago sa dependency na nakalista sa ebidensya bago muling ilunsad."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Nakahanap ang Fabric ng hindi tugmang Mod o nawawalang dependency"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Suriin ang ebidensya sa ibaba at ang mga Mod na naitugma mula sa lokal na instance."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Hindi kilalang diagnosis: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Isara ang program na nakapangalan sa ebidensya, kabilang ang iba pang mga launcher, backup tool, o antivirus scan, pagkatapos ay subukan muli."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Ang isa pang proseso ay ang paggamit ng kinakailangang file"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Suriin ang ebidensya ng pagkabigo ng Forge at subukan ang pinangalanang Mod nang walang mga kamakailang pagbabago."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Nag-ulat ang Forge ng error sa laro"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Ayusin o muling i-install ang Forge loader para sa pagkakataong ito."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Hindi kumpleto ang pag-install ng Forge"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Gamitin ang bersyong Java na inaasahan sa paglabas na ito ng Forge o ang update na Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Hindi tugma ang bersyong Forge na ito sa napiling oras ng pagpapatakbo ng Java."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Sundin ang mga detalye ng compatibility sa ebidensya at i-update, alisin, o palitan ang mga magkasalungat na Mod."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Hindi tugma ang mga naka-install na Mod"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Mag-install ng kasalukuyang Intel graphics driver o patakbuhin ang Minecraft sa isa pang available na GPU."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Nag-crash ang Intel graphics driver"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Piliin ang Java 11 o mag-install ng Mod build na tugma sa napiling bersyon ng Java."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Ang isang Mod ay nangangailangan ng Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "I-install at pumili ng 64-bit na Java runtime, pagkatapos ay subukang muli ang paglulunsad."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "Hindi kayang ilaan ng 32-bit Java runtime ang hiniling na memorya"
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Gumamit ng tugmang Java runtime o mag-install ng build ng naiulat na mod para sa bersyong Java na ito."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Ang isang mod ay nangangailangan ng ibang bersyon ng Java"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Piliin ang pangunahing bersyon ng Java na inaasahan ng bersyong ito ng Minecraft at mod-loader."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Masyadong bago ang Java runtime para sa pagkakataong ito."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Pumili ng karaniwang oras ng pagpapatakbo ng HotSpot Java para sa bersyong Minecraft na ito."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Isang JDK runtime ang napili sa halip na isang JRE"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Alisin ang naiulat na custom na JVM argument, pagkatapos ay ilunsad muli ang instance."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Mga hindi wastong argumento ng JVM"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Suriin ang ebidensya at ang mga kaugnay na bersyon ng Minecraft, loader, Java, graphics, o Mod bago baguhin ang instance."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "May nakitang kilalang crash signature"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "I-disable ang resource pack o gumamit ng bersyong may mas mababang resolution."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Masyadong malaki ang aktibong resource pack para sa graphics configuration."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Ilunsad muli at iwasang hawakan ang manual debug-crash key combination."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Na-trigger ang shortcut sa pag-crash ng debug"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Katugmang Mod: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "I-install ang kinakailangang bersyon ng dependency o gumamit ng Mod build na tumutugma sa bersyong Minecraft na ito."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Nawawala o hindi sinusuportahan ang isang Mod dependency"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "I-install ang bersyong Embeddium na kinakailangan ng Oculus para sa bersyong Minecraft at Forge na ito."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Kinakailangan ng Oculus ang Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "I-install ang bersyong Indium na tugma sa naka-install na bersyong Fabric Loader at Sodium."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Ang isang Mod ay nangangailangan ng Indium"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Ayusin ang instalasyon ng mod loader at tiyaking ang bawat mod ay naka-target sa naka-install na loader."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Nawawala ang mixin bootstrap"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "I-update o alisin ang katugmang Mod at tiyaking tugma ang mga bersyon nito ng Minecraft at loader."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Nabigong mailapat ang isang Mod Mixin"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "I-back up at tanggalin ang pinangalanang configuration file para ma-regenerate ito ng Mod."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Hindi mabasa ang isang file ng pagsasaayos ng Mod"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Palitan ang pangalan o muling i-install ang Mod jar gamit ang isang simpleng filename na may titik na Latin."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Ang isang Mod filename ay naglalaman ng mga hindi sinusuportahang karakter"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Alisin ang mga hindi nagamit na Mod o hatiin ang instalasyon sa mas maliliit na compatible na profile."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Masyadong maraming Mod ang lumampas sa limitasyon ng ID"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "I-update ang pinangalanang Mod at i-verify na naka-install na ang lahat ng kinakailangang dependency nito."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Nabigong mag-initialize ang isang Mod"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Ayusin ang instalasyon ng loader at i-verify na ang mga nakalistang Mod file ay tumutugma sa bersyon ng larong ito."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Nag-ulat ng pagkabigo ang Mod loader"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Ayusin ang instalasyon ng loader at sundin ang mensahe ng pagkabigo na ipinapakita sa ebidensya."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Nabigo ang Mod loader bago matukoy ang isang Mod file"
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Ayusin ang instance upang ang profile ng bersyon nito ay maglaman lamang ng isang instalasyon ng Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Ang profile ng bersyon ay naglalaman ng maraming bersyon ng Forge"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "I-backup ang config folder, tanggalin ang napinsalang configuration, at hayaang buuin ito muli ng Mod."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "Hindi mabasa ng NightConfig ang isang configuration file"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "I-clean-install ang kasalukuyang NVIDIA graphics driver at subukang muli nang walang graphics overlays."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Nag-crash ang NVIDIA graphics driver"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "I-install ang graphics driver mula sa tagagawa ng GPU at tiyaking ginagamit ng Minecraft ang nilalayong GPU."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "Hindi sinusuportahan ng aktibong graphics driver ang OpenGL"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Pumili ng HotSpot-based Java runtime gaya ng Eclipse Temurin o ang naka-bundle na Minecraft runtime."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Hindi tugma ang napiling OpenJ9 runtime"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Mag-install ng compatible na OptiFine build o tanggalin ang OptiFine at ang magkasalungat na shader Mod."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "Ang OptiFine ay sumasalungat sa naka-install na loader o Mod"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Alisin ang OptiFine o mag-install ng build na tugma sa bersyong ito ng Minecraft at Forge."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "Pinigilan ng OptiFine ang paglo-load ng mundo"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Dagdagan ang alokasyon ng memorya ng instance o alisin ang mga mod at resource pack na maraming memorya."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Naubusan ng memorya ang Minecraft"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "I-update o muling i-install ang graphics driver at i-disable ang magkasalungat na overlay bago subukan muli."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Hindi makapagtakda ng format ng pixel ang graphics driver"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "I-disable ang aktibong shader at mga resource pack, pagkatapos ay isa-isang paganahin ang mga ito."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Isang shader o resource pack ang nag-trigger ng error sa graphics"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Alisin ang hiwalay na Shaders Mod dahil nagbibigay na ang OptiFine ng suporta para sa shader."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Ang Shaders Mod at OptiFine ay sabay na naka-install"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Subukang muli nang isang beses, pagkatapos ay i-verify ang Java, ang instalasyon ng loader, at ang output ng launcher para sa isang naunang error."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Tumigil ang laro bago pa man makagawa ng kapaki-pakinabang na talaan"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Gumamit ng world backup o world editor para alisin ang block sa mga coordinate sa evidence."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Isang partikular na bloke ang naging sanhi ng pag-crash"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Gumamit ng world backup o world editor para alisin ang entity sa mga coordinate sa evidence."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Isang partikular na entidad ang nagdulot ng pag-crash"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "I-update o pansamantalang alisin ang katugmang Mod, pagkatapos ay subukan muli ang instance."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Ang stack trace ay nakaturo sa isang naka-install na Mod"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "I-update o pansamantalang alisin ang mga pinaghihinalaang at lokal na tugmang Mod, pagkatapos ay subukan muli."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Pinaghihinalaan ng ulat ng pag-crash ang isa o higit pang Mod"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Resulta ng lokal na diagnosis ng #} other {Mga resulta ng lokal na diagnosis ng #}} mula sa {sources, plural, one {Kaugnay na file ng #} other {Mga kaugnay na file ng #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Idinagdag"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Binago"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Inalis"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} idinagdag, {removed} tinanggal, {modified} binago"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Binago ang mga mod file simula noong huling matagumpay na paglulunsad"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Natukoy ang problema sa #} other {Natukoy ang mga problema sa #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Mga kaugnay na kaganapan sa aplikasyon ng Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Hindi na maaaring i-undo ang pagbura sa log file na ito. Sigurado ka bang gusto mong magpatuloy?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Hindi na ito maibabalik"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Burahin ang log file"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "I-click ang buton na I-play para simulang makatanggap ng mga live log."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Wala pang mga log"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Pindutin ang start button para simulan ang server!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Maligayang pagdating sa iyong Modrinth server!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Mali"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Impormasyon"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Babala"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Mag-scroll pababa"
+  },
+  "console.log.export": {
+    "defaultMessage": "I-save ang kumpletong talaan"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "I-toggle ang line wrapping"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Balot"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Nabigong burahin ang log file"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Nabigong ibahagi ang mga log"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Masyadong malaki ang log, kaya ang huling 9 MB lang ang na-upload."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Hindi kilalang error."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Mga talaan ng paghahanap"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Mga Log ng Pagbabahagi"
+  },
+  "content-type.content.lowercase": {
+    "defaultMessage": "nilalaman"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {bagay} other {mga bagay}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "I-update lahat"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Pagdepende"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Naka-install na ang mod na ito {count, number} beses."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Hardcore mode"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Hindi pa nalalaro"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Naulilang pagdepende"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Kinakailangan ang manu-manong pag-download"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Bumalik sa {fileName}"
+  },
+  "content.card.select-project": {
+    "defaultMessage": "Piliin {project}"
+  },
+  "content.confirm-bulk-update.admonition-header": {
+    "defaultMessage": "Babala sa pag-update"
+  },
+  "content.confirm-bulk-update.header": {
+    "defaultMessage": "I-update ang mga proyekto"
+  },
+  "content.confirm-bulk-update.update-button": {
+    "defaultMessage": "I-update {count, plural, one {Proyekto ng #} other {Mga proyektong #}}"
+  },
+  "content.confirm-deletion.admonition-body": {
+    "defaultMessage": "Pagbubura {contentType, select, mod {isang mod} resourcepack {isang pakete ng mapagkukunan} shader {isang shader} datapack {isang pakete ng datos} other {nilalaman}} ay maaaring permanenteng makaapekto sa iyong mundo at maaaring magdulot ng nawawalang nilalaman o mga hindi inaasahang isyu kapag nag-load itong muli."
+  },
+  "content.confirm-deletion.admonition-header": {
+    "defaultMessage": "Babala sa pagbura"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Burahin {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Hindi mabura ang napiling nilalaman. Subukan muli."
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "Burahin {itemType}"
+  },
+  "content.confirm-modpack-update.admonition-header": {
+    "defaultMessage": "{action, select, downgrade {Pagbaba ng antas} other {I-update}} babala"
+  },
+  "content.confirm-modpack-update.confirm-button": {
+    "defaultMessage": "{action, select, downgrade {Pagbaba ng antas} other {I-update}} modpack"
+  },
+  "content.confirm-modpack-update.header": {
+    "defaultMessage": "{action, select, downgrade {Pagbaba ng antas} other {I-update}} modpack"
+  },
+  "content.confirm-unlink.admonition-body": {
+    "defaultMessage": "Ang mga mod at nilalaman ay pagsasamahin sa kung ano ang idinagdag mo sa ibabaw ng modpack, at hindi na ito makakatanggap ng mga update."
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Kinakailangan ng ibang nilalaman ang nilalamang ito"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Naapektuhan {count, plural, one {proyekto} other {mga proyekto}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Ang ilang piling proyekto ay naka-install bilang mga dependency. Ang pagbura sa mga ito ay maaaring makasira sa iyong {context} o pigilan ang wastong paglo-load ng dependent na nilalaman."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "pagkakataon"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "tagapagsilbi"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Burahin pa rin"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Hindi mabura ang napiling nilalaman at mga dependency. Subukang muli."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Burahin {count, number} {itemType} kahit papaano"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Pagbubura"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Huwag paganahin ang mga dependent pagkatapos tanggalin"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Maaaring hindi mag-load ang dependent content o maaaring mag-disable ito nang kusa"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Iyong {context} maaaring mag-crash, tumangging magsimula, o kumilos nang hindi inaasahan"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Babala sa pagiging dependent"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} ay naka-install bilang isang dependency. Ang pagbura nito ay maaaring makasira sa iyong {context} o pigilan ang wastong paglo-load ng dependent na nilalaman."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Ano ang mangyayari?"
+  },
+  "content.diff-modal.added-count": {
+    "defaultMessage": "{count} idinagdag"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} tinanggal"
+  },
+  "content.diff-modal.unknown-content-body": {
+    "defaultMessage": "Hindi masuri ang ilang nilalaman sa iyong server at maaaring maapektuhan ng pagbabagong ito."
+  },
+  "content.diff-modal.updated-count": {
+    "defaultMessage": "{count} na-update"
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "May kapansanan"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Mga Duplikado"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "Pinagana"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "May update na"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "May-akda"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "I-clear"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Kapaligiran"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Kliyente"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Kliyente at server"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Tagapaglingkod"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Singleplayer"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Mga panlabas na file"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Panlabas na file"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Proyekto sa online"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Pinagmulan ng pag-install"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Kargador"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Iba pa"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Pindutin nang matagal para i-reset ang mga filter"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Bukas na pinagmulan"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Saradong pinagmulan"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Bukas na pinagmulan"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Pagmamay-ari ng nilalaman"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Natuklasan sa lokal"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Pinamamahalaan ang pakete"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Idinagdag ang gumagamit"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Maghanap..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Piliin lahat"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planeta Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Salain"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Salain ({count, number} aktibo)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Hindi Kilala"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "Mag-browse ng nilalaman"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Hindi ma-disable ang dependent content. Subukang tapusin ang pagbura."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} pagtutugma · Lahat ng kopya: {updates} mga update · {disabled} may kapansanan · {missing} nawawala · {installing} isinasagawa"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "Mag-browse o mag-upload {contentType} para makapagsimula"
+  },
+  "content.page-layout.empty.no-content-installed": {
+    "defaultMessage": "Walang naka-install na nilalaman"
+  },
+  "content.page-layout.failed-to-load": {
+    "defaultMessage": "Nabigong i-load ang nilalaman"
+  },
+  "content.page-layout.no-content-found": {
+    "defaultMessage": "Walang natagpuang nilalaman."
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "I-pin ang kasalukuyang view"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "I-reset ang view"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Mag-scroll pataas"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Maghanap {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "Mga pangalan ng file"
+  },
+  "content.page-layout.share.project-names": {
+    "defaultMessage": "Mga pangalan ng proyekto"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Pangalan ng file na AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Pangalan ng file na ZA"
+  },
+  "content.page-layout.sort.label": {
+    "defaultMessage": "Ayusin ayon sa {mode}"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Pangalan ng proyekto: AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Pangalan ng proyekto ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "I-unpin ang kasalukuyang view"
+  },
+  "content.page-layout.update-all": {
+    "defaultMessage": "I-update lahat"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Suriin ang mga update para sa lahat {count, number} mga kopya"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Tingnan ang mga dependency"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Tingnan ang mga opsyon"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Pagbubura {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Pagbubura {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "Pagbubura {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "Pag-disable {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Pag-disable {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "Pag-disable {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Pagpapagana {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Pagpapagana {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "Pagpapagana {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "Ina-update {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Ina-update {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "Ina-update {contentType}..."
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} napili"
+  },
+  "content.selection-bar.selected-count-simple": {
+    "defaultMessage": "{count, number} napili"
+  },
+  "creation-flow.button.create-instance": {
+    "defaultMessage": "Gumawa ng instance"
+  },
+  "creation-flow.button.create-world": {
+    "defaultMessage": "Lumikha ng mundo"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "I-import {count, plural, one {# instance} other {Mga pagkakataon ng #}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Sinusuri ang pagiging tugma..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Nabigong i-verify {loader} pagkakatugma."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Pipiliin ang isang tugmang bersyon bago i-download."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Mga karagdagang loader"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Nabigong i-verify ang compatibility ng OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "Kinakailangan ng OptiFine ang OptiFabric, ngunit walang available na tugmang bersyon."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Hindi sinusuportahan ng napiling mod loader ang bersyong ito ng laro."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Pumili ng bersyon ng laro para masuri ang compatibility."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Walang tugma {loader} May bersyon na magagamit para sa bersyon ng larong ito."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "Numero ng pagbuo"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "Pumili ng numero ng pagbuo"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "Hanapin ang numero ng pagbuo..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "Pangkarga ng nilalaman"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Direktoryo ng laro"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Direktoryo ng Axolotl"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Mga April Fool"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Sinauna"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Paglabas"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Snapshot"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Nabigong i-load ang mga bersyon ng laro"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Walang bersyon ng laro ang sumusuporta sa loader na ito"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "Pumili ng bersyon ng laro"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "Hanapin ang bersyon ng laro..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "Icon ng pag-alis"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "Icon ng pagpili"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "Pinakabago"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "Kuwadra"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "Bersyon ng Mod Loader"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "Pumili ng bersyon ng loader"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "Hanapin ang bersyon ng loader..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Nabigong i-verify ang compatibility ng loader"
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "Mod Loader"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Walang magagamit na mga ganitong bersyon"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Hindi sinusuportahan ng loader na ito ang napiling bersyon ng laro"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "Ilagay ang pangalan ng instance"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "Walang magagamit na mga bersyon"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "I-install: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "I-drag at i-drop ang mga launcher folder, modpack file, o .minecraft folder para mag-import ng instance sa isang click lang"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Pumili ng file na ia-import"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Mag-import ng modpack file o launcher archive"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Pumili ng folder na ia-import"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Mag-import ng folder ng launcher o folder na .minecraft"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "Ang isang instance ay isang Minecraft setup na may partikular na loader, bersyon, at mga mod."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Magsimula sa simula sa pamamagitan ng pagpili ng loader at bersyon ng laro."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "Pasadyang pag-setup"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "Mag-import ng isang instance mula sa Prism, CurseForge, o katulad."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "Mag-import ng instance"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Mag-browse ng mga modpack sa Modrinth o mag-import ng isa mula sa isang file."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "I-install ang modpack"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Klasikong Minecraft na walang mga mod o plugin."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "Vanilla Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "Pumili ng uri ng pag-install"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Pumili ng uri ng instance"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Pumili ng uri ng mundo"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Pumili ng modpack"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "Gumawa ng instance"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "Lumikha ng mundo"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Mag-import ng instance"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Pakete ng Datos"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Mag-install ng data pack para sa isang save"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "I-scan ang isang .minecraft folder para gumawa ng mga instance"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL Launcher"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Halimbawa"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Mag-import ng mga Minecraft instance mula sa ibang launcher"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Tagalunsad"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Modo"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Mag-install ng mod JAR sa isang Minecraft instance"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Gumawa ng bagong instance mula sa isang modpack"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Pakete ng Mapagkukunan"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Mag-install ng resource pack sa isang instance"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Eskematiko"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Mag-import ng Litematic schematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Pakete ng Shader"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Mag-install ng shader pack sa isang instance"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Pag-save sa Mundo"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Mag-import ng world save sa isang instance"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Kanselahin"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Ano ang maaari kong ihulog?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Oo, magdagdag ng folder"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Hindi, mag-import ng mga instance"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Mukhang isang .minecraft folder ito. Gusto mo ba itong idagdag nang direkta sa launcher?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Idagdag ang folder na .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "I-import ito bilang ibang bagay"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Ano ang gusto mong i-import dito?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Kanselahin"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Gumawa ng bagong instance..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "I-install"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Walang nakitang mga pagkakataon ng laro"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Mga pagkakataon sa paghahanap..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "I-install {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Mag-import ng mga instance"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Kanselahin"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Alisin sa pagkakapili ang Lahat"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "I-import ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Walang nakitang mga pagkakataon ng laro"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Piliin Lahat"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} napili"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Na-scan {count} mga pagkakataon sa {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Mag-import ng mga instance mula sa {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Kanselahin"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Kumpirmahin"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Tinukoy ng gumagamit"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Kadalasan ay hindi mo ito dapat i-customize, maliban na lang kung sigurado kang mali ang pagkakatukoy nito."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Tinutukoy..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Hindi magagamit ang pagtatantya ng pag-download. Maaari ka pa ring mag-import."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Bersyon ng laro"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Landas ng bersyon"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Landas ng pag-import"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Halimbawa"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Lumipat sa {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Pinakabago"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Kargador"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Hindi nakilala ang loader. Maaaring hindi maayos na naglo-load ang mga mod."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Bersyon ng pagkarga"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Hindi nakita ang bersyon ng loader. Gagamitin ang isang pasadyang bersyon."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Nawawala"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Walang magagamit na landas sa pag-import"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Susunod"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Hindi magagamit"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Nabigo ang pagtatantya ng pag-import"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "I-reset ang mga pagbabago"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Subukan muli"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Ugat"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Root ng oras ng pagpapatakbo"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Maghanap ng mga bersyon ng laro"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Maghanap ng mga bersyon ng loader"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Pumili ng bersyon ng laro"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Pumili ng instance"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Pumili ng bersyon ng loader"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Laktawan ang pagkakataong ito"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Tantyahin"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Cache"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotl cache"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} mga file"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Muling paggamit"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Lokal na muling paggamit"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Ilipat"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Kailangang lumipat"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "I-download"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Kailangang i-download"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Pag-import {n} mga pagkakataon"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Hindi kinikilala"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "Permanenteng bilang"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "Hindi Kilala"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "May pagpapatungkol"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "May pagpapatungkol at pinagmulan"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "Buod ng pagkuha"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "I-overwrite"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "Ipapatong-patong<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "Mahigit 100 file ang mapapatungan kung magpapatuloy ka sa pag-extract; narito ang ilan sa mga ito."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Ang mga sumusunod {count} May mga file na nasa server mo na, at mapapatungan ito kung magpapatuloy ka sa pag-extract."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} napapatungan"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "Mapapatungan ang mga file"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "Gumawa {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "Gumawa ng isang {type}"
+  },
+  "files.create-modal.placeholder-directory": {
+    "defaultMessage": "hal. aking-folder"
+  },
+  "files.create-modal.placeholder-file": {
+    "defaultMessage": "hal. config.yml"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Magtanggal ng maraming item"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Ang mga napiling aytem ay permanenteng mabubura. Hindi na maaaring bawiin ang aksyon na ito."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Pagbubura {count} mga bagay"
+  },
+  "files.delete-modal.deleting-name": {
+    "defaultMessage": "Tinatanggal ang &quot;{name}\""
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "Burahin ang file"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Binabago mo ang mga file sa isang nakabahaging instance na naka-link sa &quot;{path}&quot;. Makakaapekto ang mga pagbabago sa orihinal na halimbawa."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Ibinahaging instance"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "Permanenteng buburahin ang file na ito. Hindi na maaaring bawiin ang aksyon na ito."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Permanenteng mabubura ang folder na ito at lahat ng nilalaman nito. Hindi na maaaring bawiin ang aksyon na ito."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Hindi magagamit ang code editor"
+  },
+  "files.editor.failed-to-open-text": {
+    "defaultMessage": "Hindi ma-load ang mga nilalaman ng file."
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "Nabigong buksan ang file"
+  },
+  "files.editor.failed-to-share-text": {
+    "defaultMessage": "Hindi maibahagi ang log file."
+  },
+  "files.editor.failed-to-share-title": {
+    "defaultMessage": "Nabigong ibahagi ang file"
+  },
+  "files.editor.file-saved-text": {
+    "defaultMessage": "Na-save na ang iyong file."
+  },
+  "files.editor.file-saved-title": {
+    "defaultMessage": "Na-save ang file"
+  },
+  "files.editor.log-url-copied-text": {
+    "defaultMessage": "Nakopya na ang URL ng iyong log file sa iyong clipboard."
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "Nakopya ang URL ng log"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "Hindi ma-save ang file."
+  },
+  "files.editor.save-failed-title": {
+    "defaultMessage": "Nabigo ang pag-save"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Masyadong malaki ang log file, kaya ang huling 9 MB lang ang na-upload."
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "Masyadong malaki ang larawan para matingnan (maximum {maxDimension}x{maxDimension} mga pixel)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "Hindi wasto o walang laman na file ng larawan."
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "Nabigong i-load ang larawan"
+  },
+  "files.image_viewer.reset_zoom": {
+    "defaultMessage": "I-reset ang pag-zoom"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "Tiningnan ang larawan"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "mga file"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "folder"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "mga folder"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "Nabigo ang dry run"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "Walang mga file o folder."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "Walang laman ang folder na ito"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "Maaaring wala ang folder."
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "Hindi ma-load ang mga file"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "Nagsimula na ang pagkuha"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Walang mga file na tumutugma sa view na ito"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} napili"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "Mayroon kang mga hindi pa nase-save na pagbabago."
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "Kasalukuyang lokasyon"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "Landas ng destinasyon"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "hal. /aking-folder"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "Ilipat {type}"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "Pag-navigate sa breadcrumb"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "Gumawa ng bago..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "Pag-navigate sa file"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "Bagong folder"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "Maghanap ng mga file"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Talaan ng pagbabahagi"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "Palitan ang pangalan {name}"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {Aytem na #} other {Mga item na #}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Folder ng magulang"
+  },
+  "files.select-view": {
+    "defaultMessage": "Piliin ang lahat ng file sa view na ito"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "Mayroon kang mga hindi pa nase-save na pagbabago na mawawala kung aalis ka. Gusto mo bang i-save bago umalis?"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "Mga hindi na-save na pagbabago"
+  },
+  "files.validation.name-invalid-directory": {
+    "defaultMessage": "Dapat maglaman lamang ang pangalan ng mga alphanumeric character, gitling, underscore, tuldok, o espasyo."
+  },
+  "files.validation.name-invalid-file": {
+    "defaultMessage": "Dapat maglaman lamang ang pangalan ng mga alphanumeric character, gitling, underscore, tuldok, o espasyo."
+  },
+  "files.validation.name-required": {
+    "defaultMessage": "Kinakailangan ang pangalan."
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {# byte} other {Mga byte ng #}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} KiB"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} MiB"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} GiB"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} TiB"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Higit pang mga kategorya ng CurseForge"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Animated na preview ng resulta"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Gamitin ang larawan"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Ratio ng aspeto"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Awtomatikong i-compress"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Hindi mabuksan ang larawang ito. Pumili ng ibang larawan."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "I-drag ang larawan upang ilipat ito sa ibang posisyon."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Hindi malikha ang na-crop na larawan. Subukan muli."
+  },
+  "image-crop.help": {
+    "defaultMessage": "I-drag ang larawan upang ilipat ito sa ibang posisyon. Mag-scroll sa workspace o gamitin ang zoom control upang mag-zoom."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Panatilihing orihinal"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Naglo-load ng larawan…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Ang pinagmulan ay {size} MB; ang karaniwang limitasyon ay {limit} MB. Ang pagpapatuloy ay maaaring gumamit ng maraming memorya."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Ang pagpapanatili ng orihinal ay nagpapanatili sa resolution at frame rate ng pinagmulan; ang animation ay maaaring gumamit ng mas maraming memory at CPU."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Ang imahe ay {width} × {height} mga pixel; ang karaniwang limitasyon ay {limit} megapixels. Ang pagpapatuloy ay maaaring gumamit ng maraming memorya."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Mas malaki ang file na ito kaysa sa karaniwang limitasyon"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Preview ng resulta"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Na-crop na preview ng resulta, {width} ni {height} mga pixel"
+  },
+  "image-crop.title": {
+    "defaultMessage": "I-crop ang larawan"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Masyadong malaki ang larawang ito para i-crop."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "I-crop ang workspace"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Mag-zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Mag-zoom {percent}%, {width} × {height} mga pixel"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Isara"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "I-edit"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Kulay"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "I-reset ang pag-crop"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Burahin ang napiling anotasyon"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Lugar"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Elemento"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Mode ng pambura"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Mga kagamitan sa pag-edit ng imahe"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Mas maraming opsyon sa pag-save"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "I-overwrite"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Gawing muli"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "I-save ang kopya"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "I-save ang larawan"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Sukat"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Palaso"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Sensor"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "I-crop"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellipse"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Pambura"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "I-highlight"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Panulat"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Parihaba"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Piliin"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Teksto"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "I-undo"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Lapad"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Pagkasyahin"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Pagkasyahin sa workspace"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Mag-zoom in"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Mag-zoom out"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Susunod na larawan"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Nakaraang larawan"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "Bersyon ng paghahanap..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "Pumili ng bersyon"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "Pumili ng bersyon ng laro"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "Piliin {loader} bersyon"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "Pumili ng plataporma"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "Pagbabago sa {gameVersion} babaguhin ang sumusunod na nilalaman sa iyong server."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "Suriin ang mga pagbabago sa nilalaman"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "I-edit ang pag-install"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "Hindi namin inirerekomenda ang pag-edit ng iyong mga setting sa pag-install pagkatapos i-install ang nilalaman. Kung gusto mong i-edit ang mga ito, mag-ingat dahil maaaring magdulot ito ng mga problema."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "Hindi namin inirerekomenda ang pag-edit ng mga setting ng iyong pag-install pagkatapos mag-install ng nilalaman. Kung gusto mong i-edit ang mga ito, i-reset ang iyong server."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "Nakakasira ang pagpapalit ng mga loader"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Naka-link {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "modpack"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "proyekto ng server"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} bersyon"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Nabigong i-load ang mga bersyon ng loader"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Hindi sinusuportahan ng loader na ito ang napiling bersyon ng laro"
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "Kakailanganin mong i-reset ang iyong server upang lumipat ng loader."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Ang muling pag-install ng modpack ay nagre-reset ng {type} ibalik ang nilalaman sa orihinal nitong estado, at aalisin ang anumang mga mod o nilalamang iyong idinagdag."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "I-install muli ang modpack"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "Muling pag-install ng modpack"
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "Instance ng pagkukumpuni"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "Muling ini-install ang loader at mga dependency ng Minecraft nang hindi binubura ang iyong nilalaman. Maaaring malutas nito ang mga isyu kung hindi nagsisimula nang tama ang iyong server."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "Pag-aayos ng server"
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "Hanapin ang bersyon ng laro..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "pagkakataon"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "mga halimbawa"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "tagapagsilbi"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "server"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Ang permanenteng pag-unlink ay magdidiskonekta nito {type} mula sa {projectType} proyekto, na nagbibigay-daan sa iyong baguhin ang loader at bersyon ng Minecraft, ngunit hindi ka makakatanggap ng mga update sa hinaharap."
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "Bine-verify..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "Ang muling pag-install ay magre-reset sa lahat ng naka-install o binagong nilalaman sa kung ano ang ibinibigay ng modpack, na aalisin ang anumang mga mod o nilalaman na iyong idinagdag sa ibabaw ng orihinal na pag-install."
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "Babala sa muling pag-install"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "I-install muli ang modpack"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "I-install muli ang modpack"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Ang pag-aayos ay muling magmumula sa loader at mga dependency ng Minecraft nang hindi binubura ang iyong nilalaman. Maaaring malutas nito ang mga isyu kung hindi ilulunsad ang iyong laro dahil sa mga error na nauugnay sa launcher."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Ang pag-aayos ay muling magmumula sa loader at mga dependency ng Minecraft nang hindi binubura ang iyong nilalaman. Maaaring malutas nito ang mga isyu kung hindi nagsisimula nang tama ang iyong server."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "Pagkukumpuni {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "pagkakataon"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "tagapagsilbi"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Naglo-load ang editor..."
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "Umiiral na instance"
+  },
+  "instances.content-install.game-version-placeholder": {
+    "defaultMessage": "Pumili ng bersyon ng laro"
+  },
+  "instances.content-install.header": {
+    "defaultMessage": "I-install ang proyekto"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Gumagamit ang instance na ito ng ibang loader o bersyon ng laro kaysa sa sinusuportahan ng proyektong ito."
+  },
+  "instances.content-install.installed-badge": {
+    "defaultMessage": "Naka-install na"
+  },
+  "instances.content-install.instance-type": {
+    "defaultMessage": "Uri ng instance"
+  },
+  "instances.content-install.name-placeholder": {
+    "defaultMessage": "Ilagay ang pangalan ng instance"
+  },
+  "instances.content-install.new-tab": {
+    "defaultMessage": "Bagong pagkakataon"
+  },
+  "instances.content-install.remove-icon": {
+    "defaultMessage": "Icon ng pag-alis"
+  },
+  "instances.content-install.search-placeholder": {
+    "defaultMessage": "Maghanap ng instance"
+  },
+  "instances.content-install.select-icon": {
+    "defaultMessage": "Icon ng pagpili"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "Mag-downgrade sa {version}"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "Lumipat ng bersyon ng modpack"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Ang bersyong ito ay hindi minarkahan bilang tugma sa instance na ito. Ang mga dependency ay hindi awtomatikong mai-install."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "Pumili ng bersyon"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} ay hindi minarkahan bilang tugma sa instalasyong ito. Maaaring hindi ito mailunsad o kumilos nang hindi inaasahan."
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "I-install pa rin"
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "Naglo-load ng talaan ng pagbabago..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Naglo-load ng higit pang mga bersyon…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "Naglo-load ng mga bersyon..."
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Maghanap ng tugmang bersyon"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "I-update sa {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "Maaaring masira ng pag-update ang iyong instance. Suriin ang mga changelog ng bersyon at i-back up muna."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "Maaaring masira ng pag-update ang iyong mundo. Suriin ang mga changelog ng bersyon at mag-backup muna."
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "Ang mod na ito ay nakadepende sa isang client-side mod at maaaring magdulot ng mga isyu kapag binubuksan ang iyong server."
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "Ito ay isang client-side mod at maaaring magdulot ng mga isyu kapag binubuksan ang iyong server."
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "Ito ay isang client-side mod na na-install bilang isang dependency at maaaring magdulot ng mga isyu kapag binubuksan ang iyong server."
+  },
+  "label.copied-filename": {
+    "defaultMessage": "Kinopya ang pangalan ng file"
+  },
+  "label.copied-path": {
+    "defaultMessage": "Kinopya ang landas"
+  },
+  "label.create-failed": {
+    "defaultMessage": "Nabigo ang paglikha"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "Nabigo ang pagbura"
+  },
+  "label.download-failed": {
+    "defaultMessage": "Nabigo ang pag-download"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "Nabigo ang pag-extract"
+  },
+  "label.filters": {
+    "defaultMessage": "Mga Filter"
+  },
+  "label.game-version": {
+    "defaultMessage": "Bersyon ng laro"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "Itago ang nilalamang naka-install na"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "Itago ang napiling nilalaman"
+  },
+  "label.installation-info": {
+    "defaultMessage": "Impormasyon sa pag-install"
+  },
+  "label.installed": {
+    "defaultMessage": "Naka-install na"
+  },
+  "label.installed-modpack": {
+    "defaultMessage": "Naka-install na modpack"
+  },
+  "label.installing": {
+    "defaultMessage": "Ini-install..."
+  },
+  "label.installing-content": {
+    "defaultMessage": "Pag-install ng nilalaman"
+  },
+  "label.move-failed": {
+    "defaultMessage": "Nabigo ang paglipat"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "Nabigo ang pagpapalit ng pangalan"
+  },
+  "label.select-all": {
+    "defaultMessage": "Piliin lahat"
+  },
+  "label.selected": {
+    "defaultMessage": "Napili"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "Mga aksyon sa pagpili"
+  },
+  "label.server-only": {
+    "defaultMessage": "Server lamang"
+  },
+  "label.updating": {
+    "defaultMessage": "Ina-update..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "Nabigo ang pag-upload"
+  },
+  "label.validating": {
+    "defaultMessage": "Pagpapatunay"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Hindi makumpleto ang aksyon. Subukan muli."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Mag-type dito..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Para kumpirmahin na gusto mong magpatuloy, i-type ang<confirmation-text>{confirmationText}</confirmation-text>sa ibaba:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Walang tinukoy na pamagat"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Magpatuloy"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Nangangailangan ang server na ito ng na-modify na nilalaman para makapaglaro. Tanggapin para mai-install ang mga kinakailangang file mula sa Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Instance ng nakabahaging server"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>ibinahagi ko sa iyo ang pagkakataong ito ngayon."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Ibinahaging instance"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "I-install para maglaro"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} napili"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Pangyayari ng #} other {Mga pangyayari sa #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Nakopya ang link sa clipboard"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "Nakopya na ang QR code sa clipboard"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Nakopya ang teksto sa clipboard"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Nabigo ang pagkopya"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Kopyahin ang QR code"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Kopyahin ang teksto"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Ipadala bilang isang email"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Ibahagi sa Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Buksan ang link sa browser"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Buksan sa bagong tab"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Ibahagi sa Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Ibahagi"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Ibahagi sa X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Kopyahin sa clipboard"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Mga detalye ng error sa pagkopya para sa suporta"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "I-dismiss"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "I-export ang mga log ng error"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "Pampubliko"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "Hindi nakalista ng mga kawani"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Naglo-load"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Unang pahina"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Pumunta sa pahina"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Pahina"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Isang talon ang sumasakop sa hanggang {count, plural, one {Pahina ng #} other {Mga pahina ng #}} unahan."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Huling pahina"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Naglo-load ng pahina…"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "Mastercard"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Nagawa ang proyekto {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Na-publish ang unang paglabas {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Binago ang proyekto {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Unang inilathala ang proyekto {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Nailathala ang pinakabagong release {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Eskematiko} other {Mga eskematiko}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Mga eskematiko"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {eskematiko} other {mga eskematiko}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Plataporma} other {Mga Plataporma}}"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "Organisasyon"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "Kopyahin ang address ng server ng Java"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "Kinopya ang address ng server sa clipboard"
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "I-download ang modpack"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "Kinakailangang nilalaman"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Wala"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Hindi Kilala"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "Gumagamit ang proyektong ito ng pasadyang modpack"
+  },
+  "project.server.status.offline.tooltip": {
+    "defaultMessage": "Naka-offline ang server"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "Mga Pahintulot"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Mga bersyon ng laro"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Mga Channel"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "I-toggle ang filter para sa {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Walang bersyong tumutugma sa mga napiling filter."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Mga Download"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Kapaligiran"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Bersyon ng laro"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Plataporma"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Na-publish"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Bersyon"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Itinanggi"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Hindi nabigyan ng bersyon dahil sa mga nawawalang pahintulot"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Lutasin"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "nilalaman"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "proyekto"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "bersyon"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Naka-embed"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Opsyonal"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Kinakailangan"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Depende sa: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Maghanap ng proyekto..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Hindi kasama ang: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Alisin ang proyekto"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Hanapin ang nilalaman..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Kasama: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Maunlad"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Ibukod ang mga data pack"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Ibukod ang mga mod"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Ibukod ang mga plugin"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Depende sa"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Kasamang nilalaman"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "Gitnang Hilagang Amerika"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "Silangang Hilagang Amerika"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "Kanlurang Hilagang Amerika"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "Huwag po sanang isara ang pahinang ito habang nag-a-upload."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "Nag-a-upload ng modpack"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Mga flag ng tampok"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Materyal na baluti"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Chainmail"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Tanso"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Diyamante"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Ginto"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Bakal"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Katad"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherite"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Shell ng Pagong"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Baluti at mga palamuti"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Piraso ng baluti"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Alisin {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Walang palamuti sa baluti"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Mga bota"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Dibdib"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Helmet"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Leggings"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Materyal na pang-trim"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Amethyst"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Esmeralda"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis Lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kuwarts"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Redstone"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Ladrilyo na Dagta"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Pattern ng paggupit"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Trim ng Baluti ng Bolt"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Trim ng Baluti sa Baybayin"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Paggupit ng Armor ng Dune"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Trim ng Armor sa Mata"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Trim ng Daloy ng Armor"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Trim ng Armor ng Host"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Trim ng Baluti ng Raiser"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Trim ng Armor ng Rib"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Sentry Armor Trim"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Trim ng Armor ng Hugis"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Trim ng Katahimikan na Armor"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Trim ng Armor ng Snout"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Trim ng Baluti sa Spire"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Trim ng Armor ng Tide"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex Armor Trim"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Trim ng Armor ng Ward"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Trim ng Armor ng Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Trim ng Wild Armor"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Walang kagamitan"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "I-drag para i-rotate"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Mayroon kang mga hindi pa nase-save na pagbabago na mawawala kung aalis ka sa pahinang ito."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "Mayroon kang mga hindi pa nase-save na pagbabago"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "Umalis sa pahina"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "Manatili sa pahina"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "Umalis sa pahina?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Kanselahin"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Pagkatapos ay pindutin ang mga key na gusto mong gamitin ng shortcut na ito."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Mag-click dito para mag-record"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Kasalukuyang shortcut"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Keyboard"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Daga"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Mga Digit"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Mga key ng function"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Mga Letra"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Mga Butones"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Mga pindutan ng nabigasyon"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Bantas"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Gulong"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Ginagamit na ni {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Pindutin nang matagal ang Ctrl/Cmd, Alt o Shift, o pumili ng function o navigation key."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} ay nakalaan ng launcher."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Pindutin ang mga key na gusto mong gamitin."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Nakikinig…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Ibang kombinasyon iyon, kaya nagsimula ulit ang pagre-record."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Mga Modifier"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Pindutan ng likod"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Butones ng pag-forward"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Kaliwang pag-click"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Pag-click sa gitna"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Mag-right click"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Walang naitala na susi."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Ibalik ang default"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "I-save"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Paglipat"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Dito lang mapipili ang mga butones ng mouse, ang gulong, at ang mga kombinasyon nito."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Magtakda ng shortcut"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Shortcut para sa {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Mga input na maaaring gamitin ng isang shortcut"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Hindi nakatakda"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Mag-record na lang ng kombinasyon"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Pumili ng input sa ibang paraan"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Nakumpirma na. I-save para magamit ang shortcut na ito."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Nakumpirma"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Sinusuri nito kung tama ang pagkakatala ng kombinasyon."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Pindutin itong muli para kumpirmahin"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Gulong pababa"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Gulong pataas"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Mag-scroll pataas"
+  },
+  "version.content.name": {
+    "defaultMessage": "Pangalan"
+  },
+  "version.content.version": {
+    "defaultMessage": "Bersyon"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Dev jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Opsyonal na pakete ng mapagkukunan"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Pangunahin"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Kinakailangang pakete ng mapagkukunan"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "File ng lagda"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Garapon ng pinagmulan"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Iba pa"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Mga Pagbabago"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Pagkakatugma"
+  },
+  "version.section.content": {
+    "defaultMessage": "Nilalaman"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Hanapin ang nilalaman..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Anumang tugmang bersyon"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Anumang bersyon"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Hindi magagamit na bersyon"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Maaaring nabura na ang bersyong ito o sinusuri pa ng mga moderator."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Ang kinakailangang bersyon ay maaaring nabura na o sinusuri pa ng mga moderator."
+  },
+  "version.section.files": {
+    "defaultMessage": "Mga File"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Kasamang nilalaman"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Mga kilalang hindi pagkakatugma"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Walang ibinigay na changelog."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Walang mod loader"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Mga opsyonal na dependency"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Kinakailangang nilalaman"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Mga karagdagang mapagkukunan"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Tingnan ang bersyon"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "File"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Sukat"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Uri"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Na-upload ni"
   }
 }

@@ -387,13 +387,13 @@
     "defaultMessage": "คัดลอกโค้ดไปยังคลิปบอร์ด"
   },
   "payment-method.venmo": {
-    "defaultMessage": "Venmo"
+    "defaultMessage": "เวนโม"
   },
   "payment-method.virtual-visa": {
-    "defaultMessage": "Virtual Visa"
+    "defaultMessage": "วีซ่าเสมือนจริง"
   },
   "payment-method.virtual-visa-plural": {
-    "defaultMessage": "Virtual Visas"
+    "defaultMessage": "วีซ่าเสมือนจริง"
   },
   "project-type.all": {
     "defaultMessage": "ทั้งหมด"
@@ -417,7 +417,7 @@
     "defaultMessage": "แสงเงา"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: รุ่น Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "แพลตฟอร์ม"
@@ -441,7 +441,7 @@
     "defaultMessage": "เข้าร่วม Discord server"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "ซื้อกาแฟให้ฉันหน่อย"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "สนับสนุน"
@@ -477,13 +477,13 @@
     "defaultMessage": "คำอธิบาย"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "เอ"
   },
   "project.versions.channel.beta.symbol": {
-    "defaultMessage": "B"
+    "defaultMessage": "บี"
   },
   "project.versions.channel.release.symbol": {
-    "defaultMessage": "R"
+    "defaultMessage": "อาร์"
   },
   "project.visibility.draft": {
     "defaultMessage": "แบบร่าง"
@@ -534,7 +534,7 @@
     "defaultMessage": "สว่าง"
   },
   "settings.display.theme.oled": {
-    "defaultMessage": "OLED"
+    "defaultMessage": "จอ OLED"
   },
   "settings.display.theme.title": {
     "defaultMessage": "ธีมสี"
@@ -544,5 +544,4403 @@
   },
   "settings.profile.title": {
     "defaultMessage": "โปรไฟล์สาธารณะ"
+  },
+  "action.no-permission": {
+    "defaultMessage": "คุณไม่มีสิทธิ์"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "ยกเลิก"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "ได้รับการยอมรับ"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "ล้มเหลว"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "ซึ่งรอคอย"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "การสแกน"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "ข้ามไป"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "ได้รับการยอมรับ {done} ของ {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "การสแกน {count, plural, one {ไฟล์ #} other {ไฟล์ #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "อินสแตนซ์นี้เชื่อมโยงกับ &quot;{path}การเปลี่ยนแปลงเหล่านี้จะส่งผลกระทบต่อไฟล์ต้นฉบับด้วย"
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "อินสแตนซ์ที่ใช้ร่วมกัน"
+  },
+  "badge.alpha": {
+    "defaultMessage": "อัลฟ่า"
+  },
+  "badge.beta-release": {
+    "defaultMessage": "เวอร์ชันเบต้า"
+  },
+  "badge.release": {
+    "defaultMessage": "ปล่อย"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "ล้างการค้นหา"
+  },
+  "browse.filter-results": {
+    "defaultMessage": "กรองผลลัพธ์..."
+  },
+  "browse.no-results": {
+    "defaultMessage": "ไม่พบผลลัพธ์สำหรับการค้นหาของคุณ!"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "ยังไม่มีอะไรที่นี่"
+  },
+  "browse.offline": {
+    "defaultMessage": "ขณะนี้คุณออฟไลน์อยู่ โปรดเชื่อมต่ออินเทอร์เน็ตเพื่อเข้าชม Modrinth!"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "ไม่มีการเชื่อมต่อ"
+  },
+  "browse.retry": {
+    "defaultMessage": "ลองอีกครั้ง"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "การค้นหาไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อหรือตัวกรองของคุณแล้วลองใหม่อีกครั้ง"
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "ค้นหา {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "เลือกทั้งหมด ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "การเลือก {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.aria-label": {
+    "defaultMessage": "โครงการที่คัดเลือก"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "ซ่อนโปรเจกต์ที่เลือก"
+  },
+  "browse.selected-projects-floating-bar.install": {
+    "defaultMessage": "ติดตั้ง {count, plural, one {โครงการ #} other {โครงการ #}}"
+  },
+  "browse.selected-projects-floating-bar.selected-count": {
+    "defaultMessage": "{count, plural, one {โครงการ # ได้รับการคัดเลือก} other {โครงการ # ที่ได้รับการคัดเลือก}}"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "แสดง {count, plural, one {โครงการที่ได้รับการคัดเลือก #} other {โครงการที่ได้รับการคัดเลือก #}}"
+  },
+  "browse.selected-projects-leave-modal.admonition-body": {
+    "defaultMessage": "คุณได้เลือกแล้ว {count, plural, one {โครงการ #} other {โครงการ #}} เพื่อติดตั้ง ติดตั้งตอนนี้หรือกลับไปเวอร์ชันเดิมโดยไม่ติดตั้ง"
+  },
+  "browse.selected-projects-leave-modal.admonition-header": {
+    "defaultMessage": "โปรเจกต์ที่เลือกยังไม่ได้ติดตั้ง"
+  },
+  "browse.selected-projects-leave-modal.discard": {
+    "defaultMessage": "ทิ้ง"
+  },
+  "browse.selected-projects-leave-modal.header": {
+    "defaultMessage": "โปรเจกต์ที่เลือกยังไม่ได้ติดตั้ง"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "วันที่เผยแพร่"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "วันที่อัปเดต"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "ดาวน์โหลด"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "เผยแพร่ฉบับแรกแล้ว"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "ผู้ติดตาม"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "เผยแพร่เวอร์ชันล่าสุดแล้ว"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "ผู้เล่น"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "โครงการสร้าง"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "โครงการได้รับการแก้ไข"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "โครงการได้รับการเผยแพร่ครั้งแรก"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "ความเกี่ยวข้อง"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "การเล่นที่ได้รับการยืนยัน"
+  },
+  "browse.view-prefix": {
+    "defaultMessage": "ดู:"
+  },
+  "button.accept": {
+    "defaultMessage": "ยอมรับ"
+  },
+  "button.add-server-to-instance": {
+    "defaultMessage": "เพิ่มเซิร์ฟเวอร์ลงในอินสแตนซ์"
+  },
+  "button.affiliate-links": {
+    "defaultMessage": "ลิงก์พันธมิตร"
+  },
+  "button.analytics": {
+    "defaultMessage": "การวิเคราะห์"
+  },
+  "button.change-version": {
+    "defaultMessage": "เปลี่ยนเวอร์ชัน"
+  },
+  "button.clear": {
+    "defaultMessage": "ชัดเจน"
+  },
+  "button.collapse": {
+    "defaultMessage": "ทรุด"
+  },
+  "button.confirm": {
+    "defaultMessage": "ยืนยัน"
+  },
+  "button.copy-filename": {
+    "defaultMessage": "คัดลอกชื่อไฟล์"
+  },
+  "button.copy-full-path": {
+    "defaultMessage": "คัดลอกเส้นทางแบบเต็ม"
+  },
+  "button.copy-link": {
+    "defaultMessage": "คัดลิงก์"
+  },
+  "button.decline": {
+    "defaultMessage": "ปฏิเสธ"
+  },
+  "button.disable": {
+    "defaultMessage": "ปิดใช้งาน"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "ยกเลิกการแจ้งเตือน"
+  },
+  "button.enable": {
+    "defaultMessage": "เปิดใช้งาน"
+  },
+  "button.expand": {
+    "defaultMessage": "ขยาย"
+  },
+  "button.extract": {
+    "defaultMessage": "สารสกัด"
+  },
+  "button.hide-snapshots": {
+    "defaultMessage": "ซ่อนภาพสแนปช็อต"
+  },
+  "button.install": {
+    "defaultMessage": "ติดตั้ง"
+  },
+  "button.max": {
+    "defaultMessage": "แม็กซ์"
+  },
+  "button.move": {
+    "defaultMessage": "เคลื่อนไหว"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "เปิดในเบราว์เซอร์"
+  },
+  "button.open-in-folder": {
+    "defaultMessage": "เปิดในโฟลเดอร์"
+  },
+  "button.open-in-modrinth": {
+    "defaultMessage": "เปิดใน Modrinth"
+  },
+  "button.reinstall-modpack": {
+    "defaultMessage": "ติดตั้ง modpack ใหม่"
+  },
+  "button.remove": {
+    "defaultMessage": "ลบ"
+  },
+  "button.rename": {
+    "defaultMessage": "เปลี่ยนชื่อ"
+  },
+  "button.repair": {
+    "defaultMessage": "ซ่อมแซม"
+  },
+  "button.repairing": {
+    "defaultMessage": "กำลังซ่อมแซม..."
+  },
+  "button.retry": {
+    "defaultMessage": "ลองใหม่อีกครั้ง"
+  },
+  "button.show-all-versions": {
+    "defaultMessage": "แสดงทุกเวอร์ชัน"
+  },
+  "button.show-file": {
+    "defaultMessage": "แสดงไฟล์"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "เปลี่ยนไปใช้เวอร์ชัน"
+  },
+  "button.switch-version": {
+    "defaultMessage": "สวิตช์เวอร์ชัน"
+  },
+  "button.unlink-modpack": {
+    "defaultMessage": "ยกเลิกการเชื่อมโยงม็อดแพ็ค"
+  },
+  "button.update": {
+    "defaultMessage": "อัปเดต"
+  },
+  "collections.label.private": {
+    "defaultMessage": "ส่วนตัว"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "ตัวเลือกสี"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "สีย้อม"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "สีดำ"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "สีฟ้า"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "สีน้ำตาล"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "สีฟ้าอมเขียว"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "สีเทา"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "สีเขียว"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "สีฟ้าอ่อน"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "สีเทาอ่อน"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "มะนาว"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "แมเจนต้า"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "ส้ม"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "สีชมพู"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "สีม่วง"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "สีแดง"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "สีขาว"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "สีเหลือง"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "สีเลขฐานสิบหก"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "ฮิว"
+  },
+  "color-picker.open": {
+    "defaultMessage": "เลือกสี"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "เพิ่งใช้เมื่อเร็ว ๆ นี้"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "ความอิ่มตัวและความสว่าง"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "ความอิ่มตัว {saturation}%, ความสว่าง {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "ทรุด"
+  },
+  "console.action.expand": {
+    "defaultMessage": "ขยาย"
+  },
+  "console.action.share": {
+    "defaultMessage": "แบ่งปัน"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "ปิดใช้งานการป้อนคำสั่ง"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "ส่งคำสั่ง"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "เซิร์ฟเวอร์ไม่ได้ทำงาน"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "ส่งออกบริบทการขัดข้อง"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "ติดตั้งไดรเวอร์การ์ดจอ AMD เวอร์ชันล่าสุดแบบคลีนอินสตอล แล้วลองใหม่อีกครั้งโดยไม่ใช้โปรแกรมซ้อนทับกราฟิก"
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "ไดรเวอร์การ์ดจอ AMD เกิดข้อผิดพลาด"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "ลบหรือเปลี่ยนโมดูล Fabric ที่ระบุไว้ในข้อผิดพลาดของตัวเชื่อมต่อด้วยโมดูลทางเลือกที่เข้ากันได้กับ Forge"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "พบว่าตัวเชื่อมต่อ Sinytra ไม่เข้ากันกับ Fabric Mods"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "ลบและติดตั้งไฟล์ที่ระบุในหลักฐานใหม่จากแหล่งที่เชื่อถือได้"
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "ไฟล์ JAR ไม่ผ่านการตรวจสอบลายเซ็น"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "อัปเดตหรือลบ Mod ที่ระบุโดยหลักฐานจากตัวโหลด Fabric ชั่วคราว"
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric ระบุความล้มเหลวของโมดูลเฉพาะตัวหนึ่ง"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "อัปเดต ซ่อมแซม หรือลบ Mod ที่ระบุโดยหลักฐานและไฟล์ jar ที่ตรงกันเป็นการชั่วคราว"
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "ม็อดตัวหนึ่งเป็นสาเหตุทำให้โปรแกรมล่ม"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "ตรวจสอบให้แน่ใจว่าได้เพิ่มพื้นที่ว่างในไดรฟ์ที่ติดตั้งอินสแตนซ์ แล้วลองเปิดใช้งานหรือติดตั้งอีกครั้ง"
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "พื้นที่ว่างในดิสก์เต็มแล้ว"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "เก็บม็อดแต่ละตัวเวอร์ชันที่ใช้งานร่วมกันได้เพียงเวอร์ชันเดียวไว้ในโฟลเดอร์ม็อดเท่านั้น"
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "มีการติดตั้งม็อดซ้ำกัน"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "ลบไฟล์ที่แตกออกมาออกจากโฟลเดอร์ mods แล้วติดตั้งไฟล์ jar ต้นฉบับกลับเข้าไปใหม่"
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "พบม็อดที่ถูกดึงออกมา"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "โปรดทำการเปลี่ยนแปลงการพึ่งพาที่ระบุไว้ในหลักฐานก่อนที่จะเปิดใช้งานอีกครั้ง"
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric พบม็อดที่ไม่เข้ากันหรือขาดส่วนประกอบที่จำเป็น"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "โปรดตรวจสอบหลักฐานด้านล่างและ Mod ที่ตรงกันจากอินสแตนซ์ในเครื่อง"
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "การวินิจฉัยโรคไม่ทราบแน่ชัด: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "ปิดโปรแกรมที่ระบุในหลักฐาน รวมถึงโปรแกรมเรียกใช้งานอื่นๆ เครื่องมือสำรองข้อมูล หรือโปรแกรมสแกนไวรัส จากนั้นลองใหม่อีกครั้ง"
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "อีกกระบวนการหนึ่งคือการใช้ไฟล์ที่จำเป็น"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "ตรวจสอบหลักฐานความล้มเหลวของ Forge และทดสอบ Mod ที่ระบุโดยไม่มีการเปลี่ยนแปลงล่าสุด"
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge รายงานข้อผิดพลาดในเกม"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "ซ่อมแซมหรือติดตั้งตัวโหลด Forge ใหม่สำหรับอินสแตนซ์นี้"
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "การติดตั้ง Forge ยังไม่เสร็จสมบูรณ์"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "ใช้เวอร์ชัน Java ที่ตรงกับเวอร์ชัน Forge นี้ หรืออัปเดตเป็น Forge"
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "เวอร์ชัน Forge นี้ไม่สามารถใช้งานร่วมกับรันไทม์ Java ที่เลือกไว้ได้"
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "ปฏิบัติตามรายละเอียดความเข้ากันได้ในหลักฐาน และอัปเดต ลบ หรือเปลี่ยนม็อดที่ขัดแย้งกัน"
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "ม็อดที่ติดตั้งไว้ไม่เข้ากัน"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "ติดตั้งไดรเวอร์กราฟิก Intel เวอร์ชันล่าสุด หรือเรียกใช้ Minecraft บน GPU อื่นที่ใช้งานได้"
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "ไดรเวอร์กราฟิกของ Intel เกิดข้อผิดพลาด"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "เลือก Java 11 หรือติดตั้ง Mod build ที่เข้ากันได้กับเวอร์ชัน Java ที่เลือกไว้"
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "ม็อดนี้ต้องการ Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "ติดตั้งและเลือกรันไทม์ Java เวอร์ชัน 64 บิต จากนั้นลองเริ่มการทำงานอีกครั้ง"
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "รันไทม์ Java แบบ 32 บิตไม่สามารถจัดสรรหน่วยความจำตามที่ร้องขอได้"
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "ใช้รันไทม์ Java ที่เข้ากันได้ หรือติดตั้งม็อดที่รายงานไว้สำหรับ Java เวอร์ชันนี้"
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "ม็อดนี้ต้องการเวอร์ชัน Java ที่แตกต่างออกไป"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "เลือกเวอร์ชันหลักของ Java ที่ตรงกับเวอร์ชัน Minecraft และ mod-loader นี้"
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "รันไทม์ Java ใหม่เกินไปสำหรับกรณีนี้"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "เลือกรันไทม์ HotSpot Java มาตรฐานสำหรับเวอร์ชัน Minecraft นี้"
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "เลือกใช้รันไทม์ JDK แทน JRE"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "ลบอาร์กิวเมนต์ JVM แบบกำหนดเองที่รายงานมา แล้วเริ่มใช้งานอินสแตนซ์อีกครั้ง"
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "อาร์กิวเมนต์ JVM ไม่ถูกต้อง"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "ตรวจสอบหลักฐานและเวอร์ชัน Minecraft, loader, Java, กราฟิก หรือ Mod ที่เกี่ยวข้องก่อนทำการเปลี่ยนแปลงอินสแตนซ์"
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "ตรวจพบสัญญาณการชนที่ทราบแล้ว"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "ปิดใช้งานแพ็กทรัพยากร หรือใช้เวอร์ชันที่มีความละเอียดต่ำกว่า"
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "ชุดทรัพยากรที่ใช้งานอยู่มีขนาดใหญ่เกินไปสำหรับการตั้งค่ากราฟิก"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "เริ่มเกมใหม่อีกครั้ง และอย่ากดปุ่มคีย์ผสมเพื่อแก้ไขข้อผิดพลาดด้วยตนเองค้างไว้"
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "ทางลัดการแก้ไขข้อผิดพลาดถูกเรียกใช้งาน"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "ม็อดที่เข้ากัน: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "ติดตั้งเวอร์ชันของส่วนประกอบที่จำเป็น หรือใช้เวอร์ชัน Mod ที่ตรงกับเวอร์ชัน Minecraft นี้"
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "ขาดส่วนประกอบที่จำเป็นของ Mod หรือไม่รองรับ"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "ติดตั้ง Embeddium เวอร์ชันที่ Oculus ต้องการสำหรับรุ่น Minecraft และ Forge นี้"
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus ต้องการ Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "ติดตั้งเวอร์ชัน Indium ที่เข้ากันได้กับ Fabric Loader และเวอร์ชัน Sodium ที่ติดตั้งไว้"
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "ม็อดนี้ต้องการอินเดียม"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "ซ่อมแซมการติดตั้งตัวโหลดม็อด และตรวจสอบว่าม็อดทุกตัวกำหนดเป้าหมายไปยังตัวโหลดที่ติดตั้งไว้แล้ว"
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "ไม่พบ Mixin bootstrap"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "อัปเดตหรือลบ Mod ที่ตรงกัน และตรวจสอบว่าเวอร์ชัน Minecraft และ loader เข้ากันได้หรือไม่"
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Mod Mixin ไม่สามารถใช้งานได้"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "สำรองข้อมูลและลบไฟล์การกำหนดค่าที่ระบุชื่อไว้ เพื่อให้ Mod สามารถสร้างไฟล์นั้นขึ้นมาใหม่ได้"
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "ไม่สามารถอ่านไฟล์การกำหนดค่า Mod ได้"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "เปลี่ยนชื่อไฟล์หรือติดตั้งไฟล์ mod.jar ใหม่โดยใช้ชื่อไฟล์ที่เป็นตัวอักษรละตินง่ายๆ"
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "ชื่อไฟล์ Mod มีอักขระที่ไม่รองรับ"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "ลบม็อดที่ไม่ได้ใช้งาน หรือแบ่งการติดตั้งออกเป็นโปรไฟล์ย่อยที่เข้ากันได้"
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "มีม็อดจำนวนมากเกินขีดจำกัดจำนวน ID"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "อัปเดต Mod ที่ระบุชื่อ และตรวจสอบว่าได้ติดตั้งส่วนประกอบที่จำเป็นทั้งหมดแล้ว"
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "ม็อดไม่สามารถเริ่มต้นทำงานได้"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "ซ่อมแซมการติดตั้งตัวโหลดและตรวจสอบว่าไฟล์ Mod ที่แสดงตรงกับเวอร์ชันเกมนี้หรือไม่"
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "โปรแกรมโหลด Mod รายงานว่าเกิดความล้มเหลว"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "ซ่อมแซมการติดตั้งตัวโหลดและปฏิบัติตามข้อความแสดงข้อผิดพลาดที่ปรากฏในหลักฐาน"
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "โปรแกรมโหลด Mod ล้มเหลวก่อนที่จะระบุไฟล์ Mod ได้"
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "ซ่อมแซมอินสแตนซ์เพื่อให้โปรไฟล์เวอร์ชันมีเพียงการติดตั้ง Forge เพียงครั้งเดียว"
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "โปรไฟล์เวอร์ชันประกอบด้วยเวอร์ชัน Forge หลายเวอร์ชัน"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "สำรองข้อมูลโฟลเดอร์การตั้งค่า ลบการตั้งค่าที่เสียหาย แล้วปล่อยให้ Mod สร้างการตั้งค่าขึ้นมาใหม่"
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig ไม่สามารถอ่านไฟล์การกำหนดค่าได้"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "ติดตั้งไดรเวอร์การ์ดจอ NVIDIA เวอร์ชันล่าสุดแบบคลีนอินสตอล แล้วลองใหม่อีกครั้งโดยไม่ใช้โปรแกรมซ้อนทับกราฟิก"
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "ไดรเวอร์กราฟิก NVIDIA เกิดข้อผิดพลาด"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "ติดตั้งไดรเวอร์การ์ดจอจากผู้ผลิตการ์ดจอ และตรวจสอบให้แน่ใจว่า Minecraft ใช้การ์ดจอที่ถูกต้อง"
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "ไดรเวอร์กราฟิกที่ใช้งานอยู่ไม่รองรับ OpenGL"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "เลือกใช้รันไทม์ Java ที่ใช้ HotSpot เช่น Eclipse Temurin หรือรันไทม์ Minecraft ที่มาพร้อมกับโปรแกรม"
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "รันไทม์ OpenJ9 ที่เลือกไม่เข้ากัน"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "ติดตั้ง OptiFine เวอร์ชันที่เข้ากันได้ หรือลบ OptiFine และม็อด shader ที่ขัดแย้งกันออก"
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine ขัดแย้งกับตัวโหลดหรือม็อดที่ติดตั้งไว้"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "ลบ OptiFine หรือติดตั้งเวอร์ชันที่เข้ากันได้กับ Minecraft และ Forge เวอร์ชันนี้"
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine ขัดขวางการโหลดโลก"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "เพิ่มการจัดสรรหน่วยความจำให้กับอินสแตนซ์ หรือลบม็อดและแพ็กทรัพยากรที่ใช้หน่วยความจำมากออกไป"
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft หน่วยความจำเต็ม"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "อัปเดตหรือติดตั้งไดรเวอร์การ์ดจอใหม่ และปิดใช้งานโปรแกรมซ้อนทับที่ขัดแย้งกันก่อนลองใหม่อีกครั้ง"
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "ไดรเวอร์การ์ดจอไม่สามารถตั้งค่ารูปแบบพิกเซลได้"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "ปิดใช้งาน shader และ resource pack ที่กำลังทำงานอยู่ จากนั้นเปิดใช้งานทีละรายการ"
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "เชเดอร์หรือแพ็กทรัพยากรบางตัวทำให้เกิดข้อผิดพลาดด้านกราฟิก"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "ลบม็อด Shaders แยกต่างหากออก เนื่องจาก OptiFine มีระบบรองรับ Shader อยู่แล้ว"
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod และ OptiFine ถูกติดตั้งพร้อมกัน"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "ลองใหม่อีกครั้ง จากนั้นตรวจสอบ Java การติดตั้งตัวโหลด และผลลัพธ์ของตัวเรียกใช้งานเพื่อหาข้อผิดพลาดก่อนหน้านี้"
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "เกมหยุดลงก่อนที่จะสร้างบันทึกที่มีประโยชน์"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "ใช้ไฟล์สำรองข้อมูลโลกหรือโปรแกรมแก้ไขโลกเพื่อลบสิ่งก่อสร้างที่พิกัดในหลักฐานออก"
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "บล็อกเฉพาะบล็อกหนึ่งเป็นสาเหตุให้ระบบล่ม"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "ใช้ไฟล์สำรองข้อมูลโลกหรือโปรแกรมแก้ไขโลกเพื่อลบเอนทิตีที่พิกัดในหลักฐาน"
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "หน่วยงานเฉพาะแห่งหนึ่งเป็นสาเหตุของการขัดข้อง"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "อัปเดตหรือลบ Mod ที่ตรงกันออกชั่วคราว แล้วทดสอบระบบอีกครั้ง"
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "ข้อมูลการติดตามการทำงานชี้ไปยังม็อดที่ติดตั้งไว้"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "อัปเดตหรือลบม็อดที่ต้องสงสัยและตรงกันในเครื่องของคุณออกชั่วคราว แล้วลองใหม่อีกครั้ง"
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "รายงานการชนระบุว่ามีม็อดอย่างน้อยหนึ่งตัวที่เกี่ยวข้อง"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {ผลการวินิจฉัยในพื้นที่ #} other {ผลการวินิจฉัยในพื้นที่ #}} จาก {sources, plural, one {ไฟล์ที่เกี่ยวข้องกับ #} other {ไฟล์ที่เกี่ยวข้องกับ #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "เพิ่มแล้ว"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "แก้ไขแล้ว"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "ลบออก"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} เพิ่มเติม {removed} ลบออก, {modified} แก้ไขแล้ว"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "ไฟล์ม็อดมีการเปลี่ยนแปลงไปจากเวอร์ชันล่าสุดที่เปิดใช้งานสำเร็จ"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {ตรวจพบปัญหา #} other {ตรวจพบปัญหา #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "กิจกรรมที่เกี่ยวข้องกับแอปพลิเคชัน Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "การลบไฟล์บันทึกนี้ไม่สามารถย้อนกลับได้ คุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อ?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "นี่เป็นสิ่งที่แก้ไขไม่ได้แล้ว"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "ลบไฟล์บันทึก"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "คลิกปุ่มเล่นเพื่อเริ่มรับบันทึกข้อมูลแบบเรียลไทม์"
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "ยังไม่มีบันทึกใดๆ"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "คลิกปุ่มเริ่มเพื่อเริ่มเซิร์ฟเวอร์!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "ยินดีต้อนรับสู่เซิร์ฟเวอร์ Modrinth ของคุณ!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "ข้อผิดพลาด"
+  },
+  "console.filter.info": {
+    "defaultMessage": "ข้อมูล"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "เตือน"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "เลื่อนลงไปด้านล่าง"
+  },
+  "console.log.export": {
+    "defaultMessage": "บันทึกข้อมูลทั้งหมด"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "สลับการตัดบรรทัด"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "ห่อ"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "ไม่สามารถลบไฟล์บันทึกได้"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "ไม่สามารถแชร์บันทึกได้"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "ไฟล์บันทึกมีขนาดใหญ่เกินไป จึงอัปโหลดเฉพาะข้อมูล 9 MB สุดท้ายเท่านั้น"
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ"
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "บันทึกการค้นหา"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "บันทึกการแชร์"
+  },
+  "content-type.content.lowercase": {
+    "defaultMessage": "เนื้อหา"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {รายการ} other {รายการ}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "อัปเดตทั้งหมด"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "การพึ่งพา"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "ม็อดนี้ได้รับการติดตั้งแล้ว {count, number} ครั้ง"
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "โหมดฮาร์ดคอร์"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "ยังไม่ได้เล่น"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "การพึ่งพาที่ถูกทิ้งร้าง"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "ต้องดาวน์โหลดด้วยตนเอง"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "ย้อนกลับไปที่ {fileName}"
+  },
+  "content.card.select-project": {
+    "defaultMessage": "เลือก {project}"
+  },
+  "content.confirm-bulk-update.admonition-body": {
+    "defaultMessage": "คุณแน่ใจหรือไม่ว่าต้องการอัปเดต {count, plural, one {โครงการ #} other {โครงการ #}} อัปเดตเป็นเวอร์ชันล่าสุดที่เข้ากันได้หรือไม่? แนะนำให้อัปเดตเนื้อหาทีละรายการ"
+  },
+  "content.confirm-bulk-update.admonition-header": {
+    "defaultMessage": "คำเตือนการอัปเดต"
+  },
+  "content.confirm-bulk-update.header": {
+    "defaultMessage": "อัปเดตโครงการ"
+  },
+  "content.confirm-bulk-update.update-button": {
+    "defaultMessage": "อัปเดต {count, plural, one {โครงการ #} other {โครงการ #}}"
+  },
+  "content.confirm-deletion.admonition-body": {
+    "defaultMessage": "การลบ {contentType, select, mod {ม็อด} resourcepack {ชุดทรัพยากร} shader {เชเดอร์} datapack {ชุดข้อมูล} other {เนื้อหา}} อาจส่งผลกระทบต่อโลกของคุณอย่างถาวร และอาจทำให้เนื้อหาหายไปหรือเกิดปัญหาที่ไม่คาดคิดเมื่อโหลดใหม่อีกครั้ง"
+  },
+  "content.confirm-deletion.admonition-header": {
+    "defaultMessage": "คำเตือนการลบ"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "ลบ {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "ไม่สามารถลบเนื้อหาที่เลือกได้ โปรดลองอีกครั้ง"
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "ลบ {itemType}"
+  },
+  "content.confirm-modpack-update.admonition-body": {
+    "defaultMessage": "{action, select, downgrade {การลดระดับ} other {กำลังอัปเดต}} อาจทำให้เกิดปัญหาความเข้ากันได้ ม็อดหรือเนื้อหาที่คุณเพิ่มเข้าไปบนม็อดแพ็คจะยังคงอยู่ แต่Hอาจไม่เข้ากันได้กับเวอร์ชันใหม่"
+  },
+  "content.confirm-modpack-update.admonition-header": {
+    "defaultMessage": "{action, select, downgrade {ลดระดับ} other {อัปเดต}} คำเตือน"
+  },
+  "content.confirm-modpack-update.confirm-button": {
+    "defaultMessage": "{action, select, downgrade {ลดระดับ} other {อัปเดต}} ม็อดแพ็ค"
+  },
+  "content.confirm-modpack-update.header": {
+    "defaultMessage": "{action, select, downgrade {ลดระดับ} other {อัปเดต}} ม็อดแพ็ค"
+  },
+  "content.confirm-unlink.admonition-body": {
+    "defaultMessage": "ม็อดและเนื้อหาต่างๆ จะถูกรวมเข้ากับสิ่งที่คุณเพิ่มเข้าไปบนม็อดแพ็ค และม็อดแพ็คจะไม่ได้รับการอัปเดตอีกต่อไป"
+  },
+  "content.confirm-unlink.admonition-header": {
+    "defaultMessage": "ยกเลิกการเชื่อมโยงม็อดแพ็ค"
+  },
+  "content.confirm-unlink.header": {
+    "defaultMessage": "ยกเลิกการเชื่อมโยงม็อดแพ็ค"
+  },
+  "content.confirm-unlink.unlink-button": {
+    "defaultMessage": "ยกเลิกการเชื่อมโยง"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "เนื้อหานี้จำเป็นต้องใช้ร่วมกับเนื้อหาอื่น"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "ได้รับผลกระทบ {count, plural, one {โครงการ} other {โครงการ}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "บางโปรเจกต์ที่เลือกไว้จะถูกติดตั้งเป็นส่วนประกอบที่จำเป็น การลบโปรเจกต์เหล่านั้นอาจทำให้เกิดปัญหาได้ {context} หรือทำให้เนื้อหาที่เกี่ยวข้องโหลดไม่ถูกต้อง"
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "ตัวอย่าง"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "เซิร์ฟเวอร์"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "ลบไปเลย"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "ไม่สามารถลบเนื้อหาและไฟล์ที่เกี่ยวข้องที่เลือกไว้ได้ โปรดลองอีกครั้ง"
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "ลบ {count, number} {itemType} ถึงอย่างไร"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "การลบ"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "ปิดใช้งานผู้ติดตามหลังจากลบแล้ว"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "เนื้อหาที่เกี่ยวข้องอาจโหลดไม่สำเร็จหรืออาจปิดใช้งานตัวเอง"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "ของคุณ {context} อาจเกิดการขัดข้อง สตาร์ทไม่ติด หรือแสดงพฤติกรรมผิดปกติ"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "คำเตือนเกี่ยวกับส่วนประกอบที่จำเป็น"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} ถูกติดตั้งเป็นส่วนประกอบที่จำเป็น การลบอาจทำให้เกิดปัญหาได้ {context} หรือทำให้เนื้อหาที่เกี่ยวข้องโหลดไม่ถูกต้อง"
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "จะเกิดอะไรขึ้น?"
+  },
+  "content.diff-modal.added-count": {
+    "defaultMessage": "{count} เพิ่ม"
+  },
+  "content.diff-modal.diff-type.added": {
+    "defaultMessage": "เพิ่ม (การพึ่งพา)"
+  },
+  "content.diff-modal.diff-type.removed": {
+    "defaultMessage": "พิการ"
+  },
+  "content.diff-modal.diff-type.updated": {
+    "defaultMessage": "อัปเดตแล้ว"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} ลบออก"
+  },
+  "content.diff-modal.unknown-content-body": {
+    "defaultMessage": "เนื้อหาบางส่วนบนเซิร์ฟเวอร์ของคุณไม่สามารถวิเคราะห์ได้ และอาจได้รับผลกระทบจากการเปลี่ยนแปลงนี้"
+  },
+  "content.diff-modal.updated-count": {
+    "defaultMessage": "{count} อัปเดตแล้ว"
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "พิการ"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "สำเนา"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "เปิดใช้งาน"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "มีการอัปเดตแล้ว"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "ผู้เขียน"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "ชัดเจน"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "สิ่งแวดล้อม"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "ลูกค้า"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "ไคลเอนต์และเซิร์ฟเวอร์"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "เซิร์ฟเวอร์"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "ผู้เล่นคนเดียว"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "ไฟล์ภายนอก"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "ไฟล์ภายนอก"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "โครงการออนไลน์"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "แหล่งที่มาของการติดตั้ง"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "โหลดเดอร์"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "อื่น"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "กดค้างเพื่อรีเซ็ตตัวกรอง"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "โอเพนซอร์ส"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "แหล่งปิด"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "โอเพนซอร์ส"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "ความเป็นเจ้าของเนื้อหา"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "ค้นพบในท้องถิ่น"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "แพ็คได้รับการจัดการแล้ว"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "ผู้ใช้เพิ่ม"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "ค้นหา..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "เลือกทั้งหมด"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "เอ็มซีอาร์คิฟ"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "ดาวเคราะห์ Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "กรอง"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "กรอง ({count, number} คล่องแคล่ว)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "ไม่ทราบ"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "เรียกดูเนื้อหา"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "ไม่สามารถปิดใช้งานเนื้อหาที่เกี่ยวข้องได้ โปรดลองลบอีกครั้ง"
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} ตรงกัน · สำเนาทั้งหมด: {updates} การอัปเดต · {disabled} พิการ · {missing} หายไป · {installing} กำลังดำเนินการ"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "เรียกดูหรืออัปโหลด {contentType} เพื่อเริ่มต้น"
+  },
+  "content.page-layout.empty.no-content-installed": {
+    "defaultMessage": "ไม่มีการติดตั้งเนื้อหา"
+  },
+  "content.page-layout.failed-to-load": {
+    "defaultMessage": "ไม่สามารถโหลดเนื้อหาได้"
+  },
+  "content.page-layout.no-content-found": {
+    "defaultMessage": "ไม่พบเนื้อหา"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "ปักหมุดมุมมองปัจจุบัน"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "รีเซ็ตมุมมอง"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "เลื่อนขึ้นด้านบน"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "ค้นหา {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "ชื่อไฟล์"
+  },
+  "content.page-layout.share.label": {
+    "defaultMessage": "แบ่งปัน"
+  },
+  "content.page-layout.share.markdown-links": {
+    "defaultMessage": "ลิงก์มาร์คดาวน์"
+  },
+  "content.page-layout.share.project-links": {
+    "defaultMessage": "ลิงก์โครงการ"
+  },
+  "content.page-layout.share.project-names": {
+    "defaultMessage": "ชื่อโครงการ"
+  },
+  "content.page-layout.sort.alphabetical": {
+    "defaultMessage": "เรียงตามตัวอักษร"
+  },
+  "content.page-layout.sort.date-added-newest": {
+    "defaultMessage": "ใหม่ล่าสุดก่อน"
+  },
+  "content.page-layout.sort.date-added-oldest": {
+    "defaultMessage": "เรียงจากเก่าสุดก่อน"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "ชื่อไฟล์ AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "ชื่อไฟล์ ZA"
+  },
+  "content.page-layout.sort.label": {
+    "defaultMessage": "เรียงลำดับตาม {mode}"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "ชื่อโครงการ AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "ชื่อโครงการ ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "ยกเลิกการตรึงมุมมองปัจจุบัน"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "ตรวจสอบการอัปเดตทั้งหมด {count, number} สำเนา"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "ดูการพึ่งพา"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "ตัวเลือกการดู"
+  },
+  "content.selection-bar.all-already-disabled": {
+    "defaultMessage": "เนื้อหาที่เลือกทั้งหมดถูกปิดใช้งานแล้ว"
+  },
+  "content.selection-bar.all-already-enabled": {
+    "defaultMessage": "เนื้อหาที่เลือกทั้งหมดได้รับการเปิดใช้งานแล้ว"
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "การลบ {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "การปิดใช้งาน {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "การเปิดใช้งาน {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "กำลังอัปเดต {count, number} {contentType}"
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} เลือก"
+  },
+  "creation-flow.button.create-instance": {
+    "defaultMessage": "สร้างอินสแตนซ์"
+  },
+  "creation-flow.button.create-world": {
+    "defaultMessage": "สร้างโลก"
+  },
+  "creation-flow.button.finish": {
+    "defaultMessage": "เสร็จ"
+  },
+  "creation-flow.button.import": {
+    "defaultMessage": "นำเข้า"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "นำเข้า {count, plural, one {อินสแตนซ์ #} other {อินสแตนซ์ #}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "ตรวจสอบความเข้ากันได้..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "ไม่สามารถตรวจสอบได้ {loader} ความเข้ากันได้"
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "ระบบจะเลือกเวอร์ชันที่เข้ากันได้ก่อนทำการดาวน์โหลด"
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "โหลดเพิ่มเติม"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "ไม่สามารถตรวจสอบความเข้ากันได้กับ OptiFabric ได้"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine ต้องการ OptiFabric แต่ไม่มีเวอร์ชันที่ใช้งานร่วมกันได้"
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "โปรแกรมโหลดม็อดที่เลือกไม่รองรับเกมเวอร์ชันนี้"
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "เลือกเวอร์ชันเกมเพื่อตรวจสอบความเข้ากันได้"
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "ไม่เข้ากันได้ {loader} มีเวอร์ชันสำหรับเกมเวอร์ชันนี้"
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "หมายเลขอาคาร"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "เลือกหมายเลขรุ่น"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "ค้นหาหมายเลขรุ่น..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "ตัวโหลดเนื้อหา"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "ไดเร็กทอรีเกม"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "ไดเร็กทอรีแอกโซลอทล์"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "วันโกหกเดือนเมษายน"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "โบราณ"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "ปล่อย"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "ภาพถ่าย"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "ไม่สามารถโหลดเวอร์ชันเกมได้"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "ไม่มีเกมเวอร์ชันใดรองรับตัวโหลดนี้"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "เลือกเวอร์ชันเกม"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "ค้นหาเวอร์ชันเกม..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "ลบไอคอน"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "เลือกไอคอน"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "ล่าสุด"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.other": {
+    "defaultMessage": "ผู้ใช้กำหนด"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "มั่นคง"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "เวอร์ชัน Mod Loader"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "เลือกเวอร์ชันตัวโหลด"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "ค้นหาเวอร์ชันของตัวโหลด..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "ไม่สามารถตรวจสอบความเข้ากันได้ของตัวโหลดได้"
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "ตัวโหลดม็อด"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "ไม่มีเวอร์ชันดังกล่าวให้เลือก"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "โปรแกรมโหลดนี้ไม่รองรับเวอร์ชันเกมที่เลือก"
+  },
+  "creation-flow.modal.custom-setup.name.label": {
+    "defaultMessage": "ชื่อ"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "ป้อนชื่ออินสแตนซ์"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "ไม่มีเวอร์ชันให้เลือก"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "จะทำการติดตั้ง: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "ลากและวางโฟลเดอร์ Launcher, ไฟล์ Modpack หรือโฟลเดอร์ .minecraft เพื่อนำเข้าอินสแตนซ์ในคลิกเดียว"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "เลือกไฟล์ที่จะนำเข้า"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "นำเข้าไฟล์ modpack หรือไฟล์เก็บถาวรของตัวเรียกใช้งาน"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "เลือกโฟลเดอร์ที่จะนำเข้า"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "นำเข้าโฟลเดอร์ตัวเรียกใช้งานหรือโฟลเดอร์ .minecraft"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "อินสแตนซ์คือการตั้งค่า Minecraft ที่มีตัวโหลด เวอร์ชัน และม็อดเฉพาะ"
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "เริ่มต้นใหม่ทั้งหมดโดยเลือกตัวโหลดและเวอร์ชันเกม"
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "การตั้งค่าแบบกำหนดเอง"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "นำเข้าอินสแตนซ์จาก Prism, CurseForge หรือโปรแกรมที่คล้ายกัน"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "นำเข้าอินสแตนซ์"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "เลือกดูแพ็กม็อดบน Modrinth หรือนำเข้าจากไฟล์ก็ได้"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "ติดตั้งม็อดแพ็ค"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Minecraft เวอร์ชันคลาสสิก ไม่มีม็อดหรือปลั๊กอินใดๆ"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "วานิลลา Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "เลือกประเภทการติดตั้ง"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "เลือกประเภทอินสแตนซ์"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "เลือกประเภทโลก"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "เลือกชุดม็อด"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "สร้างอินสแตนซ์"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "สร้างโลก"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "นำเข้าอินสแตนซ์"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "ชุดข้อมูล"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "ติดตั้งแพ็กข้อมูลลงในไฟล์บันทึกเกม"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "สแกนโฟลเดอร์ .minecraft เพื่อสร้างอินสแตนซ์"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "ตัวเรียกใช้งาน HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "ตัวอย่าง"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "นำเข้าอินสแตนซ์ Minecraft จากตัวเรียกใช้งานอื่น"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "ตัวเรียกใช้งาน"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "ม็อด"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "ติดตั้งไฟล์ JAR ของม็อดลงในอินสแตนซ์ Minecraft"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "ม็อดแพ็ค"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "สร้างอินสแตนซ์ใหม่จากชุดม็อด"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "ชุดทรัพยากร"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "ติดตั้ง Resource Pack ลงในอินสแตนซ์"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "แผนผัง"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "นำเข้าแผนผังวงจร Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "ชุดเฉดสี"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "ติดตั้งแพ็กเชเดอร์ให้กับอินสแตนซ์"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "เวิลด์เซฟ"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "นำไฟล์บันทึกโลกเข้าสู่อินสแตนซ์"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "ยกเลิก"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "ฉันสามารถทิ้งอะไรได้บ้าง?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "ใช่ เพิ่มโฟลเดอร์"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "ไม่ ต้องนำเข้าอินสแตนซ์"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "ดูเหมือนจะเป็นโฟลเดอร์ .minecraft นะครับ คุณต้องการเพิ่มลงในตัวเรียกใช้งานโดยตรงเลยหรือเปล่า?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "เพิ่มโฟลเดอร์ .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "นำเข้าสิ่งนี้เป็นอย่างอื่น"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "คุณต้องการนำเข้าไฟล์นี้ในรูปแบบใด"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "ยกเลิก"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "สร้างอินสแตนซ์ใหม่..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "ติดตั้ง"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "ไม่พบอินสแตนซ์ของเกม"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "ตัวอย่างการค้นหา..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "ติดตั้ง {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "นำเข้าอินสแตนซ์"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "ยกเลิก"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "ยกเลิกการเลือกทั้งหมด"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "นำเข้า ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "ไม่พบอินสแตนซ์ของเกม"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "เลือกทั้งหมด"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} เลือก"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "สแกนแล้ว {count} ตัวอย่างใน {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "นำเข้าอินสแตนซ์จาก {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "ยกเลิก"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "ยืนยัน"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "ผู้ใช้กำหนด"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "โดยปกติแล้วคุณไม่ควรปรับแต่งค่านี้ เว้นแต่คุณแน่ใจว่าตรวจพบผิดพลาด"
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "กำลังตรวจจับ..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "ไม่สามารถคาดการณ์ระยะเวลาดาวน์โหลดได้ คุณยังสามารถนำเข้าได้"
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "เวอร์ชั่นเกม"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "เส้นทางเวอร์ชัน"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "เส้นทางการนำเข้า"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "ตัวอย่าง"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "เปลี่ยนไปใช้ {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "ล่าสุด"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "โหลดเดอร์"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "ไม่รู้จักตัวโหลด อาจทำให้ม็อดโหลดไม่ถูกต้อง"
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "เวอร์ชันตัวโหลด"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "ไม่พบเวอร์ชันของตัวโหลด ระบบจะใช้เวอร์ชันที่กำหนดเองแทน"
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "หายไป"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "ไม่มีเส้นทางการนำเข้าให้ใช้งาน"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "ต่อไป"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "ไม่พร้อมใช้งาน"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "การประมาณการการนำเข้าล้มเหลว"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "รีเซ็ตการเปลี่ยนแปลง"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "ลองใหม่อีกครั้ง"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "ราก"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "รูทรันไทม์"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "ค้นหาเวอร์ชันเกม"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "ค้นหาเวอร์ชันตัวโหลด"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "เลือกเวอร์ชันเกม"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "เลือกอินสแตนซ์"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "เลือกเวอร์ชันตัวโหลด"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "ข้ามอินสแตนซ์นี้"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "ประมาณการ"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "แคช"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "แคชแอกโซลอทล์"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} ไฟล์"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "นำกลับมาใช้ใหม่"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "การนำกลับมาใช้ใหม่ในท้องถิ่น"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "โยกย้าย"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "จำเป็นต้องมีการย้ายข้อมูล"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "ดาวน์โหลด"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "ต้องดาวน์โหลด"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "การนำเข้า {n} ตัวอย่าง(s)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "ไม่รู้จัก"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "เลขที่"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "ถาวร"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "ไม่ทราบที่มา"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "โดยอ้างอิงแหล่งที่มา"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "พร้อมระบุแหล่งที่มา"
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "ใช่"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "สรุปสาระสำคัญ"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "เขียนทับ"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "จะเขียนทับ<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "หากคุณดำเนินการแตกไฟล์ต่อ ไฟล์มากกว่า 100 ไฟล์จะถูกเขียนทับ นี่คือตัวอย่างบางส่วน"
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "ต่อไปนี้ {count} ไฟล์เหล่านั้นมีอยู่แล้วบนเซิร์ฟเวอร์ของคุณ และจะถูกเขียนทับหากคุณดำเนินการแตกไฟล์ต่อ"
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} เขียนทับ"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "ไฟล์จะถูกเขียนทับ"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "สร้าง {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "สร้าง {type}"
+  },
+  "files.create-modal.placeholder-directory": {
+    "defaultMessage": "เช่น โฟลเดอร์ของฉัน"
+  },
+  "files.create-modal.placeholder-file": {
+    "defaultMessage": "เช่น config.yml"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "ลบรายการหลายรายการ"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "รายการที่เลือกจะถูกลบอย่างถาวร การกระทำนี้ไม่สามารถยกเลิกได้"
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "การลบ {count} รายการ"
+  },
+  "files.delete-modal.deleting-name": {
+    "defaultMessage": "การลบ &quot;{name}\""
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "ลบไฟล์"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "คุณกำลังแก้ไขไฟล์ในอินสแตนซ์ที่ใช้ร่วมกันซึ่งเชื่อมโยงกับ &quot;{path}การเปลี่ยนแปลงจะมีผลต่ออินสแตนซ์ดั้งเดิม"
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "อินสแตนซ์ที่ใช้ร่วมกัน"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "ไฟล์นี้จะถูกลบอย่างถาวร การกระทำนี้ไม่สามารถย้อนกลับได้"
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "โฟลเดอร์นี้และเนื้อหาทั้งหมดจะถูกลบอย่างถาวร การกระทำนี้ไม่สามารถย้อนกลับได้"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "โปรแกรมแก้ไขโค้ดไม่พร้อมใช้งาน"
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "ไม่สามารถเปิดไฟล์ได้"
+  },
+  "files.editor.failed-to-share-text": {
+    "defaultMessage": "ไม่สามารถแชร์ไฟล์บันทึกได้"
+  },
+  "files.editor.failed-to-share-title": {
+    "defaultMessage": "ไม่สามารถแชร์ไฟล์ได้"
+  },
+  "files.editor.file-saved-text": {
+    "defaultMessage": "ไฟล์ของคุณได้รับการบันทึกเรียบร้อยแล้ว"
+  },
+  "files.editor.file-saved-title": {
+    "defaultMessage": "บันทึกไฟล์แล้ว"
+  },
+  "files.editor.find-close": {
+    "defaultMessage": "ปิด"
+  },
+  "files.editor.find-in-file": {
+    "defaultMessage": "หา"
+  },
+  "files.editor.find-match-count": {
+    "defaultMessage": "{current} ของ {total}"
+  },
+  "files.editor.find-next-match": {
+    "defaultMessage": "การแข่งขันนัดต่อไป"
+  },
+  "files.editor.find-no-results": {
+    "defaultMessage": "ไม่พบผลลัพธ์"
+  },
+  "files.editor.find-previous-match": {
+    "defaultMessage": "การแข่งขันครั้งก่อน"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "สลับเปลี่ยน"
+  },
+  "files.editor.log-url-copied-text": {
+    "defaultMessage": "URL ของไฟล์บันทึกของคุณถูกคัดลอกไปยังคลิปบอร์ดแล้ว"
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "คัดลอก URL บันทึกแล้ว"
+  },
+  "files.editor.replace": {
+    "defaultMessage": "แทนที่"
+  },
+  "files.editor.replace-all": {
+    "defaultMessage": "เปลี่ยนทั้งหมด"
+  },
+  "files.editor.replace-in-file": {
+    "defaultMessage": "แทนที่"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "ไม่สามารถบันทึกไฟล์ได้"
+  },
+  "files.editor.save-failed-title": {
+    "defaultMessage": "การบันทึกล้มเหลว"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "ไฟล์บันทึกมีขนาดใหญ่เกินไป จึงอัปโหลดเฉพาะข้อมูล 9 MB สุดท้ายเท่านั้น"
+  },
+  "files.error.go-to-home": {
+    "defaultMessage": "ไปที่โฟลเดอร์หลัก"
+  },
+  "files.error.try-again": {
+    "defaultMessage": "ลองอีกครั้ง"
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "รูปภาพมีขนาดใหญ่เกินไปที่จะแสดง (สูงสุด) {maxDimension}x{maxDimension} พิกเซล)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "ไฟล์รูปภาพไม่ถูกต้องหรือว่างเปล่า"
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "ไม่สามารถโหลดรูปภาพได้"
+  },
+  "files.image_viewer.reset_zoom": {
+    "defaultMessage": "รีเซ็ตการซูม"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "ภาพที่ดูแล้ว"
+  },
+  "files.image_viewer.zoom_in": {
+    "defaultMessage": "ซูมเข้า"
+  },
+  "files.image_viewer.zoom_out": {
+    "defaultMessage": "ซูมออก"
+  },
+  "files.item-type.file": {
+    "defaultMessage": "ไฟล์"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "ไฟล์"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "โฟลเดอร์"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "โฟลเดอร์"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "เกิดข้อผิดพลาดขณะทำการทดสอบแบบจำลอง"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "การทดสอบไม่สำเร็จ"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "ไม่มีไฟล์หรือโฟลเดอร์ใดๆ"
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "โฟลเดอร์นี้ว่างเปล่า"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "โฟลเดอร์ดังกล่าวอาจไม่มีอยู่จริง"
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "ไม่สามารถโหลดไฟล์ได้"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "เริ่มการสกัดแล้ว"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "ไม่พบไฟล์ใดตรงกับการแสดงผลนี้"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} เลือก"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "ตำแหน่งปัจจุบัน"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "เส้นทางปลายทาง"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "เช่น /โฟลเดอร์ของฉัน"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "เคลื่อนไหว {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "กลับสู่หน้าแรก"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "การนำทางแบบ Breadcrumb"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "สร้างใหม่..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "การนำทางไฟล์"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "ค้นหาในไฟล์"
+  },
+  "files.navbar.home": {
+    "defaultMessage": "บ้าน"
+  },
+  "files.navbar.new-file": {
+    "defaultMessage": "ไฟล์ใหม่"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "โฟลเดอร์ใหม่"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "ค้นหาไฟล์"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "บันทึกการแชร์"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "เปลี่ยนชื่อ {name}"
+  },
+  "files.rename-modal.new-name-label": {
+    "defaultMessage": "ชื่อใหม่"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {รายการ #} other {รายการ #}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "โฟลเดอร์หลัก"
+  },
+  "files.select-view": {
+    "defaultMessage": "เลือกไฟล์ทั้งหมดในมุมมองนี้"
+  },
+  "files.table-header.created": {
+    "defaultMessage": "สร้าง"
+  },
+  "files.table-header.modified": {
+    "defaultMessage": "แก้ไขแล้ว"
+  },
+  "files.table-header.name": {
+    "defaultMessage": "ชื่อ"
+  },
+  "files.table-header.size": {
+    "defaultMessage": "ขนาด"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ซึ่งจะหายไปหากคุณออกจากระบบ คุณต้องการบันทึกก่อนออกจากระบบหรือไม่?"
+  },
+  "files.unsaved-changes-modal.discard": {
+    "defaultMessage": "ทิ้ง"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+  },
+  "files.validation.name-invalid-directory": {
+    "defaultMessage": "ชื่อต้องประกอบด้วยตัวอักษร ตัวเลข ขีดกลาง ขีดล่าง จุด หรือเว้นวรรคเท่านั้น"
+  },
+  "files.validation.name-invalid-file": {
+    "defaultMessage": "ชื่อต้องประกอบด้วยตัวอักษร ตัวเลข ขีดกลาง ขีดล่าง จุด หรือเว้นวรรคเท่านั้น"
+  },
+  "files.validation.name-label": {
+    "defaultMessage": "ชื่อ"
+  },
+  "files.validation.name-required": {
+    "defaultMessage": "ต้องระบุชื่อ"
+  },
+  "form.label.address-line": {
+    "defaultMessage": "บรรทัดที่อยู่"
+  },
+  "form.placeholder.address-2": {
+    "defaultMessage": "อพาร์ตเมนต์ ห้องสวีท ฯลฯ"
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {ไบต์ #} other {ไบต์ #}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} คิบ"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} มิบี"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} กิบ"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} ไทบี"
+  },
+  "header.category.category": {
+    "defaultMessage": "หมวดหมู่"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "หมวดหมู่ CurseForge เพิ่มเติม"
+  },
+  "header.category.feature": {
+    "defaultMessage": "คุณสมบัติ"
+  },
+  "header.category.minecraft-server-community": {
+    "defaultMessage": "ชุมชน"
+  },
+  "header.category.minecraft-server-features": {
+    "defaultMessage": "คุณสมบัติ"
+  },
+  "header.category.minecraft-server-gameplay": {
+    "defaultMessage": "เกมเพลย์"
+  },
+  "header.category.minecraft-server-meta": {
+    "defaultMessage": "เมตา"
+  },
+  "header.category.performance-impact": {
+    "defaultMessage": "ผลกระทบต่อประสิทธิภาพ"
+  },
+  "header.category.resolutions": {
+    "defaultMessage": "ปณิธาน"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "ตัวอย่างผลลัพธ์แบบเคลื่อนไหว"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "ใช้รูปภาพ"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "อัตราส่วนภาพ"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "บีบอัดอัตโนมัติ"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "ไม่สามารถเปิดภาพนี้ได้ โปรดเลือกภาพอื่น"
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "ลากภาพเพื่อเปลี่ยนตำแหน่ง"
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "ไม่สามารถสร้างภาพที่ตัดแต่งได้ โปรดลองอีกครั้ง"
+  },
+  "image-crop.help": {
+    "defaultMessage": "ลากภาพเพื่อจัดตำแหน่งใหม่ เลื่อนเมาส์ไปบนพื้นที่ทำงาน หรือใช้ปุ่มควบคุมการซูมเพื่อซูมเข้าออก"
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "เก็บต้นฉบับไว้"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "กำลังโหลดรูปภาพ…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "แหล่งที่มาคือ {size} เมกะไบต์; ขีดจำกัดปกติคือ {limit} MB. การดำเนินการต่ออาจใช้หน่วยความจำจำนวนมาก"
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "การรักษาค่าต้นฉบับจะคงความละเอียดและอัตราเฟรมของไฟล์ต้นฉบับไว้ แต่การสร้างแอนิเมชั่นอาจใช้หน่วยความจำและ CPU มากขึ้น"
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "ภาพคือ {width} × {height} พิกเซล; ขีดจำกัดปกติคือ {limit} เมกะพิกเซล การดำเนินการต่อไปอาจใช้หน่วยความจำจำนวนมาก"
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "ไฟล์นี้มีขนาดใหญ่กว่าขีดจำกัดปกติ"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "ตัวอย่างผลลัพธ์"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "ตัวอย่างผลลัพธ์ที่ตัดแต่งแล้ว {width} โดย {height} พิกเซล"
+  },
+  "image-crop.title": {
+    "defaultMessage": "ภาพที่ตัดแต่ง"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "ภาพนี้มีขนาดใหญ่เกินกว่าจะตัดแต่งได้"
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "พื้นที่ทำงานพืชผล"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "ซูม"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "ซูม {percent}%, {width} × {height} พิกเซล"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "ปิด"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "แก้ไข"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "สี"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "รีเซ็ตการเก็บเกี่ยว"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "ลบคำอธิบายประกอบที่เลือก"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "พื้นที่"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "องค์ประกอบ"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "โหมดลบ"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "เครื่องมือแก้ไขรูปภาพ"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "ตัวเลือกการบันทึกเพิ่มเติม"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "เขียนทับ"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "ทำซ้ำ"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "บันทึกสำเนา"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "บันทึกภาพ"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "ขนาด"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "ลูกศร"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "เซ็นเซอร์"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "พืชผล"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "วงรี"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "ยางลบ"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "ไฮไลท์"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "ปากกา"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "สี่เหลี่ยมผืนผ้า"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "เลือก"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "ข้อความ"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "เลิกทำ"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "ความกว้าง"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "พอดี"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "ปรับให้เข้ากับพื้นที่ทำงาน"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "ซูมเข้า"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "ซูมออก"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "ภาพถัดไป"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "ภาพก่อนหน้า"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "ค้นหาเวอร์ชัน..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "เลือกเวอร์ชัน"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "เลือกเวอร์ชันเกม"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "เลือก {loader} เวอร์ชั่น"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "เลือกแพลตฟอร์ม"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "ยืนยัน"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "เปลี่ยนไปเป็น {gameVersion} ระบบจะทำการแก้ไขเนื้อหาต่อไปนี้บนเซิร์ฟเวอร์ของคุณ"
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "ตรวจสอบการเปลี่ยนแปลงเนื้อหา"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "แก้ไขการติดตั้ง"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "เราไม่แนะนำให้แก้ไขการตั้งค่าการติดตั้งหลังจากติดตั้งเนื้อหาเสร็จแล้ว หากคุณต้องการแก้ไข โปรดใช้ความระมัดระวัง เนื่องจากอาจทำให้เกิดปัญหาได้"
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "เราไม่แนะนำให้แก้ไขการตั้งค่าการติดตั้งหลังจากติดตั้งเนื้อหาเสร็จแล้ว หากต้องการแก้ไข โปรดรีเซ็ตเซิร์ฟเวอร์ของคุณ"
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "แก้ไขอัตโนมัติ"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "เปลี่ยนตัวโหลด"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "ปิดใช้งานความขัดแย้ง"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "เมื่อเปลี่ยนเวอร์ชันเกม เราสามารถปิดใช้งานเนื้อหาที่ติดตั้งไว้ซึ่งไม่เข้ากัน หรือพยายามแก้ไขปัญหาความไม่เข้ากันเหล่านั้นได้"
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "คำเตือนเกี่ยวกับความไม่เข้ากัน"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "ติดตั้งเนื้อหาที่ไม่เข้ากัน"
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "เมื่อทำการเปลี่ยนตัวโหลด ระบบจะปิดใช้งานเนื้อหาที่ติดตั้งไว้ทั้งหมด เราขอแนะนำให้รีเซ็ตเซิร์ฟเวอร์ของคุณแทน"
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "การเปลี่ยนตัวโหลดเป็นสิ่งที่ก่อให้เกิดความเสียหาย"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "เชื่อมโยง {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "ม็อดแพ็ค"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "โครงการเซิร์ฟเวอร์"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} เวอร์ชั่น"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "ไม่สามารถโหลดเวอร์ชันตัวโหลดได้"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "โปรแกรมโหลดนี้ไม่รองรับเวอร์ชันเกมที่เลือก"
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "คุณจะต้องรีเซ็ตเซิร์ฟเวอร์เพื่อเปลี่ยนตัวโหลด"
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "การติดตั้ง modpack ใหม่จะรีเซ็ตค่าต่างๆ {type} คืนค่าเนื้อหาให้กลับสู่สถานะเดิม โดยลบม็อดหรือเนื้อหาใดๆ ที่คุณได้เพิ่มเข้าไป"
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "ติดตั้ง modpack ใหม่"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "ติดตั้งม็อดแพ็คใหม่"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "ลบออกแล้ว (ไม่เข้ากัน)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "ติดตั้งส่วนประกอบที่จำเป็นของ Minecraft ใหม่และตรวจสอบความเสียหาย ซึ่งอาจช่วยแก้ไขปัญหาหากเกมของคุณไม่สามารถเปิดใช้งานได้เนื่องจากข้อผิดพลาดที่เกี่ยวข้องกับตัวเรียกใช้งานเกม"
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "ซ่อมแซมอินสแตนซ์"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "ติดตั้งตัวโหลดและส่วนประกอบที่จำเป็นของ Minecraft ใหม่โดยไม่ลบเนื้อหาของคุณ ซึ่งอาจช่วยแก้ไขปัญหาหากเซิร์ฟเวอร์ของคุณเริ่มต้นทำงานไม่ถูกต้อง"
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "ซ่อมแซมเซิร์ฟเวอร์"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "ประหยัด..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "ค้นหาเวอร์ชันเกม..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "ตัวอย่าง"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "อินสแตนซ์"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "เซิร์ฟเวอร์"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "เซิร์ฟเวอร์"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "ยกเลิกการเชื่อมโยง"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "การยกเลิกการเชื่อมต่อจะตัดการเชื่อมต่ออย่างถาวร {type} จาก {projectType} โปรเจกต์นี้อนุญาตให้คุณเปลี่ยนตัวโหลดและเวอร์ชัน Minecraft ได้ แต่คุณจะไม่ได้รับการอัปเดตในอนาคต"
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "กำลังตรวจสอบ..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "การติดตั้งใหม่จะรีเซ็ตเนื้อหาที่ติดตั้งหรือแก้ไขทั้งหมดให้กลับไปเป็นสิ่งที่มาพร้อมกับชุดม็อด โดยจะลบม็อดหรือเนื้อหาใดๆ ที่คุณเพิ่มเข้าไปหลังจากติดตั้งครั้งแรกออกไป"
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "คำเตือนการติดตั้งใหม่"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "ติดตั้ง Modpack ใหม่"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "ติดตั้ง Modpack ใหม่"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "การซ่อมแซมจะติดตั้งตัวโหลดและส่วนประกอบที่จำเป็นของ Minecraft ใหม่โดยไม่ลบเนื้อหาของคุณ ซึ่งอาจช่วยแก้ไขปัญหาหากเกมของคุณไม่สามารถเปิดใช้งานได้เนื่องจากข้อผิดพลาดที่เกี่ยวข้องกับตัวเรียกใช้งาน"
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "การซ่อมแซมจะติดตั้งตัวโหลดและส่วนประกอบที่จำเป็นของ Minecraft ใหม่โดยไม่ลบเนื้อหาของคุณ ซึ่งอาจช่วยแก้ไขปัญหาได้หากเซิร์ฟเวอร์ของคุณไม่เริ่มต้นทำงานอย่างถูกต้อง"
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "ซ่อมแซม {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "ตัวอย่าง"
+  },
+  "instance.confirm-repair.repair-button": {
+    "defaultMessage": "ซ่อมแซม"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "เซิร์ฟเวอร์"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "กำลังโหลดตัวแก้ไข..."
+  },
+  "instances.content-install.compatible-count": {
+    "defaultMessage": "{count} เข้ากันได้ {count, plural, one {ตัวอย่าง} other {ตัวอย่าง}}"
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "อินสแตนซ์ที่มีอยู่"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "กรณีนี้ใช้ตัวโหลดหรือเวอร์ชันเกมที่แตกต่างจากที่โปรเจกต์นี้รองรับ"
+  },
+  "instances.content-install.loader-label": {
+    "defaultMessage": "โหลดเดอร์"
+  },
+  "instances.content-install.no-instances": {
+    "defaultMessage": "ไม่พบอินสแตนซ์ที่เข้ากันได้"
+  },
+  "instances.updater-modal.badge.current": {
+    "defaultMessage": "ปัจจุบัน"
+  },
+  "instances.updater-modal.badge.incompatible": {
+    "defaultMessage": "ไม่เข้ากัน"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "ลดระดับเป็น {version}"
+  },
+  "instances.updater-modal.header": {
+    "defaultMessage": "อัปเดตเวอร์ชัน"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "สลับเวอร์ชันม็อดแพ็ค"
+  },
+  "instances.updater-modal.header-switch": {
+    "defaultMessage": "สวิตช์เวอร์ชัน"
+  },
+  "instances.updater-modal.hide-incompatible": {
+    "defaultMessage": "ซ่อนสิ่งที่เข้ากันไม่ได้"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "เวอร์ชันนี้ไม่ได้ถูกระบุว่าเข้ากันได้กับอินสแตนซ์นี้ ระบบจะไม่ติดตั้งส่วนประกอบที่จำเป็นโดยอัตโนมัติ"
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "เลือกเวอร์ชัน"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} ไม่ได้ระบุว่าใช้งานร่วมกับการติดตั้งนี้ได้ อาจไม่สามารถเริ่มต้นทำงานหรือทำงานผิดปกติได้"
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "อัปเดตเป็นเวอร์ชันที่ไม่เข้ากันใช่หรือไม่?"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "อัปเดตต่อไปเลย"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "ติดตั้งต่อไปเลย"
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "กำลังโหลดบันทึกการเปลี่ยนแปลง..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "กำลังโหลดเวอร์ชันเพิ่มเติม…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "กำลังโหลดเวอร์ชัน..."
+  },
+  "instances.updater-modal.no-changelog": {
+    "defaultMessage": "ไม่มีบันทึกการเปลี่ยนแปลงสำหรับเวอร์ชันนี้"
+  },
+  "instances.updater-modal.no-versions": {
+    "defaultMessage": "ไม่พบเวอร์ชันใดๆ"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "ค้นหาเวอร์ชันที่เข้ากันได้"
+  },
+  "instances.updater-modal.search-placeholder": {
+    "defaultMessage": "ค้นหาเวอร์ชัน..."
+  },
+  "instances.updater-modal.select-version": {
+    "defaultMessage": "เลือกเวอร์ชันเพื่อดูบันทึกการเปลี่ยนแปลง"
+  },
+  "instances.updater-modal.show-incompatible": {
+    "defaultMessage": "แสดงสิ่งที่เข้ากันไม่ได้"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "เปลี่ยนไปใช้ {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "อัปเดตเป็น {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "การอัปเดตอาจทำให้ระบบของคุณเสียหายได้ โปรดตรวจสอบบันทึกการเปลี่ยนแปลงเวอร์ชันและสำรองข้อมูลก่อน"
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "การอัปเดตอาจทำให้เกิดปัญหาใหญ่ได้ โปรดตรวจสอบบันทึกการเปลี่ยนแปลงของเวอร์ชันและสำรองข้อมูลก่อน"
+  },
+  "label.actions": {
+    "defaultMessage": "การกระทำ"
+  },
+  "label.changelog": {
+    "defaultMessage": "บันทึกการเปลี่ยนแปลง"
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "ม็อดนี้ขึ้นอยู่กับม็อดฝั่งไคลเอ็นต์และอาจทำให้เกิดปัญหาเมื่อเริ่มต้นเซิร์ฟเวอร์ของคุณ"
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "นี่คือม็อดฝั่งไคลเอ็นต์และอาจทำให้เกิดปัญหาเมื่อเริ่มต้นเซิร์ฟเวอร์ของคุณ"
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "นี่คือม็อดฝั่งไคลเอ็นต์ที่ติดตั้งเป็นส่วนประกอบที่จำเป็น และอาจทำให้เกิดปัญหาเมื่อเริ่มต้นเซิร์ฟเวอร์ของคุณ"
+  },
+  "label.confirm-password": {
+    "defaultMessage": "ยืนยันรหัสผ่าน"
+  },
+  "label.copied-filename": {
+    "defaultMessage": "คัดลอกชื่อไฟล์"
+  },
+  "label.copied-path": {
+    "defaultMessage": "เส้นทางที่คัดลอก"
+  },
+  "label.create-failed": {
+    "defaultMessage": "การสร้างล้มเหลว"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "การลบล้มเหลว"
+  },
+  "label.delete-immediately": {
+    "defaultMessage": "ลบทันที"
+  },
+  "label.details": {
+    "defaultMessage": "รายละเอียด"
+  },
+  "label.done": {
+    "defaultMessage": "เสร็จแล้ว"
+  },
+  "label.download-failed": {
+    "defaultMessage": "การดาวน์โหลดล้มเหลว"
+  },
+  "label.email": {
+    "defaultMessage": "อีเมล"
+  },
+  "label.email-username": {
+    "defaultMessage": "อีเมลหรือชื่อผู้ใช้"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "การดึงข้อมูลล้มเหลว"
+  },
+  "label.filter-by": {
+    "defaultMessage": "กรองตาม"
+  },
+  "label.filters": {
+    "defaultMessage": "ตัวกรอง"
+  },
+  "label.game-version": {
+    "defaultMessage": "เวอร์ชั่นเกม"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "ซ่อนเนื้อหาที่ติดตั้งไว้แล้ว"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "ซ่อนเนื้อหาที่เลือก"
+  },
+  "label.installation-info": {
+    "defaultMessage": "ข้อมูลการติดตั้ง"
+  },
+  "label.installed": {
+    "defaultMessage": "ติดตั้งแล้ว"
+  },
+  "label.installed-modpack": {
+    "defaultMessage": "ติดตั้ง modpack แล้ว"
+  },
+  "label.installing": {
+    "defaultMessage": "กำลังติดตั้ง..."
+  },
+  "label.installing-content": {
+    "defaultMessage": "การติดตั้งเนื้อหา"
+  },
+  "label.modpack": {
+    "defaultMessage": "ม็อดแพ็ค"
+  },
+  "label.move-failed": {
+    "defaultMessage": "การย้ายล้มเหลว"
+  },
+  "label.no": {
+    "defaultMessage": "เลขที่"
+  },
+  "label.no-items": {
+    "defaultMessage": "ไม่มีรายการ"
+  },
+  "label.plan-custom": {
+    "defaultMessage": "ผู้ใช้กำหนด"
+  },
+  "label.plan-large": {
+    "defaultMessage": "ใหญ่"
+  },
+  "label.plan-medium": {
+    "defaultMessage": "ปานกลาง"
+  },
+  "label.plan-small": {
+    "defaultMessage": "เล็ก"
+  },
+  "label.plan-unknown": {
+    "defaultMessage": "ไม่ทราบ"
+  },
+  "label.platform": {
+    "defaultMessage": "แพลตฟอร์ม"
+  },
+  "label.played": {
+    "defaultMessage": "เล่น {ago}"
+  },
+  "label.project": {
+    "defaultMessage": "โครงการ"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "การเปลี่ยนชื่อล้มเหลว"
+  },
+  "label.rewards-program-terms-agreement": {
+    "defaultMessage": "ฉันเห็นด้วยกับ<terms-link> ข้อกำหนดและเงื่อนไขของโปรแกรมสะสมแต้ม</terms-link>"
+  },
+  "label.search": {
+    "defaultMessage": "ค้นหา"
+  },
+  "label.select-all": {
+    "defaultMessage": "เลือกทั้งหมด"
+  },
+  "label.selected": {
+    "defaultMessage": "เลือกแล้ว"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "การดำเนินการเลือก"
+  },
+  "label.server-only": {
+    "defaultMessage": "เซิร์ฟเวอร์เท่านั้น"
+  },
+  "label.sort-by": {
+    "defaultMessage": "เรียงลำดับตาม: "
+  },
+  "label.success": {
+    "defaultMessage": "ความสำเร็จ"
+  },
+  "label.unknown": {
+    "defaultMessage": "ไม่ทราบ"
+  },
+  "label.update-available": {
+    "defaultMessage": "มีการอัปเดตแล้ว"
+  },
+  "label.updating": {
+    "defaultMessage": "กำลังอัปเดต..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "การอัปโหลดล้มเหลว"
+  },
+  "label.username": {
+    "defaultMessage": "ชื่อผู้ใช้"
+  },
+  "label.validating": {
+    "defaultMessage": "การตรวจสอบความถูกต้อง"
+  },
+  "label.version": {
+    "defaultMessage": "เวอร์ชั่น"
+  },
+  "label.view": {
+    "defaultMessage": "ดู"
+  },
+  "label.visit-your-profile": {
+    "defaultMessage": "เยี่ยมชมโปรไฟล์ของคุณ"
+  },
+  "label.yes": {
+    "defaultMessage": "ใช่"
+  },
+  "locale.cs-CZ": {
+    "defaultMessage": "เช็ก"
+  },
+  "locale.da-DK": {
+    "defaultMessage": "เดนมาร์ก"
+  },
+  "locale.de-CH": {
+    "defaultMessage": "ภาษาเยอรมัน (สวิตเซอร์แลนด์)"
+  },
+  "locale.de-DE": {
+    "defaultMessage": "ภาษาเยอรมัน (ประเทศเยอรมนี)"
+  },
+  "locale.en-US": {
+    "defaultMessage": "ภาษาอังกฤษ (สหรัฐอเมริกา)"
+  },
+  "locale.es-419": {
+    "defaultMessage": "ภาษาสเปน (ลาตินอเมริกา)"
+  },
+  "locale.es-ES": {
+    "defaultMessage": "ภาษาสเปน (สเปน)"
+  },
+  "locale.fi-FI": {
+    "defaultMessage": "ฟินแลนด์"
+  },
+  "locale.fil-PH": {
+    "defaultMessage": "ชาวฟิลิปปินส์"
+  },
+  "locale.fr-FR": {
+    "defaultMessage": "ภาษาฝรั่งเศส"
+  },
+  "locale.he-IL": {
+    "defaultMessage": "ภาษาฮีบรู"
+  },
+  "locale.hu-HU": {
+    "defaultMessage": "ฮังการี"
+  },
+  "locale.id-ID": {
+    "defaultMessage": "ชาวอินโดนีเซีย"
+  },
+  "locale.it-IT": {
+    "defaultMessage": "ภาษาอิตาลี (อิตาลี)"
+  },
+  "locale.ja-JP": {
+    "defaultMessage": "ญี่ปุ่น"
+  },
+  "locale.ko-KR": {
+    "defaultMessage": "เกาหลี"
+  },
+  "locale.ms-MY": {
+    "defaultMessage": "มาเลย์"
+  },
+  "locale.nl-NL": {
+    "defaultMessage": "ดัตช์"
+  },
+  "locale.no-NO": {
+    "defaultMessage": "นอร์เวย์ บ็อกมอล"
+  },
+  "locale.pl-PL": {
+    "defaultMessage": "ขัด"
+  },
+  "locale.pt-BR": {
+    "defaultMessage": "ภาษาโปรตุเกส (บราซิล)"
+  },
+  "locale.pt-PT": {
+    "defaultMessage": "ภาษาโปรตุเกส (โปรตุเกส)"
+  },
+  "locale.ro-RO": {
+    "defaultMessage": "โรมาเนีย"
+  },
+  "locale.ru-RU": {
+    "defaultMessage": "รัสเซีย"
+  },
+  "locale.sr-CS": {
+    "defaultMessage": "เซอร์เบีย (ละติน)"
+  },
+  "locale.sv-SE": {
+    "defaultMessage": "สวีเดน"
+  },
+  "locale.th-TH": {
+    "defaultMessage": "แบบไทย"
+  },
+  "locale.tr-TR": {
+    "defaultMessage": "ตุรกี"
+  },
+  "locale.uk-UA": {
+    "defaultMessage": "ยูเครน"
+  },
+  "locale.vi-VN": {
+    "defaultMessage": "เวียดนาม"
+  },
+  "locale.zh-CN": {
+    "defaultMessage": "ภาษาจีน (ตัวย่อ)"
+  },
+  "locale.zh-TW": {
+    "defaultMessage": "ภาษาจีน (ตัวเต็ม)"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "ไม่สามารถดำเนินการได้ โปรดลองอีกครั้ง"
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "พิมพ์ที่นี่..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "เพื่อยืนยันว่าคุณต้องการดำเนินการต่อ โปรดพิมพ์<confirmation-text>{confirmationText}</confirmation-text>ด้านล่าง:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "ไม่มีการกำหนดชื่อเรื่อง"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "ดำเนินการ"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "เซิร์ฟเวอร์นี้ต้องการเนื้อหาเสริมเพื่อเล่น โปรดยอมรับที่จะติดตั้งไฟล์ที่จำเป็นจาก Modrinth"
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "อินสแตนซ์เซิร์ฟเวอร์ที่ใช้ร่วมกัน"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>ฉันเพิ่งเล่าเหตุการณ์นี้ให้คุณฟังวันนี้"
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "อินสแตนซ์ที่ใช้ร่วมกัน"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "ติดตั้งเพื่อเล่น"
+  },
+  "modal.open-in-app.benefit.install": {
+    "defaultMessage": "ติดตั้งเนื้อหาที่จำเป็นโดยอัตโนมัติ"
+  },
+  "modal.open-in-app.benefit.launch": {
+    "defaultMessage": "เริ่มเกมโดยตรงไปยังเซิร์ฟเวอร์"
+  },
+  "modal.open-in-app.benefit.update": {
+    "defaultMessage": "อัปเดตไฟล์ให้ทันสมัยอยู่เสมอเมื่อเซิร์ฟเวอร์มีการเปลี่ยนแปลง"
+  },
+  "modal.open-in-app.get-app": {
+    "defaultMessage": "ดาวน์โหลดแอป Modrinth"
+  },
+  "modal.open-in-app.opening-automatically": {
+    "defaultMessage": "แอป Modrinth จะเปิดขึ้นโดยอัตโนมัติ..."
+  },
+  "modal.open-in-app.title": {
+    "defaultMessage": "กำลังเปิดแอป Modrinth"
+  },
+  "modal.open-in-app.why-use": {
+    "defaultMessage": "เหตุใดจึงควรใช้แอป Modrinth"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} เลือก"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {การเกิด #} other {เหตุการณ์ #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "คัดลอกลิงก์ไปยังคลิปบอร์ดแล้ว"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "คัดลอกคิวอาร์โค้ดไปยังคลิปบอร์ดแล้ว"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "คัดลอกข้อความไปยังคลิปบอร์ดแล้ว"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "การคัดลอกล้มเหลว"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "คัดลอกคิวอาร์โค้ด"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "คัดลอกข้อความ"
+  },
+  "modal.share.email": {
+    "defaultMessage": "ส่งเป็นอีเมล"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "แชร์บน Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "เปิดลิงก์ในเบราว์เซอร์"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "เปิดในแท็บใหม่"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "แชร์บน Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "แบ่งปัน"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "แชร์บน X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "คัดลอกไปยังคลิปบอร์ด"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "คัดลอกรายละเอียดข้อผิดพลาดเพื่อส่งให้ฝ่ายสนับสนุน"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "อนุญาตให้ออกไป"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "ส่งออกบันทึกข้อผิดพลาด"
+  },
+  "omorphia.component.badge.label.creator": {
+    "defaultMessage": "ผู้สร้าง"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "สาธารณะ"
+  },
+  "omorphia.component.badge.label.moderator": {
+    "defaultMessage": "พิธีกร"
+  },
+  "omorphia.component.badge.label.scheduled": {
+    "defaultMessage": "กำหนดการ"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "เจ้าหน้าที่ไม่ได้ระบุข้อมูลนี้"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "กำลังโหลด"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "หน้าแรก"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "ไปที่หน้า"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "หน้าหนังสือ"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "การกระโดดหนึ่งครั้งครอบคลุมได้ถึง {count, plural, one {หน้า #} other {หน้าเว็บ #}} ข้างหน้า."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "หน้าสุดท้าย"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "กำลังโหลดหน้าเว็บ…"
+  },
+  "payment-method.amazon_pay": {
+    "defaultMessage": "อเมซอนเพย์"
+  },
+  "payment-method.amex": {
+    "defaultMessage": "อเมริกันเอ็กซ์เพรส"
+  },
+  "payment-method.card_display": {
+    "defaultMessage": "{card_brand} ลงท้ายด้วย {last_four}"
+  },
+  "payment-method.cashapp": {
+    "defaultMessage": "แอปเงินสด"
+  },
+  "payment-method.charity": {
+    "defaultMessage": "การกุศล"
+  },
+  "payment-method.charity-plural": {
+    "defaultMessage": "องค์กรการกุศล"
+  },
+  "payment-method.diners": {
+    "defaultMessage": "ไดเนอร์สคลับ"
+  },
+  "payment-method.discover": {
+    "defaultMessage": "ค้นพบ"
+  },
+  "payment-method.eftpos": {
+    "defaultMessage": "EFTPOS"
+  },
+  "payment-method.gift-card": {
+    "defaultMessage": "บัตรของขวัญ"
+  },
+  "payment-method.gift-card-plural": {
+    "defaultMessage": "บัตรของขวัญ"
+  },
+  "payment-method.jcb": {
+    "defaultMessage": "เจซีบี"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "มาสเตอร์การ์ด"
+  },
+  "payment-method.paypal": {
+    "defaultMessage": "เช็ค"
+  },
+  "payment-method.paypal_international": {
+    "defaultMessage": "PayPal ระหว่างประเทศ"
+  },
+  "payment-method.unionpay": {
+    "defaultMessage": "ยูเนี่ยนเพย์"
+  },
+  "payment-method.unknown": {
+    "defaultMessage": "วิธีการชำระเงินที่ไม่รู้จัก"
+  },
+  "payment-method.visa": {
+    "defaultMessage": "วีซ่า"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "โครงการสร้าง {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "เผยแพร่ฉบับแรกแล้ว {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "โครงการได้รับการแก้ไข {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "โครงการได้รับการเผยแพร่ครั้งแรก {date}"
+  },
+  "project-card.date.published.tooltip": {
+    "defaultMessage": "ที่ตีพิมพ์ {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "เผยแพร่เวอร์ชันล่าสุดแล้ว {date}"
+  },
+  "project-card.date.updated.tooltip": {
+    "defaultMessage": "อัปเดตแล้ว {date}"
+  },
+  "project-card.environment.client": {
+    "defaultMessage": "ลูกค้า"
+  },
+  "project-card.environment.client-and-server": {
+    "defaultMessage": "ไคลเอนต์และเซิร์ฟเวอร์"
+  },
+  "project-card.environment.client-or-server": {
+    "defaultMessage": "ไคลเอนต์หรือเซิร์ฟเวอร์"
+  },
+  "project-card.environment.server": {
+    "defaultMessage": "เซิร์ฟเวอร์"
+  },
+  "project-type.datapack.capital": {
+    "defaultMessage": "{count, plural, one {ชุดข้อมูล} other {ชุดข้อมูล}}"
+  },
+  "project-type.datapack.category": {
+    "defaultMessage": "ชุดข้อมูล"
+  },
+  "project-type.datapack.lowercase": {
+    "defaultMessage": "{count, plural, one {ชุดข้อมูล} other {ชุดข้อมูล}}"
+  },
+  "project-type.mod.capital": {
+    "defaultMessage": "{count, plural, one {ม็อด} other {ม็อด}}"
+  },
+  "project-type.mod.lowercase": {
+    "defaultMessage": "{count, plural, one {ม็อด} other {ม็อด}}"
+  },
+  "project-type.modpack.capital": {
+    "defaultMessage": "{count, plural, one {ม็อดแพ็ค} other {ม็อดแพ็ค}}"
+  },
+  "project-type.modpack.lowercase": {
+    "defaultMessage": "{count, plural, one {ม็อดแพ็ค} other {ม็อดแพ็ค}}"
+  },
+  "project-type.plugin.capital": {
+    "defaultMessage": "{count, plural, one {ปลั๊กอิน} other {ปลั๊กอิน}}"
+  },
+  "project-type.plugin.lowercase": {
+    "defaultMessage": "{count, plural, one {ปลั๊กอิน} other {ปลั๊กอิน}}"
+  },
+  "project-type.project.capital": {
+    "defaultMessage": "{count, plural, one {โครงการ} other {โครงการต่างๆ}}"
+  },
+  "project-type.project.category": {
+    "defaultMessage": "โครงการต่างๆ"
+  },
+  "project-type.project.lowercase": {
+    "defaultMessage": "{count, plural, one {โครงการ} other {โครงการ}}"
+  },
+  "project-type.resourcepack.capital": {
+    "defaultMessage": "{count, plural, one {ชุดทรัพยากร} other {ชุดทรัพยากร}}"
+  },
+  "project-type.resourcepack.lowercase": {
+    "defaultMessage": "{count, plural, one {ชุดทรัพยากร} other {ชุดทรัพยากร}}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {แผนผัง} other {แผนผังวงจร}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "แผนผังวงจร"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {แผนผัง} other {แผนผัง}}"
+  },
+  "project-type.server.capital": {
+    "defaultMessage": "{count, plural, one {เซิร์ฟเวอร์} other {เซิร์ฟเวอร์}}"
+  },
+  "project-type.server.lowercase": {
+    "defaultMessage": "{count, plural, one {เซิร์ฟเวอร์} other {เซิร์ฟเวอร์}}"
+  },
+  "project-type.shader.capital": {
+    "defaultMessage": "{count, plural, one {เชเดอร์} other {เชเดอร์}}"
+  },
+  "project-type.shader.lowercase": {
+    "defaultMessage": "{count, plural, one {เชเดอร์} other {เชเดอร์}}"
+  },
+  "project.about.compatibility.environments": {
+    "defaultMessage": "สภาพแวดล้อมที่รองรับ"
+  },
+  "project.about.compatibility.environments.client-and-server": {
+    "defaultMessage": "ไคลเอนต์และเซิร์ฟเวอร์"
+  },
+  "project.about.compatibility.environments.client-side": {
+    "defaultMessage": "ฝั่งไคลเอ็นต์"
+  },
+  "project.about.compatibility.environments.dedicated-servers-only": {
+    "defaultMessage": "เฉพาะเซิร์ฟเวอร์เฉพาะเท่านั้น"
+  },
+  "project.about.compatibility.environments.server-side": {
+    "defaultMessage": "ฝั่งเซิร์ฟเวอร์"
+  },
+  "project.about.compatibility.environments.singleplayer": {
+    "defaultMessage": "ผู้เล่นคนเดียว"
+  },
+  "project.about.compatibility.environments.singleplayer-only": {
+    "defaultMessage": "เล่นคนเดียวเท่านั้น"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {แพลตฟอร์ม} other {แพลตฟอร์ม}}"
+  },
+  "project.about.compatibility.title": {
+    "defaultMessage": "ความเข้ากันได้"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "องค์กร"
+  },
+  "project.about.creators.owner": {
+    "defaultMessage": "เจ้าของโครงการ"
+  },
+  "project.about.details.submitted": {
+    "defaultMessage": "ส่งแล้ว {date}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "เอ็มซี ม็อด"
+  },
+  "project.about.links.site": {
+    "defaultMessage": "เยี่ยมชมเว็บไซต์"
+  },
+  "project.about.links.source": {
+    "defaultMessage": "ดูซอร์สโค้ด"
+  },
+  "project.about.links.store": {
+    "defaultMessage": "เยี่ยมชมหน้าร้านค้า"
+  },
+  "project.about.links.wiki": {
+    "defaultMessage": "เยี่ยมชมวิกิ"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "คัดลอกที่อยู่เซิร์ฟเวอร์ Java"
+  },
+  "project.about.server.copied": {
+    "defaultMessage": "คัดลอกแล้ว!"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "คัดลอกที่อยู่เซิร์ฟเวอร์ไปยังคลิปบอร์ดแล้ว"
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "ดาวน์โหลด modpack"
+  },
+  "project.about.server.languages": {
+    "defaultMessage": "ภาษา"
+  },
+  "project.about.server.recommendedVersion": {
+    "defaultMessage": "(ที่แนะนำ)"
+  },
+  "project.about.server.region": {
+    "defaultMessage": "ภูมิภาค"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "เนื้อหาที่จำเป็น"
+  },
+  "project.about.server.title": {
+    "defaultMessage": "รายละเอียดเซิร์ฟเวอร์"
+  },
+  "project.about.tags.title": {
+    "defaultMessage": "แท็ก"
+  },
+  "project.download-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {ดาวน์โหลด} other {ดาวน์โหลด}}"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "ไม่มีข้อมูล"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "ไม่ทราบ"
+  },
+  "project.follower-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {ผู้ติดตาม} other {ผู้ติดตาม}}"
+  },
+  "project.online-player-count": {
+    "defaultMessage": "{count, number} ออนไลน์"
+  },
+  "project.online-player-count.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {ผู้เล่น} other {ผู้เล่น}} ออนไลน์"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {การเล่นล่าสุด} other {การเล่นล่าสุด}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {การเล่นล่าสุด} other {การเล่นล่าสุด}} จาก Modrinth ในช่วง 2 สัปดาห์ที่ผ่านมา"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "โปรเจ็กต์นี้ใช้ชุดม็อดแบบกำหนดเอง"
+  },
+  "project.server.language.af": {
+    "defaultMessage": "ภาษาแอฟริกาans"
+  },
+  "project.server.language.am": {
+    "defaultMessage": "อัมฮาริก"
+  },
+  "project.server.language.ar": {
+    "defaultMessage": "ภาษาอาหรับ"
+  },
+  "project.server.language.az": {
+    "defaultMessage": "อาเซอร์ไบจาน"
+  },
+  "project.server.language.be": {
+    "defaultMessage": "เบลารุส"
+  },
+  "project.server.language.bg": {
+    "defaultMessage": "ชาวบัลแกเรีย"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "เบงกาลี"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "บอสเนีย"
+  },
+  "project.server.language.ca": {
+    "defaultMessage": "คาตาลัน"
+  },
+  "project.server.language.cs": {
+    "defaultMessage": "เช็ก"
+  },
+  "project.server.language.da": {
+    "defaultMessage": "เดนมาร์ก"
+  },
+  "project.server.language.de": {
+    "defaultMessage": "ภาษาเยอรมัน"
+  },
+  "project.server.language.el": {
+    "defaultMessage": "กรีก"
+  },
+  "project.server.language.en": {
+    "defaultMessage": "ภาษาอังกฤษ"
+  },
+  "project.server.language.eo": {
+    "defaultMessage": "เอสเปรันโต"
+  },
+  "project.server.language.es": {
+    "defaultMessage": "ภาษาสเปน"
+  },
+  "project.server.language.et": {
+    "defaultMessage": "เอสโตเนีย"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "บาสก์"
+  },
+  "project.server.language.fa": {
+    "defaultMessage": "เปอร์เซีย"
+  },
+  "project.server.language.fi": {
+    "defaultMessage": "ฟินแลนด์"
+  },
+  "project.server.language.fr": {
+    "defaultMessage": "ภาษาฝรั่งเศส"
+  },
+  "project.server.language.ga": {
+    "defaultMessage": "ไอริช"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "กาลิเซีย"
+  },
+  "project.server.language.he": {
+    "defaultMessage": "ภาษาฮีบรู"
+  },
+  "project.server.language.hi": {
+    "defaultMessage": "ภาษาฮินดี"
+  },
+  "project.server.language.hr": {
+    "defaultMessage": "โครเอเชีย"
+  },
+  "project.server.language.hu": {
+    "defaultMessage": "ฮังการี"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "อาร์เมเนีย"
+  },
+  "project.server.language.id": {
+    "defaultMessage": "ชาวอินโดนีเซีย"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "ไอซ์แลนด์"
+  },
+  "project.server.language.it": {
+    "defaultMessage": "อิตาลี"
+  },
+  "project.server.language.ja": {
+    "defaultMessage": "ญี่ปุ่น"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "จอร์เจีย"
+  },
+  "project.server.language.kk": {
+    "defaultMessage": "คาซัค"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "เขมร"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "กันนาดา"
+  },
+  "project.server.language.ko": {
+    "defaultMessage": "เกาหลี"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "ลาว"
+  },
+  "project.server.language.lt": {
+    "defaultMessage": "ลิทัวเนีย"
+  },
+  "project.server.language.lv": {
+    "defaultMessage": "ลัตเวีย"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "มาซิโดเนีย"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "มาลายาลัม"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "มองโกล"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "ภาษามา Marathi"
+  },
+  "project.server.language.ms": {
+    "defaultMessage": "มาเลย์"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "พม่า"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "เนปาลี"
+  },
+  "project.server.language.nl": {
+    "defaultMessage": "ดัตช์"
+  },
+  "project.server.language.no": {
+    "defaultMessage": "นอร์เวย์"
+  },
+  "project.server.language.pa": {
+    "defaultMessage": "ปัญจาบ"
+  },
+  "project.server.language.pl": {
+    "defaultMessage": "ขัด"
+  },
+  "project.server.language.pt": {
+    "defaultMessage": "โปรตุเกส"
+  },
+  "project.server.language.ro": {
+    "defaultMessage": "โรมาเนีย"
+  },
+  "project.server.language.ru": {
+    "defaultMessage": "รัสเซีย"
+  },
+  "project.server.language.si": {
+    "defaultMessage": "สิงหล"
+  },
+  "project.server.language.sk": {
+    "defaultMessage": "สโลวัก"
+  },
+  "project.server.language.sl": {
+    "defaultMessage": "สโลวีเนีย"
+  },
+  "project.server.language.sq": {
+    "defaultMessage": "ชาวแอลเบเนีย"
+  },
+  "project.server.language.sr": {
+    "defaultMessage": "เซอร์เบีย"
+  },
+  "project.server.language.sv": {
+    "defaultMessage": "สวีเดน"
+  },
+  "project.server.language.sw": {
+    "defaultMessage": "สวาฮิลี"
+  },
+  "project.server.language.ta": {
+    "defaultMessage": "ทมิฬ"
+  },
+  "project.server.language.te": {
+    "defaultMessage": "เตลูกู"
+  },
+  "project.server.language.th": {
+    "defaultMessage": "แบบไทย"
+  },
+  "project.server.language.tl": {
+    "defaultMessage": "ชาวฟิลิปปินส์"
+  },
+  "project.server.language.tr": {
+    "defaultMessage": "ตุรกี"
+  },
+  "project.server.language.uk": {
+    "defaultMessage": "ยูเครน"
+  },
+  "project.server.language.ur": {
+    "defaultMessage": "ภาษาอูร์ดู"
+  },
+  "project.server.language.uz": {
+    "defaultMessage": "อุซเบก"
+  },
+  "project.server.language.vi": {
+    "defaultMessage": "เวียดนาม"
+  },
+  "project.server.language.yo": {
+    "defaultMessage": "โยรูบา"
+  },
+  "project.server.language.zh": {
+    "defaultMessage": "ชาวจีน"
+  },
+  "project.server.language.zu": {
+    "defaultMessage": "ซูลู"
+  },
+  "project.server.ping.ms": {
+    "defaultMessage": "{ping, number} นางสาว"
+  },
+  "project.server.region.asia": {
+    "defaultMessage": "เอเชีย"
+  },
+  "project.server.region.australia": {
+    "defaultMessage": "ออสเตรเลีย"
+  },
+  "project.server.region.europe": {
+    "defaultMessage": "ยุโรป"
+  },
+  "project.server.region.middle_east": {
+    "defaultMessage": "ตะวันออกกลาง"
+  },
+  "project.server.region.russia": {
+    "defaultMessage": "รัสเซีย"
+  },
+  "project.server.region.south_america": {
+    "defaultMessage": "อเมริกาใต้"
+  },
+  "project.server.region.tooltip": {
+    "defaultMessage": "เซิร์ฟเวอร์ที่โฮสต์อยู่ใน {regionName}"
+  },
+  "project.server.region.us_east": {
+    "defaultMessage": "สหรัฐอเมริกาตะวันออก"
+  },
+  "project.server.region.us_west": {
+    "defaultMessage": "สหรัฐอเมริกาตะวันตก"
+  },
+  "project.settings.analytics.title": {
+    "defaultMessage": "การวิเคราะห์"
+  },
+  "project.settings.content.title": {
+    "defaultMessage": "เนื้อหา"
+  },
+  "project.settings.environment.title": {
+    "defaultMessage": "สิ่งแวดล้อม"
+  },
+  "project.settings.gallery.title": {
+    "defaultMessage": "แกลเลอรี่"
+  },
+  "project.settings.general.title": {
+    "defaultMessage": "ทั่วไป"
+  },
+  "project.settings.license.title": {
+    "defaultMessage": "ใบอนุญาต"
+  },
+  "project.settings.links.title": {
+    "defaultMessage": "ลิงก์"
+  },
+  "project.settings.members.title": {
+    "defaultMessage": "สมาชิก"
+  },
+  "project.settings.notice.no-permission.description": {
+    "defaultMessage": "คุณไม่มีสิทธิ์แก้ไขข้อความนี้"
+  },
+  "project.settings.notice.no-permission.title": {
+    "defaultMessage": "ไม่ได้รับอนุญาต"
+  },
+  "project.settings.server.title": {
+    "defaultMessage": "เซิร์ฟเวอร์"
+  },
+  "project.settings.tags.title": {
+    "defaultMessage": "แท็ก"
+  },
+  "project.settings.upload.title": {
+    "defaultMessage": "อัปโหลด"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "สิทธิ์การเข้าถึง"
+  },
+  "project.settings.versions.title": {
+    "defaultMessage": "เวอร์ชัน"
+  },
+  "project.settings.view.title": {
+    "defaultMessage": "ดู"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "เวอร์ชันเกม"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "ช่องต่างๆ"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "สลับตัวกรองสำหรับ {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "ไม่มีเวอร์ชันใดตรงกับตัวกรองที่เลือกไว้"
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ม็อดโหลดเดอร์"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "ดาวน์โหลด"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "สิ่งแวดล้อม"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "เวอร์ชั่นเกม"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "แพลตฟอร์ม"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "ที่ตีพิมพ์"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "เวอร์ชั่น"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "ถูกระงับ"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "เวอร์ชันนี้ถูกระงับเนื่องจากไม่มีสิทธิ์อนุญาต"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "แก้ไข"
+  },
+  "project.visibility.archived": {
+    "defaultMessage": "เก็บถาวร"
+  },
+  "project.visibility.scheduled": {
+    "defaultMessage": "กำหนดการ"
+  },
+  "project.visibility.unlisted-by-staff": {
+    "defaultMessage": "เจ้าหน้าที่ไม่ได้ระบุข้อมูลนี้"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "เนื้อหา"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "โครงการ"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "ผู้ใช้"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "เวอร์ชั่น"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "ฝังตัว"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "ไม่จำเป็น"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "ที่จำเป็น"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "ขึ้นอยู่กับ: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "ค้นหาโครงการ..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "ไม่รวม: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "ลบโปรเจ็กต์"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "ค้นหาเนื้อหา..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "รวมถึง: {projects}"
+  },
+  "search.filter.locked.default": {
+    "defaultMessage": "ตัวกรองถูกล็อก"
+  },
+  "search.filter.locked.default.description": {
+    "defaultMessage": "การปลดล็อกตัวกรองนี้อาจทำให้คุณสามารถติดตั้งเนื้อหาที่ไม่เข้ากันได้"
+  },
+  "search.filter.locked.default.sync": {
+    "defaultMessage": "ตัวกรองการซิงค์"
+  },
+  "search.filter.locked.default.title": {
+    "defaultMessage": "{type} ถูกล็อก"
+  },
+  "search.filter.locked.default.unlock": {
+    "defaultMessage": "ปลดล็อกตัวกรอง"
+  },
+  "search.filter.option.exclusion.add.tooltip": {
+    "defaultMessage": "ยกเว้น"
+  },
+  "search.filter.option.search.clear.aria_label": {
+    "defaultMessage": "ล้างการค้นหา"
+  },
+  "search.filter.option.search.placeholder": {
+    "defaultMessage": "ค้นหา..."
+  },
+  "search.filter.option.show_fewer": {
+    "defaultMessage": "แสดงน้อยลง"
+  },
+  "search.filter.option.show_more": {
+    "defaultMessage": "แสดงเพิ่มเติม"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "ขั้นสูง"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "ไม่รวมแพ็กเกจข้อมูล"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "ไม่รวมม็อด"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "ยกเว้นปลั๊กอิน"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "ขึ้นอยู่กับ"
+  },
+  "search.filter_type.environment": {
+    "defaultMessage": "สิ่งแวดล้อม"
+  },
+  "search.filter_type.environment.client": {
+    "defaultMessage": "ลูกค้า"
+  },
+  "search.filter_type.game_version": {
+    "defaultMessage": "เวอร์ชั่นเกม"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "เนื้อหาที่รวมอยู่"
+  },
+  "search.filter_type.license": {
+    "defaultMessage": "ใบอนุญาต"
+  },
+  "search.filter_type.license.open_source": {
+    "defaultMessage": "โอเพนซอร์ส"
+  },
+  "search.filter_type.mod_loader": {
+    "defaultMessage": "โหลดเดอร์"
+  },
+  "search.filter_type.modpack_loader": {
+    "defaultMessage": "โหลดเดอร์"
+  },
+  "search.filter_type.plugin_loader": {
+    "defaultMessage": "โหลดเดอร์"
+  },
+  "search.filter_type.plugin_platform": {
+    "defaultMessage": "แพลตฟอร์ม"
+  },
+  "search.filter_type.project_id": {
+    "defaultMessage": "รหัสโครงการ"
+  },
+  "search.filter_type.server_language": {
+    "defaultMessage": "ภาษา"
+  },
+  "search.filter_type.server_region": {
+    "defaultMessage": "ภูมิภาค"
+  },
+  "search.filter_type.server_status": {
+    "defaultMessage": "สถานะ"
+  },
+  "search.filter_type.shader_loader": {
+    "defaultMessage": "โหลดเดอร์"
+  },
+  "search.server_content_type.modpack": {
+    "defaultMessage": "ดัดแปลง"
+  },
+  "search.server_content_type.vanilla": {
+    "defaultMessage": "วานิลลา"
+  },
+  "servers.notice.dismissable": {
+    "defaultMessage": "สามารถไล่ออกได้"
+  },
+  "servers.notice.level.critical.name": {
+    "defaultMessage": "วิกฤต"
+  },
+  "servers.notice.level.info.name": {
+    "defaultMessage": "ข้อมูล"
+  },
+  "servers.notice.level.survey.name": {
+    "defaultMessage": "สำรวจ"
+  },
+  "servers.notice.level.warn.name": {
+    "defaultMessage": "คำเตือน"
+  },
+  "servers.notice.undismissable": {
+    "defaultMessage": "ไม่สามารถไล่ออกได้"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "ออสเตรเลีย"
+  },
+  "servers.region.central-europe": {
+    "defaultMessage": "ยุโรปกลาง"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "อเมริกากลางเหนือ"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "อเมริกาเหนือฝั่งตะวันออก"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "อเมริกาเหนือตะวันตก"
+  },
+  "servers.region.southeast-asia": {
+    "defaultMessage": "เอเชียตะวันออกเฉียงใต้"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "โปรดอย่าปิดหน้านี้ขณะกำลังอัปโหลด"
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "กำลังอัปโหลดม็อดแพ็ค"
+  },
+  "settings.appearance.title": {
+    "defaultMessage": "รูปร่าง"
+  },
+  "settings.applications.title": {
+    "defaultMessage": "ใบสมัครของคุณ"
+  },
+  "settings.display.theme.preferred-dark-theme": {
+    "defaultMessage": "ธีมสีเข้มที่ต้องการ"
+  },
+  "settings.display.theme.preferred-light-theme": {
+    "defaultMessage": "ธีมแสงที่ต้องการ"
+  },
+  "settings.display.theme.retro": {
+    "defaultMessage": "ย้อนยุค"
+  },
+  "settings.display.theme.system": {
+    "defaultMessage": "ซิงค์กับระบบ"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "ธงคุณสมบัติ"
+  },
+  "settings.language.description": {
+    "defaultMessage": "เลือกภาษาที่คุณต้องการสำหรับ {platform}คำแปลเหล่านี้จัดทำโดยอาสาสมัคร<crowdin-link> บน Crowdin</crowdin-link> ."
+  },
+  "settings.language.languages.search-field.placeholder": {
+    "defaultMessage": "ค้นหาภาษา..."
+  },
+  "settings.language.platform.app": {
+    "defaultMessage": "แอป"
+  },
+  "settings.language.warning": {
+    "defaultMessage": "การเปลี่ยนแปลง {platform} การตั้งค่าภาษาอาจทำให้เนื้อหาบางส่วนแสดงเป็นภาษาอังกฤษหากไม่มีคำแปลให้ใช้งานได้ {platform} การแปลยังไม่เสร็จสมบูรณ์ ดังนั้นเนื้อหาบางส่วนอาจยังคงเป็นภาษาอังกฤษสำหรับบางภาษา"
+  },
+  "settings.pats.title": {
+    "defaultMessage": "โทเค็นการเข้าถึงส่วนบุคคล"
+  },
+  "settings.sessions.title": {
+    "defaultMessage": "การประชุม"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "วัสดุเกราะ"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "ชุดเกราะโซ่"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "ทองแดง"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "เพชร"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "ทอง"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "เหล็ก"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "หนัง"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "เนเธอร์ไรต์"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "กระดองเต่า"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "เกราะและส่วนตกแต่ง"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "ชิ้นส่วนเกราะ"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "ลบ {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "ไม่มีการตกแต่งเกราะ"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "รองเท้าบูท"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "เกราะหน้าอก"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "หมวกนิรภัย"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "เลกกิ้ง"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "วัสดุตกแต่ง"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "อเมทิสต์"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "มรกต"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "ลาพิสลาซูลี"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "ควอตซ์"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "เรดสโตน"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "อิฐเรซิน"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "ลวดลายตกแต่ง"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "โบลท์ อาร์มอร์ ทริม"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "ขอบเกราะชายฝั่ง"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "ขอบเกราะเนินทราย"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "ขอบเกราะตา"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "ฟลอว์ อาร์มอร์ ทริม"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "เกราะตกแต่งโฮสต์"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "ยกเกราะตกแต่ง"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "ขอบเกราะซี่โครง"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "เกราะเซนทรี"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "แต่งขอบเกราะ Shaper"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "เกราะกันเสียง"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "เกราะจมูกตกแต่ง"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "คิ้วเกราะสไปร์"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "ไทด์ อาร์มอร์ ทริม"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex Armor Trim"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "วอร์ด อาร์มอร์ ทริม"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "ชุดแต่งเกราะ Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "แต่งขอบเกราะป่า"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "ไม่มีอุปกรณ์"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "ลากเพื่อหมุน"
+  },
+  "tag.category.128x": {
+    "defaultMessage": "128x"
+  },
+  "tag.category.16x": {
+    "defaultMessage": "16x"
+  },
+  "tag.category.256x": {
+    "defaultMessage": "256x"
+  },
+  "tag.category.32x": {
+    "defaultMessage": "32x"
+  },
+  "tag.category.48x": {
+    "defaultMessage": "48x"
+  },
+  "tag.category.512x+": {
+    "defaultMessage": "512x หรือสูงกว่า"
+  },
+  "tag.category.64x": {
+    "defaultMessage": "64x"
+  },
+  "tag.category.8x-": {
+    "defaultMessage": "8x หรือต่ำกว่า"
+  },
+  "tag.category.adventure": {
+    "defaultMessage": "การผจญภัย"
+  },
+  "tag.category.adventure-mode": {
+    "defaultMessage": "โหมดผจญภัย"
+  },
+  "tag.category.anarchy": {
+    "defaultMessage": "อนาธิปไตย"
+  },
+  "tag.category.atmosphere": {
+    "defaultMessage": "บรรยากาศ"
+  },
+  "tag.category.audio": {
+    "defaultMessage": "เสียง"
+  },
+  "tag.category.battle-royale": {
+    "defaultMessage": "แบทเทิลรอยัล"
+  },
+  "tag.category.bedwars": {
+    "defaultMessage": "เบดวอร์ส"
+  },
+  "tag.category.blocks": {
+    "defaultMessage": "บล็อก"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "บลูม"
+  },
+  "tag.category.bosses": {
+    "defaultMessage": "หัวหน้า"
+  },
+  "tag.category.cartoon": {
+    "defaultMessage": "การ์ตูน"
+  },
+  "tag.category.challenging": {
+    "defaultMessage": "ที่ท้าทาย"
+  },
+  "tag.category.classes": {
+    "defaultMessage": "ชั้นเรียน"
+  },
+  "tag.category.colored-lighting": {
+    "defaultMessage": "แสงสีต่างๆ"
+  },
+  "tag.category.combat": {
+    "defaultMessage": "การต่อสู้"
+  },
+  "tag.category.competitive": {
+    "defaultMessage": "การแข่งขัน"
+  },
+  "tag.category.core-shaders": {
+    "defaultMessage": "เชเดอร์หลัก"
+  },
+  "tag.category.creative-mode": {
+    "defaultMessage": "โหมดสร้างสรรค์"
+  },
+  "tag.category.creator-community": {
+    "defaultMessage": "ชุมชนผู้สร้างสรรค์"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "ครอสเพลย์"
+  },
+  "tag.category.cursed": {
+    "defaultMessage": "ถูกสาป"
+  },
+  "tag.category.custom-content": {
+    "defaultMessage": "เนื้อหาที่กำหนดเอง"
+  },
+  "tag.category.decoration": {
+    "defaultMessage": "การตกแต่ง"
+  },
+  "tag.category.dungeons": {
+    "defaultMessage": "ดันเจี้ยน"
+  },
+  "tag.category.economy": {
+    "defaultMessage": "เศรษฐกิจ"
+  },
+  "tag.category.entities": {
+    "defaultMessage": "เอนทิตี้"
+  },
+  "tag.category.environment": {
+    "defaultMessage": "สิ่งแวดล้อม"
+  },
+  "tag.category.equipment": {
+    "defaultMessage": "อุปกรณ์"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "กลุ่มต่างๆ"
+  },
+  "tag.category.fantasy": {
+    "defaultMessage": "แฟนตาซี"
+  },
+  "tag.category.foliage": {
+    "defaultMessage": "ใบไม้"
+  },
+  "tag.category.fonts": {
+    "defaultMessage": "แบบอักษร"
+  },
+  "tag.category.food": {
+    "defaultMessage": "อาหาร"
+  },
+  "tag.category.game-mechanics": {
+    "defaultMessage": "กลไกของเกม"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "เจนส์"
+  },
+  "tag.category.gui": {
+    "defaultMessage": "อินเทอร์เฟซผู้ใช้แบบกราฟิก (GUI)"
+  },
+  "tag.category.hardcore-mode": {
+    "defaultMessage": "โหมดฮาร์ดคอร์"
+  },
+  "tag.category.high": {
+    "defaultMessage": "สูง"
+  },
+  "tag.category.items": {
+    "defaultMessage": "รายการ"
+  },
+  "tag.category.keep-inventory": {
+    "defaultMessage": "จัดทำบัญชีสินค้าคงคลัง"
+  },
+  "tag.category.kitchen-sink": {
+    "defaultMessage": "อ่างล้างจานในครัว"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "ชุด PvP"
+  },
+  "tag.category.library": {
+    "defaultMessage": "ไลบรารีอินสแตนซ์"
+  },
+  "tag.category.lifesteal": {
+    "defaultMessage": "ดูดเลือด"
+  },
+  "tag.category.lightweight": {
+    "defaultMessage": "น้ำหนักเบา"
+  },
+  "tag.category.locale": {
+    "defaultMessage": "ท้องถิ่น"
+  },
+  "tag.category.low": {
+    "defaultMessage": "ต่ำ"
+  },
+  "tag.category.magic": {
+    "defaultMessage": "เวทมนตร์"
+  },
+  "tag.category.management": {
+    "defaultMessage": "การจัดการ"
+  },
+  "tag.category.media": {
+    "defaultMessage": "สื่อ"
+  },
+  "tag.category.medium": {
+    "defaultMessage": "ปานกลาง"
+  },
+  "tag.category.microgames": {
+    "defaultMessage": "ไมโครเกม"
+  },
+  "tag.category.minigame": {
+    "defaultMessage": "มินิเกม"
+  },
+  "tag.category.minigames": {
+    "defaultMessage": "มินิเกม"
+  },
+  "tag.category.mmo": {
+    "defaultMessage": "เอ็มเอ็มโอ"
+  },
+  "tag.category.mobs": {
+    "defaultMessage": "ฝูงชน"
+  },
+  "tag.category.modded": {
+    "defaultMessage": "ดัดแปลง"
+  },
+  "tag.category.models": {
+    "defaultMessage": "นางแบบ"
+  },
+  "tag.category.multiplayer": {
+    "defaultMessage": "ผู้เล่นหลายคน"
+  },
+  "tag.category.network": {
+    "defaultMessage": "เครือข่าย"
+  },
+  "tag.category.offline-mode": {
+    "defaultMessage": "โหมดออฟไลน์"
+  },
+  "tag.category.oneblock": {
+    "defaultMessage": "หนึ่งบล็อก"
+  },
+  "tag.category.op": {
+    "defaultMessage": "โอพี"
+  },
+  "tag.category.optimization": {
+    "defaultMessage": "การเพิ่มประสิทธิภาพ"
+  },
+  "tag.category.parkour": {
+    "defaultMessage": "ปาร์กัวร์"
+  },
+  "tag.category.path-tracing": {
+    "defaultMessage": "การติดตามเส้นทาง"
+  },
+  "tag.category.pbr": {
+    "defaultMessage": "พีบีอาร์"
+  },
+  "tag.category.personal-worlds": {
+    "defaultMessage": "โลกส่วนตัว"
+  },
+  "tag.category.plots": {
+    "defaultMessage": "พล็อต"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "โปเกมอน"
+  },
+  "tag.category.potato": {
+    "defaultMessage": "มันฝรั่ง"
+  },
+  "tag.category.prison": {
+    "defaultMessage": "คุก"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "พีวีอี"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "พีวีพี"
+  },
+  "tag.category.questing": {
+    "defaultMessage": "การแสวงหา"
+  },
+  "tag.category.quests": {
+    "defaultMessage": "เควสต์"
+  },
+  "tag.category.racing": {
+    "defaultMessage": "การแข่งรถ"
+  },
+  "tag.category.realistic": {
+    "defaultMessage": "สมจริง"
+  },
+  "tag.category.recording-smp": {
+    "defaultMessage": "การบันทึก SMP"
+  },
+  "tag.category.reflections": {
+    "defaultMessage": "การสะท้อน"
+  },
+  "tag.category.roleplay": {
+    "defaultMessage": "การเล่นบทบาทสมมติ"
+  },
+  "tag.category.rpg": {
+    "defaultMessage": "เกมอาร์เค"
+  },
+  "tag.category.screenshot": {
+    "defaultMessage": "ภาพหน้าจอ"
+  },
+  "tag.category.semi-realistic": {
+    "defaultMessage": "กึ่งสมจริง"
+  },
+  "tag.category.shadows": {
+    "defaultMessage": "เงา"
+  },
+  "tag.category.simplistic": {
+    "defaultMessage": "เรียบง่าย"
+  },
+  "tag.category.skyblock": {
+    "defaultMessage": "สกายบล็อก"
+  },
+  "tag.category.smp": {
+    "defaultMessage": "เอสเอ็มพี"
+  },
+  "tag.category.social": {
+    "defaultMessage": "ทางสังคม"
+  },
+  "tag.category.storage": {
+    "defaultMessage": "พื้นที่จัดเก็บ"
+  },
+  "tag.category.survival-mode": {
+    "defaultMessage": "โหมดเอาชีวิตรอด"
+  },
+  "tag.category.teams": {
+    "defaultMessage": "ทีม"
+  },
+  "tag.category.technical": {
+    "defaultMessage": "ทางเทคนิค"
+  },
+  "tag.category.technology": {
+    "defaultMessage": "เทคโนโลยี"
+  },
+  "tag.category.themed": {
+    "defaultMessage": "ตามธีม"
+  },
+  "tag.category.towns": {
+    "defaultMessage": "เมืองต่างๆ"
+  },
+  "tag.category.transportation": {
+    "defaultMessage": "การขนส่ง"
+  },
+  "tag.category.tweaks": {
+    "defaultMessage": "การปรับแต่ง"
+  },
+  "tag.category.utility": {
+    "defaultMessage": "คุณประโยชน์"
+  },
+  "tag.category.vanilla-like": {
+    "defaultMessage": "วานิลลาไลค์"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "อนุญาต"
+  },
+  "tag.category.world-resets": {
+    "defaultMessage": "โลกรีเซ็ต"
+  },
+  "tag.category.worldgen": {
+    "defaultMessage": "คนรุ่นใหม่ทั่วโลก"
+  },
+  "tag.loader.babric": {
+    "defaultMessage": "บาบริค"
+  },
+  "tag.loader.bta-babric": {
+    "defaultMessage": "บีทีเอ (บาบริค)"
+  },
+  "tag.loader.bukkit": {
+    "defaultMessage": "บุกกิต"
+  },
+  "tag.loader.bungeecord": {
+    "defaultMessage": "บันจี้คอร์ด"
+  },
+  "tag.loader.canvas": {
+    "defaultMessage": "ผ้าใบ"
+  },
+  "tag.loader.datapack": {
+    "defaultMessage": "ชุดข้อมูล"
+  },
+  "tag.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "tag.loader.folia": {
+    "defaultMessage": "โฟเลีย"
+  },
+  "tag.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "tag.loader.geyser": {
+    "defaultMessage": "ส่วนขยายของน้ำพุร้อน"
+  },
+  "tag.loader.iris": {
+    "defaultMessage": "ไอริส"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "ตัวแทน Java"
+  },
+  "tag.loader.legacy-fabric": {
+    "defaultMessage": "Legacy Fabric"
+  },
+  "tag.loader.liteloader": {
+    "defaultMessage": "ไลท์โหลดเดอร์"
+  },
+  "tag.loader.minecraft": {
+    "defaultMessage": "ชุดทรัพยากร"
+  },
+  "tag.loader.modloader": {
+    "defaultMessage": "ม็อดโหลดเดอร์ของริสุกามิ"
+  },
+  "tag.loader.mrpack": {
+    "defaultMessage": "ม็อดแพ็ค"
+  },
+  "tag.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "tag.loader.nilloader": {
+    "defaultMessage": "โหลดนิล"
+  },
+  "tag.loader.optifine": {
+    "defaultMessage": "ออปติไฟน์"
+  },
+  "tag.loader.ornithe": {
+    "defaultMessage": "ออร์นิธ"
+  },
+  "tag.loader.paper": {
+    "defaultMessage": "กระดาษ"
+  },
+  "tag.loader.purpur": {
+    "defaultMessage": "ปุรปุร์"
+  },
+  "tag.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "tag.loader.rift": {
+    "defaultMessage": "รอยแยก"
+  },
+  "tag.loader.spigot": {
+    "defaultMessage": "สปิกอต"
+  },
+  "tag.loader.sponge": {
+    "defaultMessage": "ฟองน้ำ"
+  },
+  "tag.loader.vanilla": {
+    "defaultMessage": "วานิลลาเชเดอร์"
+  },
+  "tag.loader.velocity": {
+    "defaultMessage": "ความเร็ว"
+  },
+  "tag.loader.waterfall": {
+    "defaultMessage": "น้ำตก"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ซึ่งจะหายไปหากคุณออกจากหน้านี้"
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "ออกจากหน้านี้"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "อยู่บนหน้าเว็บนี้ต่อไป"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "ออกจากหน้านี้?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "อัลท์"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "ยกเลิก"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "จากนั้นกดปุ่มที่คุณต้องการใช้ทางลัดนี้"
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "คลิกที่นี่เพื่อบันทึก"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "ทางลัดปัจจุบัน"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "แป้นพิมพ์"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "หนู"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "ตัวเลข"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "ปุ่มฟังก์ชัน"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "จดหมาย"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "ปุ่มต่างๆ"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "ปุ่มนำทาง"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "เครื่องหมายวรรคตอน"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "ล้อ"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "เคยใช้งานแล้วโดย {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "กดปุ่ม Ctrl/Cmd, Alt หรือ Shift ค้างไว้ด้วย หรือเลือกใช้ปุ่มฟังก์ชันหรือปุ่มนำทางก็ได้"
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} ถูกสงวนไว้โดยตัวเรียกใช้งาน"
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "กดปุ่มที่คุณต้องการใช้"
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "การฟัง…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "นั่นเป็นการผสมผสานที่แตกต่างออกไป ดังนั้นจึงเริ่มบันทึกใหม่อีกครั้ง"
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "ตัวดัดแปลง"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "ปุ่มย้อนกลับ"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "ปุ่มเดินหน้า"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "คลิกซ้าย"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "คลิกกลาง"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "คลิกขวา"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "ไม่มีการบันทึกรหัสคีย์ไว้"
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "คืนค่าเป็นค่าเริ่มต้น"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "บันทึก"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "กะ"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "ปุ่มเมาส์ ล้อเลื่อน และการใช้งานร่วมกันของปุ่มเหล่านั้น สามารถเลือกได้เฉพาะที่นี่เท่านั้น"
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "ตั้งค่าทางลัด"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "ทางลัดสำหรับ {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "อินพุตที่ทางลัดสามารถใช้ได้"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "ไม่ได้ตั้งค่า"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "บันทึกรหัสแทน"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "เลือกวิธีการป้อนข้อมูลอื่น"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "ยืนยันแล้ว บันทึกเพื่อใช้ทางลัดนี้"
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "ยืนยันแล้ว"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "ขั้นตอนนี้จะตรวจสอบว่ารหัสผ่านถูกบันทึกอย่างถูกต้องหรือไม่"
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "กดอีกครั้งเพื่อยืนยัน"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "ล้อลง"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "ล้อขึ้น"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "เลื่อนขึ้นด้านบน"
+  },
+  "version.content.name": {
+    "defaultMessage": "ชื่อ"
+  },
+  "version.content.version": {
+    "defaultMessage": "เวอร์ชั่น"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Dev jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "ชุดทรัพยากรเสริม (ไม่จำเป็น)"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "หลัก"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "ชุดทรัพยากรที่จำเป็น"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "ไฟล์ลายเซ็น"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "ขวดโหล"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "อื่น"
+  },
+  "version.section.changes": {
+    "defaultMessage": "การเปลี่ยนแปลง"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "ความเข้ากันได้"
+  },
+  "version.section.content": {
+    "defaultMessage": "เนื้อหา"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "ค้นหาเนื้อหา..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "เวอร์ชันที่เข้ากันได้ใดๆ"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "เวอร์ชั่นใดก็ได้"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "เวอร์ชันไม่พร้อมใช้งาน"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "เวอร์ชันนี้อาจถูกลบไปแล้วหรือกำลังอยู่ระหว่างการตรวจสอบโดยผู้ดูแลระบบ"
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "เวอร์ชันที่ต้องการอาจถูกลบไปแล้วหรือกำลังอยู่ระหว่างการตรวจสอบโดยผู้ดูแลระบบ"
+  },
+  "version.section.files": {
+    "defaultMessage": "ไฟล์"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "เนื้อหาที่รวมอยู่"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "ความไม่เข้ากันที่ทราบ"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "ไม่มีการระบุรายละเอียดการเปลี่ยนแปลง"
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "ไม่มีตัวโหลดม็อด"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "การพึ่งพาเพิ่มเติม (ไม่จำเป็น)"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "เนื้อหาที่จำเป็น"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "แหล่งข้อมูลเพิ่มเติม"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "ดูเวอร์ชัน"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "ไฟล์"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "ขนาด"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "พิมพ์"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "อัปโหลดโดย"
   }
 }

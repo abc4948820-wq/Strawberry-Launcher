@@ -864,16 +864,16 @@
     "defaultMessage": "{count, plural, other {# 바이트}}"
   },
   "format.bytes.1": {
-    "defaultMessage": "{count, number} KiB"
+    "defaultMessage": "{count, number} 키비"
   },
   "format.bytes.2": {
-    "defaultMessage": "{count, number} MiB"
+    "defaultMessage": "{count, number} 미비"
   },
   "format.bytes.3": {
-    "defaultMessage": "{count, number} GiB"
+    "defaultMessage": "{count, number} 수코양이"
   },
   "format.bytes.4": {
-    "defaultMessage": "{count, number} TiB"
+    "defaultMessage": "{count, number} 티비"
   },
   "header.category.category": {
     "defaultMessage": "카테고리"
@@ -1635,16 +1635,16 @@
     "defaultMessage": "클립보드에 코드 복사"
   },
   "payment-method.amazon_pay": {
-    "defaultMessage": "Amazon Pay"
+    "defaultMessage": "아마존 페이"
   },
   "payment-method.amex": {
-    "defaultMessage": "American Express"
+    "defaultMessage": "아멕스 카드"
   },
   "payment-method.card_display": {
     "defaultMessage": "{last_four}로 끝나는 {card_brand}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "캐시 앱"
   },
   "payment-method.charity": {
     "defaultMessage": "자선 단체"
@@ -1653,10 +1653,10 @@
     "defaultMessage": "자선 단체"
   },
   "payment-method.diners": {
-    "defaultMessage": "Diners Club"
+    "defaultMessage": "다이너스 클럽"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "발견하다"
   },
   "payment-method.eftpos": {
     "defaultMessage": "EFTPOS"
@@ -1671,22 +1671,22 @@
     "defaultMessage": "JCB"
   },
   "payment-method.mastercard": {
-    "defaultMessage": "Mastercard"
+    "defaultMessage": "마스터 카드"
   },
   "payment-method.paypal": {
-    "defaultMessage": "PayPal"
+    "defaultMessage": "페이팔"
   },
   "payment-method.paypal_international": {
     "defaultMessage": "Paypal International"
   },
   "payment-method.unionpay": {
-    "defaultMessage": "UnionPay"
+    "defaultMessage": "유니온페이"
   },
   "payment-method.unknown": {
     "defaultMessage": "알 수 없는 결제 수단"
   },
   "payment-method.venmo": {
-    "defaultMessage": "Venmo"
+    "defaultMessage": "벤모"
   },
   "payment-method.virtual-visa": {
     "defaultMessage": "Visa 선불 카드"
@@ -1695,7 +1695,7 @@
     "defaultMessage": "Visa 선불 카드"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "비자"
   },
   "project-card.date.published.tooltip": {
     "defaultMessage": "{date}에 게시됨"
@@ -1812,7 +1812,7 @@
     "defaultMessage": "싱글 플레이 전용"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Java 에디션"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "플랫폼"
@@ -2244,13 +2244,13 @@
     "defaultMessage": "보기"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "에이"
   },
   "project.versions.channel.beta.symbol": {
-    "defaultMessage": "B"
+    "defaultMessage": "비"
   },
   "project.versions.channel.release.symbol": {
-    "defaultMessage": "R"
+    "defaultMessage": "아르 자형"
   },
   "project.visibility.archived": {
     "defaultMessage": "보관됨"
@@ -2490,25 +2490,25 @@
     "defaultMessage": "세션"
   },
   "tag.category.128x": {
-    "defaultMessage": "128x"
+    "defaultMessage": "128배"
   },
   "tag.category.16x": {
-    "defaultMessage": "16x"
+    "defaultMessage": "16배"
   },
   "tag.category.256x": {
-    "defaultMessage": "256x"
+    "defaultMessage": "256배"
   },
   "tag.category.32x": {
-    "defaultMessage": "32x"
+    "defaultMessage": "32배"
   },
   "tag.category.48x": {
-    "defaultMessage": "48x"
+    "defaultMessage": "48배"
   },
   "tag.category.512x+": {
     "defaultMessage": "512x 이상"
   },
   "tag.category.64x": {
-    "defaultMessage": "64x"
+    "defaultMessage": "64배"
   },
   "tag.category.8x-": {
     "defaultMessage": "8x 이하"
@@ -2616,7 +2616,7 @@
     "defaultMessage": "게임 동작"
   },
   "tag.category.gens": {
-    "defaultMessage": "Gens"
+    "defaultMessage": "젠스"
   },
   "tag.category.gui": {
     "defaultMessage": "GUI"
@@ -2637,7 +2637,7 @@
     "defaultMessage": "다양한"
   },
   "tag.category.kitpvp": {
-    "defaultMessage": "Kit PvP"
+    "defaultMessage": "키트 PvP"
   },
   "tag.category.library": {
     "defaultMessage": "라이브러리"
@@ -2712,7 +2712,7 @@
     "defaultMessage": "패스 트레이싱"
   },
   "tag.category.pbr": {
-    "defaultMessage": "PBR"
+    "defaultMessage": "피브르"
   },
   "tag.category.personal-worlds": {
     "defaultMessage": "개인 세계"
@@ -2721,7 +2721,7 @@
     "defaultMessage": "플롯"
   },
   "tag.category.pokemon": {
-    "defaultMessage": "Pokémon"
+    "defaultMessage": "포켓몬"
   },
   "tag.category.potato": {
     "defaultMessage": "저사양"
@@ -2823,19 +2823,19 @@
     "defaultMessage": "세계 생성"
   },
   "tag.loader.babric": {
-    "defaultMessage": "Babric"
+    "defaultMessage": "바브릭"
   },
   "tag.loader.bta-babric": {
-    "defaultMessage": "BTA (Babric)"
+    "defaultMessage": "BTA (바브릭)"
   },
   "tag.loader.bukkit": {
-    "defaultMessage": "Bukkit"
+    "defaultMessage": "부킷"
   },
   "tag.loader.bungeecord": {
-    "defaultMessage": "BungeeCord"
+    "defaultMessage": "번지코드"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "캔버스"
   },
   "tag.loader.datapack": {
     "defaultMessage": "데이터 팩"
@@ -2844,7 +2844,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "폴리아"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2853,22 +2853,22 @@
     "defaultMessage": "Geyser 확장"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "아이리스"
   },
   "tag.loader.java-agent": {
     "defaultMessage": "Java 에이전트"
   },
   "tag.loader.legacy-fabric": {
-    "defaultMessage": "Legacy Fabric"
+    "defaultMessage": "레거시 Fabric"
   },
   "tag.loader.liteloader": {
-    "defaultMessage": "LiteLoader"
+    "defaultMessage": "라이트로더"
   },
   "tag.loader.minecraft": {
     "defaultMessage": "리소스 팩"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "리스가미의 모드 로더"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "모드팩"
@@ -2877,40 +2877,40 @@
     "defaultMessage": "NeoForge"
   },
   "tag.loader.nilloader": {
-    "defaultMessage": "NilLoader"
+    "defaultMessage": "닐로더"
   },
   "tag.loader.optifine": {
-    "defaultMessage": "OptiFine"
+    "defaultMessage": "옵티파인"
   },
   "tag.loader.ornithe": {
-    "defaultMessage": "Ornithe"
+    "defaultMessage": "조류"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "종이"
   },
   "tag.loader.purpur": {
-    "defaultMessage": "Purpur"
+    "defaultMessage": "푸르푸르"
   },
   "tag.loader.quilt": {
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "지구"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "마개"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "스펀지"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "바닐라 셰이더"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "속도"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "폭포"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "저장하지 않은 변경 사항이 있습니다. 이 페이지를 떠나면 해당 내용이 사라집니다."
@@ -2926,5 +2926,2021 @@
   },
   "ui.confirm-leave-modal.title": {
     "defaultMessage": "페이지를 떠나겠습니까?"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "취소"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "인정받다"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "실패한"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "대기 중"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "스캐닝"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "건너뛰었습니다"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "인정받다 {done} ~의 {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "스캐닝 {count, plural, one {# 파일} other {# 파일}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "이 인스턴스는 &quot;에 연결되어 있습니다.{path}변경 사항은 원본 파일에도 영향을 미칩니다."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "공유 인스턴스"
+  },
+  "badge.release": {
+    "defaultMessage": "풀어 주다"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "검색 결과 지우기"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "아직 아무것도 없습니다"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "연결 안 됨"
+  },
+  "browse.retry": {
+    "defaultMessage": "다시 시도해 보세요"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "검색을 완료할 수 없습니다. 연결 상태 또는 필터를 확인하고 다시 시도하십시오."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "모두 선택하세요 ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "선택 {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "선택한 프로젝트 숨기기"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "보여주다 {count, plural, one {# 선정 프로젝트} other {# 선정 프로젝트}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "게시일"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "업데이트 날짜"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "다운로드"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "첫 번째 릴리스가 게시되었습니다."
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "팔로워"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "최신 릴리스 게시됨"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "플레이어"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "프로젝트가 생성되었습니다"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "프로젝트가 수정되었습니다"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "프로젝트 최초 공개"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "관련성"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "인증된 플레이"
+  },
+  "button.collapse": {
+    "defaultMessage": "무너지다"
+  },
+  "button.confirm": {
+    "defaultMessage": "확인하다"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "알림 해제"
+  },
+  "button.expand": {
+    "defaultMessage": "확장하다"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "브라우저에서 열기"
+  },
+  "button.remove": {
+    "defaultMessage": "제거하다"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "버전으로 전환"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "색상 선택기"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "염료 색상"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "검은색"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "파란색"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "갈색"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "시안"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "회색"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "녹색"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "연한 파란색"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "밝은 회색"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "라임"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "마젠타"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "주황색"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "분홍색"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "보라"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "빨간색"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "하얀색"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "노란색"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "헥스 컬러"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "색조"
+  },
+  "color-picker.open": {
+    "defaultMessage": "색상을 선택하세요"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "최근 사용됨"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "채도와 밝기"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "포화 {saturation}%, 밝기 {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "무너지다"
+  },
+  "console.action.expand": {
+    "defaultMessage": "확장하다"
+  },
+  "console.action.share": {
+    "defaultMessage": "공유하다"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "명령 입력이 비활성화됨"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "명령을 보내세요"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "서버가 실행 중이 아닙니다"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "내보내기 충돌 컨텍스트"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "최신 AMD 그래픽 드라이버를 새로 설치한 후 그래픽 오버레이 없이 다시 시도해 보세요."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "AMD 그래픽 드라이버가 충돌했습니다."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "커넥터 오류에 언급된 Fabric Mods를 Forge 호환 대체품으로 제거하거나 교체하십시오."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Sinytra 커넥터에서 Fabric 모드와 호환되지 않는 것으로 확인되었습니다."
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "증거에 언급된 파일을 신뢰할 수 있는 출처에서 제거하고 다시 설치하십시오."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "JAR 파일의 서명 검증에 실패했습니다."
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Fabric 로더 증거로 확인된 모드를 업데이트하거나 일시적으로 제거하세요."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric는 특정 모듈 오류를 식별했습니다."
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "증거와 일치하는 jar 파일로 식별된 모드를 업데이트, 복구 또는 일시적으로 제거합니다."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "특정 모드가 충돌을 일으켰습니다."
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "인스턴스가 설치된 드라이브의 공간을 확보한 후 실행 또는 설치를 다시 시도하십시오."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "디스크의 여유 공간이 부족합니다."
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "모드 폴더에는 각 모드의 호환 가능한 버전을 하나만 보관하십시오."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "중복된 모드가 설치되었습니다."
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "압축 해제된 디렉토리를 mods 폴더에서 삭제하고 원래 jar 파일을 설치하세요."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "추출된 모드가 발견되었습니다."
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "증거에 나열된 종속성 변경 사항을 적용한 후 다시 시작하십시오."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric에서 호환되지 않는 모드 또는 누락된 종속성을 발견했습니다."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "아래 증거와 로컬 인스턴스에서 일치하는 모드를 검토하십시오."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "진단명 불명: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "증거에 언급된 프로그램(다른 실행 프로그램, 백업 도구 또는 바이러스 백신 검사 포함)을 종료한 후 다시 시도하십시오."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "또 다른 프로세스는 필수 파일을 사용합니다."
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Forge 오류 증거를 검토하고 최근 변경 사항이 없는 해당 Mod를 테스트하십시오."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge가 게임 오류를 보고했습니다."
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "이 인스턴스에 대해 Forge 로더를 복구하거나 다시 설치하십시오."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Forge 설치가 완료되지 않았습니다."
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "이번 Forge 릴리스에서 요구하는 Java 버전을 사용하거나 Forge를 업데이트하십시오."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "이 Forge 버전은 선택한 Java 런타임과 호환되지 않습니다."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "제공된 증거 자료의 호환성 정보를 참고하여 충돌하는 모드를 업데이트, 제거 또는 교체하십시오."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "설치된 모드가 호환되지 않습니다."
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "최신 Intel 그래픽 드라이버를 설치하거나 사용 가능한 다른 GPU에서 Minecraft를 실행하십시오."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "인텔 그래픽 드라이버가 충돌했습니다."
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Java 11을 선택하거나 선택한 Java 버전과 호환되는 모드 빌드를 설치하십시오."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "모드를 사용하려면 Java 11이 필요합니다."
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "64비트 Java 런타임을 설치하고 선택한 다음 다시 실행해 보세요."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "32비트 Java 런타임은 요청된 메모리를 할당할 수 없습니다."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "호환되는 Java 런타임을 사용하거나 이 Java 버전에 맞게 보고된 모드의 빌드를 설치하십시오."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "이 모드를 사용하려면 다른 Java 버전이 필요합니다."
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "이 Minecraft 및 모드 로더 버전에 필요한 Java 주 버전을 선택하십시오."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Java 런타임은 이 인스턴스에 사용하기에는 너무 최신 버전입니다."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "이 Minecraft 버전에는 표준 HotSpot Java 런타임을 선택하십시오."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "JRE 대신 JDK 런타임이 선택되었습니다."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "보고된 사용자 지정 JVM 인수를 제거한 다음 인스턴스를 다시 시작하십시오."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "잘못된 JVM 인수"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "인스턴스를 변경하기 전에 증거와 관련된 Minecraft, 로더, Java, 그래픽 또는 모드 버전을 검토하십시오."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "알려진 충돌 패턴이 감지되었습니다."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "리소스 팩을 비활성화하거나 저해상도 버전을 사용하세요."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "활성화된 리소스 팩의 크기가 그래픽 카드 구성에 비해 너무 큽니다."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "다시 실행하고 수동 디버그-크래시 키 조합을 계속 누르고 있지 마십시오."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "디버그 크래시 바로가기가 실행되었습니다."
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "일치하는 모드: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "필요한 종속성 버전을 설치하거나 이 Minecraft 버전과 일치하는 모드 빌드를 사용하십시오."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "모드 종속성이 누락되었거나 지원되지 않습니다."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "이 Minecraft 및 Forge 버전에 Oculus에서 요구하는 Embeddium 버전을 설치하십시오."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus를 사용하려면 Embeddium이 필요합니다."
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "설치된 Fabric 로더 및 소듐 버전과 호환되는 인듐 버전을 설치하십시오."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "모드를 사용하려면 인듐이 필요합니다."
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "모드 로더 설치를 복구하고 모든 모드가 설치된 로더를 대상으로 하는지 확인하십시오."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin bootstrap이 누락되었습니다."
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "해당 모드를 업데이트하거나 제거하고 Minecraft 및 로더 버전이 호환되는지 확인하십시오."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Mod Mixin이 적용되지 않았습니다."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "지정된 이름의 설정 파일을 백업하고 삭제하여 모드가 해당 파일을 다시 생성할 수 있도록 하십시오."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "모드 설정 파일을 읽을 수 없습니다."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Mod jar 파일의 이름을 바꾸거나 다시 설치할 때는 간단한 라틴 문자 파일 이름을 사용하세요."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "모드 파일 이름에 지원되지 않는 문자가 포함되어 있습니다."
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "사용하지 않는 모드를 제거하거나 설치를 더 작고 호환 가능한 프로필로 분할하세요."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "너무 많은 모드가 ID 제한을 초과했습니다."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "해당 모드를 업데이트하고 필요한 모든 종속성이 설치되었는지 확인하십시오."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "모드가 초기화되지 않았습니다."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "로더 설치를 복구하고 나열된 모드 파일이 이 게임 버전과 일치하는지 확인하십시오."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "모드 로더에서 오류가 발생했습니다."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "로더 설치를 수리하고 증거에 표시된 오류 메시지를 따르십시오."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "모드 로더가 모드 파일을 식별하기 전에 실패했습니다."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "인스턴스를 복구하여 버전 프로필에 Forge 설치가 하나만 포함되도록 하십시오."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "버전 프로필에는 여러 Forge 버전이 포함되어 있습니다."
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "설정 폴더를 백업하고 손상된 설정 파일을 삭제한 다음 모드가 다시 생성하도록 하세요."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig가 구성 파일을 읽을 수 없습니다."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "최신 NVIDIA 그래픽 드라이버를 새로 설치한 후 그래픽 오버레이 없이 다시 시도해 보세요."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "NVIDIA 그래픽 드라이버가 충돌했습니다."
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "GPU 제조업체에서 제공하는 그래픽 드라이버를 설치하고 Minecraft가 의도된 GPU를 사용하고 있는지 확인하십시오."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "현재 사용 중인 그래픽 드라이버에서 OpenGL을 지원하지 않습니다."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Eclipse Temurin과 같은 HotSpot 기반 Java 런타임 또는 번들로 제공되는 Minecraft 런타임을 선택하십시오."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "선택한 OpenJ9 런타임이 호환되지 않습니다."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "호환되는 OptiFine 빌드를 설치하거나 OptiFine 및 충돌하는 셰이더 모드를 제거하십시오."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine이 설치된 로더 또는 모드와 충돌합니다."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "OptiFine을 제거하거나 이 Minecraft 및 Forge 버전과 호환되는 빌드를 설치하십시오."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine이 월드 로딩을 ​​방해했습니다."
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "인스턴스 메모리 할당량을 늘리거나 메모리 사용량이 많은 모드 및 리소스 팩을 제거하십시오."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft 메모리가 부족해졌습니다."
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "그래픽 드라이버를 업데이트하거나 재설치하고 충돌하는 오버레이를 비활성화한 후 다시 시도하십시오."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "그래픽 드라이버가 픽셀 형식을 설정할 수 없습니다."
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "활성화된 셰이더와 리소스 팩을 비활성화한 다음, 하나씩 다시 활성화하세요."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "셰이더 또는 리소스 팩으로 인해 그래픽 오류가 발생했습니다."
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "OptiFine에서 이미 셰이더를 지원하므로 별도의 셰이더 모드를 제거하세요."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod와 OptiFine이 함께 설치되었습니다."
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "한 번 더 시도한 다음 Java, 로더 설치 및 런처 출력을 확인하여 이전 오류가 있는지 확인하십시오."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "게임이 유용한 로그를 생성하기 전에 종료되었습니다."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "증거에 표시된 좌표의 블록을 제거하려면 월드 백업 또는 월드 에디터를 사용하십시오."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "특정 블록 때문에 충돌이 발생했습니다."
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "증거에 있는 좌표의 개체를 제거하려면 월드 백업 또는 월드 에디터를 사용하십시오."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "특정 개체가 충돌을 일으켰습니다."
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "해당 모드를 업데이트하거나 일시적으로 제거한 다음 인스턴스를 다시 테스트하십시오."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "스택 트레이스는 설치된 모드를 가리킵니다."
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "의심되는 모드와 로컬 환경에 설치된 모드를 업데이트하거나 일시적으로 제거한 후 다시 시도해 보세요."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "충돌 보고서에 따르면 하나 이상의 모드가 문제의 원인일 가능성이 있습니다."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {# 지역 진단 결과} other {# 지역 진단 결과}} ~에서 {sources, plural, one {# 관련 파일} other {# 관련 파일}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "추가됨"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "수정됨"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "제거됨"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} 덧붙여 말하자면, {removed} 제거됨, {modified} 수정됨"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "마지막 성공적인 실행 이후 모드 파일이 변경되었습니다."
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {# 문제가 감지되었습니다.} other {# 문제 감지됨}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Windows 관련 애플리케이션 이벤트"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "이 로그 파일을 삭제하면 되돌릴 수 없습니다. 계속하시겠습니까?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "이것은 돌이킬 수 없습니다"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "로그 파일 삭제"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "재생 버튼을 클릭하여 실시간 로그 수신을 시작하세요."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "아직 로그가 없습니다."
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "서버를 시작하려면 시작 버튼을 클릭하세요!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Modrinth 서버에 오신 것을 환영합니다!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "오류"
+  },
+  "console.filter.info": {
+    "defaultMessage": "정보"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "경고하다"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "맨 아래로 스크롤하세요"
+  },
+  "console.log.export": {
+    "defaultMessage": "전체 로그 저장"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "줄 바꿈 토글"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "포장하다"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "로그 파일 삭제에 실패했습니다."
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "로그 공유에 실패했습니다"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "로그 파일 크기가 너무 커서 최근 9MB만 업로드되었습니다."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "알 수 없는 오류입니다."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "검색 로그"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "공유 로그"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "모두 업데이트"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "의존"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "이 모드가 설치되었습니다 {count, number} 타임스."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "하드코어 모드"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "아직 플레이하지 않음"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "고아 종속성"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "수동 다운로드 필요"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "롤백 {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "선택한 콘텐츠를 삭제할 수 없습니다. 다시 시도해 주세요."
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "이 콘텐츠는 다른 콘텐츠에 필요합니다."
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "체하는 {count, plural, one {프로젝트} other {프로젝트}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "일부 선택된 프로젝트는 종속성으로 설치됩니다. 해당 프로젝트를 삭제하면 문제가 발생할 수 있습니다. {context} 또는 종속 콘텐츠가 올바르게 로드되는 것을 방해할 수 있습니다."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "사례"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "섬기는 사람"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "어쨌든 삭제하세요"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "선택한 콘텐츠와 종속 항목을 삭제할 수 없습니다. 다시 시도해 주세요."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "삭제 {count, number} {itemType} 그래도"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "삭제 중"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "삭제 후 종속 항목을 비활성화합니다."
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "종속 콘텐츠가 로드되지 않거나 비활성화될 수 있습니다."
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "당신의 {context} 충돌이 발생하거나, 시동이 걸리지 않거나, 예기치 않게 작동할 수 있습니다."
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "종속성 경고"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} 이 패키지는 종속성으로 설치됩니다. 삭제하면 문제가 발생할 수 있습니다. {context} 또는 종속 콘텐츠가 올바르게 로드되는 것을 방해할 수 있습니다."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "무슨 일이 일어날까요?"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "중복"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "작가"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "분명한"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "환경"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "고객"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "클라이언트 및 서버"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "섬기는 사람"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "싱글플레이어"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "외부 파일"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "외부 파일"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "온라인 프로젝트"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "설치 소스"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "짐을 싣는 사람"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "다른"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "길게 눌러 필터를 초기화하세요"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "오픈 소스"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "폐쇄형 소스"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "오픈 소스"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "콘텐츠 소유권"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "현지에서 발견됨"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "팩 관리됨"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "사용자가 추가함"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "찾다..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "모두 선택하세요"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "플래닛 Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "필터"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "필터({count, number} 활동적인)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "알려지지 않은"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "종속 콘텐츠를 비활성화할 수 없습니다. 삭제를 완료하려면 다시 시도하십시오."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} 일치 항목 · 모든 사본: {updates} 업데이트 · {disabled} 장애가 있는 · {missing} 없어진 · {installing} 진행 중"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "현재 보기 핀"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "보기 재설정"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "맨 위로 스크롤하세요"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "파일 이름 AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "파일 이름 ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "프로젝트명 AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "프로젝트명 ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "현재 보기 고정 해제"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "모든 항목에 대한 업데이트 검토 {count, number} 사본"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "뷰 종속성"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "보기 옵션"
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "삭제 중 {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "비활성화 {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "활성화 {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "업데이트 중 {count, number} {contentType}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "호환성을 확인하는 중..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "확인에 실패했습니다 {loader} 호환성."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "다운로드 전에 호환되는 버전이 선택됩니다."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "추가 로더"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "OptiFabric 호환성 확인에 실패했습니다."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine은 OptiFabric을 필요로 하지만, 호환되는 버전이 없습니다."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "선택한 모드 로더는 이 게임 버전을 지원하지 않습니다."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "게임 버전을 선택하여 호환성을 확인하세요."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "호환되지 않음 {loader} 해당 게임 버전에 대한 버전이 제공됩니다."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "게임 디렉토리"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "아홀로틀 디렉토리"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "만우절"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "고대의"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "풀어 주다"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "스냅 사진"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "게임 버전을 불러오는 데 실패했습니다."
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "이 로더를 지원하는 게임 버전은 없습니다."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "로더 호환성 확인에 실패했습니다."
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "해당 버전이 없습니다."
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "이 로더는 선택한 게임 버전을 지원하지 않습니다."
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "설치 예정: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "런처 폴더, 모드팩 파일 또는 .minecraft 폴더를 드래그 앤 드롭하여 한 번의 클릭으로 인스턴스를 불러오세요."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "가져올 파일을 선택하세요"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "모드팩 파일 또는 런처 아카이브를 불러오세요"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "가져올 폴더를 선택하세요"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "런처 폴더 또는 .minecraft 폴더를 불러오세요"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "데이터 팩"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "저장된 게임에 데이터 팩을 설치하세요"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".마인크래프트"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": ".minecraft 폴더를 스캔하여 인스턴스를 생성합니다."
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL 런처"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "사례"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "다른 런처에서 Minecraft 인스턴스를 가져옵니다."
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "발사통"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "모드"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Minecraft 인스턴스에 모드 JAR 파일을 설치하세요."
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "모드팩"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "모드팩에서 새 인스턴스를 생성합니다."
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "리소스 팩"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "인스턴스에 리소스 팩을 설치합니다."
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "개략도"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Litematic 회로도를 가져오기"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "셰이더 팩"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "인스턴스에 셰이더 팩을 설치하세요"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "월드 세이브"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "월드 저장 파일을 인스턴스로 불러오기"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "취소"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "무엇을 버릴 수 있을까요?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "네, 폴더를 추가하세요."
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "아니요, 인스턴스를 가져옵니다."
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "이건 .minecraft 폴더처럼 보이네요. 런처에 바로 추가하시겠습니까?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": ".minecraft 폴더를 추가하세요"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "이것을 다른 것으로 가져오세요"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "이 파일을 어떤 형식으로 가져오시겠습니까?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "취소"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "새 인스턴스를 생성..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "설치하다"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "게임 인스턴스를 찾을 수 없습니다."
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "검색 인스턴스..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "설치하다 {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "인스턴스를 가져옵니다."
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "취소"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "모두 선택 해제"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "가져오기({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "게임 인스턴스를 찾을 수 없습니다."
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "모두 선택"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} 선택된"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "스캔됨 {count} 인스턴스 {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "다음에서 인스턴스를 가져옵니다. {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "취소"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "확인하다"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "사용자 정의"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "일반적으로는 잘못 감지되었다는 확신이 없는 한 해당 항목을 사용자 지정하지 않는 것이 좋습니다."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "감지 중..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "다운로드 예상 시간을 확인할 수 없습니다. 하지만 가져오기는 가능합니다."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "게임 버전"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "버전 경로"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "가져오기 경로"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "사례"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "전환하기 {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "최신"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "짐을 싣는 사람"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "로더를 인식할 수 없습니다. 모드가 제대로 로드되지 않을 수 있습니다."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "로더 버전"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "로더 버전이 감지되지 않았습니다. 사용자 지정 버전이 사용됩니다."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "없어진"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "가져오기 경로를 사용할 수 없습니다."
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "다음"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "없는"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "수입 예상치 실패"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "변경 사항 초기화"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "다시 해 보다"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "뿌리"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "런타임 루트"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "게임 버전을 검색하세요"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "검색 로더 버전"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "게임 버전을 선택하세요"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "인스턴스를 선택하세요"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "로더 버전을 선택하세요"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "이 경우는 건너뛰세요"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "추정"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "은닉처"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "아홀로틀 캐시"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} 파일"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "재사용"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "지역 재사용"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "이주하다"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "마이그레이션이 필요합니다"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "다운로드"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "다운로드 필요"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "수입 {n} 인스턴스(들)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "인식되지 않음"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "여러 항목을 삭제합니다"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "선택한 항목은 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "삭제 중 {count} 품목"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "&quot;에 연결된 공유 인스턴스의 파일을 수정하고 있습니다.&quot;{path}&quot;. 변경 사항은 원래 인스턴스에 영향을 미칩니다."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "공유 인스턴스"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "코드 편집기를 사용할 수 없습니다."
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "로그 파일 크기가 너무 커서 최근 9MB만 업로드되었습니다."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "이 보기와 일치하는 파일이 없습니다."
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "공유 로그"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "상위 폴더"
+  },
+  "files.select-view": {
+    "defaultMessage": "이 보기에서 모든 파일을 선택하세요"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "더 많은 CurseForge 카테고리"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "애니메이션 결과 미리보기"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "이미지를 사용하세요"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "화면 비율"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "자동 압축"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "이 이미지를 열 수 없습니다. 다른 이미지를 선택하세요."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "이미지를 드래그하여 위치를 변경하세요."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "원하는 이미지를 만들 수 없습니다. 다시 시도해 주세요."
+  },
+  "image-crop.help": {
+    "defaultMessage": "이미지를 드래그하여 위치를 변경하세요. 작업 공간 위로 마우스를 가져가거나 확대/축소 컨트롤을 사용하여 확대/축소할 수 있습니다."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "원본을 유지하세요"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "이미지 로딩 중…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "출처는 다음과 같습니다. {size} MB; 일반적인 제한은 다음과 같습니다. {limit} MB. 계속 진행하면 많은 메모리를 사용할 수 있습니다."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "원본 유지 옵션을 선택하면 원본 해상도와 프레임 속도가 유지됩니다. 단, 애니메이션 재생 시 메모리와 CPU 사용량이 증가할 수 있습니다."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "이미지는 {width} × {height} 픽셀; 일반적인 제한은 다음과 같습니다. {limit} 메가픽셀. 계속 진행하면 많은 메모리를 사용할 수 있습니다."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "이 파일은 일반적인 제한 용량을 초과합니다."
+  },
+  "image-crop.preview": {
+    "defaultMessage": "결과 미리보기"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "잘린 결과 미리보기, {width} ~에 의해 {height} 픽셀"
+  },
+  "image-crop.title": {
+    "defaultMessage": "이미지 자르기"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "이 이미지는 너무 커서 자를 수 없습니다."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "작물 작업 공간"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "줌"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "줌 {percent}%, {width} × {height} 픽셀"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "닫다"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "편집하다"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "색상"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "작물 재설정"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "선택한 주석 삭제"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "영역"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "요소"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "지우개 모드"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "이미지 편집 도구"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "더 많은 저장 옵션"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "덮어쓰기"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "다시 하다"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "사본 저장"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "이미지 저장"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "크기"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "화살"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "검열"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "수확고"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "타원"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "지우개"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "가장 밝은 부분"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "펜"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "구형"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "선택하다"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "텍스트"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "끄르다"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "너비"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "맞다"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "작업 공간에 적합"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "확대"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "축소하기"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "다음 이미지"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "이전 이미지"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "로더 버전을 불러오는 데 실패했습니다."
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "이 로더는 선택한 게임 버전을 지원하지 않습니다."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "에디터 로딩 중..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "다른 버전들을 불러오는 중…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "호환되는 버전을 찾으세요"
+  },
+  "label.server-only": {
+    "defaultMessage": "서버 전용"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "작업을 완료할 수 없습니다. 다시 시도해 주세요."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "여기에 입력하세요..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "계속 진행하시려면 입력하세요.<confirmation-text>{confirmationText}</confirmation-text>아래에:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "제목이 정의되지 않았습니다"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "진행하다"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "이 서버를 플레이하려면 모드 콘텐츠가 필요합니다. Modrinth에서 필요한 파일을 설치하려면 동의해 주세요."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "공유 서버 인스턴스"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>오늘 이 사례를 당신과 공유했습니다."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "공유 인스턴스"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "설치하고 플레이하세요"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} 선택된"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {# 발생} other {# 발생}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "링크가 클립보드에 복사되었습니다"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR 코드가 클립보드에 복사되었습니다."
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "텍스트가 클립보드에 복사되었습니다"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "복사 실패"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "QR 코드 복사"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "텍스트 복사"
+  },
+  "modal.share.email": {
+    "defaultMessage": "이메일로 보내기"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "마스토돈에 공유하기"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "브라우저에서 링크 열기"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "새 탭에서 열기"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "레딧에 공유하기"
+  },
+  "modal.share.share": {
+    "defaultMessage": "공유하다"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "X에 공유하기"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "클립보드에 복사"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "지원을 위해 복사 오류 세부 정보를 확인하세요."
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "해고하다"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "내보내기 오류 로그"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "로딩 중"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "첫 페이지"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "페이지로 이동"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "페이지"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "한 번의 점프로 최대 범위까지 커버할 수 있습니다. {count, plural, one {# 페이지} other {# 페이지}} 앞으로."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "마지막 페이지"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "페이지 로딩 중…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "프로젝트가 생성되었습니다 {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "첫 번째 릴리스가 게시되었습니다. {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "프로젝트가 수정되었습니다 {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "프로젝트 최초 공개 {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "최신 릴리스 게시됨 {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {개략도} other {회로도}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "회로도"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {개략도} other {회로도}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {플랫폼} other {플랫폼}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC 모드"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "해당 사항 없음"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "알려지지 않은"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "게임 버전"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "채널"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "필터 토글 {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "선택한 필터와 일치하는 버전이 없습니다."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "모드로더"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "다운로드"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "환경"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "게임 버전"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "플랫폼"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "게시됨"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "버전"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "보류됨"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "권한 부족으로 인해 버전 공개가 보류되었습니다."
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "해결하다"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "내장형"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "선택 과목"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "필수의"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "다음 사항에 따라 다릅니다: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "프로젝트를 검색하세요..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "제외 항목: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "프로젝트 제거"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "콘텐츠 검색..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "포함 사항: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "고급의"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "데이터 팩 제외"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "모드 제외"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "플러그인 제외"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "~에 따라 다릅니다"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "포함된 콘텐츠"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "호주"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "갑옷 재료"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "사슬 갑옷"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "구리"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "다이아몬드"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "금"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "철"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "가죽"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "네더라이트"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "거북이 등껍질"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "갑옷 및 장식"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "갑옷 조각"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "제거하다 {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "장갑 트림 없음"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "부츠"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "흉갑"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "헬멧"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "레깅스"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "트림 재료"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "자수정"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "에메랄드"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "청금석"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "석영"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "레드스톤"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "수지 벽돌"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "트림 패턴"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "볼트 아머 트림"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "코스트 아머 트림"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "듄 아머 트림"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "아이 아머 트림"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "플로우 아머 트림"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "호스트 아머 트림"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "라이저 아머 트림"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "립 아머 트림"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "센트리 아머 트림"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "셰이퍼 아머 트림"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "사일런스 아머 트림"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "주둥이 보호대 장식"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "스파이어 아머 트림"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "타이드 아머 트림"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "벡스 아머 트림"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "워드 아머 트림"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "웨이파인더 아머 트림"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "와일드 아머 트림"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "장비 미비"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "드래그하여 회전하세요"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "취소"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "그런 다음 이 단축키에 사용할 키를 누르세요."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "여기를 클릭하여 녹화하세요"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "현재 바로가기"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "건반"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "생쥐"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "숫자"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "기능 키"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "편지"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "버튼"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "탐색 키"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "구두"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "바퀴"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "이미 사용 중 {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Ctrl/Cmd, Alt 또는 Shift 키를 함께 누르거나 기능 키 또는 탐색 키를 선택하십시오."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} 런처에 의해 예약됨."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "사용하고자 하는 키를 누르세요."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "청취…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "조합이 달라서 녹음을 다시 시작했어요."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "수정자"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "뒤로 가기 버튼"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "앞으로 가기 버튼"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "왼쪽 클릭"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "가운데 클릭"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "마우스 오른쪽 클릭"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "키가 기록되지 않았습니다."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "기본 설정 복원"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "구하다"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "옮기다"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "마우스 버튼, 휠 및 이들의 조합은 여기에서만 선택할 수 있습니다."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "바로가기 설정하기"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "바로가기 {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "단축키가 사용할 수 있는 입력"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "설정되지 않음"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "대신 조합을 기록하세요"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "다른 방법으로 입력을 선택하세요"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "확인되었습니다. 이 바로가기를 사용하려면 저장하세요."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "확인됨"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "이는 조합이 올바르게 기록되었는지 확인하는 것입니다."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "다시 눌러 확인하세요"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "휠다운"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "휠업"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "맨 위로 스크롤하세요"
+  },
+  "version.content.name": {
+    "defaultMessage": "이름"
+  },
+  "version.content.version": {
+    "defaultMessage": "버전"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Dev jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "선택적 리소스 팩"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "주요한"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "필수 리소스 팩"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "서명 파일"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "소스 jar"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "다른"
+  },
+  "version.section.changes": {
+    "defaultMessage": "변경 사항"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "호환성"
+  },
+  "version.section.content": {
+    "defaultMessage": "콘텐츠"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "콘텐츠 검색..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "호환되는 버전"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "어떤 버전이든"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "사용 불가능한 버전"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "이 버전은 삭제되었거나 관리자의 검토 중일 수 있습니다."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "필요한 버전이 삭제되었거나 운영진의 검토 중일 수 있습니다."
+  },
+  "version.section.files": {
+    "defaultMessage": "파일"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "포함된 콘텐츠"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "알려진 비호환성"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "변경 내역이 제공되지 않았습니다."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "모드 로더 없음"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "선택적 종속성"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "필수 콘텐츠"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "보충 자료"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "보기 버전"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "파일"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "크기"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "유형"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "업로드한 사람"
   }
 }

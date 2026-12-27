@@ -33,7 +33,7 @@
     "defaultMessage": "{count, plural, one {# projeyi} other {# projeyi}} indir"
   },
   "browse.selected-projects-floating-bar.selected-count": {
-    "defaultMessage": "{count, plural, one {# project selected} other {# projects selected}}"
+    "defaultMessage": "{count, plural, one {# projesi seçildi} other {# projeleri seçildi}}"
   },
   "browse.selected-projects-leave-modal.admonition-body": {
     "defaultMessage": "{count, plural, one {# project} other {# projects}} seçimi tamamlandı. Şimdi kurun veya kurulumu yapmadan geri dönün."
@@ -231,7 +231,7 @@
     "defaultMessage": "içerik"
   },
   "content-type.item.lowercase": {
-    "defaultMessage": "{count, plural, one {item} other {items}}"
+    "defaultMessage": "{count, plural, one {öğe} other {öğeler}}"
   },
   "content.card.select-project": {
     "defaultMessage": "{project} seçin"
@@ -504,7 +504,7 @@
     "defaultMessage": "Mod yada plugin olmayan classic Minecraft."
   },
   "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
-    "defaultMessage": "Vanilla Minecraft"
+    "defaultMessage": "Vanilya Minecraft"
   },
   "creation-flow.modal.setup-type.title.installation": {
     "defaultMessage": "Yükleme Şeklini seçin"
@@ -1659,7 +1659,7 @@
     "defaultMessage": ""
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "Nakit Uygulaması"
   },
   "payment-method.charity": {
     "defaultMessage": "Yardım kuruluşu"
@@ -1668,7 +1668,7 @@
     "defaultMessage": "Yardım kuruluşları"
   },
   "payment-method.diners": {
-    "defaultMessage": "Diners Club"
+    "defaultMessage": "Diners Kulübü"
   },
   "payment-method.discover": {
     "defaultMessage": "Keşfet"
@@ -1686,7 +1686,7 @@
     "defaultMessage": "JCB"
   },
   "payment-method.mastercard": {
-    "defaultMessage": "Mastercard"
+    "defaultMessage": "MasterCard"
   },
   "payment-method.paypal": {
     "defaultMessage": "PayPal"
@@ -1827,7 +1827,7 @@
     "defaultMessage": "Sadece Tek Oyunculu"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Java Sürümü"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Platformlar"
@@ -1899,7 +1899,7 @@
     "defaultMessage": "Wikiye git"
   },
   "project.about.server.address.tooltip": {
-    "defaultMessage": "Copy Java server address"
+    "defaultMessage": "Java sunucu adresini kopyala"
   },
   "project.about.server.copied": {
     "defaultMessage": "Kopyalandı!"
@@ -1953,7 +1953,7 @@
     "defaultMessage": "Afrikaanca"
   },
   "project.server.language.am": {
-    "defaultMessage": "Amharic"
+    "defaultMessage": "Amharca"
   },
   "project.server.language.ar": {
     "defaultMessage": "Arapça"
@@ -2142,7 +2142,7 @@
     "defaultMessage": "Tayca"
   },
   "project.server.language.tl": {
-    "defaultMessage": "Filipino"
+    "defaultMessage": "Filipinli"
   },
   "project.server.language.tr": {
     "defaultMessage": "Türkçe"
@@ -2169,7 +2169,7 @@
     "defaultMessage": "Zulu dili"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} Bayan"
   },
   "project.server.region.asia": {
     "defaultMessage": "Asya"
@@ -2550,7 +2550,7 @@
     "defaultMessage": "Battle Royale"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Yatak Savaşları"
   },
   "tag.category.blocks": {
     "defaultMessage": "Blok"
@@ -2589,7 +2589,7 @@
     "defaultMessage": "Üretici Topluluğu"
   },
   "tag.category.crossplay": {
-    "defaultMessage": "Crossplay"
+    "defaultMessage": "Çapraz oyun"
   },
   "tag.category.cursed": {
     "defaultMessage": "Lanetli"
@@ -2616,7 +2616,7 @@
     "defaultMessage": "Ekipman"
   },
   "tag.category.factions": {
-    "defaultMessage": "Factions"
+    "defaultMessage": "Gruplar"
   },
   "tag.category.fantasy": {
     "defaultMessage": "Fantazi"
@@ -2634,7 +2634,7 @@
     "defaultMessage": "Oyun Mekaniği"
   },
   "tag.category.gens": {
-    "defaultMessage": "Gens"
+    "defaultMessage": "Genler"
   },
   "tag.category.gui": {
     "defaultMessage": "Arayüz"
@@ -2661,7 +2661,7 @@
     "defaultMessage": "Kütüphane"
   },
   "tag.category.lifesteal": {
-    "defaultMessage": "Lifesteal"
+    "defaultMessage": "Can çalma"
   },
   "tag.category.lightweight": {
     "defaultMessage": "Hafif"
@@ -2745,7 +2745,7 @@
     "defaultMessage": "Patates"
   },
   "tag.category.prison": {
-    "defaultMessage": "Prison"
+    "defaultMessage": "Hapishane"
   },
   "tag.category.pve": {
     "defaultMessage": "PvE"
@@ -2853,7 +2853,7 @@
     "defaultMessage": "BungeeCord"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Tuval"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Veri Paketi"
@@ -2862,7 +2862,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "Yapraklar"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2871,7 +2871,7 @@
     "defaultMessage": "Geyser Eklentisi"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "İris"
   },
   "tag.loader.java-agent": {
     "defaultMessage": "Java Ajan"
@@ -2886,7 +2886,7 @@
     "defaultMessage": "Kaynak Paketi"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Risugami&#39;nin ModLoader&#39;ı"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Mod paketi"
@@ -2904,7 +2904,7 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Kağıt"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2913,22 +2913,22 @@
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Yarık"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Musluk"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Sünger"
   },
   "tag.loader.vanilla": {
-    "defaultMessage": "Vanilla Shader"
+    "defaultMessage": "Vanilya Gölgelendirici"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Hız"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Şelale"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "Sayfadan ayrılırsanız kaydedilmemiş değişiklikleriniz kaybolacaktır."
@@ -2940,12 +2940,2007 @@
     "defaultMessage": "Sayfadan ayrıl"
   },
   "ui.confirm-leave-modal.stay": {
-    "defaultMessage": "Stay on page"
+    "defaultMessage": "Sayfada kalın"
   },
   "ui.confirm-leave-modal.title": {
     "defaultMessage": "Sayfadan ayrılsın mı?"
   },
   "version.content.name": {
     "defaultMessage": "İsim"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "İptal etmek"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Tanınmış"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Arızalı"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Beklemek"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Tarama"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Atlandı"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Tanınmış {done} ile ilgili {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Tarama {count, plural, one {# dosyası} other {# dosyaları}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Bu örnek &quot; ile bağlantılıdır.{path}Değişiklikler orijinal dosyaları da etkileyecektir."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Paylaşılan örnek"
+  },
+  "badge.release": {
+    "defaultMessage": "Serbest bırakmak"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Arama sonuçlarını temizle"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Henüz burada bir şey yok."
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Bağlantı yok."
+  },
+  "browse.retry": {
+    "defaultMessage": "Tekrar deneyin"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Arama tamamlanamadı. Bağlantınızı veya filtrelerinizi kontrol edin ve tekrar deneyin."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Tümünü seç ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Seçmek {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Seçilen projeleri gizle"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Göstermek {count, plural, one {# seçilmiş proje} other {# seçilmiş projeler}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Yayınlanma tarihi"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Güncelleme tarihi"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "İndirmeler"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "İlk sürüm yayınlandı"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Takipçiler"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Son sürüm yayınlandı"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Oyuncular"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Proje oluşturuldu"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Proje değiştirildi"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Proje ilk olarak yayınlandı"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Alaka düzeyi"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Doğrulanmış oyunlar"
+  },
+  "button.collapse": {
+    "defaultMessage": "Yıkılmak"
+  },
+  "button.confirm": {
+    "defaultMessage": "Onaylamak"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Bildirimi kapat"
+  },
+  "button.expand": {
+    "defaultMessage": "Genişletmek"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Tarayıcıda aç"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Sürüme geç"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Renk seçici"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Boya renkleri"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Siyah"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Mavi"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Kahverengi"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Camgöbeği"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Gri"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Yeşil"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Açık mavi"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Açık gri"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Kireç"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Macenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Turuncu"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Pembe"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Mor"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Kırmızı"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Beyaz"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Sarı"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Hex rengi"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Ton"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Renk seçin"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Son zamanlarda kullanılanlar"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Doygunluk ve parlaklık"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Doygunluk {saturation}%, parlaklık {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Yıkılmak"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Genişletmek"
+  },
+  "console.action.share": {
+    "defaultMessage": "Paylaşmak"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Komut girişi devre dışı bırakıldı"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Bir komut gönder"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Sunucu çalışmıyor."
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Kaza bağlamını dışa aktar"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Güncel bir AMD grafik sürücüsünü temiz kurulumla yükleyin ve grafik kaplamaları olmadan tekrar deneyin."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "AMD grafik sürücüsü çöktü."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Bağlantı hatasında belirtilen Fabric Modlarını kaldırın veya Forge ile uyumlu alternatiflerle değiştirin."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Sinytra Konnektörünün Fabric Modlarıyla Uyumsuz Olduğu Tespit Edildi"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Kanıt olarak belirtilen dosyayı kaldırın ve güvenilir bir kaynaktan yeniden yükleyin."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Bir kavanoz imza doğrulamasından geçemedi."
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Fabric yükleyici kanıtı tarafından tanımlanan Mod&#39;u güncelleyin veya geçici olarak kaldırın."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric, belirli bir Mod arızasını tespit etti."
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Kanıtlarla belirlenen ve eşleşen jar dosyasıyla tespit edilen modu güncelleyin, onarın veya geçici olarak kaldırın."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Belirli bir mod çökmeye neden oldu."
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Örnek dosyayı içeren sürücüde yer açın, ardından başlatmayı veya yüklemeyi yeniden deneyin."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Diskte yeterli boş alan kalmadı."
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Mod klasöründe her modun yalnızca bir uyumlu sürümünü bulundurun."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Aynı modlar birden fazla kez yüklendi."
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Çıkarılan dizini mods klasöründen kaldırın ve orijinal jar dosyasını yükleyin."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Çıkarılmış bir Mod bulundu."
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Tekrar başlatmadan önce kanıtlarda listelenen bağımlılık değişikliklerini uygulayın."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric uyumsuz bir Mod veya eksik bir bağımlılık buldu."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Aşağıdaki kanıtları ve yerel örnekten eşleştirilen Modları inceleyin."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Teşhis bilinmiyor: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Kanıtlarda belirtilen programı, diğer başlatıcıları, yedekleme araçlarını veya virüs tarama programlarını da dahil olmak üzere kapatın ve ardından tekrar deneyin."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Bir diğer işlem ise gerekli bir dosyanın kullanılmasıdır."
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Forge arıza kanıtlarını inceleyin ve adı geçen Mod&#39;u son değişiklikler yapılmadan test edin."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge bir oyun hatası bildirdi."
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Bu örnek için Forge yükleyicisini onarın veya yeniden yükleyin."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Forge kurulumu tamamlanmamıştır."
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Bu Forge sürümünün beklediği Java sürümünü kullanın veya Forge&#39;yu güncelleyin."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Bu Forge sürümü, seçilen Java çalışma ortamıyla uyumlu değildir."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Kanıtlar bölümündeki uyumluluk ayrıntılarını takip edin ve çakışan modları güncelleyin, kaldırın veya değiştirin."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Yüklenen modlar uyumsuz."
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Güncel bir Intel grafik sürücüsü yükleyin veya Minecraft&#39;yu mevcut başka bir GPU&#39;da çalıştırın."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Intel grafik sürücüsü çöktü."
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Java 11&#39;i seçin veya seçilen Java sürümüyle uyumlu bir Mod yapısı yükleyin."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Bir Mod, Java 11 gerektirir."
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "64 bit Java çalışma ortamını kurun ve seçin, ardından başlatmayı yeniden deneyin."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "32 bitlik bir Java çalışma zamanı, istenen belleği tahsis edemez."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Uyumlu bir Java çalışma ortamı kullanın veya bu Java sürümü için bildirilen modun bir sürümünü yükleyin."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Bu mod farklı bir Java sürümü gerektiriyor."
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Lütfen bu Minecraft ve mod-loader sürümünün beklediği Java ana sürümünü seçin."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Java çalışma zamanı bu örnek için çok yeni."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Bu Minecraft sürümü için standart bir HotSpot Java çalışma zamanı seçin."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "JRE yerine JDK çalışma ortamı seçildi."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Bildirilen özel JVM argümanını kaldırın, ardından örneği tekrar başlatın."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Geçersiz JVM argümanları"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Örneği değiştirmeden önce kanıtları ve ilgili Minecraft, yükleyici, Java, grafik veya Mod sürümlerini inceleyin."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Bilinen bir kaza izi tespit edildi."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Kaynak paketini devre dışı bırakın veya daha düşük çözünürlüklü bir sürüm kullanın."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Aktif kaynak paketi, grafik yapılandırması için çok büyük."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Tekrar başlatın ve manuel hata ayıklama-çökme tuş kombinasyonunu basılı tutmaktan kaçının."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Hata ayıklama çökme kısayolu tetiklendi."
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Eşleşen Mod: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Gerekli bağımlılık sürümünü yükleyin veya bu Minecraft sürümüyle eşleşen bir Mod yapısı kullanın."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Bir mod bağımlılığı eksik veya desteklenmiyor."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Oculus&#39;un bu Minecraft ve Forge sürümleri için gerektirdiği Embeddium sürümünü yükleyin."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus, Embeddium gerektirir."
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Yüklü Fabric Yükleyici ve Sodyum sürümüyle uyumlu İndiyum sürümünü yükleyin."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Bir Mod, İndiyum gerektirir."
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Mod yükleyici kurulumunu onarın ve her modun kurulu yükleyiciyi hedeflediğini doğrulayın."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin bootstrap eksik."
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "İlgili modu güncelleyin veya kaldırın ve Minecraft ile yükleyici sürümlerinin uyumlu olup olmadığını kontrol edin."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Bir Mod Mixin uygulanamadı."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Mod&#39;un yeniden oluşturabilmesi için, adlandırılmış yapılandırma dosyasını yedekleyip silin."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Bir mod yapılandırma dosyası okunamadı."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Mod jar dosyasını basit bir Latin harfli dosya adı kullanarak yeniden adlandırın veya yeniden yükleyin."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Bir mod dosya adı desteklenmeyen karakterler içeriyor."
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Kullanılmayan modları kaldırın veya kurulumu daha küçük, uyumlu profillere bölün."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Çok fazla moderatör kimlik sınırını aştı."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Belirtilen modu güncelleyin ve gerekli tüm bağımlılıklarının yüklendiğini doğrulayın."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Bir mod başlatılamadı."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Yükleyici kurulumunu onarın ve listelenen Mod dosyalarının bu oyun sürümüyle eşleştiğini doğrulayın."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Mod yükleyicisi bir hata bildirdi."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Yükleyici kurulumunu onarın ve kanıtlarda gösterilen hata mesajını takip edin."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Mod yükleyici, bir mod dosyasını tanımlamadan önce başarısız oldu."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Örnek dosyayı, sürüm profilinde yalnızca bir adet Forge kurulumu kalacak şekilde onarın."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Sürüm profili birden fazla Forge sürümü içermektedir."
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Yapılandırma klasörünün yedeğini alın, hasarlı yapılandırmayı silin ve modun yeniden oluşturmasına izin verin."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig yapılandırma dosyasını okuyamadı."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "NVIDIA&#39;nın güncel grafik sürücüsünü temiz bir şekilde yeniden yükleyin ve grafik kaplamaları olmadan tekrar deneyin."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "NVIDIA grafik sürücüsü çöktü."
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "GPU üreticisinin web sitesinden grafik sürücüsünü yükleyin ve Minecraft&#39;nun amaçlanan GPU&#39;yu kullandığından emin olun."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "Aktif grafik sürücüsü OpenGL&#39;i desteklemiyor."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Eclipse Temurin veya birlikte gelen Minecraft çalışma ortamı gibi HotSpot tabanlı bir Java çalışma ortamı seçin."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Seçilen OpenJ9 çalışma ortamı uyumsuz."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Uyumlu bir OptiFine sürümü yükleyin veya OptiFine&#39;ı ve çakışan shader modunu kaldırın."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine, yüklü yükleyici veya Mod ile çakışıyor."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "OptiFine&#39;ı kaldırın veya bu Minecraft ve Forge sürümüyle uyumlu bir sürüm yükleyin."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine, dünyanın yüklenmesini engelledi."
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Örnek bellek tahsisini artırın veya bellek tüketimi yüksek modları ve kaynak paketlerini kaldırın."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft bellek yetersizliğinden dolayı çalışmadı."
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Grafik sürücüsünü güncelleyin veya yeniden yükleyin ve çakışan kaplamaları devre dışı bırakın, ardından tekrar deneyin."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Grafik sürücüsü piksel biçimini ayarlayamadı."
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Etkin gölgelendiriciyi ve kaynak paketlerini devre dışı bırakın, ardından bunları tek tek yeniden etkinleştirin."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Bir gölgelendirici veya kaynak paketi grafik hatasına neden oldu."
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "OptiFine zaten shader desteği sağladığı için ayrı Shaders Modunu kaldırın."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod ve OptiFine birlikte yüklenmiştir."
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Bir kez daha deneyin, ardından Java&#39;yu, yükleyici kurulumunu ve başlatıcı çıktısını önceki bir hata için doğrulayın."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Oyun, işe yarar bir kayıt üretmeden durdu."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Kanıtlardaki koordinatlardaki bloğu kaldırmak için bir dünya yedeği veya dünya düzenleyici kullanın."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Belirli bir blok çökmeye neden oldu."
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Kanıtlardaki koordinatlardaki varlığı kaldırmak için bir dünya yedeklemesi veya dünya düzenleyici kullanın."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Kazaya belirli bir varlık neden oldu."
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "İlgili modu güncelleyin veya geçici olarak kaldırın, ardından örneği tekrar test edin."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Hata izleme kaydı, yüklü bir Mod&#39;a işaret ediyor."
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Şüpheli ve yerel olarak eşleşen modları güncelleyin veya geçici olarak kaldırın, ardından tekrar deneyin."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Kaza raporunda bir veya daha fazla Mod&#39;dan şüpheleniliyor."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {# yerel tanı sonucu} other {# yerel tanı sonuçları}} itibaren {sources, plural, one {# ile ilgili dosya} other {# ile ilgili dosyalar}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Eklendi"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Değiştirildi"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Kaldırıldı"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} ekledi, {removed} kaldırıldı, {modified} değiştirilmiş"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Mod dosyaları son başarılı çalıştırmadan bu yana değişti."
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {# sorunu tespit edildi} other {# sorunları tespit edildi}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "İlgili Windows uygulama etkinlikleri"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Bu günlük dosyasını silme işlemi geri alınamaz. Devam etmek istediğinizden emin misiniz?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Bu geri döndürülemez."
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Günlük dosyasını sil"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Canlı kayıtları almaya başlamak için Oynat düğmesine tıklayın."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Henüz kayıt yok."
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Sunucuyu başlatmak için başlat düğmesine tıklayın!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Modrinth sunucunuza hoş geldiniz!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Hata"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Bilgi"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Uyarmak"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Sayfanın en altına kaydırın"
+  },
+  "console.log.export": {
+    "defaultMessage": "Tüm günlük kaydını kaydet"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Satır kaydırmayı aç/kapat"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Dürüm"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Günlük dosyasını silme işlemi başarısız oldu."
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Günlük kayıtları paylaşımı başarısız oldu."
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Günlük dosyası çok büyük, bu nedenle yalnızca son 9 MB&#39;lık kısmı yüklendi."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Bilinmeyen hata."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Arama kayıtları"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Paylaşım Günlükleri"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Tümünü güncelle"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Bağımlılık"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Bu mod yüklendi. {count, number} kez."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Zorlu mod"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Henüz oynanmadı"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Yetim kalmış bağımlılık"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Manuel indirme gereklidir."
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Geri dön {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Seçilen içerik silinemedi. Tekrar deneyin."
+  },
+  "content.confirm-modpack-update.admonition-body": {
+    "defaultMessage": "{action, select, downgrade {Sürüm düşürme} other {Güncelleniyor}} Uyumluluk sorunlarına neden olabilir. Mod paketinin üzerine eklediğiniz modlar veya içerikler korunacaktır, ancak yeni sürümle uyumlu olmayabilir."
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Etkilenen {count, plural, one {proje} other {projeler}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Seçilen bazı projeler bağımlılık olarak yüklenir. Bunları silmek sisteminizde sorunlara yol açabilir. {context} veya bağımlı içeriğin doğru şekilde yüklenmesini engeller."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "misal"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Seçilen içerik ve bağımlılıklar silinemedi. Tekrar deneyin."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Silmek {count, number} {itemType} Neyse"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Sildikten sonra bağımlıları devre dışı bırakın"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Bağımlı içerik yüklenemeyebilir veya kendini devre dışı bırakabilir."
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Senin {context} Çökebilir, başlatılamayabilir veya beklenmedik şekilde davranabilir."
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Bağımlılık uyarısı"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} Bu, bir bağımlılık olarak yüklenmiştir. Silinmesi sisteminizde sorunlara yol açabilir. {context} veya bağımlı içeriğin doğru şekilde yüklenmesini engeller."
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Kopyalar"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Yazar"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Temizlemek"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Çevre"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Müşteri"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "İstemci ve sunucu"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Sunucu"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Tek oyunculu"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Harici dosyalar"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Harici dosya"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Çevrimiçi proje"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Kurulum kaynağı"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Yükleyici"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Diğer"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Filtreleri sıfırlamak için uzun süre basılı tutun."
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Açık kaynak"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Kapalı kaynak"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Açık kaynak"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "İçerik sahipliği"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Yerel olarak keşfedildi"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Paket yönetildi"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Kullanıcı ekledi"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Aramak..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Tümünü seç"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Gezegen Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Filtrele"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filtrele ({count, number} aktif)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Bilinmiyor"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Bağımlı içerik devre dışı bırakılamadı. Silme işlemini tamamlamak için tekrar deneyin."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} Eşleştirme · Tüm kopyalar: {updates} Güncellemeler · {disabled} engelli · {missing} eksik · {installing} devam etmekte"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Geçerli görünümü sabitle"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Görünümü sıfırla"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Sayfanın başına kaydır"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Dosya adı AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Dosya adı ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Proje adı AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Proje adı ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Geçerli görünümün sabitlemesini kaldır"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Tüm güncellemeleri inceleyin. {count, number} kopyalar"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Bağımlılıkları görüntüle"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Seçenekleri görüntüle"
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Silme {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Devre dışı bırakma {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Etkinleştirme {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Güncelleniyor {count, number} {contentType}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Uyumluluk kontrol ediliyor..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Doğrulama başarısız oldu. {loader} uyumluluk."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "İndirmeden önce uyumlu bir sürüm seçilecektir."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Ek yükleyiciler"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "OptiFabric uyumluluğu doğrulanamadı."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine, OptiFabric&#39;i gerektirir, ancak uyumlu bir sürümü mevcut değildir."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Seçilen mod yükleyici bu oyun sürümünü desteklemiyor."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Uyumluluğu kontrol etmek için bir oyun sürümü seçin."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Uyumlu değil {loader} Bu oyun sürümü için bu sürüm mevcuttur."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Oyun dizini"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Axolotl dizini"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "1 Nisan Şakası"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Antik"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Serbest bırakmak"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Anlık görüntü"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Oyun sürümleri yüklenemedi."
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Hiçbir oyun sürümü bu yükleyiciyi desteklemiyor."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Yükleyici uyumluluğu doğrulanamadı."
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Bu tür sürümler mevcut değil."
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Bu yükleyici seçilen oyun sürümünü desteklemiyor."
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Şunlar yüklenecek: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Başlatma klasörlerini, mod paketi dosyalarını veya .minecraft klasörlerini sürükleyip bırakarak tek tıklamayla bir örneği içe aktarabilirsiniz."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "İçe aktarılacak dosyayı seçin"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Bir mod paketi dosyasını veya başlatıcı arşivini içe aktarın."
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "İçe aktarılacak klasörü seçin"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Bir başlatıcı klasörü veya .minecraft klasörü içe aktarın."
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Veri Paketi"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Kayıtlı oyuna bir veri paketi yükleyin."
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Örnekler oluşturmak için .minecraft klasörünü tarayın."
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL Başlatıcı"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Misal"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Başka bir başlatıcıdan Minecraft örneklerini içe aktarın"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Başlatıcı"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Bir Minecraft örneğine mod JAR dosyasını yükleyin."
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Mod paketi"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Bir mod paketinden yeni bir örnek oluşturun"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Kaynak Paketi"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Bir örneğe kaynak paketi yükleyin."
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Şematik"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Litematic şemasını içe aktarın"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Gölgelendirici Paketi"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Bir örneğe gölgelendirici paketi yükleyin."
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Dünyayı Kurtarın"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Bir oyun kaydını bir örneğe aktarın."
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "İptal etmek"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Neleri bırakabilirim?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Evet, klasör ekle."
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Hayır, örnekleri içe aktarın."
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Bu bir .minecraft klasörü gibi görünüyor. Bunu doğrudan başlatıcıya eklemek ister misiniz?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": ".minecraft klasörünü ekleyin."
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Bunu başka bir şey olarak içe aktarın"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Bunu hangi formatta içe aktarmak istersiniz?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "İptal etmek"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Yeni bir örnek oluştur..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Düzenlemek"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Oyun örneği bulunamadı."
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Arama örnekleri..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Düzenlemek {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Örnekleri içe aktarın"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "İptal etmek"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Tümünü Seçimi Kaldır"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "İçe aktarmak ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Oyun örneği bulunamadı."
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Tümünü Seç"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} seçildi"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Taranmış {count} örneklerde {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Örnekleri şuradan içe aktarın: {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "İptal etmek"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Onaylamak"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Kullanıcı tanımlı"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Genellikle, yanlış tespit edildiğinden emin olmadığınız sürece özelleştirme yapmamalısınız."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Algılanıyor..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "İndirme tahmini mevcut değil. Yine de içe aktarabilirsiniz."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Oyun sürümü"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Sürüm yolu"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "İçe aktarma yolu"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Misal"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Şuna geçin {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "En sonuncu"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Yükleyici"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Yükleyici tanınmadı. Modlar doğru şekilde yüklenmeyebilir."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Yükleyici sürümü"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Yükleyici sürümü algılanmadı. Özel bir sürüm kullanılacak."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Eksik"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "İçe aktarma yolu mevcut değil."
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Sonraki"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Mevcut değil"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "İçe aktarma tahmini başarısız oldu"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Değişiklikleri sıfırla"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Tekrar dene"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Kök"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Çalışma zamanı kökü"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Oyun sürümlerini ara"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Arama yükleyici sürümleri"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Oyun sürümünü seçin"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Örnek seçin"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Yükleyici sürümünü seçin"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Bu örneği atla"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Tahmin etmek"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Önbellek"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotl hazinesi"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} dosyalar"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Yeniden kullanım"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Yerel yeniden kullanım"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Göç et"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Göç gerekiyor"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "İndirmek"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "İndirilmesi gerekiyor"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "İthalat {n} örnek(ler)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Tanınmayan"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Birden fazla öğeyi sil"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Seçilen öğeler kalıcı olarak silinecektir. Bu işlem geri alınamaz."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Silme {count} öğeler"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "&quot; ile bağlantılı paylaşımlı bir örnekteki dosyaları değiştiriyorsunuz.&quot;{path}Değişiklikler orijinal örneği etkileyecektir."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Paylaşılan örnek"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Kod düzenleyici kullanılamıyor."
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Günlük dosyası çok büyük, bu nedenle yalnızca son 9 MB&#39;lık kısmı yüklendi."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Bu görünüme uyan dosya bulunamadı."
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Paylaşım günlüğü"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Üst klasör"
+  },
+  "files.select-view": {
+    "defaultMessage": "Bu görünümdeki tüm dosyaları seçin"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Daha fazla CurseForge kategorisi"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Hareketli sonuç önizlemesi"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Görseli kullanın"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "En boy oranı"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Otomatik sıkıştırma"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Bu resim açılamadı. Lütfen farklı bir resim seçin."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Resmi sürükleyerek yeniden konumlandırın."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Kırpılmış görüntü oluşturulamadı. Tekrar deneyin."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Resmi yeniden konumlandırmak için sürükleyin. Çalışma alanında fareyi gezdirin veya yakınlaştırma kontrolünü kullanarak yakınlaştırın."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Orijinalini koruyun"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Resim yükleniyor…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Kaynak şudur: {size} MB; olağan sınır şudur: {limit} MB. Devam etmek çok fazla bellek kullanabilir."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Orijinal çözünürlüğü ve kare hızını korumak; animasyon daha fazla bellek ve işlemci kullanabilir."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Görüntü {width} × {height} piksel; olağan sınır şudur: {limit} megapiksel. Devam etmek çok fazla bellek kullanabilir."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Bu dosya normal sınırdan daha büyük."
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Sonuç önizlemesi"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Kırpılmış sonuç önizlemesi, {width} ile {height} pikseller"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Görüntüyü kırp"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Bu resim kırpılamayacak kadar büyük."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Kırpma çalışma alanı"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoom {percent}%, {width} × {height} pikseller"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Kapalı"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Düzenlemek"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Renk"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Kırpma işlemini sıfırla"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Seçili açıklamayı sil"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Alan"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Element"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Silme modu"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Görüntü düzenleme araçları"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Daha fazla kaydetme seçeneği"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Üzerine yaz"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Tekrarla"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Kopyasını kaydet"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Resmi kaydet"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Boyut"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Ok"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Sansür"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Mahsul"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Elips"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Silgi"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Öne çıkanlar"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Dolma kalem"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Dikdörtgen"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Seçme"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Metin"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Geri al"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Genişlik"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Yerleştirmek"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "çalışma alanına uygun"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Yakınlaştır"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Uzaklaştır"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Sonraki görüntü"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Önceki görüntü"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Yükleyici sürümleri yüklenemedi."
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Bu yükleyici seçilen oyun sürümünü desteklemiyor."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Editör yükleniyor..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Daha fazla sürüm yükleniyor…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Uyumlu sürümü bulun"
+  },
+  "label.server-only": {
+    "defaultMessage": "Yalnızca sunucu"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "İşlem tamamlanamadı. Tekrar deneyin."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Buraya yazın..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Devam etmek istediğinizi onaylamak için şunu yazın:<confirmation-text>{confirmationText}</confirmation-text>altında:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Başlık tanımlanmamış."
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "İlerlemek"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Bu sunucuda oynamak için modlanmış içerik gereklidir. Modrinth&#39;dan gerekli dosyaları yüklemeyi kabul edin."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Paylaşımlı sunucu örneği"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>Bu örneği bugün sizinle paylaştım."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Paylaşılan örnek"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Yükleyip oynayın."
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} seçildi"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {# olayı} other {# olayları}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Bağlantı panoya kopyalandı"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR kodu panoya kopyalandı"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Metin panoya kopyalandı."
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Kopyalama başarısız oldu"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "QR kodunu kopyala"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Metni kopyala"
+  },
+  "modal.share.email": {
+    "defaultMessage": "E-posta olarak gönder"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Mastodon&#39;da paylaş"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Bağlantıyı tarayıcıda aç"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Yeni sekmede aç"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Reddit&#39;te paylaş"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Paylaşmak"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "X&#39;te paylaş"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Panoya kopyala"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Destek için hata ayrıntılarını kopyalayın."
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Azletmek"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Hata günlüklerini dışa aktar"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Yükleniyor"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "İlk sayfa"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Sayfaya git"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Sayfa"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Tek bir sıçrama şunları kapsar: {count, plural, one {# sayfası} other {# sayfaları}} ilerde."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Son sayfa"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Sayfa yükleniyor…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Proje oluşturuldu {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "İlk sürüm yayınlandı {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Proje değiştirildi {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Proje ilk olarak yayınlandı {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Son sürüm yayınlandı {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Şematik} other {Şematikler}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Şematikler"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {şematik} other {şematikler}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Platform} other {Platformlar}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Modu"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Yok"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Bilinmiyor"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Oyun sürümleri"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Kanallar"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Filtreyi açıp kapat {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Seçilen filtrelere uyan hiçbir sürüm bulunamadı."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "İndirmeler"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Çevre"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Oyun sürümü"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Platform"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Yayınlandı"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Sürüm"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Gizli tutuldu"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Yetki eksikliği nedeniyle sürüm gizlendi."
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Çöz"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Gömülü"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "İsteğe bağlı"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Gerekli"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Şunlara bağlıdır: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Bir proje arayın..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Hariç tutulanlar: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Projeyi kaldır"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Arama içeriği..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "İçindekiler: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Gelişmiş"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Veri paketlerini hariç tut"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Modları hariç tut"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Eklentileri hariç tut"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Duruma bağlı"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "İçerik dahil edilmiştir"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Zırh malzemesi"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Zırh"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Bakır"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Elmas"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Altın"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Ütü"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Deri"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherit"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Kaplumbağa Kabuğu"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Zırh ve süslemeler"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Zırh parçası"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Kaldırmak {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Zırh kaplaması yok."
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Çizmeler"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Göğüs zırhı"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Kask"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Tozluk"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Kenar malzemesi"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Ametist"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Zümrüt"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis Lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kuvars"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Kızıltaş"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Reçine Tuğla"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Kenar deseni"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Bolt Zırh Kaplaması"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Sahil Zırhı Trim"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Dune Zırh Kaplaması"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Göz Zırhı Kenar Süslemesi"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Flow Armor Trim"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Ev sahibi zırh kaplaması"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Yükseltici Zırh Kaplaması"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Kaburga Zırhı Kaplaması"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Sentry Zırh Kaplaması"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Şekillendirici Zırh Kaplaması"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Sessizlik Zırhı Kaplaması"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Burun Zırhı Kaplaması"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Kule Zırhı Süslemesi"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Tide Armor Trim"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex Zırh Kaplaması"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Ward Armor Trim"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Wayfinder Zırh Kaplaması"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Vahşi Zırh Süslemesi"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Donanımsız"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Döndürmek için sürükleyin"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alternatif"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "İptal etmek"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Ardından, bu kısayolun kullanmasını istediğiniz tuşlara basın."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Kayıt için buraya tıklayın"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Mevcut kısayol"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Klavye"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Fare"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Rakamlar"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Fonksiyon tuşları"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Edebiyat"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Düğmeler"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Gezinti tuşları"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Noktalama"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Teker"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Zaten kullanılmış {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Ctrl/Cmd, Alt veya Shift tuşlarından birini basılı tutun veya bir fonksiyon veya gezinme tuşu seçin."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} Başlatıcı tarafından ayrılmıştır."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Kullanmak istediğiniz tuşlara basın."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Dinleme…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Bu farklı bir kombinasyondu, bu yüzden kayıt yeniden başladı."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Değiştiriciler"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Geri düğmesi"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "İleri düğmesi"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Sol tıklama"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Orta tıklama"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Sağ tıklayın"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Hiçbir anahtar kaydedilmedi."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Varsayılan ayarları geri yükle"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Kaydetmek"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Vardiya"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Fare düğmeleri, tekerleği ve bunların kombinasyonları yalnızca burada seçilebilir."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Kısayol ayarla"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Kısayol için {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Kısayolun kullanabileceği girişler"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Ayarlanmadı"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Bunun yerine bir kombinasyon kaydedin."
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Girişi başka bir şekilde seçin"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Onaylandı. Bu kısayolu kullanmak için kaydedin."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Onaylandı"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Bu, kombinasyonun doğru kaydedildiğini kontrol eder."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Onaylamak için tekrar basın."
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Tekerlek aşağı"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Tekerlekler yukarı"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Sayfanın başına kaydır"
+  },
+  "version.content.version": {
+    "defaultMessage": "Sürüm"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Geliştirici jar dosyası"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "İsteğe bağlı kaynak paketi"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Öncelik"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Gerekli kaynak paketi"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "İmza dosyası"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Kaynak kavanozu"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Diğer"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Değişiklikler"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Uyumluluk"
+  },
+  "version.section.content": {
+    "defaultMessage": "İçerik"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Arama içeriği..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Uyumlu herhangi bir sürüm"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Herhangi bir sürüm"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Kullanılamayan sürüm"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Bu sürüm silinmiş olabilir veya moderatörler tarafından inceleniyor olabilir."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "İstenen sürüm silinmiş olabilir veya moderatörler tarafından inceleniyor olabilir."
+  },
+  "version.section.files": {
+    "defaultMessage": "Dosyalar"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "İçerik dahil edilmiştir"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Bilinen uyumsuzluklar"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Değişiklik günlüğü sağlanmadı."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Mod yükleyici yok"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "İsteğe bağlı bağımlılıklar"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Gerekli içerik"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Ek kaynaklar"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Sürümü görüntüle"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Dosya"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Boyut"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Tip"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Yükleyen"
   }
 }

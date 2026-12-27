@@ -10,10 +10,12 @@ using System.Windows.Forms;
 internal static class UiScale
 {
     public static float Factor = 1f;
-    public static float Zoom = 1.5f;
+    public static float Zoom = 1.8f;
 
     public static void Initialize()
     {
+        Factor = 1f;
+        Zoom = 1.8f;
         try
         {
             SetProcessDPIAware();
@@ -21,10 +23,18 @@ internal static class UiScale
             {
                 Factor = Math.Max(1f, g.DpiX / 96f);
             }
+
+            // Keep the larger, sharper UI while still fitting smaller displays.
+            Rectangle work = Screen.PrimaryScreen.WorkingArea;
+            float fitHeight = work.Height * 0.94f / (Factor * 560f);
+            float fitWidth = work.Width * 0.94f / (Factor * 860f);
+            float maxZoom = Math.Min(1.8f, Math.Min(fitHeight, fitWidth));
+            Zoom = Math.Max(1.15f, maxZoom);
         }
         catch
         {
             Factor = 1f;
+            Zoom = 1.5f;
         }
     }
 
@@ -537,11 +547,20 @@ public class InstallerForm : Form
     readonly LoadingSpinner spinner;
     readonly Label statusLabel;
     readonly Label percentLabel;
+    readonly Label titleLabel;
+    readonly Label subtitleLabel;
+    readonly Label urlLabel;
+    readonly Label dirLabel;
+    readonly Label noteLabel;
+    readonly Label footerLabel;
+    readonly CardPanel card;
+    readonly InfoPanel info;
     readonly Bitmap logoImage;
     bool installing;
     bool installed;
     string installedExe;
     bool nativeWindowBorder;
+    bool layoutReady;
 
     public InstallerForm(string initialUrl, string initialDir)
     {
@@ -552,6 +571,7 @@ public class InstallerForm : Form
         MinimizeBox = false;
         AutoScaleMode = AutoScaleMode.None;
         ClientSize = new Size(UiScale.Px(860f), UiScale.Px(560f));
+        MinimumSize = new Size(UiScale.Px(860f), UiScale.Px(560f));
         Font = UiFonts.Create(9.5f, FontStyle.Regular);
         DoubleBuffered = true;
         SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.UserPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
@@ -580,23 +600,23 @@ public class InstallerForm : Form
             catch { }
         }
 
-        Label title = new Label();
-        title.Text = "安装 Strawberry Launcher";
-        title.Font = UiFonts.Create(18f, FontStyle.Bold);
-        title.ForeColor = UiColors.TextPrimary;
-        title.BackColor = Color.Transparent;
-        title.AutoSize = true;
-        title.Location = new Point(328, 32);
-        Controls.Add(title);
+        titleLabel = new Label();
+        titleLabel.Text = "安装 Strawberry Launcher";
+        titleLabel.Font = UiFonts.Create(18f, FontStyle.Bold);
+        titleLabel.ForeColor = UiColors.TextPrimary;
+        titleLabel.BackColor = Color.Transparent;
+        titleLabel.AutoSize = true;
+        titleLabel.Location = new Point(328, 32);
+        Controls.Add(titleLabel);
 
-        Label subtitle = new Label();
-        subtitle.Text = "在线安装程序 · 当前用户：" + Environment.UserName + " · 无需管理员权限";
-        subtitle.Font = UiFonts.Create(9.5f, FontStyle.Regular);
-        subtitle.ForeColor = UiColors.TextMuted;
-        subtitle.BackColor = Color.Transparent;
-        subtitle.AutoSize = true;
-        subtitle.Location = new Point(330, 68);
-        Controls.Add(subtitle);
+        subtitleLabel = new Label();
+        subtitleLabel.Text = "在线安装程序 · 当前用户：" + Environment.UserName + " · 无需管理员权限";
+        subtitleLabel.Font = UiFonts.Create(9.5f, FontStyle.Regular);
+        subtitleLabel.ForeColor = UiColors.TextMuted;
+        subtitleLabel.BackColor = Color.Transparent;
+        subtitleLabel.AutoSize = true;
+        subtitleLabel.Location = new Point(330, 68);
+        Controls.Add(subtitleLabel);
 
         windowCloseButton = new CloseButton();
         windowCloseButton.Size = new Size(32, 32);
@@ -604,12 +624,12 @@ public class InstallerForm : Form
         windowCloseButton.Click += delegate { if (!installing) Close(); };
         Controls.Add(windowCloseButton);
 
-        CardPanel card = new CardPanel();
+        card = new CardPanel();
         card.Location = new Point(328, 100);
         card.Size = new Size(504, 250);
         Controls.Add(card);
 
-        Label urlLabel = new Label();
+        urlLabel = new Label();
         urlLabel.Text = "软件本体下载地址";
         urlLabel.ForeColor = UiColors.TextSecondary;
         urlLabel.BackColor = Color.Transparent;
@@ -625,7 +645,7 @@ public class InstallerForm : Form
         urlBox.Value = initialUrl;
         card.Controls.Add(urlBox);
 
-        Label dirLabel = new Label();
+        dirLabel = new Label();
         dirLabel.Text = "安装目录";
         dirLabel.ForeColor = UiColors.TextSecondary;
         dirLabel.BackColor = Color.Transparent;
@@ -649,12 +669,12 @@ public class InstallerForm : Form
         browseButton.Click += OnBrowseClicked;
         card.Controls.Add(browseButton);
 
-        InfoPanel info = new InfoPanel();
+        info = new InfoPanel();
         info.Location = new Point(22, 174);
         info.Size = new Size(460, 58);
         card.Controls.Add(info);
 
-        Label noteLabel = new Label();
+        noteLabel = new Label();
         noteLabel.Text = "安装器会下载 ZIP 本体并写入卸载信息、快捷方式、文件关联和 strawberry:// 协议；卸载时保留用户数据。";
         noteLabel.ForeColor = UiColors.TextMuted;
         noteLabel.BackColor = UiColors.InfoPanel;
@@ -696,14 +716,14 @@ public class InstallerForm : Form
         statusLabel.Size = new Size(482, 24);
         Controls.Add(statusLabel);
 
-        Label footer = new Label();
-        footer.Text = "Strawberry Launcher  ·  simplemcserver.com";
-        footer.ForeColor = Color.FromArgb(104, 96, 122);
-        footer.BackColor = Color.Transparent;
-        footer.AutoSize = true;
-        footer.Font = UiFonts.Create(8f, FontStyle.Regular);
-        footer.Location = new Point(328, 532);
-        Controls.Add(footer);
+        footerLabel = new Label();
+        footerLabel.Text = "Strawberry Launcher  ·  simplemcserver.com";
+        footerLabel.ForeColor = Color.FromArgb(104, 96, 122);
+        footerLabel.BackColor = Color.Transparent;
+        footerLabel.AutoSize = true;
+        footerLabel.Font = UiFonts.Create(8f, FontStyle.Regular);
+        footerLabel.Location = new Point(328, 532);
+        Controls.Add(footerLabel);
 
         closeButton = new RoundButton();
         closeButton.Text = "取消";
@@ -721,18 +741,67 @@ public class InstallerForm : Form
         installButton.Click += OnInstallClicked;
         Controls.Add(installButton);
 
-        ScaleControls(this);
+        layoutReady = true;
+        ApplyResponsiveLayout();
     }
 
-    static void ScaleControls(Control parent)
+    static Point Pt(float x, float y)
     {
-        foreach (Control c in parent.Controls)
-        {
-            c.Location = new Point(UiScale.Px(c.Location.X), UiScale.Px(c.Location.Y));
-            c.Size = new Size(UiScale.Px(c.Size.Width), UiScale.Px(c.Size.Height));
-            if (!(c is DarkTextBox) && !(c is RoundButton) && !(c is CloseButton))
-                ScaleControls(c);
-        }
+        return new Point(UiScale.Px(x), UiScale.Px(y));
+    }
+
+    static Size Sz(float width, float height)
+    {
+        return new Size(UiScale.Px(width), UiScale.Px(height));
+    }
+
+    void ApplyResponsiveLayout()
+    {
+        if (!layoutReady) return;
+        float scale = UiScale.Factor * UiScale.Zoom;
+        if (scale <= 0f) return;
+
+        float w = Math.Max(860f, ClientSize.Width / scale);
+        float h = Math.Max(560f, ClientSize.Height / scale);
+
+        titleLabel.Location = Pt(328f, 32f);
+        subtitleLabel.Location = Pt(330f, 68f);
+
+        windowCloseButton.Location = Pt(w - 50f, 22f);
+        windowCloseButton.Size = Sz(32f, 32f);
+
+        float cardWidth = Math.Max(360f, w - 328f - 28f);
+        card.Location = Pt(328f, 100f);
+        card.Size = Sz(cardWidth, 250f);
+
+        float infoWidth = cardWidth - 44f;
+        urlLabel.Location = Pt(22f, 18f);
+        urlBox.Location = Pt(22f, 40f);
+        urlBox.Size = Sz(cardWidth - 44f, 40f);
+        dirLabel.Location = Pt(22f, 94f);
+        pathBox.Location = Pt(22f, 116f);
+        pathBox.Size = Sz(cardWidth - 148f, 40f);
+        browseButton.Location = Pt(cardWidth - 116f, 116f);
+        browseButton.Size = Sz(94f, 40f);
+        info.Location = Pt(22f, 174f);
+        info.Size = Sz(infoWidth, 58f);
+        noteLabel.Location = Pt(34f, 8f);
+        noteLabel.Size = Sz(Math.Max(180f, infoWidth - 46f), 42f);
+
+        progressBar.Location = Pt(328f, h - 186f);
+        progressBar.Size = Sz(Math.Max(180f, w - 328f - 28f), 10f);
+        percentLabel.Location = Pt(w - 28f - 64f, h - 168f);
+        percentLabel.Size = Sz(64f, 20f);
+        spinner.Location = Pt(328f, h - 138f);
+        spinner.Size = Sz(16f, 16f);
+        statusLabel.Location = Pt(350f, h - 142f);
+        statusLabel.Size = Sz(Math.Max(180f, w - 350f - 28f), 24f);
+        footerLabel.Location = Pt(328f, h - 28f);
+        closeButton.Location = Pt(w - 250f, h - 70f);
+        closeButton.Size = Sz(64f, 38f);
+        installButton.Location = Pt(w - 178f, h - 70f);
+        installButton.Size = Sz(150f, 38f);
+        Invalidate();
     }
 
     protected override CreateParams CreateParams
@@ -743,6 +812,46 @@ public class InstallerForm : Form
             cp.ClassStyle |= 0x20000; // CS_DROPSHADOW
             return cp;
         }
+    }
+
+    protected override void WndProc(ref Message m)
+    {
+        const int WM_NCHITTEST = 0x84;
+        if (m.Msg == WM_NCHITTEST)
+        {
+            base.WndProc(ref m);
+            if ((int)m.Result == 1)
+            {
+                Point pos = PointToClient(Cursor.Position);
+                int grip = Math.Max(6, UiScale.Px(6f));
+                bool left = pos.X < grip;
+                bool right = pos.X >= ClientSize.Width - grip;
+                bool top = pos.Y < grip;
+                bool bottom = pos.Y >= ClientSize.Height - grip;
+
+                if (left || right || top || bottom)
+                {
+                    if (left && top) m.Result = (IntPtr)13;          // HTTOPLEFT
+                    else if (right && top) m.Result = (IntPtr)14;    // HTTOPRIGHT
+                    else if (left && bottom) m.Result = (IntPtr)16;  // HTBOTTOMLEFT
+                    else if (right && bottom) m.Result = (IntPtr)17; // HTBOTTOMRIGHT
+                    else if (left) m.Result = (IntPtr)10;            // HTLEFT
+                    else if (right) m.Result = (IntPtr)11;           // HTRIGHT
+                    else if (top) m.Result = (IntPtr)12;             // HTTOP
+                    else m.Result = (IntPtr)15;                      // HTBOTTOM
+                    return;
+                }
+
+                // The custom title bar can be used to move the window too.
+                if (pos.Y < UiScale.Px(84f) && !windowCloseButton.Bounds.Contains(pos))
+                {
+                    m.Result = (IntPtr)2; // HTCAPTION
+                    return;
+                }
+            }
+            return;
+        }
+        base.WndProc(ref m);
     }
 
     protected override void OnHandleCreated(EventArgs e)
@@ -773,6 +882,7 @@ public class InstallerForm : Form
     {
         base.OnResize(e);
         ApplyRegion();
+        ApplyResponsiveLayout();
     }
 
     protected override void OnShown(EventArgs e)
@@ -795,11 +905,13 @@ public class InstallerForm : Form
         g.TextRenderingHint = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
         float f = UiScale.Factor * UiScale.Zoom;
         g.ScaleTransform(f, f);
-        Rectangle logicalClient = new Rectangle(0, 0, 860, 560);
-        Rectangle left = new Rectangle(0, 0, 300, 560);
+        int logicalWidth = Math.Max(860, (int)Math.Round(ClientSize.Width / f));
+        int logicalHeight = Math.Max(560, (int)Math.Round(ClientSize.Height / f));
+        Rectangle logicalClient = new Rectangle(0, 0, logicalWidth, logicalHeight);
+        Rectangle left = new Rectangle(0, 0, 300, logicalHeight);
         using (LinearGradientBrush bg = new LinearGradientBrush(logicalClient, UiColors.BgTop, UiColors.BgBottom, 35f))
             g.FillRectangle(bg, logicalClient);
-        UiDraw.Glow(g, logicalClient, Color.FromArgb(236, 72, 153), 820, 20, 260, 80);
+        UiDraw.Glow(g, logicalClient, Color.FromArgb(236, 72, 153), logicalWidth - 40, 20, 260, 80);
         UiDraw.Glow(g, logicalClient, Color.FromArgb(139, 92, 246), 420, 600, 240, 55);
         GraphicsState saved = g.Save();
         g.SetClip(left);
@@ -808,7 +920,7 @@ public class InstallerForm : Form
         UiDraw.Glow(g, left, Color.FromArgb(236, 72, 153), 70, 80, 190, 105);
         UiDraw.Glow(g, left, Color.FromArgb(139, 92, 246), 240, 400, 210, 85);
 
-        int cx = 150, cy = 318;
+        int cx = 150, cy = (int)Math.Round(logicalHeight * 0.568f);
         using (GraphicsPath planet = new GraphicsPath())
         {
             planet.AddEllipse(cx - 82, cy - 82, 164, 164);
@@ -872,7 +984,7 @@ public class InstallerForm : Form
         }
         if (!nativeWindowBorder)
         {
-            using (GraphicsPath edge = UiDraw.RoundRect(new RectangleF(0.7f, 0.7f, 858.6f, 558.6f), 14f))
+            using (GraphicsPath edge = UiDraw.RoundRect(new RectangleF(0.7f, 0.7f, logicalWidth - 1.4f, logicalHeight - 1.4f), 14f))
             using (Pen pen = new Pen(Color.FromArgb(92, 76, 120), 1.4f))
                 g.DrawPath(pen, edge);
         }
@@ -891,7 +1003,7 @@ public class InstallerForm : Form
             g.DrawString("Strawberry", tf, white, UiScale.Pxf(84f), UiScale.Pxf(26f));
             g.DrawString("Launcher", sf, accent, UiScale.Pxf(86f), UiScale.Pxf(56f));
             g.DrawString("Minecraft Java 版启动器", tag, muted, UiScale.Pxf(34f), UiScale.Pxf(92f));
-            g.DrawString("Windows x64  ·  在线安装", small, dim, UiScale.Pxf(34f), UiScale.Pxf(524f));
+            g.DrawString("Windows x64  ·  在线安装", small, dim, UiScale.Pxf(34f), UiScale.Pxf(logicalHeight - 36f));
         }
     }
 

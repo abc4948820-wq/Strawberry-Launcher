@@ -6,7 +6,7 @@
     "defaultMessage": "Alpha"
   },
   "badge.beta": {
-    "defaultMessage": "Beta"
+    "defaultMessage": "Phiên bản Beta"
   },
   "badge.beta-release": {
     "defaultMessage": "Bản beta"
@@ -849,7 +849,7 @@
     "defaultMessage": "Ngày sinh"
   },
   "form.label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "form.label.first-name": {
     "defaultMessage": "Tên"
@@ -1014,7 +1014,7 @@
     "defaultMessage": "Liên kết {projectType}"
   },
   "installation-settings.linked.modpack": {
-    "defaultMessage": "modpack"
+    "defaultMessage": "gói mod"
   },
   "installation-settings.linked.server-project": {
     "defaultMessage": "dự án máy chủ"
@@ -1308,7 +1308,7 @@
     "defaultMessage": "Tải xuống không thành công"
   },
   "label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "label.email-username": {
     "defaultMessage": "Địa chỉ email hoặc tên đăng nhập"
@@ -1359,7 +1359,7 @@
     "defaultMessage": "Kiểm duyệt"
   },
   "label.modpack": {
-    "defaultMessage": "Modpack"
+    "defaultMessage": "Gói Mod"
   },
   "label.move-failed": {
     "defaultMessage": "Chuyển không thành không"
@@ -1686,7 +1686,7 @@
     "defaultMessage": "{card_brand} kết thúc trong {last_four}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "Ứng dụng Cash App"
   },
   "payment-method.charity": {
     "defaultMessage": "Từ thiện"
@@ -1695,10 +1695,10 @@
     "defaultMessage": "Từ thiện"
   },
   "payment-method.diners": {
-    "defaultMessage": "Diners Club"
+    "defaultMessage": "Câu lạc bộ Diners"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "Phát hiện"
   },
   "payment-method.eftpos": {
     "defaultMessage": "EFTPOS"
@@ -1713,7 +1713,7 @@
     "defaultMessage": "JCB"
   },
   "payment-method.mastercard": {
-    "defaultMessage": "Mastercard"
+    "defaultMessage": "Thẻ Mastercard"
   },
   "payment-method.paypal": {
     "defaultMessage": "PayPal"
@@ -1854,7 +1854,7 @@
     "defaultMessage": "Chỉ chơi đơn"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Phiên bản Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Nền tảng"
@@ -1890,7 +1890,7 @@
     "defaultMessage": "Tham gia máy chủ Discord"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Mời tôi một ly cà phê"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Ủng hộ"
@@ -2061,22 +2061,22 @@
     "defaultMessage": "Tiếng Armenia"
   },
   "project.server.language.id": {
-    "defaultMessage": "Indonesian"
+    "defaultMessage": "Tiếng Indonesia"
   },
   "project.server.language.is": {
-    "defaultMessage": "Icelandic"
+    "defaultMessage": "tiếng Iceland"
   },
   "project.server.language.it": {
-    "defaultMessage": "Italian"
+    "defaultMessage": "Ý"
   },
   "project.server.language.ja": {
     "defaultMessage": "日本語"
   },
   "project.server.language.ka": {
-    "defaultMessage": "Georgian"
+    "defaultMessage": "người Gruzia"
   },
   "project.server.language.kk": {
-    "defaultMessage": "Kazakh"
+    "defaultMessage": "tiếng Kazakh"
   },
   "project.server.language.km": {
     "defaultMessage": "Khmer"
@@ -2085,46 +2085,46 @@
     "defaultMessage": "Kannada"
   },
   "project.server.language.ko": {
-    "defaultMessage": "Korean"
+    "defaultMessage": "tiếng Hàn"
   },
   "project.server.language.lo": {
-    "defaultMessage": "Lao"
+    "defaultMessage": "Lào"
   },
   "project.server.language.lt": {
-    "defaultMessage": "Lithuanian"
+    "defaultMessage": "tiếng Litva"
   },
   "project.server.language.lv": {
-    "defaultMessage": "Latvian"
+    "defaultMessage": "tiếng Latvia"
   },
   "project.server.language.mk": {
-    "defaultMessage": "Macedonian"
+    "defaultMessage": "Macedonia"
   },
   "project.server.language.ml": {
-    "defaultMessage": "Malayalam"
+    "defaultMessage": "Tiếng Malayalam"
   },
   "project.server.language.mn": {
-    "defaultMessage": "Mongolian"
+    "defaultMessage": "Mông Cổ"
   },
   "project.server.language.mr": {
-    "defaultMessage": "Marathi"
+    "defaultMessage": "Tiếng Marathi"
   },
   "project.server.language.ms": {
-    "defaultMessage": "Malay"
+    "defaultMessage": "Mã Lai"
   },
   "project.server.language.my": {
-    "defaultMessage": "Burmese"
+    "defaultMessage": "người Miến Điện"
   },
   "project.server.language.ne": {
-    "defaultMessage": "Nepali"
+    "defaultMessage": "tiếng Nepal"
   },
   "project.server.language.nl": {
-    "defaultMessage": "Dutch"
+    "defaultMessage": "Tiếng Hà Lan"
   },
   "project.server.language.no": {
-    "defaultMessage": "Norwegian"
+    "defaultMessage": "tiếng Na Uy"
   },
   "project.server.language.pa": {
-    "defaultMessage": "Punjabi"
+    "defaultMessage": "tiếng Punjabi"
   },
   "project.server.language.pl": {
     "defaultMessage": "Tiếng Ba Lan"
@@ -2196,7 +2196,7 @@
     "defaultMessage": "Tiếng Zulu"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} bệnh đa xơ cứng"
   },
   "project.server.region.asia": {
     "defaultMessage": "Châu Á"
@@ -2286,7 +2286,7 @@
     "defaultMessage": "Xem"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "MỘT"
   },
   "project.versions.channel.beta.symbol": {
     "defaultMessage": "B"
@@ -2418,7 +2418,7 @@
     "defaultMessage": "Trình nạp"
   },
   "search.server_content_type.modpack": {
-    "defaultMessage": "Modded"
+    "defaultMessage": "Đã chỉnh sửa"
   },
   "search.server_content_type.vanilla": {
     "defaultMessage": "Vanilla"
@@ -2499,7 +2499,7 @@
     "defaultMessage": "Chủ đề sáng được ưa thích"
   },
   "settings.display.theme.retro": {
-    "defaultMessage": "Retro"
+    "defaultMessage": "Cổ điển"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Đồng bộ với hệ thống"
@@ -2574,16 +2574,16 @@
     "defaultMessage": "Âm thanh"
   },
   "tag.category.battle-royale": {
-    "defaultMessage": "Battle Royale"
+    "defaultMessage": "Trận chiến sinh tồn"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Chiến tranh giường ngủ"
   },
   "tag.category.blocks": {
-    "defaultMessage": "Blocks"
+    "defaultMessage": "Khối"
   },
   "tag.category.bloom": {
-    "defaultMessage": "Bloom"
+    "defaultMessage": "Hoa"
   },
   "tag.category.bosses": {
     "defaultMessage": "Boss"
@@ -2607,7 +2607,7 @@
     "defaultMessage": "Cạnh tranh"
   },
   "tag.category.core-shaders": {
-    "defaultMessage": "Core Shaders"
+    "defaultMessage": "Bộ đổ bóng lõi"
   },
   "tag.category.creative-mode": {
     "defaultMessage": "Chế độ sáng tạo"
@@ -2682,13 +2682,13 @@
     "defaultMessage": "Gì cũng được"
   },
   "tag.category.kitpvp": {
-    "defaultMessage": "Kit PvP"
+    "defaultMessage": "Bộ dụng cụ PvP"
   },
   "tag.category.library": {
     "defaultMessage": "Thư viện"
   },
   "tag.category.lifesteal": {
-    "defaultMessage": "Lifesteal"
+    "defaultMessage": "Hút máu"
   },
   "tag.category.lightweight": {
     "defaultMessage": "Nhẹ"
@@ -2715,7 +2715,7 @@
     "defaultMessage": "Microgame"
   },
   "tag.category.minigame": {
-    "defaultMessage": "Minigame"
+    "defaultMessage": "Trò chơi nhỏ"
   },
   "tag.category.minigames": {
     "defaultMessage": "Minigame"
@@ -2727,7 +2727,7 @@
     "defaultMessage": "Mob"
   },
   "tag.category.modded": {
-    "defaultMessage": "Modded"
+    "defaultMessage": "Đã chỉnh sửa"
   },
   "tag.category.models": {
     "defaultMessage": "Model"
@@ -2754,7 +2754,7 @@
     "defaultMessage": "Parkour"
   },
   "tag.category.path-tracing": {
-    "defaultMessage": "Path Tracing"
+    "defaultMessage": "Theo dõi đường đi"
   },
   "tag.category.pbr": {
     "defaultMessage": "PBR"
@@ -2877,10 +2877,10 @@
     "defaultMessage": "Bukkit"
   },
   "tag.loader.bungeecord": {
-    "defaultMessage": "BungeeCord"
+    "defaultMessage": "Dây bungee"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Vải bố"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Gói dữ liệu"
@@ -2889,7 +2889,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "Lá"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2898,10 +2898,10 @@
     "defaultMessage": "Tiện ích mở rộng Geyser"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "Hoa diên vĩ"
   },
   "tag.loader.java-agent": {
-    "defaultMessage": "Java Agent"
+    "defaultMessage": "Đại lý Java"
   },
   "tag.loader.legacy-fabric": {
     "defaultMessage": "Legacy Fabric"
@@ -2913,10 +2913,10 @@
     "defaultMessage": "Gói tài nguyên"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Trình tải mod của Risugami"
   },
   "tag.loader.mrpack": {
-    "defaultMessage": "Modpack"
+    "defaultMessage": "Gói Mod"
   },
   "tag.loader.neoforge": {
     "defaultMessage": "NeoForge"
@@ -2931,7 +2931,7 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Giấy"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2940,22 +2940,22 @@
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Khe nứt"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Vòi"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Bọt biển"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "Shader Vanilla"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Vận tốc"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Thác nước"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "Bạn có một số thay đổi chưa được lưu, và những thay đổi này sẽ bị mất nếu bạn rời khỏi trang này."
@@ -2971,5 +2971,1976 @@
   },
   "ui.confirm-leave-modal.title": {
     "defaultMessage": "Rời khỏi trang nhé?"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Hủy bỏ"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Được công nhận"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Thất bại"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Chờ"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Quét"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Bỏ qua"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Được công nhận {done} của {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Quét {count, plural, one {Tệp #} other {Tệp #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Trường hợp này có liên quan đến &quot;{path}&quot;Những thay đổi cũng sẽ ảnh hưởng đến các tệp gốc.&quot;"
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Phiên bản dùng chung"
+  },
+  "badge.release": {
+    "defaultMessage": "Giải phóng"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Xóa tìm kiếm"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Chưa có gì ở đây cả."
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Không có kết nối"
+  },
+  "browse.retry": {
+    "defaultMessage": "Hãy thử lại"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Quá trình tìm kiếm không thể hoàn tất. Vui lòng kiểm tra kết nối hoặc bộ lọc của bạn và thử lại."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Chọn tất cả ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Lựa chọn {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Ẩn các dự án đã chọn"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Trình diễn {count, plural, one {Dự án được chọn #} other {Các dự án được chọn của #}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Ngày xuất bản"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Ngày cập nhật"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Tải xuống"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Phiên bản đầu tiên được xuất bản"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Người theo dõi"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Phiên bản mới nhất đã được phát hành."
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Người chơi"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Dự án đã được tạo"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Dự án đã được sửa đổi"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Dự án được xuất bản lần đầu"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Sự liên quan"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Các lượt chơi đã được xác minh"
+  },
+  "button.collapse": {
+    "defaultMessage": "Sụp đổ"
+  },
+  "button.confirm": {
+    "defaultMessage": "Xác nhận"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Bỏ qua thông báo"
+  },
+  "button.expand": {
+    "defaultMessage": "Mở rộng"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Mở trong trình duyệt"
+  },
+  "button.remove": {
+    "defaultMessage": "Di dời"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Chuyển sang phiên bản"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Công cụ chọn màu"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Màu nhuộm"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Đen"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Màu xanh da trời"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Màu nâu"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Xanh lam"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Xám"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Màu xanh lá"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "màu xanh nhạt"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Màu xám nhạt"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Chanh xanh"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Màu hồng tím"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Quả cam"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Hồng"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Màu tím"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Màu đỏ"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Trắng"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Màu vàng"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Màu Hex"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Màu sắc"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Chọn màu sắc"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Mới sử dụng"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Độ bão hòa và độ sáng"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Độ bão hòa {saturation}%, độ sáng {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Sụp đổ"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Mở rộng"
+  },
+  "console.action.share": {
+    "defaultMessage": "Chia sẻ"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Nhập lệnh bị vô hiệu hóa"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Gửi lệnh"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Máy chủ không hoạt động"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Xuất ngữ cảnh lỗi"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Hãy cài đặt lại trình điều khiển đồ họa AMD phiên bản mới nhất và thử lại mà không sử dụng các lớp phủ đồ họa."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Trình điều khiển đồ họa AMD bị lỗi"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Hãy gỡ bỏ hoặc thay thế các mô-đun Fabric được nêu tên trong thông báo lỗi đầu nối bằng các mô-đun thay thế tương thích với Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Đầu nối Sinytra được phát hiện không tương thích với các thiết bị Fabric."
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Gỡ bỏ và cài đặt lại tệp được nêu trong bằng chứng từ một nguồn đáng tin cậy."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Tệp jar không vượt qua quá trình xác minh chữ ký."
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Cập nhật hoặc tạm thời gỡ bỏ Mod được xác định bởi bằng chứng từ trình tải Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric đã xác định một lỗi Mod cụ thể."
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Cập nhật, sửa chữa hoặc tạm thời gỡ bỏ Mod được xác định bằng chứng cứ và tệp jar phù hợp."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Một bản mod cụ thể đã gây ra sự cố."
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Giải phóng dung lượng trên ổ đĩa chứa phiên bản đó, sau đó thử khởi chạy hoặc cài đặt lại."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Ổ đĩa đã hết dung lượng trống."
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Chỉ giữ lại một phiên bản tương thích duy nhất của mỗi Mod trong thư mục mods."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Các bản mod trùng lặp đã được cài đặt"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Xóa thư mục đã giải nén khỏi thư mục mods và cài đặt lại tệp jar gốc."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Đã tìm thấy một bản Mod được trích xuất."
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Hãy áp dụng các thay đổi về phụ thuộc được liệt kê trong bằng chứng trước khi khởi chạy lại."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric đã tìm thấy một Mod không tương thích hoặc thiếu thành phần phụ thuộc."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Hãy xem xét các bằng chứng bên dưới và các Mod đã được đối khớp từ phiên bản cục bộ."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Chẩn đoán chưa rõ: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Hãy đóng chương trình được nêu tên trong bằng chứng, bao gồm các trình khởi chạy khác, công cụ sao lưu hoặc phần mềm quét virus, rồi thử lại."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Một quy trình khác là sử dụng tệp cần thiết."
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Xem lại bằng chứng lỗi Forge và kiểm tra Mod được nêu tên mà không có bất kỳ thay đổi gần đây nào."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge báo cáo lỗi trò chơi"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Sửa chữa hoặc cài đặt lại trình nạp Forge cho phiên bản này."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Quá trình cài đặt Forge chưa hoàn tất."
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Hãy sử dụng phiên bản Java được yêu cầu bởi bản phát hành Forge này hoặc cập nhật lên Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Phiên bản Forge này không tương thích với môi trường chạy Java đã chọn."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Hãy làm theo hướng dẫn về khả năng tương thích trong tài liệu chứng minh và cập nhật, gỡ bỏ hoặc thay thế các Mod xung đột."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Các bản mod đã cài đặt không tương thích"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Cài đặt trình điều khiển đồ họa Intel phiên bản mới nhất hoặc chạy Minecraft trên một GPU khác có sẵn."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Trình điều khiển đồ họa Intel bị lỗi"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Chọn Java 11 hoặc cài đặt bản Mod tương thích với phiên bản Java đã chọn."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Mod này yêu cầu Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Cài đặt và chọn môi trường chạy Java 64-bit, sau đó thử khởi chạy lại."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "Môi trường chạy Java 32-bit không thể cấp phát bộ nhớ được yêu cầu."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Hãy sử dụng runtime Java tương thích hoặc cài đặt bản dựng của mod được báo cáo cho phiên bản Java này."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Bản mod này yêu cầu phiên bản Java khác."
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Hãy chọn phiên bản chính của Java mà Minecraft và phiên bản mod-loader này yêu cầu."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Môi trường chạy Java quá mới đối với phiên bản này."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Chọn môi trường chạy tiêu chuẩn HotSpot Java cho phiên bản Minecraft này."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Thay vì JRE, người ta đã chọn môi trường chạy JDK."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Hãy xóa đối số JVM tùy chỉnh đã báo cáo, sau đó khởi chạy lại phiên bản."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Đối số JVM không hợp lệ"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Hãy xem xét lại bằng chứng và các phiên bản Minecraft, loader, Java, graphics hoặc Mod liên quan trước khi thay đổi phiên bản đó."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Đã phát hiện thấy dấu hiệu lỗi quen thuộc."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Vô hiệu hóa gói tài nguyên hoặc sử dụng phiên bản có độ phân giải thấp hơn."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Gói tài nguyên đang sử dụng quá lớn so với cấu hình đồ họa."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Khởi động lại và tránh giữ tổ hợp phím gỡ lỗi thủ công gây lỗi."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Phím tắt gỡ lỗi đã được kích hoạt."
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Mod phù hợp: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Cài đặt phiên bản phụ thuộc cần thiết hoặc sử dụng bản dựng Mod phù hợp với phiên bản Minecraft này."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Một thành phần phụ thuộc của Mod bị thiếu hoặc không được hỗ trợ."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Hãy cài đặt phiên bản Embeddium mà Oculus yêu cầu cho phiên bản Minecraft và Forge này."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus yêu cầu Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Cài đặt phiên bản Indium tương thích với Fabric Loader và phiên bản Sodium đã được cài đặt."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Mod này yêu cầu Indium."
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Sửa lỗi cài đặt trình tải mod và xác minh rằng mọi mod đều nhắm đến trình tải đã cài đặt."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin bootstrap bị thiếu"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Cập nhật hoặc gỡ bỏ Mod phù hợp và kiểm tra xem phiên bản Minecraft và loader của nó có tương thích hay không."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Mod Mixin không được áp dụng thành công."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Sao lưu và xóa tệp cấu hình có tên đó để Mod có thể tạo lại tệp."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Không thể đọc tệp cấu hình Mod."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Đổi tên hoặc cài đặt lại tập tin Mod jar bằng cách sử dụng tên tập tin đơn giản gồm các chữ cái Latinh."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Tên tệp Mod chứa các ký tự không được hỗ trợ."
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Gỡ bỏ các Mod không sử dụng hoặc chia nhỏ quá trình cài đặt thành các cấu hình tương thích nhỏ hơn."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Quá nhiều người điều hành đã vượt quá giới hạn ID."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Cập nhật Mod được đề cập và xác minh rằng tất cả các phụ thuộc cần thiết của nó đã được cài đặt."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Một mô-đun không khởi tạo được."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Sửa lỗi cài đặt trình tải và xác minh rằng các tệp Mod được liệt kê phù hợp với phiên bản trò chơi này."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Trình tải Mod đã báo lỗi."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Sửa chữa bộ phận lắp đặt máy xúc và làm theo hướng dẫn trong thông báo lỗi hiển thị trong hình ảnh minh họa."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Trình tải Mod đã gặp lỗi trước khi nhận dạng được tệp Mod."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Sửa chữa phiên bản sao cho hồ sơ phiên bản của nó chỉ chứa một cài đặt Forge duy nhất."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Hồ sơ phiên bản chứa nhiều phiên bản Forge."
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Sao lưu thư mục cấu hình, xóa cấu hình bị hỏng và để Mod tự tạo lại."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig không thể đọc tệp cấu hình."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Hãy cài đặt lại trình điều khiển đồ họa NVIDIA phiên bản mới nhất và thử lại mà không sử dụng các lớp phủ đồ họa."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Trình điều khiển đồ họa NVIDIA bị lỗi"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Cài đặt trình điều khiển đồ họa từ nhà sản xuất GPU và đảm bảo Minecraft sử dụng GPU được chỉ định."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL không được hỗ trợ bởi trình điều khiển đồ họa hiện tại."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Chọn môi trường chạy Java dựa trên HotSpot, chẳng hạn như Eclipse Temurin hoặc môi trường chạy Minecraft được tích hợp sẵn."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Môi trường chạy OpenJ9 đã chọn không tương thích."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Cài đặt bản OptiFine tương thích hoặc gỡ bỏ OptiFine và bản mod shader gây xung đột."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine xung đột với trình tải hoặc Mod đã cài đặt."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Gỡ bỏ OptiFine hoặc cài đặt bản dựng tương thích với phiên bản Minecraft và Forge này."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine đã ngăn cản thế giới tải dữ liệu."
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Tăng dung lượng bộ nhớ được phân bổ cho instance hoặc gỡ bỏ các mod và gói tài nguyên tiêu tốn nhiều bộ nhớ."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft hết bộ nhớ"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Cập nhật hoặc cài đặt lại trình điều khiển đồ họa và tắt các lớp phủ xung đột trước khi thử lại."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Trình điều khiển đồ họa không thể thiết lập định dạng pixel."
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Tắt các gói shader và tài nguyên đang hoạt động, sau đó bật lại chúng từng cái một."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Lỗi đồ họa do bộ đổ bóng hoặc gói tài nguyên gây ra."
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Hãy gỡ bỏ bản mod Shaders riêng biệt vì OptiFine đã hỗ trợ shader rồi."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod và OptiFine được cài đặt cùng nhau."
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Thử lại một lần nữa, sau đó kiểm tra lại Java, quá trình cài đặt trình tải và kết quả đầu ra của trình khởi chạy để tìm lỗi trước đó."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Trò chơi đã dừng lại trước khi tạo ra nhật ký hữu ích."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Hãy sử dụng bản sao lưu thế giới hoặc trình chỉnh sửa thế giới để xóa khối tại tọa độ được ghi trong bằng chứng."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Một khối lệnh cụ thể đã gây ra sự cố."
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Hãy sử dụng bản sao lưu thế giới hoặc trình chỉnh sửa thế giới để xóa thực thể tại tọa độ được ghi trong bằng chứng."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Một thực thể cụ thể đã gây ra vụ tai nạn."
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Cập nhật hoặc tạm thời gỡ bỏ Mod tương ứng, sau đó kiểm tra lại trường hợp này."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Dấu vết ngăn xếp cho thấy có một Mod đã được cài đặt."
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Cập nhật hoặc tạm thời gỡ bỏ các Mod bị nghi ngờ và trùng khớp cục bộ, sau đó thử lại."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Báo cáo sự cố nghi ngờ có một hoặc nhiều Mod liên quan."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Kết quả chẩn đoán cục bộ #} other {Kết quả chẩn đoán cục bộ #}} từ {sources, plural, one {Tệp liên quan đến #} other {Các tệp liên quan đến #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Đã thêm"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Đã sửa đổi"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "LOẠI BỎ"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} nói thêm, {removed} LOẠI BỎ, {modified} đã sửa đổi"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Các tệp mod đã được thay đổi kể từ lần khởi chạy thành công gần nhất."
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Phát hiện sự cố #} other {Đã phát hiện sự cố #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Các sự kiện liên quan đến ứng dụng Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Việc xóa tệp nhật ký này không thể hoàn tác. Bạn có chắc chắn muốn tiếp tục không?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Đây là điều không thể đảo ngược."
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Xóa tệp nhật ký"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Nhấn vào nút Phát để bắt đầu nhận nhật ký trực tiếp."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Chưa có nhật ký nào"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Hãy nhấp vào nút Bắt đầu để khởi động máy chủ!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Chào mừng bạn đến với máy chủ Modrinth!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Lỗi"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Thông tin"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Cảnh báo"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Cuộn xuống cuối trang"
+  },
+  "console.log.export": {
+    "defaultMessage": "Lưu nhật ký đầy đủ"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Bật/tắt chức năng xuống dòng tự động"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Bọc"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Không thể xóa tệp nhật ký."
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Không thể chia sẻ nhật ký."
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Tệp nhật ký quá lớn, nên chỉ có 9 MB cuối cùng được tải lên."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Lỗi không xác định."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Nhật ký tìm kiếm"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Chia sẻ nhật ký"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Cập nhật tất cả"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Sự phụ thuộc"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Bản mod này đã được cài đặt {count, number} lần."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Chế độ khó"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Chưa chơi"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "sự phụ thuộc mồ côi"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Cần tải xuống thủ công."
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Quay lại {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Không thể xóa nội dung đã chọn. Vui lòng thử lại."
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Không thể xóa nội dung và các phần phụ thuộc đã chọn. Hãy thử lại."
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Bản sao"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Tác giả"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Thông thoáng"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Môi trường"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Khách hàng"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Máy khách &amp; máy chủ"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Máy chủ"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Chế độ chơi đơn"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Tệp bên ngoài"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Tệp bên ngoài"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Dự án trực tuyến"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Nguồn cài đặt"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Máy xúc"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Khác"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Nhấn giữ để đặt lại bộ lọc"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Mã nguồn mở"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Mã nguồn đóng"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Mã nguồn mở"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Quyền sở hữu nội dung"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Được phát hiện tại địa phương"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Gói được quản lý"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Người dùng đã thêm"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Tìm kiếm..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Chọn tất cả"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Hành tinh Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Lọc"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Lọc ({count, number} tích cực)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Không rõ"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Không thể vô hiệu hóa nội dung phụ thuộc. Hãy thử lại để hoàn tất việc xóa."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} trùng khớp · Tất cả các bản sao: {updates} cập nhật · {disabled} tàn tật · {missing} mất tích · {installing} đang tiến hành"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Chế độ xem hiện tại của ghim"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Đặt lại chế độ xem"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Cuộn lên đầu trang"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Tên tệp AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Tên tệp ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Tên dự án AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Tên dự án ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Bỏ ghim chế độ xem hiện tại"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Xem lại các bản cập nhật cho tất cả {count, number} bản sao"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Xem các phần phụ thuộc"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Xem tùy chọn"
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Xóa {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Vô hiệu hóa {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Kích hoạt {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Đang cập nhật {count, number} {contentType}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Kiểm tra khả năng tương thích..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Không thể xác minh {loader} Khả năng tương thích."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Phiên bản tương thích sẽ được chọn trước khi tải xuống."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Máy xúc bổ sung"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Không thể xác minh khả năng tương thích của OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine yêu cầu OptiFabric, nhưng hiện chưa có phiên bản tương thích nào."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Trình tải mod đã chọn không hỗ trợ phiên bản trò chơi này."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Chọn phiên bản trò chơi để kiểm tra khả năng tương thích."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Không tương thích {loader} Phiên bản này có sẵn cho phiên bản trò chơi này."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Thư mục trò chơi"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Danh mục Axolotl"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Ngày Cá tháng Tư"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Cổ đại"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Giải phóng"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Ảnh chụp nhanh"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Không thể tải phiên bản trò chơi"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Không có phiên bản trò chơi nào hỗ trợ trình tải này."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Không thể xác minh tính tương thích của trình tải"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Không có phiên bản nào như vậy."
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Trình tải này không hỗ trợ phiên bản trò chơi đã chọn."
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Sẽ cài đặt: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Kéo và thả các thư mục trình khởi chạy, tệp gói mod hoặc thư mục .minecraft để nhập một phiên bản chỉ bằng một cú nhấp chuột."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Chọn tệp để nhập"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Nhập tệp modpack hoặc tệp lưu trữ trình khởi chạy."
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Chọn thư mục để nhập"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Nhập thư mục trình khởi chạy hoặc thư mục .minecraft."
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Gói dữ liệu"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Cài đặt gói dữ liệu vào tệp lưu"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Quét thư mục .minecraft để tạo các phiên bản"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "Trình khởi chạy HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Ví dụ"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Nhập các phiên bản Minecraft từ trình khởi chạy khác."
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Trình khởi chạy"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Cài đặt file JAR mod vào máy chủ Minecraft."
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Gói Mod"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Tạo một phiên bản mới từ gói mod."
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Gói tài nguyên"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Cài đặt gói tài nguyên vào một phiên bản"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Sơ đồ"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Nhập sơ đồ Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Gói Shader"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Cài đặt gói đổ bóng cho một phiên bản"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Cứu Thế Giới"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Nhập file lưu thế giới vào một instance"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Hủy bỏ"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Tôi có thể bỏ những gì?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Vâng, thêm thư mục"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Không, các trường hợp nhập khẩu"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Đây có vẻ là thư mục .minecraft. Bạn có muốn thêm trực tiếp nó vào trình khởi chạy không?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Thêm thư mục .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Nhập mục này dưới dạng mục khác"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Bạn muốn nhập khẩu tệp này dưới dạng nào?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Hủy bỏ"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Tạo phiên bản mới..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Cài đặt"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Không tìm thấy phiên bản trò chơi nào."
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Các trường hợp tìm kiếm..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Cài đặt {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Nhập các trường hợp"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Hủy bỏ"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Bỏ chọn tất cả"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Nhập khẩu ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Không tìm thấy phiên bản trò chơi nào."
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Chọn tất cả"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} được chọn"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Đã quét {count} các trường hợp trong {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Nhập các trường hợp từ {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Hủy bỏ"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Xác nhận"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Do người dùng định nghĩa"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Thông thường bạn không nên tùy chỉnh nó, trừ khi bạn chắc chắn rằng nó được phát hiện không chính xác."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Đang phát hiện..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Hiện không có thông tin về thời gian tải xuống ước tính. Bạn vẫn có thể nhập dữ liệu."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Phiên bản trò chơi"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Đường dẫn phiên bản"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Đường dẫn nhập khẩu"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Ví dụ"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Chuyển sang {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Mới nhất"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Máy xúc"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Trình tải không được nhận diện. Các bản mod có thể không tải đúng cách."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Phiên bản trình tải"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Không phát hiện thấy phiên bản trình tải. Một phiên bản tùy chỉnh sẽ được sử dụng."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Mất tích"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Không có đường dẫn nhập khẩu nào."
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Kế tiếp"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Không khả dụng"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Ước tính nhập khẩu thất bại"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Đặt lại các thay đổi"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Thử lại"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Rễ"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Gốc thời gian chạy"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Tìm kiếm các phiên bản trò chơi"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Tìm kiếm các phiên bản trình tải"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Chọn phiên bản trò chơi"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Chọn ví dụ"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Chọn phiên bản trình tải"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Bỏ qua trường hợp này"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Ước lượng"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Bộ nhớ đệm"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Kho chứa kỳ nhông Axolotl"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} tệp"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Tái sử dụng"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Tái sử dụng tại địa phương"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Di cư"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Cần di cư"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Tải xuống"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Cần tải xuống"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Nhập khẩu {n} ví dụ(các)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Không được nhận dạng"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Xóa nhiều mục"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Các mục đã chọn sẽ bị xóa vĩnh viễn. Thao tác này không thể hoàn tác."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Xóa {count} mặt hàng"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Bạn đang chỉnh sửa các tệp trong một phiên bản dùng chung được liên kết với &quot;{path}&quot;Các thay đổi sẽ ảnh hưởng đến phiên bản gốc.&quot;"
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Phiên bản dùng chung"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Trình soạn thảo mã không khả dụng"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Tệp nhật ký quá lớn, vì vậy chỉ có 9 MB cuối cùng được tải lên."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Không có tệp nào phù hợp với chế độ xem này."
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Chia sẻ nhật ký"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Thư mục cha"
+  },
+  "files.select-view": {
+    "defaultMessage": "Chọn tất cả các tệp trong chế độ xem này"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Thêm danh mục CurseForge"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Xem trước kết quả hoạt hình"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Sử dụng hình ảnh"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Tỷ lệ khung hình"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Tự động nén"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Không thể mở hình ảnh này. Vui lòng chọn hình ảnh khác."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Kéo hình ảnh để di chuyển nó đến vị trí khác."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Không thể tạo ảnh đã cắt. Hãy thử lại."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Kéo hình ảnh để di chuyển nó. Di chuột qua không gian làm việc hoặc sử dụng công cụ thu phóng để phóng to."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Giữ nguyên bản gốc"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Đang tải hình ảnh…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Nguồn là {size} MB; giới hạn thông thường là {limit} MB. Việc tiếp tục có thể tiêu tốn nhiều bộ nhớ."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Chế độ &quot;Giữ nguyên bản&quot; giữ nguyên độ phân giải và tốc độ khung hình của nguồn; hoạt ảnh có thể sử dụng nhiều bộ nhớ và CPU hơn."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Hình ảnh là {width} × {height} pixel; giới hạn thông thường là {limit} megapixel. Việc tiếp tục có thể tiêu tốn nhiều bộ nhớ."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Tệp này có dung lượng lớn hơn giới hạn thông thường."
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Xem trước kết quả"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Ảnh xem trước kết quả đã cắt xén. {width} qua {height} điểm ảnh"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Cắt ảnh"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Ảnh này quá lớn để cắt xén."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Không gian làm việc cắt xén"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Phóng"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Phóng {percent}%, {width} × {height} điểm ảnh"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Đóng"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Biên tập"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Màu sắc"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Đặt lại vùng cắt"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Xóa chú thích đã chọn"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Khu vực"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Yếu tố"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Chế độ tẩy"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Công cụ chỉnh sửa hình ảnh"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Thêm tùy chọn lưu"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Ghi đè"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Làm lại"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Lưu bản sao"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Lưu ảnh"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Kích cỡ"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Mũi tên"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Kiểm duyệt"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Mùa vụ"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Hình elip"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Cục tẩy"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Điểm nổi bật"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Cái bút"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Hình chữ nhật"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Lựa chọn"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Chữ"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Hoàn tác"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Chiều rộng"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Phù hợp"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Phù hợp với không gian làm việc"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Phóng to"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Thu nhỏ"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Hình ảnh tiếp theo"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Hình ảnh trước đó"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Không thể tải phiên bản trình tải"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Trình tải này không hỗ trợ phiên bản trò chơi đã chọn."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Đang tải trình chỉnh sửa..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Đang tải thêm phiên bản…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Tìm phiên bản tương thích"
+  },
+  "label.server-only": {
+    "defaultMessage": "Chỉ máy chủ"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Thao tác không thể hoàn tất. Vui lòng thử lại."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Nhập vào đây..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Để xác nhận bạn muốn tiếp tục, hãy nhập<confirmation-text>{confirmationText}</confirmation-text>dưới:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Không có tiêu đề nào được xác định"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Tiếp tục"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Máy chủ này yêu cầu nội dung đã được chỉnh sửa để chơi. Vui lòng chấp nhận cài đặt các tệp cần thiết từ Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Phiên bản máy chủ dùng chung"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>Tôi đã chia sẻ trường hợp này với bạn hôm nay."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Phiên bản dùng chung"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Cài đặt để chơi"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} được chọn"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Sự kiện #} other {Sự kiện #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Liên kết đã được sao chép vào clipboard"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "Mã QR đã được sao chép vào clipboard"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Văn bản đã được sao chép vào clipboard"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Sao chép thất bại"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Sao chép mã QR"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Sao chép văn bản"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Gửi qua email"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Chia sẻ trên Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Mở liên kết trong trình duyệt"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Mở trong tab mới"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Chia sẻ trên Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Chia sẻ"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Chia sẻ trên X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Sao chép vào clipboard"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Vui lòng sao chép chi tiết lỗi để bộ phận hỗ trợ xử lý."
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Miễn nhiệm"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Nhật ký lỗi xuất khẩu"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Đang tải"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Trang đầu tiên"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Đi đến trang"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Trang"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Một cú nhảy có thể bao phủ tới... {count, plural, one {Trang #} other {Trang #}} phía trước."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Trang cuối"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Đang tải trang…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Dự án đã được tạo {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Phiên bản đầu tiên được xuất bản {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Dự án đã được sửa đổi {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Dự án được xuất bản lần đầu {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Phiên bản mới nhất đã được phát hành. {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Sơ đồ} other {Sơ đồ mạch}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Sơ đồ mạch"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {sơ đồ} other {sơ đồ}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Nền tảng} other {Nền tảng}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "Bản mod MC"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Không áp dụng"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Không rõ"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Phiên bản trò chơi"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Kênh"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Bật/tắt bộ lọc cho {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Không có phiên bản nào phù hợp với các bộ lọc đã chọn."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Tải xuống"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Môi trường"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Phiên bản trò chơi"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Nền tảng"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Đã xuất bản"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Phiên bản"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Đã bị giữ lại"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Phiên bản bị tạm giữ do thiếu quyền truy cập."
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Giải quyết"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Nhúng"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Không bắt buộc"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Yêu cầu"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Tùy thuộc vào: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Tìm kiếm dự án..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Không bao gồm: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Xóa dự án"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Tìm kiếm nội dung..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Bao gồm: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Trình độ cao"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Loại trừ các gói dữ liệu"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Loại trừ các bản mod"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Loại trừ các plugin"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Tùy thuộc vào"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Nội dung được bao gồm"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Vật liệu giáp"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "áo giáp lưới"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Đồng"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Kim cương"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Vàng"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Sắt"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Da thú"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherite"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Mai rùa"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Giáp và các chi tiết trang trí"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Mảnh giáp"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Di dời {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Không có viền giáp"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Bốt"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Áo giáp ngực"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Mũ bảo hiểm"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Quần legging"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Vật liệu trang trí"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Thạch anh tím"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Ngọc lục bảo"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Đá Lapis Lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Thạch anh"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Redstone"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Gạch nhựa"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Mẫu viền"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Bộ phận trang trí giáp bu lông"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Viền giáp bờ biển"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Viền giáp Dune"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Viền bảo vệ mắt"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Viền bảo vệ Flow Armor"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Viền giáp máy chủ"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Viền giáp nâng cao"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Viền giáp sườn"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Sentry Armor Trim"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Bộ phận định hình giáp"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Viền giáp giảm tiếng ồn"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Viền giáp mõm"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Viền giáp Spire"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Viền giáp Tide"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex Armor Trim"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Viền giáp Ward"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Viền giáp Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Viền giáp hoang dã"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Không được trang bị"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Kéo để xoay"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Hủy bỏ"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Sau đó, nhấn các phím mà bạn muốn sử dụng phím tắt này."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Nhấp vào đây để ghi âm"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Đường tắt hiện tại"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Bàn phím"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Chuột"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Chữ số"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Các phím chức năng"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Thư từ"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Nút bấm"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Phím điều hướng"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Dấu chấm câu"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Bánh xe"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Đã được sử dụng bởi {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Nhấn giữ đồng thời phím Ctrl/Cmd, Alt hoặc Shift, hoặc chọn một phím chức năng hoặc phím điều hướng."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} Đã được trình khởi chạy giữ chỗ."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Nhấn các phím bạn muốn sử dụng."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Đang nghe…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Đó là một sự kết hợp khác, vì vậy quá trình ghi âm phải bắt đầu lại."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Các yếu tố bổ trợ"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Nút quay lại"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Nút tiến lên"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Nhấp chuột trái"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Nhấp chuột giữa"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Nhấp chuột phải"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Không có khóa nào được ghi lại."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Khôi phục về mặc định"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Cứu"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Sự thay đổi"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Các nút chuột, con lăn chuột và các tổ hợp phím với chúng chỉ có thể được chọn ở đây."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Thiết lập lối tắt"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Phím tắt cho {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Các đầu vào mà phím tắt có thể sử dụng"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Chưa được thiết lập"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Thay vào đó, hãy ghi lại một tổ hợp."
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Chọn phương thức nhập liệu khác"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Đã xác nhận. Lưu lại để sử dụng lối tắt này."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Đã xác nhận"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Thao tác này kiểm tra xem tổ hợp mật mã đã được ghi lại chính xác hay chưa."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Nhấn lại để xác nhận."
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Hạ bánh xe xuống"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Nâng bánh xe lên"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Cuộn lên đầu trang"
+  },
+  "version.content.name": {
+    "defaultMessage": "Tên"
+  },
+  "version.content.version": {
+    "defaultMessage": "Phiên bản"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Dev jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Gói tài nguyên tùy chọn"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Sơ đẳng"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Gói tài nguyên cần thiết"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Tệp chữ ký"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Tệp nguồn"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Khác"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Thay đổi"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Khả năng tương thích"
+  },
+  "version.section.content": {
+    "defaultMessage": "Nội dung"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Tìm kiếm nội dung..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Bất kỳ phiên bản tương thích nào"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Bất kỳ phiên bản nào"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Phiên bản không khả dụng"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Phiên bản này có thể đã bị xóa hoặc đang được người kiểm duyệt xem xét."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Phiên bản cần thiết có thể đã bị xóa hoặc đang được người kiểm duyệt xem xét."
+  },
+  "version.section.files": {
+    "defaultMessage": "Tệp"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Nội dung được bao gồm"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Các trường hợp không tương thích đã biết"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Không có nhật ký thay đổi nào được cung cấp."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Không có trình tải mod"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Các phần phụ thuộc tùy chọn"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Nội dung bắt buộc"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Tài liệu bổ sung"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Xem phiên bản"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Tài liệu"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Kích cỡ"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Kiểu"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Được tải lên bởi"
   }
 }

@@ -12,10 +12,10 @@
     "defaultMessage": "Accepter"
   },
   "button.affiliate-links": {
-    "defaultMessage": "Affiliate links"
+    "defaultMessage": "Affilierede links"
   },
   "button.analytics": {
-    "defaultMessage": "Analytics"
+    "defaultMessage": "Analyse"
   },
   "button.back": {
     "defaultMessage": "Tilbage"
@@ -57,7 +57,7 @@
     "defaultMessage": "Følg"
   },
   "button.max": {
-    "defaultMessage": "Max"
+    "defaultMessage": "Maks."
   },
   "button.more-options": {
     "defaultMessage": "Flere muligheder"
@@ -162,7 +162,7 @@
     "defaultMessage": "Fødselsdags dato"
   },
   "form.label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "form.label.first-name": {
     "defaultMessage": "Fornavn"
@@ -312,7 +312,7 @@
     "defaultMessage": "Detaljer"
   },
   "label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "label.email-username": {
     "defaultMessage": "Email eller brugernavn"
@@ -342,10 +342,10 @@
     "defaultMessage": "Indlæser..."
   },
   "label.moderation": {
-    "defaultMessage": "Moderation"
+    "defaultMessage": "Moderering"
   },
   "label.modpack": {
-    "defaultMessage": "Modpack"
+    "defaultMessage": "Modpakke"
   },
   "label.no": {
     "defaultMessage": "Nej"
@@ -474,7 +474,7 @@
     "defaultMessage": "Moderator"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth Team"
+    "defaultMessage": "Modrinth-holdet"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Afventer"
@@ -516,13 +516,13 @@
     "defaultMessage": "{card_brand} slutter med {last_four}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "Kontant-app"
   },
   "payment-method.diners": {
     "defaultMessage": "Diners Club"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "Opdage"
   },
   "payment-method.eftpos": {
     "defaultMessage": "EFTPOS"
@@ -558,7 +558,7 @@
     "defaultMessage": "Virtuelle Visas"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "Visum"
   },
   "project-type.all": {
     "defaultMessage": "Alle"
@@ -582,13 +582,13 @@
     "defaultMessage": "{count, plural, one {modifikation} other {modifikationer}}"
   },
   "project-type.modpack.capital": {
-    "defaultMessage": "{count, plural, one {Modpack} other {Modpacks}}"
+    "defaultMessage": "{count, plural, one {Modpakke} other {Modpakker}}"
   },
   "project-type.modpack.category": {
-    "defaultMessage": "Modpacks"
+    "defaultMessage": "Modpakker"
   },
   "project-type.modpack.lowercase": {
-    "defaultMessage": "{count, plural, one {modpack} other {modpacks}}"
+    "defaultMessage": "{count, plural, one {modpakke} other {modpakker}}"
   },
   "project-type.plugin.capital": {
     "defaultMessage": "{count, plural, one {Plugin} other {Plugins}}"
@@ -657,7 +657,7 @@
     "defaultMessage": "Singleplayer kun"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Java-udgave"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Platforme"
@@ -687,7 +687,7 @@
     "defaultMessage": "Tilslut Discord server"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Køb mig en kaffe"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Doner"
@@ -717,7 +717,7 @@
     "defaultMessage": "Besøg wiki"
   },
   "project.settings.analytics.title": {
-    "defaultMessage": "Analytics"
+    "defaultMessage": "Analyse"
   },
   "project.settings.description.title": {
     "defaultMessage": "Beskrivelse"
@@ -732,7 +732,7 @@
     "defaultMessage": "Generelt"
   },
   "project.settings.license.title": {
-    "defaultMessage": "License"
+    "defaultMessage": "Licens"
   },
   "project.settings.links.title": {
     "defaultMessage": "Links"
@@ -759,7 +759,7 @@
     "defaultMessage": "Vis"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "EN"
   },
   "project.versions.channel.beta.symbol": {
     "defaultMessage": "B"
@@ -843,19 +843,19 @@
     "defaultMessage": "Vis alle versioner"
   },
   "search.filter_type.license": {
-    "defaultMessage": "License"
+    "defaultMessage": "Licens"
   },
   "search.filter_type.license.open_source": {
-    "defaultMessage": "Open source"
+    "defaultMessage": "Åben kildekode"
   },
   "search.filter_type.mod_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Læsser"
   },
   "search.filter_type.modpack_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Læsser"
   },
   "search.filter_type.plugin_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Læsser"
   },
   "search.filter_type.plugin_platform": {
     "defaultMessage": "Platform"
@@ -864,7 +864,7 @@
     "defaultMessage": "Projekt-ID"
   },
   "search.filter_type.shader_loader": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Læsser"
   },
   "servers.notice.level.critical.name": {
     "defaultMessage": "Kritisk"
@@ -948,16 +948,16 @@
     "defaultMessage": "128x"
   },
   "tag.category.16x": {
-    "defaultMessage": "16x"
+    "defaultMessage": "16 gange"
   },
   "tag.category.256x": {
     "defaultMessage": "256x"
   },
   "tag.category.32x": {
-    "defaultMessage": "32x"
+    "defaultMessage": "32 gange"
   },
   "tag.category.48x": {
-    "defaultMessage": "48x"
+    "defaultMessage": "48 gange"
   },
   "tag.category.512x+": {
     "defaultMessage": "512x eller højere"
@@ -1023,6 +1023,3924 @@
     "defaultMessage": "Ressourcepakke"
   },
   "tag.loader.vanilla": {
-    "defaultMessage": "Vanilla Shader"
+    "defaultMessage": "Vanilje Shader"
+  },
+  "action.no-permission": {
+    "defaultMessage": "Du har ikke tilladelse."
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Ophæve"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Anerkendt"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Mislykkedes"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Venter"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Scanning"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Springet over"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Anerkendt {done} af {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Scanning {count, plural, one {#-fil} other {#-filer}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Denne instans er linket til &quot;{path}&quot;. Ændringer vil også påvirke de originale filer."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Delt instans"
+  },
+  "badge.alpha": {
+    "defaultMessage": "Alfa"
+  },
+  "badge.release": {
+    "defaultMessage": "Frigøre"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Ryd søgning"
+  },
+  "browse.filter-results": {
+    "defaultMessage": "Filtrer resultater..."
+  },
+  "browse.no-results": {
+    "defaultMessage": "Ingen resultater fundet for din forespørgsel!"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Intet her endnu"
+  },
+  "browse.offline": {
+    "defaultMessage": "Du er i øjeblikket offline. Opret forbindelse til internettet for at søge på Modrinth!"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Ingen forbindelse"
+  },
+  "browse.retry": {
+    "defaultMessage": "Prøv igen"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Søgningen kunne ikke fuldføres. Tjek din forbindelse eller dine filtre, og prøv igen."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "Søge {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Vælg alle ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Valg {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.aria-label": {
+    "defaultMessage": "Udvalgte projekter"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Skjul valgte projekter"
+  },
+  "browse.selected-projects-floating-bar.install": {
+    "defaultMessage": "Installere {count, plural, one {#-projektet} other {#-projekter}}"
+  },
+  "browse.selected-projects-floating-bar.selected-count": {
+    "defaultMessage": "{count, plural, one {#-projekt valgt} other {Udvalgte #-projekter}}"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Vise {count, plural, one {# valgt projekt} other {# udvalgte projekter}}"
+  },
+  "browse.selected-projects-leave-modal.admonition-body": {
+    "defaultMessage": "Du har valgt {count, plural, one {#-projektet} other {#-projekter}} at installere. Installer dem nu, eller gå tilbage uden at installere dem."
+  },
+  "browse.selected-projects-leave-modal.admonition-header": {
+    "defaultMessage": "Udvalgte projekter er endnu ikke installeret"
+  },
+  "browse.selected-projects-leave-modal.discard": {
+    "defaultMessage": "Kassér"
+  },
+  "browse.selected-projects-leave-modal.header": {
+    "defaultMessage": "Udvalgte projekter er endnu ikke installeret"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Udgivelsesdato"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Dato opdateret"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Downloads"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Første udgivelse udgivet"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Følgere"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Seneste udgivelse udgivet"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Spillere"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Projekt oprettet"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Projekt ændret"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Projektet blev først udgivet"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Relevans"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Bekræftede afspilninger"
+  },
+  "browse.view-prefix": {
+    "defaultMessage": "Udsigt:"
+  },
+  "button.add-server-to-instance": {
+    "defaultMessage": "Tilføj server til instans"
+  },
+  "button.change-version": {
+    "defaultMessage": "Skift version"
+  },
+  "button.collapse": {
+    "defaultMessage": "Bryde sammen"
+  },
+  "button.confirm": {
+    "defaultMessage": "Bekræfte"
+  },
+  "button.copy-filename": {
+    "defaultMessage": "Kopiér filnavn"
+  },
+  "button.copy-full-path": {
+    "defaultMessage": "Kopiér den fulde sti"
+  },
+  "button.copy-link": {
+    "defaultMessage": "Kopiér link"
+  },
+  "button.disable": {
+    "defaultMessage": "Deaktiver"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Afvis notifikation"
+  },
+  "button.enable": {
+    "defaultMessage": "Aktivér"
+  },
+  "button.expand": {
+    "defaultMessage": "Udvide"
+  },
+  "button.extract": {
+    "defaultMessage": "Ekstrakt"
+  },
+  "button.hide-snapshots": {
+    "defaultMessage": "Skjul snapshots"
+  },
+  "button.install": {
+    "defaultMessage": "Installere"
+  },
+  "button.move": {
+    "defaultMessage": "Flytte"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Åbn i browseren"
+  },
+  "button.open-in-folder": {
+    "defaultMessage": "Åbn i mappe"
+  },
+  "button.open-in-modrinth": {
+    "defaultMessage": "Åbn i Modrinth"
+  },
+  "button.reinstall-modpack": {
+    "defaultMessage": "Geninstaller modpakken"
+  },
+  "button.remove": {
+    "defaultMessage": "Fjerne"
+  },
+  "button.rename": {
+    "defaultMessage": "Omdøb"
+  },
+  "button.repair": {
+    "defaultMessage": "Reparation"
+  },
+  "button.repairing": {
+    "defaultMessage": "Reparerer..."
+  },
+  "button.show-all-versions": {
+    "defaultMessage": "Vis alle versioner"
+  },
+  "button.show-file": {
+    "defaultMessage": "Vis fil"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Skift til version"
+  },
+  "button.switch-version": {
+    "defaultMessage": "Skift version"
+  },
+  "button.unlink-modpack": {
+    "defaultMessage": "Fjern linket til modpakken"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Farvevælger"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Farvestoffer"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Sort"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Blå"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Brun"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Cyan"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Grå"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Grøn"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Lyseblå"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Lysegrå"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Lime"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Magenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Orange"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Lyserød"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Lilla"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Rød"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Hvid"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Gul"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Hexadecimal farve"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Farvetone"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Vælg farve"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Nyligt brugt"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Mætning og lysstyrke"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Mætning {saturation}%, lysstyrke {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Bryde sammen"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Udvide"
+  },
+  "console.action.share": {
+    "defaultMessage": "Dele"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Kommandoinput deaktiveret"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Send en kommando"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Serveren kører ikke"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Eksportér crashkontekst"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Reninstallér en aktuel AMD-grafikdriver, og prøv igen uden grafikoverlays."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "AMD-grafikdriveren gik ned"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Fjern eller erstat de Fabric-mods, der er nævnt i Connector-fejlen, med Forge-kompatible alternativer."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Sinytra-stik fundet inkompatible Fabric-mods"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Fjern og geninstaller filen, der er nævnt i bevismaterialet fra en pålidelig kilde."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "En jar mislykkedes med signaturbekræftelse"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Opdater eller fjern midlertidigt den Mod, der er identificeret af Fabric-loaderbeviset."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric identificerede en specifik Mod-fejl"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Opdater, reparer eller fjern midlertidigt den Mod, der er identificeret af beviserne og den matchende jar."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "En specifik mod forårsagede nedbruddet"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Frigør plads på det drev, der indeholder instansen, og prøv derefter at starte eller installere programmet igen."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Disken løb tør for ledig plads"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Behold kun én kompatibel version af hver Mod i mods-mappen."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Duplikerede Mods er installeret"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Fjern den udpakkede mappe fra mods-mappen og installer den originale jar-fil."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "En udpakket Mod blev fundet"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Anvend de afhængighedsændringer, der er anført i beviserne, før du starter igen."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric fandt en inkompatibel Mod eller manglende afhængighed"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Gennemgå beviserne nedenfor og de matchede mods fra den lokale instans."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Ukendt diagnose: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Luk det program, der er nævnt i dokumentationen, inklusive andre launchers, backupværktøjer eller antivirusscanninger, og prøv derefter igen."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "En anden proces er at bruge en påkrævet fil"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Gennemgå beviserne for Forge-fejlen, og test den navngivne Mod uden nylige ændringer."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge rapporterede en spilfejl"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Reparer eller geninstaller Forge-indlæseren til denne instans."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Forge-installationen er ufuldstændig"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Brug den Java-version, der forventes af denne Forge-udgivelse, eller opdater Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Denne Forge-version er inkompatibel med den valgte Java-kørselstid"
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Følg kompatibilitetsoplysningerne i bevismaterialet, og opdater, fjern eller erstat de modstridende mods."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "De installerede Mods er inkompatible"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Installer en aktuel Intel-grafikdriver, eller kør Minecraft på en anden tilgængelig GPU."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Intel-grafikdriveren gik ned"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Vælg Java 11, eller installer en Mod-build, der er kompatibel med den valgte Java-version."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "En Mod kræver Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Installer og vælg en 64-bit Java-kørselstid, og prøv derefter at starte programmet igen."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "En 32-bit Java-kørselstid kan ikke allokere den anmodede hukommelse"
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Brug en kompatibel Java-runtime, eller installer en build af den rapporterede mod til denne Java-version."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "En mod kræver en anden Java-version"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Vælg den Java-hovedversion, der forventes af denne Minecraft- og mod-loader-version."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Java-kørselstiden er for ny til denne instans"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Vælg en standard HotSpot Java-kørselstid til denne Minecraft-version."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "En JDK-kørsel blev valgt i stedet for en JRE"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Fjern det rapporterede brugerdefinerede JVM-argument, og start derefter instansen igen."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Ugyldige JVM-argumenter"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Gennemgå beviserne og de relaterede Minecraft-, loader-, Java-, grafik- eller Mod-versioner, før du ændrer instansen."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "En kendt crashsignatur blev registreret"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Deaktiver ressourcepakken, eller brug en version med lavere opløsning."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Den aktive ressourcepakke er for stor til grafikkonfigurationen"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Start igen, og undgå at holde tastekombinationen for manuel fejlfinding og nedbrud nede."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Genvejen til fejlretningsnedbrud blev udløst"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Matchet mod: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Installer den nødvendige afhængighedsversion, eller brug en Mod-build, der matcher denne Minecraft-version."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "En Mod-afhængighed mangler eller understøttes ikke"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Installer den Embeddium-version, der kræves af Oculus til denne Minecraft- og Forge-version."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus kræver Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Installer Indium-versionen, der er kompatibel med den installerede Fabric Loader og Sodium-version."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "En Mod kræver Indium"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Reparer mod-loader-installationen, og verificer, at alle mod&#39;er er rettet mod den installerede loader."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin bootstrap mangler"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Opdater eller fjern den matchende Mod, og kontroller, at dens Minecraft- og loader-versioner er kompatible."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "En Mod Mixin kunne ikke anvendes"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Sikkerhedskopier og fjern den navngivne konfigurationsfil, så Mod&#39;en kan regenerere den."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "En Mod-konfigurationsfil kunne ikke læses"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Omdøb eller geninstaller Mod jar-filen ved hjælp af et simpelt filnavn med latinske bogstaver."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Et Mod-filnavn indeholder tegn, der ikke understøttes"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Fjern ubrugte mods, eller opdel installationen i mindre kompatible profiler."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "For mange Mods overskred ID-grænsen"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Opdater den navngivne Mod, og bekræft, at alle dens nødvendige afhængigheder er installeret."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "En Mod kunne ikke initialiseres"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Reparer loader-installationen, og bekræft, at de anførte Mod-filer matcher denne spilversion."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Mod-indlæseren rapporterede en fejl"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Reparer læsserinstallationen, og følg fejlmeddelelsen vist i beviserne."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Mod-indlæseren mislykkedes før den identificerede en Mod-fil"
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Reparer instansen, så dens versionsprofil kun indeholder én Forge-installation."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Versionsprofilen indeholder flere Forge-versioner"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Sikkerhedskopier konfigurationsmappen, fjern den beskadigede konfiguration, og lad modden regenerere den."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig kunne ikke læse en konfigurationsfil"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Reninstallér en aktuel NVIDIA-grafikdriver, og prøv igen uden grafikoverlejringer."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "NVIDIA-grafikdriveren gik ned"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Installer grafikdriveren fra GPU-producenten, og sørg for, at Minecraft bruger den tilsigtede GPU."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL understøttes ikke af den aktive grafikdriver"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Vælg en HotSpot-baseret Java-runtime, f.eks. Eclipse Temurin, eller den medfølgende Minecraft-runtime."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Den valgte OpenJ9-kørselstid er inkompatibel"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Installer en kompatibel OptiFine-version, eller fjern OptiFine og den modstridende shader-mod."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine er i konflikt med den installerede loader eller Mod"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Fjern OptiFine, eller installer en build, der er kompatibel med denne Minecraft- og Forge-version."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine forhindrede verden i at indlæse"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Øg hukommelsesallokeringen for instanser, eller fjern hukommelsestunge mods og ressourcepakker."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft løb tør for hukommelse"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Opdater eller geninstaller grafikdriveren, og deaktiver modstridende overlays, før du prøver igen."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Grafikdriveren kunne ikke indstille et pixelformat"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Deaktiver den aktive shader og ressourcepakker, og genaktiver dem derefter én ad gangen."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "En shader eller ressourcepakke udløste en grafikfejl"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Fjern den separate Shaders Mod, fordi OptiFine allerede understøtter shader."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod og OptiFine installeres sammen"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Prøv igen én gang, og verificer derefter Java, installationsprogrammet for indlæseren og outputtet fra launcheren for en tidligere fejl."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Spillet stoppede, før der blev produceret en brugbar logfil"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Brug en verdensbackup eller en verdenseditor til at fjerne blokken ved koordinaterne i bevismaterialet."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "En specifik blokering forårsagede styrtet"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Brug en verdensbackup eller en verdenseditor til at fjerne entiteten ved koordinaterne i bevismaterialet."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "En specifik enhed forårsagede styrtet"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Opdater eller fjern midlertidigt den matchende Mod, og test derefter instansen igen."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Stakkens spor peger på en installeret Mod"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Opdater eller fjern midlertidigt de mistænkte og lokalt matchede Mods, og prøv derefter igen."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Crashrapporten har mistanke om en eller flere Mods"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Resultat af lokal diagnose på #} other {Resultater af lokale diagnoser fra #}} fra {sources, plural, one {#-relateret fil} other {#-relaterede filer}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Tilføjet"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Ændret"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Fjernet"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} tilføjet, {removed} fjernet, {modified} modificeret"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Mod-filer ændret siden sidste vellykkede opstart"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {#-problem registreret} other {#-problemer registreret}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Relaterede Windows-applikationshændelser"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Sletning af denne logfil kan ikke fortrydes. Er du sikker på, at du vil fortsætte?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Dette er uigenkaldeligt"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Slet logfil"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Klik på knappen Afspil for at begynde at modtage live-logfiler."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Ingen logfiler endnu"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Klik på startknappen for at starte serveren!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Velkommen til din Modrinth-server!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Fejl"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Info"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Advare"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Rul ned til bunden"
+  },
+  "console.log.export": {
+    "defaultMessage": "Gem komplet log"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Slå linjeombrydning til/fra"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Indpakning"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Kunne ikke slette logfilen"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Kunne ikke dele logfiler"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Loggen er for stor, så kun de sidste 9 MB blev uploadet."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Ukendt fejl."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Søgelogfiler"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Del logfiler"
+  },
+  "content-type.content.lowercase": {
+    "defaultMessage": "tilfreds"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {punkt} other {varer}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Opdater alle"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Afhængighed"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Denne mod er installeret {count, number} gange."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Hardcore-tilstand"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Ikke spillet endnu"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Forældreløs afhængighed"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Manuel download kræves"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Rul tilbage til {fileName}"
+  },
+  "content.card.select-project": {
+    "defaultMessage": "Vælge {project}"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Slet {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Det valgte indhold kunne ikke slettes. Prøv igen."
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "Slet {itemType}"
+  },
+  "content.confirm-modpack-update.admonition-body": {
+    "defaultMessage": "{action, select, downgrade {Nedgradering} other {Opdatering}} kan forårsage kompatibilitetsproblemer. Mods eller indhold, du har tilføjet oven på modpakken, vil blive beholdt, men er muligvis ikke kompatibelt med den nye version."
+  },
+  "content.confirm-modpack-update.admonition-header": {
+    "defaultMessage": "{action, select, downgrade {Nedgradering} other {Opdatering}} advarsel"
+  },
+  "content.confirm-modpack-update.confirm-button": {
+    "defaultMessage": "{action, select, downgrade {Nedgradering} other {Opdatering}} modpakke"
+  },
+  "content.confirm-modpack-update.header": {
+    "defaultMessage": "{action, select, downgrade {Nedgradering} other {Opdatering}} modpakke"
+  },
+  "content.confirm-unlink.admonition-body": {
+    "defaultMessage": "Mods og indhold vil blive flettet sammen med det, du har tilføjet oven på modpakken, og den vil ikke længere modtage opdateringer."
+  },
+  "content.confirm-unlink.admonition-header": {
+    "defaultMessage": "Fjerner tilknytning af modpakke"
+  },
+  "content.confirm-unlink.header": {
+    "defaultMessage": "Fjern linket til modpakken"
+  },
+  "content.confirm-unlink.unlink-button": {
+    "defaultMessage": "Fjern link"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Dette indhold er påkrævet af andet indhold"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Påvirket {count, plural, one {projekt} other {projekter}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Nogle valgte projekter er installeret som afhængigheder. Sletning af dem kan muligvis ødelægge din {context} eller forhindre afhængigt indhold i at indlæses korrekt."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "eksempel"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "server"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Slet alligevel"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Det valgte indhold og de valgte afhængigheder kunne ikke slettes. Prøv igen."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Slet {count, number} {itemType} alligevel"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Sletning"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Deaktiver afhængige efter sletning"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Afhængigt indhold kan muligvis ikke indlæses eller deaktivere sig selv"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Dine {context} kan gå ned, nægte at starte eller opføre sig uventet"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Afhængighedsadvarsel"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} er installeret som en afhængighed. Sletning af den kan ødelægge din {context} eller forhindre afhængigt indhold i at indlæses korrekt."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Hvad sker der?"
+  },
+  "content.diff-modal.added-count": {
+    "defaultMessage": "{count} tilføjet"
+  },
+  "content.diff-modal.diff-type.added": {
+    "defaultMessage": "Tilføjet (afhængighed)"
+  },
+  "content.diff-modal.diff-type.removed": {
+    "defaultMessage": "Handicappet"
+  },
+  "content.diff-modal.diff-type.updated": {
+    "defaultMessage": "Opdateret"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} fjernet"
+  },
+  "content.diff-modal.unknown-content-body": {
+    "defaultMessage": "Noget indhold på din server kunne ikke analyseres og kan være påvirket af denne ændring."
+  },
+  "content.diff-modal.updated-count": {
+    "defaultMessage": "{count} opdateret"
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "Handicappet"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Dubletter"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "Aktiveret"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "Opdatering tilgængelig"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Forfatter"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Klar"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Miljø"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Klient"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Klient og server"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Server"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Singleplayer"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Eksterne filer"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Ekstern fil"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Onlineprojekt"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Installationskilde"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Læsser"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Andre"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Langt tryk for at nulstille filtre"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Åben kildekode"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Lukket kilde"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Åben kildekode"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Ejerskab af indhold"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Lokalt opdaget"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Pakke administreret"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Bruger tilføjet"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Søge..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Vælg alle"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArkiv"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planeten Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Filter"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filtrer ({count, number} aktiv)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Ukendt"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "Gennemse indhold"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Afhængigt indhold kunne ikke deaktiveres. Prøv igen at afslutte sletningen."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} matchende · Alle kopier: {updates} opdateringer · {disabled} handicappet · {missing} mangler · {installing} i gang"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "Gennemse eller upload {contentType} at komme i gang"
+  },
+  "content.page-layout.empty.no-content-installed": {
+    "defaultMessage": "Intet indhold installeret"
+  },
+  "content.page-layout.failed-to-load": {
+    "defaultMessage": "Kunne ikke indlæse indhold"
+  },
+  "content.page-layout.no-content-found": {
+    "defaultMessage": "Intet indhold fundet."
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Fastgør aktuel visning"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Nulstil visning"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Rul til toppen"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Søge {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "Filnavne"
+  },
+  "content.page-layout.share.label": {
+    "defaultMessage": "Dele"
+  },
+  "content.page-layout.share.markdown-links": {
+    "defaultMessage": "Markdown-links"
+  },
+  "content.page-layout.share.project-links": {
+    "defaultMessage": "Projektlinks"
+  },
+  "content.page-layout.share.project-names": {
+    "defaultMessage": "Projektnavne"
+  },
+  "content.page-layout.sort.alphabetical": {
+    "defaultMessage": "Alfabetisk"
+  },
+  "content.page-layout.sort.date-added-newest": {
+    "defaultMessage": "Nyeste først"
+  },
+  "content.page-layout.sort.date-added-oldest": {
+    "defaultMessage": "Ældste først"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Filnavn AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Filnavn ZA"
+  },
+  "content.page-layout.sort.label": {
+    "defaultMessage": "Sortér efter {mode}"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Projektnavn AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Projektnavn ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Frigør den nuværende visning"
+  },
+  "content.page-layout.update-all": {
+    "defaultMessage": "Opdater alle"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Gennemgå opdateringer for alle {count, number} kopier"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Vis afhængigheder"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Visningsmuligheder"
+  },
+  "content.selection-bar.all-already-disabled": {
+    "defaultMessage": "Alt valgt indhold er allerede deaktiveret"
+  },
+  "content.selection-bar.all-already-enabled": {
+    "defaultMessage": "Alt det valgte indhold er allerede aktiveret"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Sletning {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Sletning {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "Sletning {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "Deaktivering {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Deaktivering {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "Deaktivering {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Aktivering {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Aktivering {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "Aktivering {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "Opdatering {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Opdatering {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "Opdatering {contentType}..."
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} udvalgte"
+  },
+  "content.selection-bar.selected-count-simple": {
+    "defaultMessage": "{count, number} udvalgte"
+  },
+  "creation-flow.button.create-instance": {
+    "defaultMessage": "Opret instans"
+  },
+  "creation-flow.button.create-world": {
+    "defaultMessage": "Skab verden"
+  },
+  "creation-flow.button.finish": {
+    "defaultMessage": "Slutte"
+  },
+  "creation-flow.button.import": {
+    "defaultMessage": "Importere"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "Importere {count, plural, one {#-instans} other {#-forekomster}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Kontrollerer kompatibilitet..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Kunne ikke bekræfte {loader} kompatibilitet."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "En kompatibel version vil blive valgt før download."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Ekstra læssere"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "OptiFabric-kompatibilitet kunne ikke bekræftes."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine kræver OptiFabric, men der findes ingen kompatibel version."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Den valgte mod-loader understøtter ikke denne spilversion."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Vælg en spilversion for at kontrollere kompatibiliteten."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Ingen kompatible {loader} version er tilgængelig til denne spilversion."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "Byggenummer"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "Vælg buildnummer"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "Søg efter buildnummer..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "Indlæser indhold"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Spilkatalog"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Axolotl-kataloget"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Aprilsnar"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Gammel"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Frigøre"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Øjebliksbillede"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Kunne ikke indlæse spilversioner"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Ingen spilversioner understøtter denne loader"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "Vælg spilversion"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "Søg efter spilversion..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "Fjern ikon"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "Vælg ikon"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "Seneste"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.other": {
+    "defaultMessage": "Brugerdefineret"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "Stabil"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "Mod Loader-version"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "Vælg loader-version"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "Søg efter loader-version..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Kunne ikke bekræfte loader-kompatibilitet"
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "Mod-indlæser"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Ingen sådanne versioner tilgængelige"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Denne loader understøtter ikke den valgte spilversion"
+  },
+  "creation-flow.modal.custom-setup.name.label": {
+    "defaultMessage": "Navn"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "Indtast forekomstnavn"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "Ingen versioner tilgængelige"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Vil installere: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Træk og slip launcher-mapper, modpack-filer eller .minecraft-mapper for at importere en instans med et enkelt klik."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Vælg fil, der skal importeres"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Importer en modpack-fil eller et launcher-arkiv"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Vælg mappe, der skal importeres"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Importer en launcher-mappe eller .minecraft-mappe"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "En instans er en Minecraft-opsætning med en specifik loader, version og mods."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Start fra bunden ved at vælge en loader og spilversion."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "Brugerdefineret opsætning"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "Importer en instans fra Prism, CurseForge eller lignende."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "Importér instans"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Gennemse modpakker på Modrinth eller importer en fra en fil."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "Installer modpakke"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Klassisk Minecraft uden mods eller plugins."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "Vanilje Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "Vælg installationstype"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Vælg instanstype"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Vælg verdenstype"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Vælg modpakke"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "Opret instans"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "Skab verden"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Importér instans"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Datapakke"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Installer en datapakke for at gemme"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Scan en .minecraft-mappe for at oprette instanser"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL-starter"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Instans"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Importer Minecraft-instanser fra en anden launcher"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Launcher"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Installer en mod JAR til en Minecraft-instans"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpakke"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Opret en ny instans fra en modpack"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Ressourcepakke"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Installer en ressourcepakke til en instans"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Skematisk"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Importer et Litematic-diagram"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Shader-pakke"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Installer en shaderpakke til en instans"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Verden Gem"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Importer en gemt verden til en instans"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Ophæve"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Hvad kan jeg droppe?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Ja, tilføj mappe"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Nej, importér instanser"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Det ligner en .minecraft-mappe. Vil du tilføje den direkte til launcheren?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Tilføj .minecraft-mappe"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Importer dette som noget andet"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Hvad vil du importere dette som?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Ophæve"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Opret ny instans..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Installere"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Ingen spilforekomster fundet"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Søg efter forekomster..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Installere {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Importér instanser"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Ophæve"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Fravælg alle"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Importér ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Ingen spilforekomster fundet"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Vælg alle"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} udvalgte"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Scannet {count} tilfælde i {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Importer instanser fra {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Ophæve"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Bekræfte"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Brugerdefineret"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Normalt bør du ikke tilpasse den, medmindre du er sikker på, at den blev registreret forkert."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Registrerer..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Downloadestimatet er ikke tilgængeligt. Du kan stadig importere."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Spilversion"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Versionssti"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Importsti"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Instans"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Skift til {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Seneste"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Læsser"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Loader ikke genkendt. Mods indlæses muligvis ikke korrekt."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Loader-version"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Loader-version ikke fundet. En brugerdefineret version vil blive brugt."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Manglende"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Ingen importsti tilgængelig"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Næste"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Ikke tilgængelig"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Importestimat mislykkedes"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Nulstil ændringer"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Prøv igen"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Rod"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Runtime-rod"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Søg efter spilversioner"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Søg efter loader-versioner"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Vælg spilversion"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Vælg instans"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Vælg loader-version"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Spring denne forekomst over"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Skøn"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Cache"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotl-cache"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} filer"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Genbruge"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Lokal genbrug"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Migrer"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Behov for migration"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Download"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Skal downloades"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Importerer {n} instans(er)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Ukendt"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "Ingen"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "Permanent nej"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "Uidentificeret"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "Med tilskrivning"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "Med kildeangivelse og kildeangivelse"
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "Ja"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "Uddragsoversigt"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "Overskriv"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "Vil overskrive<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "Over 100 filer vil blive overskrevet, hvis du fortsætter med udpakningen; her er nogle af dem."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Følgende {count} Filerne findes allerede på din server og vil blive overskrevet, hvis du fortsætter med udpakningen."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} overskrevet"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "Filer vil blive overskrevet"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "Skabe {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "Opret en {type}"
+  },
+  "files.create-modal.placeholder-directory": {
+    "defaultMessage": "f.eks. min-mappe"
+  },
+  "files.create-modal.placeholder-file": {
+    "defaultMessage": "f.eks. config.yml"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Slet flere elementer"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "De valgte elementer vil blive slettet permanent. Denne handling kan ikke fortrydes."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Sletning {count} varer"
+  },
+  "files.delete-modal.deleting-name": {
+    "defaultMessage": "Sletter &quot;{name}\""
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "Slet fil"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Du ændrer filer i en delt instans, der er linket til &quot;{path}&quot;. Ændringer vil påvirke den oprindelige instans."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Delt instans"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "Denne fil vil blive slettet permanent. Denne handling kan ikke fortrydes."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Denne mappe og alt dens indhold vil blive slettet permanent. Denne handling kan ikke fortrydes."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Kodeeditor ikke tilgængelig"
+  },
+  "files.editor.failed-to-open-text": {
+    "defaultMessage": "Kunne ikke indlæse filindholdet."
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "Kunne ikke åbne filen"
+  },
+  "files.editor.failed-to-share-text": {
+    "defaultMessage": "Logfilen kunne ikke deles."
+  },
+  "files.editor.failed-to-share-title": {
+    "defaultMessage": "Filen kunne ikke deles"
+  },
+  "files.editor.file-saved-text": {
+    "defaultMessage": "Din fil er blevet gemt."
+  },
+  "files.editor.file-saved-title": {
+    "defaultMessage": "Fil gemt"
+  },
+  "files.editor.find-close": {
+    "defaultMessage": "Tæt"
+  },
+  "files.editor.find-in-file": {
+    "defaultMessage": "Finde"
+  },
+  "files.editor.find-match-count": {
+    "defaultMessage": "{current} af {total}"
+  },
+  "files.editor.find-next-match": {
+    "defaultMessage": "Næste kamp"
+  },
+  "files.editor.find-no-results": {
+    "defaultMessage": "Ingen resultater"
+  },
+  "files.editor.find-previous-match": {
+    "defaultMessage": "Forrige kamp"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "Slå udskiftning til/fra"
+  },
+  "files.editor.log-url-copied-text": {
+    "defaultMessage": "Din logfils URL er blevet kopieret til din udklipsholder."
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "Log-URL kopieret"
+  },
+  "files.editor.replace": {
+    "defaultMessage": "Erstatte"
+  },
+  "files.editor.replace-all": {
+    "defaultMessage": "Erstat alle"
+  },
+  "files.editor.replace-in-file": {
+    "defaultMessage": "Erstatte"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "Filen kunne ikke gemmes."
+  },
+  "files.editor.save-failed-title": {
+    "defaultMessage": "Gemning mislykkedes"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Logfilen er for stor, så kun de sidste 9 MB blev uploadet."
+  },
+  "files.error.go-to-home": {
+    "defaultMessage": "Gå til hjemmemappen"
+  },
+  "files.error.try-again": {
+    "defaultMessage": "Prøv igen"
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "Billedet er for stort til at vise (maks. {maxDimension}x{maxDimension} pixels)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "Ugyldig eller tom billedfil."
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "Billedet kunne ikke indlæses"
+  },
+  "files.image_viewer.reset_zoom": {
+    "defaultMessage": "Nulstil zoom"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "Vist billede"
+  },
+  "files.image_viewer.zoom_in": {
+    "defaultMessage": "Zoom ind"
+  },
+  "files.image_viewer.zoom_out": {
+    "defaultMessage": "Zoom ud"
+  },
+  "files.item-type.file": {
+    "defaultMessage": "fil"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "filer"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "folder"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "mapper"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "Fejl ved kørsel af tørkørsel"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "Tørkørsel mislykkedes"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "Der er ingen filer eller mapper."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "Denne mappe er tom"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "Mappen findes muligvis ikke."
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "Kan ikke indlæse filer"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "Udtrækning startet"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Ingen filer matcher denne visning"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} udvalgte"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "Du har ændringer, der ikke er gemt."
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "Nuværende placering"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "Destinationssti"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "f.eks. /min-mappe"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "Flytte {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "Tilbage til hjemmet"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "Breadcrumb-navigation"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "Opret ny..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "Filnavigation"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "Find i fil"
+  },
+  "files.navbar.home": {
+    "defaultMessage": "Hjem"
+  },
+  "files.navbar.new-file": {
+    "defaultMessage": "Ny fil"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "Ny mappe"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "Søg i filer"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Del log"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "Omdøb {name}"
+  },
+  "files.rename-modal.new-name-label": {
+    "defaultMessage": "Nyt navn"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {#-vare} other {#-varer}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Overordnet mappe"
+  },
+  "files.select-view": {
+    "defaultMessage": "Vælg alle filer i denne visning"
+  },
+  "files.table-header.created": {
+    "defaultMessage": "Oprettet"
+  },
+  "files.table-header.modified": {
+    "defaultMessage": "Ændret"
+  },
+  "files.table-header.name": {
+    "defaultMessage": "Navn"
+  },
+  "files.table-header.size": {
+    "defaultMessage": "Størrelse"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "Du har ugemte ændringer, som vil gå tabt, hvis du forlader siden. Vil du gemme dem, inden du forlader siden?"
+  },
+  "files.unsaved-changes-modal.discard": {
+    "defaultMessage": "Kassér"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "Ikke-gemte ændringer"
+  },
+  "files.validation.name-invalid-directory": {
+    "defaultMessage": "Navnet må kun indeholde alfanumeriske tegn, bindestreger, understregninger, prikker eller mellemrum."
+  },
+  "files.validation.name-invalid-file": {
+    "defaultMessage": "Navnet må kun indeholde alfanumeriske tegn, bindestreger, understregninger, prikker eller mellemrum."
+  },
+  "files.validation.name-label": {
+    "defaultMessage": "Navn"
+  },
+  "files.validation.name-required": {
+    "defaultMessage": "Navn er påkrævet."
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {# byte} other {# bytes}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} KiB"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} MiB"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} GiB"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} TiB"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Flere CurseForge-kategorier"
+  },
+  "header.category.feature": {
+    "defaultMessage": "Funktion"
+  },
+  "header.category.minecraft-server-community": {
+    "defaultMessage": "Fællesskab"
+  },
+  "header.category.minecraft-server-features": {
+    "defaultMessage": "Funktioner"
+  },
+  "header.category.minecraft-server-gameplay": {
+    "defaultMessage": "Gameplay"
+  },
+  "header.category.minecraft-server-meta": {
+    "defaultMessage": "Meta"
+  },
+  "header.category.performance-impact": {
+    "defaultMessage": "Indvirkning på ydeevne"
+  },
+  "header.category.resolutions": {
+    "defaultMessage": "Opløsning"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Animeret resultatforhåndsvisning"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Brug billede"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Billedformat"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Automatisk komprimering"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Dette billede kunne ikke åbnes. Vælg et andet billede."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Træk billedet for at flytte det."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Det beskårne billede kunne ikke oprettes. Prøv igen."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Træk billedet for at flytte det. Rul hen over arbejdsområdet, eller brug zoomknappen til at zoome."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Behold originalen"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Indlæser billede…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Kilden er {size} MB; den sædvanlige grænse er {limit} MB. Fortsættelse kan bruge meget hukommelse."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "&quot;Behold originalen&quot; bevarer kildeopløsningen og billedhastigheden; animationen bruger muligvis mere hukommelse og CPU."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Billedet er {width} × {height} pixels; den sædvanlige grænse er {limit} megapixels. Fortsættelse kan bruge meget hukommelse."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Denne fil er større end den normale grænse"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Forhåndsvisning af resultater"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Forhåndsvisning af beskåret resultat, {width} ved {height} pixels"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Beskær billede"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Dette billede er for stort til at beskære."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Beskær arbejdsområde"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoom {percent}%, {width} × {height} pixels"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Tæt"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Redigere"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Farve"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Nulstil beskæring"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Slet den valgte annotation"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Areal"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Element"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Viskelædertilstand"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Billedredigeringsværktøjer"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Flere gemmemuligheder"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Overskriv"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Gentag"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Gem kopi"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Gem billede"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Størrelse"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Pil"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Censor"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Afgrøde"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellipse"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Viskelæder"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Fremhæv"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Pen"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Rektangel"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Vælge"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Tekst"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Fortryd"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Bredde"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Passe"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Tilpas til arbejdsområdet"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Zoom ind"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Zoom ud"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Næste billede"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Forrige billede"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "Søg version..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "Vælg version"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "Vælg spilversion"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "Vælge {loader} version"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "Vælg platform"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "Bekræfte"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "Ændrer til {gameVersion} vil ændre følgende indhold på din server."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "Gennemgå ændringer i indholdet"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "Rediger installation"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "Vi anbefaler ikke at redigere dine installationsindstillinger efter installation af indhold. Hvis du vil redigere dem, skal du være forsigtig, da det kan forårsage problemer."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "Vi anbefaler ikke at redigere dine installationsindstillinger efter installation af indhold. Hvis du vil redigere dem, skal du nulstille din server."
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "Automatisk rettelse"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "Skift læsser"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "Deaktiver konflikter"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "Når vi ændrer spilversionen, kan vi enten deaktivere inkompatibelt installeret indhold eller forsøge at løse inkompatibiliteterne."
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "Advarsel om inkompatibilitet"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "Inkompatibelt indhold installeret"
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "Når du skifter indlæseren, vil alt installeret indhold blive deaktiveret. Vi anbefaler at nulstille din server i stedet."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "Det er ødelæggende at skifte læsser"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Tilknyttet {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "modpakke"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "serverprojekt"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} version"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Kunne ikke indlæse loader-versioner"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Denne loader understøtter ikke den valgte spilversion"
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "Du skal nulstille din server for at skifte loader."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Geninstallation af modpakken nulstiller {type} indhold til dets oprindelige tilstand og fjerner eventuelle modifikationer eller indhold, du har tilføjet."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "Geninstaller modpakken"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "Geninstallation af modpack"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "Fjernet (inkompatibel)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "Geninstallerer Minecraft-afhængigheder og kontrollerer for beskadigelse. Dette kan muligvis løse problemer, hvis dit spil ikke starter på grund af fejl relateret til launcheren."
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "Reparer instans"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "Geninstallerer loader- og Minecraft-afhængighederne uden at slette dit indhold. Dette kan løse problemer, hvis din server ikke starter korrekt."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "Reparer server"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "Gemmer..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "Søg efter spilversion..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "eksempel"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "instansens"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "server"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "serverens"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "Fjern link"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Hvis du permanent afbryder forbindelsen, afbrydes dette {type} fra den {projectType} projekt, hvilket giver dig mulighed for at ændre loader og Minecraft-version, men du vil ikke modtage fremtidige opdateringer."
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "Bekræfter..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "Geninstallation nulstiller alt installeret eller ændret indhold til det, der leveres af modpakken, og fjerner alle mods eller indhold, du har tilføjet oven i den oprindelige installation."
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "Advarsel om geninstallation"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "Geninstaller modpakken"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "Geninstaller modpakken"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Reparation af geninstallering af loader- og Minecraft-afhængighederne uden at slette dit indhold. Dette kan løse problemer, hvis dit spil ikke starter på grund af launcher-relaterede fejl."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Reparation af konfigurationsprogrammet geninstallerer loader- og Minecraft-afhængighederne uden at slette dit indhold. Dette kan muligvis løse problemer, hvis din server ikke starter korrekt."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "Reparation {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "eksempel"
+  },
+  "instance.confirm-repair.repair-button": {
+    "defaultMessage": "Reparation"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "server"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Indlæser editor..."
+  },
+  "instances.content-install.compatible-count": {
+    "defaultMessage": "{count} kompatibel {count, plural, one {eksempel} other {tilfælde}}"
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "Eksisterende instans"
+  },
+  "instances.content-install.game-version-placeholder": {
+    "defaultMessage": "Vælg spilversion"
+  },
+  "instances.content-install.header": {
+    "defaultMessage": "Installer projekt"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Denne instans bruger en anden indlæser eller spilversion end den, som dette projekt understøtter."
+  },
+  "instances.content-install.install-button": {
+    "defaultMessage": "Installere"
+  },
+  "instances.content-install.installed-badge": {
+    "defaultMessage": "Installeret"
+  },
+  "instances.content-install.instance-type": {
+    "defaultMessage": "Instanstype"
+  },
+  "instances.content-install.loader-label": {
+    "defaultMessage": "Læsser"
+  },
+  "instances.content-install.name-label": {
+    "defaultMessage": "Navn"
+  },
+  "instances.content-install.name-placeholder": {
+    "defaultMessage": "Indtast forekomstnavn"
+  },
+  "instances.content-install.new-tab": {
+    "defaultMessage": "Ny instans"
+  },
+  "instances.content-install.no-instances": {
+    "defaultMessage": "Ingen kompatible instanser fundet"
+  },
+  "instances.content-install.remove-icon": {
+    "defaultMessage": "Fjern ikon"
+  },
+  "instances.content-install.search-placeholder": {
+    "defaultMessage": "Søg i en instans"
+  },
+  "instances.content-install.select-icon": {
+    "defaultMessage": "Vælg ikon"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "Nedgrader til {version}"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "Switch modpack-version"
+  },
+  "instances.updater-modal.header-switch": {
+    "defaultMessage": "Skift version"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Denne version er ikke markeret som kompatibel med denne instans. Afhængigheder installeres ikke automatisk."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "Vælg version"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} er ikke markeret som kompatibel med denne installation. Den kan muligvis ikke starte eller opføre sig uventet."
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "Opdatering til inkompatibel version?"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "Opdater alligevel"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "Installer alligevel"
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "Indlæser ændringslog..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Indlæser flere versioner…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "Indlæser versioner..."
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Find kompatibel version"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "Skift til {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "Opdater til {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "Opdatering kan ødelægge din instans. Gennemgå versionsændringsloggene og sikkerhedskopier først."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "Opdatering kan ødelægge din verden. Gennemgå versionsændringsloggene og sikkerhedskopier først."
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "Denne mod afhænger af en klientsidemod og kan forårsage problemer, når du starter din server"
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "Dette er en klientsidemodifikation og kan forårsage problemer, når du starter din server"
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "Dette er en klientsidemod, der blev installeret som en afhængighed og kan forårsage problemer, når du starter din server"
+  },
+  "label.copied-filename": {
+    "defaultMessage": "Kopieret filnavn"
+  },
+  "label.copied-path": {
+    "defaultMessage": "Kopieret sti"
+  },
+  "label.create-failed": {
+    "defaultMessage": "Oprettelse mislykkedes"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "Sletning mislykkedes"
+  },
+  "label.done": {
+    "defaultMessage": "Færdig"
+  },
+  "label.download-failed": {
+    "defaultMessage": "Download mislykkedes"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "Udpakning mislykkedes"
+  },
+  "label.filters": {
+    "defaultMessage": "Filtre"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "Skjul indhold, der allerede er installeret"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "Skjul det valgte indhold"
+  },
+  "label.installed": {
+    "defaultMessage": "Installeret"
+  },
+  "label.installing-content": {
+    "defaultMessage": "Installation af indhold"
+  },
+  "label.move-failed": {
+    "defaultMessage": "Flytningen mislykkedes"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "Omdøbning mislykkedes"
+  },
+  "label.selected": {
+    "defaultMessage": "Valgt"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "Valghandlinger"
+  },
+  "label.server-only": {
+    "defaultMessage": "Kun server"
+  },
+  "label.sort-by": {
+    "defaultMessage": "Sortér efter: "
+  },
+  "label.unknown": {
+    "defaultMessage": "Ukendt"
+  },
+  "label.updating": {
+    "defaultMessage": "Opdaterer..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "Upload mislykkedes"
+  },
+  "label.validating": {
+    "defaultMessage": "Validering"
+  },
+  "label.view": {
+    "defaultMessage": "Udsigt"
+  },
+  "locale.cs-CZ": {
+    "defaultMessage": "Tjekkisk"
+  },
+  "locale.da-DK": {
+    "defaultMessage": "Dansk"
+  },
+  "locale.de-CH": {
+    "defaultMessage": "Tysk (Schweiz)"
+  },
+  "locale.de-DE": {
+    "defaultMessage": "Tysk (Tyskland)"
+  },
+  "locale.en-US": {
+    "defaultMessage": "Engelsk (USA)"
+  },
+  "locale.es-419": {
+    "defaultMessage": "Spansk (Latinamerika)"
+  },
+  "locale.es-ES": {
+    "defaultMessage": "Spansk (Spanien)"
+  },
+  "locale.fi-FI": {
+    "defaultMessage": "Finsk"
+  },
+  "locale.fil-PH": {
+    "defaultMessage": "Filippinsk"
+  },
+  "locale.fr-FR": {
+    "defaultMessage": "Fransk"
+  },
+  "locale.he-IL": {
+    "defaultMessage": "Hebraisk"
+  },
+  "locale.hu-HU": {
+    "defaultMessage": "Ungarsk"
+  },
+  "locale.id-ID": {
+    "defaultMessage": "Indonesisk"
+  },
+  "locale.it-IT": {
+    "defaultMessage": "Italiensk (Italien)"
+  },
+  "locale.ja-JP": {
+    "defaultMessage": "Japansk"
+  },
+  "locale.ko-KR": {
+    "defaultMessage": "Koreansk"
+  },
+  "locale.ms-MY": {
+    "defaultMessage": "Malayisk"
+  },
+  "locale.nl-NL": {
+    "defaultMessage": "Hollandsk"
+  },
+  "locale.no-NO": {
+    "defaultMessage": "Norsk bokmål"
+  },
+  "locale.pl-PL": {
+    "defaultMessage": "Polere"
+  },
+  "locale.pt-BR": {
+    "defaultMessage": "Portugisisk (Brasilien)"
+  },
+  "locale.pt-PT": {
+    "defaultMessage": "Portugisisk (Portugal)"
+  },
+  "locale.ro-RO": {
+    "defaultMessage": "Rumænsk"
+  },
+  "locale.ru-RU": {
+    "defaultMessage": "Russisk"
+  },
+  "locale.sr-CS": {
+    "defaultMessage": "Serbisk (latinsk)"
+  },
+  "locale.sv-SE": {
+    "defaultMessage": "Svensk"
+  },
+  "locale.th-TH": {
+    "defaultMessage": "Thailandsk"
+  },
+  "locale.tr-TR": {
+    "defaultMessage": "Tyrkisk"
+  },
+  "locale.uk-UA": {
+    "defaultMessage": "Ukrainsk"
+  },
+  "locale.vi-VN": {
+    "defaultMessage": "Vietnamesisk"
+  },
+  "locale.zh-CN": {
+    "defaultMessage": "Kinesisk (forenklet)"
+  },
+  "locale.zh-TW": {
+    "defaultMessage": "Kinesisk (traditionel)"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Handlingen kunne ikke fuldføres. Prøv igen."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Skriv her..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "For at bekræfte at du vil fortsætte, skal du skrive<confirmation-text>{confirmationText}</confirmation-text>under:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Ingen titel defineret"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Fortsætte"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Denne server kræver modificeret indhold for at kunne afspilles. Accepter installationen af ​​de nødvendige filer fra Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Delt serverinstans"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>delte dette eksempel med jer i dag."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Delt instans"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Installer for at spille"
+  },
+  "modal.open-in-app.benefit.install": {
+    "defaultMessage": "Installer automatisk nødvendigt indhold"
+  },
+  "modal.open-in-app.benefit.launch": {
+    "defaultMessage": "Start spillet direkte på serveren"
+  },
+  "modal.open-in-app.benefit.update": {
+    "defaultMessage": "Hold filer opdateret, når serveren ændres"
+  },
+  "modal.open-in-app.get-app": {
+    "defaultMessage": "Hent Modrinth-appen"
+  },
+  "modal.open-in-app.opening-automatically": {
+    "defaultMessage": "Modrinth-appen åbner automatisk..."
+  },
+  "modal.open-in-app.title": {
+    "defaultMessage": "Åbning af Modrinth-appen"
+  },
+  "modal.open-in-app.why-use": {
+    "defaultMessage": "Hvorfor bruge Modrinth-appen"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} udvalgte"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {#-forekomst} other {#-forekomster}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Link kopieret til udklipsholder"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR-kode kopieret til udklipsholder"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Tekst kopieret til udklipsholderen"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Kopiering mislykkedes"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Kopiér QR-kode"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Kopiér tekst"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Send som en e-mail"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Del på Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Åbn link i browser"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Åbn i ny fane"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Del på Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Dele"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Del på X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Kopiér til udklipsholder"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Kopiér fejloplysninger til support"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Afskedige"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Eksportér fejllogfiler"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "Offentlig"
+  },
+  "omorphia.component.badge.label.safe": {
+    "defaultMessage": "Passere"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "Ikke angivet af personale"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Indlæser"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Første side"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Gå til side"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Side"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Et spring dækker op til {count, plural, one {#-side} other {#-sider}} foran."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Sidste side"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Indlæser side…"
+  },
+  "payment-method.charity": {
+    "defaultMessage": "Næstekærlighed"
+  },
+  "payment-method.charity-plural": {
+    "defaultMessage": "Velgørenhedsorganisationer"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "Mastercard"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Projekt oprettet {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Første udgivelse udgivet {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Projekt ændret {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Projektet blev først udgivet {date}"
+  },
+  "project-card.date.published.tooltip": {
+    "defaultMessage": "Udgivet {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Seneste udgivelse udgivet {date}"
+  },
+  "project-card.date.updated.tooltip": {
+    "defaultMessage": "Opdateret {date}"
+  },
+  "project-card.environment.client": {
+    "defaultMessage": "Klient"
+  },
+  "project-card.environment.client-and-server": {
+    "defaultMessage": "Klient og server"
+  },
+  "project-card.environment.client-or-server": {
+    "defaultMessage": "Klient eller server"
+  },
+  "project-card.environment.server": {
+    "defaultMessage": "Server"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Skematisk} other {Skematiske tegninger}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Skematiske tegninger"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {skematisk} other {skematiske tegninger}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Platform} other {Platforme}}"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "Organisation"
+  },
+  "project.about.details.submitted": {
+    "defaultMessage": "Indsendt {date}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.about.links.site": {
+    "defaultMessage": "Besøg hjemmesiden"
+  },
+  "project.about.links.store": {
+    "defaultMessage": "Besøg butikssiden"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "Kopiér Java-serveradressen"
+  },
+  "project.about.server.copied": {
+    "defaultMessage": "Kopieret!"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "Serveradresse kopieret til udklipsholder"
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "Download modpakke"
+  },
+  "project.about.server.languages": {
+    "defaultMessage": "Sprog"
+  },
+  "project.about.server.recommendedVersion": {
+    "defaultMessage": "(Anbefales)"
+  },
+  "project.about.server.region": {
+    "defaultMessage": "Område"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "Påkrævet indhold"
+  },
+  "project.about.server.title": {
+    "defaultMessage": "Serverdetaljer"
+  },
+  "project.about.tags.title": {
+    "defaultMessage": "Tags"
+  },
+  "project.download-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {downloade} other {downloads}}"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Ikke tilgængelig"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Ukendt"
+  },
+  "project.follower-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {følger} other {følgere}}"
+  },
+  "project.online-player-count": {
+    "defaultMessage": "{count, number} online"
+  },
+  "project.online-player-count.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {spiller} other {spillere}} online"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {seneste spil} other {nylige afspilninger}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {seneste spil} other {nylige afspilninger}} fra Modrinth i de seneste 2 uger"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "Dette projekt bruger en brugerdefineret modpack"
+  },
+  "project.server.language.af": {
+    "defaultMessage": "Afrikaans"
+  },
+  "project.server.language.am": {
+    "defaultMessage": "Amharisk"
+  },
+  "project.server.language.ar": {
+    "defaultMessage": "Arabisk"
+  },
+  "project.server.language.az": {
+    "defaultMessage": "Aserbajdsjansk"
+  },
+  "project.server.language.be": {
+    "defaultMessage": "Hviderussisk"
+  },
+  "project.server.language.bg": {
+    "defaultMessage": "Bulgarsk"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "Bengalsk"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "Bosnisk"
+  },
+  "project.server.language.ca": {
+    "defaultMessage": "Catalansk"
+  },
+  "project.server.language.cs": {
+    "defaultMessage": "Tjekkisk"
+  },
+  "project.server.language.da": {
+    "defaultMessage": "Dansk"
+  },
+  "project.server.language.de": {
+    "defaultMessage": "Tysk"
+  },
+  "project.server.language.el": {
+    "defaultMessage": "Græsk"
+  },
+  "project.server.language.en": {
+    "defaultMessage": "Engelsk"
+  },
+  "project.server.language.eo": {
+    "defaultMessage": "Esperanto"
+  },
+  "project.server.language.es": {
+    "defaultMessage": "Spansk"
+  },
+  "project.server.language.et": {
+    "defaultMessage": "Estisk"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "Baskisk"
+  },
+  "project.server.language.fa": {
+    "defaultMessage": "Persisk"
+  },
+  "project.server.language.fi": {
+    "defaultMessage": "Finsk"
+  },
+  "project.server.language.fr": {
+    "defaultMessage": "Fransk"
+  },
+  "project.server.language.ga": {
+    "defaultMessage": "Irsk"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "Galicisk"
+  },
+  "project.server.language.he": {
+    "defaultMessage": "Hebraisk"
+  },
+  "project.server.language.hi": {
+    "defaultMessage": "Hindi"
+  },
+  "project.server.language.hr": {
+    "defaultMessage": "Kroatisk"
+  },
+  "project.server.language.hu": {
+    "defaultMessage": "Ungarsk"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "Armensk"
+  },
+  "project.server.language.id": {
+    "defaultMessage": "Indonesisk"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "Islandsk"
+  },
+  "project.server.language.it": {
+    "defaultMessage": "Italiensk"
+  },
+  "project.server.language.ja": {
+    "defaultMessage": "Japansk"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "Georgisk"
+  },
+  "project.server.language.kk": {
+    "defaultMessage": "Kasakhisk"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "Khmer"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "Kannada"
+  },
+  "project.server.language.ko": {
+    "defaultMessage": "Koreansk"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "Laotisk"
+  },
+  "project.server.language.lt": {
+    "defaultMessage": "Litauisk"
+  },
+  "project.server.language.lv": {
+    "defaultMessage": "Lettisk"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "Makedonsk"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "Malayalam"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "Mongolsk"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "Marathisk"
+  },
+  "project.server.language.ms": {
+    "defaultMessage": "Malayisk"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "Burmesisk"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "Nepalesisk"
+  },
+  "project.server.language.nl": {
+    "defaultMessage": "Hollandsk"
+  },
+  "project.server.language.no": {
+    "defaultMessage": "Norsk"
+  },
+  "project.server.language.pa": {
+    "defaultMessage": "Punjabi"
+  },
+  "project.server.language.pl": {
+    "defaultMessage": "Polere"
+  },
+  "project.server.language.pt": {
+    "defaultMessage": "Portugisisk"
+  },
+  "project.server.language.ro": {
+    "defaultMessage": "Rumænsk"
+  },
+  "project.server.language.ru": {
+    "defaultMessage": "Russisk"
+  },
+  "project.server.language.si": {
+    "defaultMessage": "Singalesisk"
+  },
+  "project.server.language.sk": {
+    "defaultMessage": "Slovakisk"
+  },
+  "project.server.language.sl": {
+    "defaultMessage": "Slovensk"
+  },
+  "project.server.language.sq": {
+    "defaultMessage": "Albansk"
+  },
+  "project.server.language.sr": {
+    "defaultMessage": "Serbisk"
+  },
+  "project.server.language.sv": {
+    "defaultMessage": "Svensk"
+  },
+  "project.server.language.sw": {
+    "defaultMessage": "Swahili"
+  },
+  "project.server.language.ta": {
+    "defaultMessage": "Tamil"
+  },
+  "project.server.language.te": {
+    "defaultMessage": "Telugu"
+  },
+  "project.server.language.th": {
+    "defaultMessage": "Thailandsk"
+  },
+  "project.server.language.tl": {
+    "defaultMessage": "Filippinsk"
+  },
+  "project.server.language.tr": {
+    "defaultMessage": "Tyrkisk"
+  },
+  "project.server.language.uk": {
+    "defaultMessage": "Ukrainsk"
+  },
+  "project.server.language.ur": {
+    "defaultMessage": "Urdu"
+  },
+  "project.server.language.uz": {
+    "defaultMessage": "Usbekisk"
+  },
+  "project.server.language.vi": {
+    "defaultMessage": "Vietnamesisk"
+  },
+  "project.server.language.yo": {
+    "defaultMessage": "Yoruba"
+  },
+  "project.server.language.zh": {
+    "defaultMessage": "kinesisk"
+  },
+  "project.server.language.zu": {
+    "defaultMessage": "Zulu"
+  },
+  "project.server.ping.ms": {
+    "defaultMessage": "{ping, number} ms"
+  },
+  "project.server.region.asia": {
+    "defaultMessage": "Asien"
+  },
+  "project.server.region.australia": {
+    "defaultMessage": "Australien"
+  },
+  "project.server.region.europe": {
+    "defaultMessage": "Europa"
+  },
+  "project.server.region.middle_east": {
+    "defaultMessage": "Mellemøsten"
+  },
+  "project.server.region.russia": {
+    "defaultMessage": "Rusland"
+  },
+  "project.server.region.south_america": {
+    "defaultMessage": "Sydamerika"
+  },
+  "project.server.region.tooltip": {
+    "defaultMessage": "Server hostet i {regionName}"
+  },
+  "project.server.region.us_east": {
+    "defaultMessage": "USA Øst"
+  },
+  "project.server.region.us_west": {
+    "defaultMessage": "det amerikanske vesten"
+  },
+  "project.server.status.offline": {
+    "defaultMessage": "Offline"
+  },
+  "project.server.status.offline.tooltip": {
+    "defaultMessage": "Serveren er offline"
+  },
+  "project.server.status.online": {
+    "defaultMessage": "Online"
+  },
+  "project.settings.content.title": {
+    "defaultMessage": "Tilfreds"
+  },
+  "project.settings.server.title": {
+    "defaultMessage": "Server"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "Tilladelser"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Spilversioner"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Kanaler"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Slå filter til/fra for {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Ingen versioner matcher de valgte filtre."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Downloads"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Miljø"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Spilversion"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Platform"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Udgivet"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Version"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Tilbageholdt"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Version tilbageholdt på grund af manglende tilladelser"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Løs"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "tilfreds"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "projekt"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "bruger"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "version"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Indlejret"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Valgfri"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Påkrævet"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Afhænger af: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Søg efter et projekt..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Ekskluderer: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Fjern projekt"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Søg indhold..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Inkluderer: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Fremskreden"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Ekskluder datapakker"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Ekskluder modifikationer"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Udeluk plugins"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Afhænger af"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Inkluderet indhold"
+  },
+  "search.filter_type.server_content_type": {
+    "defaultMessage": "Type"
+  },
+  "search.filter_type.server_language": {
+    "defaultMessage": "Sprog"
+  },
+  "search.filter_type.server_region": {
+    "defaultMessage": "Område"
+  },
+  "search.filter_type.server_status": {
+    "defaultMessage": "Status"
+  },
+  "search.server_content_type.modpack": {
+    "defaultMessage": "Modificeret"
+  },
+  "search.server_content_type.vanilla": {
+    "defaultMessage": "Vanilje"
+  },
+  "servers.notice.dismissable": {
+    "defaultMessage": "Kan afvises"
+  },
+  "servers.notice.level.survey.name": {
+    "defaultMessage": "Kortlægge"
+  },
+  "servers.notice.undismissable": {
+    "defaultMessage": "Kan ikke afvises"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "Australien"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "Central Nordamerika"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "Østlige Nordamerika"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "det vestlige Nordamerika"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "Luk venligst ikke denne side under upload."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "Uploader modpakke"
+  },
+  "settings.authorized-apps.title": {
+    "defaultMessage": "Autoriserede apps"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Funktionsflag"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Pansermateriale"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Ringbrynje"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Kobber"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Diamant"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Guld"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Jern"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Læder"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherit"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Skildpaddeskjold"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Rustning og pynt"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Rustning stykke"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Fjerne {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Ingen rustningstrimler"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Støvler"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Brystplade"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Hjelm"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Leggings"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Beklædningsmateriale"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Ametyst"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Smaragd"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis Lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kvarts"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Rødsten"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Harpiks mursten"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Beskæringsmønster"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Bolt-panserbeklædning"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Coast Armor Trim"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Dune-rustningstrimler"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Øjenpanserbeklædning"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Flow Armor-beklædning"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Værtrustningstrimler"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Raiser-panserbeklædning"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Rib-panserkant"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Sentry-rustning"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Shaper Armor Trim"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Silence Armor-beklædning"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Snudebeskytter"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Spire rustningsbeklædning"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Tide Armor Trim"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex rustningsbeklædning"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Afdelingsrustning"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Wayfinder panserbeklædning"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Vild rustningstrimning"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Uudstyret"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Træk for at rotere"
+  },
+  "tag.category.adventure-mode": {
+    "defaultMessage": "Eventyrtilstand"
+  },
+  "tag.category.anarchy": {
+    "defaultMessage": "Anarki"
+  },
+  "tag.category.atmosphere": {
+    "defaultMessage": "Atmosfære"
+  },
+  "tag.category.battle-royale": {
+    "defaultMessage": "Battle Royale"
+  },
+  "tag.category.bedwars": {
+    "defaultMessage": "Sengekrige"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "Blomstring"
+  },
+  "tag.category.bosses": {
+    "defaultMessage": "Chefer"
+  },
+  "tag.category.classes": {
+    "defaultMessage": "Klasser"
+  },
+  "tag.category.competitive": {
+    "defaultMessage": "Konkurrencedygtig"
+  },
+  "tag.category.core-shaders": {
+    "defaultMessage": "Kerneshaders"
+  },
+  "tag.category.creative-mode": {
+    "defaultMessage": "Kreativ tilstand"
+  },
+  "tag.category.creator-community": {
+    "defaultMessage": "Skaberfællesskab"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "Crossplay"
+  },
+  "tag.category.custom-content": {
+    "defaultMessage": "Brugerdefineret indhold"
+  },
+  "tag.category.dungeons": {
+    "defaultMessage": "Dungeons"
+  },
+  "tag.category.economy": {
+    "defaultMessage": "Økonomi"
+  },
+  "tag.category.entities": {
+    "defaultMessage": "Enheder"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "Fraktioner"
+  },
+  "tag.category.foliage": {
+    "defaultMessage": "Løv"
+  },
+  "tag.category.fonts": {
+    "defaultMessage": "Skrifttyper"
+  },
+  "tag.category.game-mechanics": {
+    "defaultMessage": "Spilmekanik"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "Gens"
+  },
+  "tag.category.hardcore-mode": {
+    "defaultMessage": "Hardcore-tilstand"
+  },
+  "tag.category.high": {
+    "defaultMessage": "Høj"
+  },
+  "tag.category.items": {
+    "defaultMessage": "Varer"
+  },
+  "tag.category.keep-inventory": {
+    "defaultMessage": "Hold lagerbeholdning"
+  },
+  "tag.category.kitchen-sink": {
+    "defaultMessage": "Køkkenvask"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "Kit PvP"
+  },
+  "tag.category.lifesteal": {
+    "defaultMessage": "Livsstjæle"
+  },
+  "tag.category.locale": {
+    "defaultMessage": "Lokalitet"
+  },
+  "tag.category.low": {
+    "defaultMessage": "Lav"
+  },
+  "tag.category.magic": {
+    "defaultMessage": "Magi"
+  },
+  "tag.category.management": {
+    "defaultMessage": "Ledelse"
+  },
+  "tag.category.media": {
+    "defaultMessage": "Medier"
+  },
+  "tag.category.medium": {
+    "defaultMessage": "Medium"
+  },
+  "tag.category.microgames": {
+    "defaultMessage": "Mikrospil"
+  },
+  "tag.category.minigame": {
+    "defaultMessage": "Minispil"
+  },
+  "tag.category.minigames": {
+    "defaultMessage": "Minispil"
+  },
+  "tag.category.mmo": {
+    "defaultMessage": "MMO"
+  },
+  "tag.category.mobs": {
+    "defaultMessage": "Pøbelflokke"
+  },
+  "tag.category.modded": {
+    "defaultMessage": "Modificeret"
+  },
+  "tag.category.models": {
+    "defaultMessage": "Modeller"
+  },
+  "tag.category.multiplayer": {
+    "defaultMessage": "Multiplayer"
+  },
+  "tag.category.network": {
+    "defaultMessage": "Netværk"
+  },
+  "tag.category.offline-mode": {
+    "defaultMessage": "Offline-tilstand"
+  },
+  "tag.category.oneblock": {
+    "defaultMessage": "En blok"
+  },
+  "tag.category.op": {
+    "defaultMessage": "OP"
+  },
+  "tag.category.optimization": {
+    "defaultMessage": "Optimering"
+  },
+  "tag.category.parkour": {
+    "defaultMessage": "Parkour"
+  },
+  "tag.category.path-tracing": {
+    "defaultMessage": "Stisporing"
+  },
+  "tag.category.pbr": {
+    "defaultMessage": "PBR"
+  },
+  "tag.category.personal-worlds": {
+    "defaultMessage": "Personlige verdener"
+  },
+  "tag.category.plots": {
+    "defaultMessage": "Grundstykker"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "Pokémon"
+  },
+  "tag.category.potato": {
+    "defaultMessage": "Kartoffel"
+  },
+  "tag.category.prison": {
+    "defaultMessage": "Fængsel"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "PvE"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "PvP"
+  },
+  "tag.category.questing": {
+    "defaultMessage": "Spørgsmål"
+  },
+  "tag.category.quests": {
+    "defaultMessage": "Opgaver"
+  },
+  "tag.category.racing": {
+    "defaultMessage": "Væddeløb"
+  },
+  "tag.category.realistic": {
+    "defaultMessage": "Realistisk"
+  },
+  "tag.category.recording-smp": {
+    "defaultMessage": "Optagelse af SMP"
+  },
+  "tag.category.reflections": {
+    "defaultMessage": "Refleksioner"
+  },
+  "tag.category.roleplay": {
+    "defaultMessage": "Rollespil"
+  },
+  "tag.category.rpg": {
+    "defaultMessage": "RPG"
+  },
+  "tag.category.screenshot": {
+    "defaultMessage": "Skærmbillede"
+  },
+  "tag.category.semi-realistic": {
+    "defaultMessage": "Semi-realistisk"
+  },
+  "tag.category.shadows": {
+    "defaultMessage": "Skygger"
+  },
+  "tag.category.simplistic": {
+    "defaultMessage": "Forenklet"
+  },
+  "tag.category.skyblock": {
+    "defaultMessage": "Skyblock"
+  },
+  "tag.category.smp": {
+    "defaultMessage": "SMP"
+  },
+  "tag.category.social": {
+    "defaultMessage": "Social"
+  },
+  "tag.category.storage": {
+    "defaultMessage": "Opbevaring"
+  },
+  "tag.category.survival-mode": {
+    "defaultMessage": "Overlevelsestilstand"
+  },
+  "tag.category.teams": {
+    "defaultMessage": "Hold"
+  },
+  "tag.category.technical": {
+    "defaultMessage": "Teknisk"
+  },
+  "tag.category.technology": {
+    "defaultMessage": "Teknologi"
+  },
+  "tag.category.themed": {
+    "defaultMessage": "Tema"
+  },
+  "tag.category.towns": {
+    "defaultMessage": "Byer"
+  },
+  "tag.category.transportation": {
+    "defaultMessage": "Transport"
+  },
+  "tag.category.tweaks": {
+    "defaultMessage": "Justeringer"
+  },
+  "tag.category.utility": {
+    "defaultMessage": "Forbrugsvarer"
+  },
+  "tag.category.vanilla-like": {
+    "defaultMessage": "Vaniljelignende"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "Hvidlistet"
+  },
+  "tag.category.world-resets": {
+    "defaultMessage": "Nulstillinger af verden"
+  },
+  "tag.category.worldgen": {
+    "defaultMessage": "Verdensgeneration"
+  },
+  "tag.loader.babric": {
+    "defaultMessage": "Babric"
+  },
+  "tag.loader.bta-babric": {
+    "defaultMessage": "BTA (Babric)"
+  },
+  "tag.loader.bukkit": {
+    "defaultMessage": "Bukkit"
+  },
+  "tag.loader.bungeecord": {
+    "defaultMessage": "BungeeCord"
+  },
+  "tag.loader.canvas": {
+    "defaultMessage": "Lærred"
+  },
+  "tag.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "tag.loader.folia": {
+    "defaultMessage": "Folia"
+  },
+  "tag.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "tag.loader.geyser": {
+    "defaultMessage": "Geyser-udvidelse"
+  },
+  "tag.loader.iris": {
+    "defaultMessage": "Iris"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "Java-agent"
+  },
+  "tag.loader.legacy-fabric": {
+    "defaultMessage": "Ældre Fabric"
+  },
+  "tag.loader.liteloader": {
+    "defaultMessage": "LiteLoader"
+  },
+  "tag.loader.modloader": {
+    "defaultMessage": "Risugamis ModLoader"
+  },
+  "tag.loader.mrpack": {
+    "defaultMessage": "Modpakke"
+  },
+  "tag.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "tag.loader.nilloader": {
+    "defaultMessage": "NilLoader"
+  },
+  "tag.loader.optifine": {
+    "defaultMessage": "OptiFine"
+  },
+  "tag.loader.ornithe": {
+    "defaultMessage": "Ornithe"
+  },
+  "tag.loader.paper": {
+    "defaultMessage": "Papir"
+  },
+  "tag.loader.purpur": {
+    "defaultMessage": "Purpur"
+  },
+  "tag.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "tag.loader.rift": {
+    "defaultMessage": "Rift"
+  },
+  "tag.loader.spigot": {
+    "defaultMessage": "Tap"
+  },
+  "tag.loader.sponge": {
+    "defaultMessage": "Svamp"
+  },
+  "tag.loader.velocity": {
+    "defaultMessage": "Hastighed"
+  },
+  "tag.loader.waterfall": {
+    "defaultMessage": "Vandfald"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Du har ikke-gemte ændringer, som vil gå tabt, hvis du forlader denne side."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "Du har ikke-gemte ændringer"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "Forlad side"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "Bliv på siden"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "Forlade siden?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Ophæve"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Tryk derefter på de taster, du vil bruge denne genvej."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Klik her for at optage"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Aktuel genvej"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Tastatur"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Mus"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Cifre"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Funktionstaster"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Breve"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Knapper"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Navigationstaster"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Tegnsætning"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Hjul"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Allerede brugt af {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Hold Ctrl/Cmd, Alt eller Shift nede, eller vælg en funktions- eller navigationstast."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} er reserveret af launcheren."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Tryk på de taster, du vil bruge."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Lytter…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Det var en anden kombination, så optagelserne startede forfra."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Modifikatorer"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Tilbage-knap"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Fremad-knap"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Venstreklik"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Mellemklik"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Højreklik"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Ingen nøgle blev registreret."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Gendan standard"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Spare"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Flytte"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Museknapper, hjulet og kombinationer med dem kan kun vælges her."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Angiv en genvej"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Genvej til {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Input, som en genvej kan bruge"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Ikke indstillet"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Optag en kombination i stedet"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Vælg en anden måde at indtaste"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Bekræftet. Gem for at bruge denne genvej."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Bekræftet"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Dette kontrollerer, at kombinationen blev registreret korrekt."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Tryk igen for at bekræfte"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Hjulet ned"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Hjul op"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Rul til toppen"
+  },
+  "version.content.name": {
+    "defaultMessage": "Navn"
+  },
+  "version.content.version": {
+    "defaultMessage": "Version"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Udvikler-jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc-jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Valgfri ressourcepakke"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Primær"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Nødvendig ressourcepakke"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Signaturfil"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Kildekrukke"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Andre"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Ændringer"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Kompatibilitet"
+  },
+  "version.section.content": {
+    "defaultMessage": "Tilfreds"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Søg indhold..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Enhver kompatibel version"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Enhver version"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Utilgængelig version"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Denne version er muligvis blevet slettet eller bliver gennemgået af moderatorer."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Den nødvendige version er muligvis blevet slettet eller bliver gennemgået af moderatorer."
+  },
+  "version.section.files": {
+    "defaultMessage": "Filer"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Inkluderet indhold"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Kendte uforeneligheder"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Der blev ikke angivet nogen ændringslog."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Ingen mod-loader"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Valgfrie afhængigheder"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Påkrævet indhold"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Supplerende ressourcer"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Se version"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Fil"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Størrelse"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Type"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Uploadet af"
   }
 }

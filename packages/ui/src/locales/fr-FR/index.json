@@ -210,7 +210,7 @@
     "defaultMessage": "S'inscrire"
   },
   "button.stop": {
-    "defaultMessage": "Stop"
+    "defaultMessage": "Arrêt"
   },
   "button.switch-version": {
     "defaultMessage": "Changer de version"
@@ -297,7 +297,7 @@
     "defaultMessage": "Certains projets sélectionnés sont installés en tant que dépendances. Les supprimer peut endommager votre {context} ou empêcher le chargement correct du contenu dépendant."
   },
   "content.dependency-warning.context.instance": {
-    "defaultMessage": "instance"
+    "defaultMessage": "exemple"
   },
   "content.dependency-warning.context.server": {
     "defaultMessage": "serveur"
@@ -501,7 +501,7 @@
     "defaultMessage": "Autre"
   },
   "creation-flow.modal.custom-setup.loader-version-type.stable": {
-    "defaultMessage": "Stable"
+    "defaultMessage": "Écurie"
   },
   "creation-flow.modal.custom-setup.loader-version.label": {
     "defaultMessage": "Version du loader"
@@ -945,7 +945,7 @@
     "defaultMessage": "Gameplay"
   },
   "header.category.minecraft-server-meta": {
-    "defaultMessage": "Meta"
+    "defaultMessage": "Méta"
   },
   "header.category.performance-impact": {
     "defaultMessage": "Impact des performances"
@@ -1026,7 +1026,7 @@
     "defaultMessage": "{projectType} associés"
   },
   "installation-settings.linked.modpack": {
-    "defaultMessage": "modpack"
+    "defaultMessage": "pack de mods"
   },
   "installation-settings.linked.server-project": {
     "defaultMessage": "projet serveur"
@@ -1068,7 +1068,7 @@
     "defaultMessage": "Recherchez une version du jeu..."
   },
   "installation-settings.type.instance": {
-    "defaultMessage": "instance"
+    "defaultMessage": "exemple"
   },
   "installation-settings.type.instance-possessive": {
     "defaultMessage": "de l'instance"
@@ -1158,7 +1158,7 @@
     "defaultMessage": "Type d'instance"
   },
   "instances.content-install.loader-label": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Chargeur"
   },
   "instances.content-install.name-label": {
     "defaultMessage": "Nom"
@@ -1254,7 +1254,7 @@
     "defaultMessage": "Mettre à jour peut casser votre monde. Revoir la version du journal de modification et faire une sauvegarde avant."
   },
   "label.actions": {
-    "defaultMessage": "Actions"
+    "defaultMessage": "Actes"
   },
   "label.available": {
     "defaultMessage": "{amount} Disponible."
@@ -1395,7 +1395,7 @@
     "defaultMessage": "Personnalisé"
   },
   "label.plan-large": {
-    "defaultMessage": "Large"
+    "defaultMessage": "Grand"
   },
   "label.plan-medium": {
     "defaultMessage": "Moyen"
@@ -1650,7 +1650,7 @@
     "defaultMessage": "Modérateur"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth Team"
+    "defaultMessage": "Équipe Modrinth"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "En attente"
@@ -1725,7 +1725,7 @@
     "defaultMessage": "JBC"
   },
   "payment-method.mastercard": {
-    "defaultMessage": "Mastercard"
+    "defaultMessage": "MasterCard"
   },
   "payment-method.paypal": {
     "defaultMessage": "PayPal"
@@ -1773,7 +1773,7 @@
     "defaultMessage": "Tout"
   },
   "project-type.datapack.capital": {
-    "defaultMessage": "{count, plural, one {Data Pack} other {Data Packs}}"
+    "defaultMessage": "{count, plural, one {Pack de données} other {Packs de données}}"
   },
   "project-type.datapack.category": {
     "defaultMessage": "Packs de données"
@@ -1791,10 +1791,10 @@
     "defaultMessage": "{count, plural, one {mod} other {mods}}"
   },
   "project-type.modpack.capital": {
-    "defaultMessage": "{count, plural, one {Modpack} other {Modpacks}}"
+    "defaultMessage": "{count, plural, one {Modpack} other {Packs de mods}}"
   },
   "project-type.modpack.category": {
-    "defaultMessage": "Modpacks"
+    "defaultMessage": "Packs de mods"
   },
   "project-type.modpack.lowercase": {
     "defaultMessage": "{count, plural, one {modPack} other {modPacks}}"
@@ -1866,7 +1866,7 @@
     "defaultMessage": "Mode solo uniquement"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft : Édition Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Plateformes"
@@ -1905,7 +1905,7 @@
     "defaultMessage": "Rejoindre le serveur Discord"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Offrez-moi un café"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Faire un don"
@@ -1968,7 +1968,7 @@
     "defaultMessage": "Détails du serveur"
   },
   "project.about.tags.title": {
-    "defaultMessage": "Tags"
+    "defaultMessage": "Étiquettes"
   },
   "project.download-count-tooltip": {
     "defaultMessage": "{count, number} {count, plural, one {téléchargement} other {téléchargements}}"
@@ -1992,7 +1992,7 @@
     "defaultMessage": "Ce projet utilise un modpack personnalisé"
   },
   "project.server.language.af": {
-    "defaultMessage": "Afrikaans"
+    "defaultMessage": "afrikaans"
   },
   "project.server.language.am": {
     "defaultMessage": "Amharique"
@@ -2010,13 +2010,13 @@
     "defaultMessage": "Bulgare"
   },
   "project.server.language.bn": {
-    "defaultMessage": "Bengali"
+    "defaultMessage": "bengali"
   },
   "project.server.language.bs": {
     "defaultMessage": "Bosnien"
   },
   "project.server.language.ca": {
-    "defaultMessage": "Catalan"
+    "defaultMessage": "catalan"
   },
   "project.server.language.cs": {
     "defaultMessage": "Tchèque"
@@ -2064,7 +2064,7 @@
     "defaultMessage": "Hébreu"
   },
   "project.server.language.hi": {
-    "defaultMessage": "Hindi"
+    "defaultMessage": "hindi"
   },
   "project.server.language.hr": {
     "defaultMessage": "Croate"
@@ -2130,7 +2130,7 @@
     "defaultMessage": "Birmans"
   },
   "project.server.language.ne": {
-    "defaultMessage": "Nepali"
+    "defaultMessage": "Népalais"
   },
   "project.server.language.nl": {
     "defaultMessage": "Néerlandais"
@@ -2154,16 +2154,16 @@
     "defaultMessage": "Russe"
   },
   "project.server.language.si": {
-    "defaultMessage": "Sinhala"
+    "defaultMessage": "Cinghalais"
   },
   "project.server.language.sk": {
-    "defaultMessage": "Slovak"
+    "defaultMessage": "slovaque"
   },
   "project.server.language.sl": {
     "defaultMessage": "Slovène"
   },
   "project.server.language.sq": {
-    "defaultMessage": "Albanian"
+    "defaultMessage": "albanais"
   },
   "project.server.language.sr": {
     "defaultMessage": "Serbe"
@@ -2175,7 +2175,7 @@
     "defaultMessage": "Swahili"
   },
   "project.server.language.ta": {
-    "defaultMessage": "Tamil"
+    "defaultMessage": "tamoul"
   },
   "project.server.language.te": {
     "defaultMessage": "Telugu"
@@ -2193,10 +2193,10 @@
     "defaultMessage": "Ukrainien"
   },
   "project.server.language.ur": {
-    "defaultMessage": "Urdu"
+    "defaultMessage": "ourdou"
   },
   "project.server.language.uz": {
-    "defaultMessage": "Uzbek"
+    "defaultMessage": "Ouzbek"
   },
   "project.server.language.vi": {
     "defaultMessage": "Vietnamien"
@@ -2208,10 +2208,10 @@
     "defaultMessage": "Chinois"
   },
   "project.server.language.zu": {
-    "defaultMessage": "Zulu"
+    "defaultMessage": "zoulou"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} MS"
   },
   "project.server.region.asia": {
     "defaultMessage": "en Asie"
@@ -2286,13 +2286,13 @@
     "defaultMessage": "Serveur"
   },
   "project.settings.tags.title": {
-    "defaultMessage": "Tags"
+    "defaultMessage": "Étiquettes"
   },
   "project.settings.upload.title": {
     "defaultMessage": "Envoyer"
   },
   "project.settings.versions.permissions": {
-    "defaultMessage": "Permissions"
+    "defaultMessage": "Autorisations"
   },
   "project.settings.versions.title": {
     "defaultMessage": "Versions"
@@ -2301,7 +2301,7 @@
     "defaultMessage": "Voir"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "UN"
   },
   "project.versions.channel.beta.symbol": {
     "defaultMessage": "B"
@@ -2328,7 +2328,7 @@
     "defaultMessage": "Privé"
   },
   "project.visibility.public": {
-    "defaultMessage": "Public"
+    "defaultMessage": "Publique"
   },
   "project.visibility.rejected": {
     "defaultMessage": "Rejeté"
@@ -2427,7 +2427,7 @@
     "defaultMessage": "ID de projet"
   },
   "search.filter_type.server_content_type": {
-    "defaultMessage": "Type"
+    "defaultMessage": "Taper"
   },
   "search.filter_type.server_language": {
     "defaultMessage": "Langue"
@@ -2445,7 +2445,7 @@
     "defaultMessage": "Moddé"
   },
   "search.server_content_type.vanilla": {
-    "defaultMessage": "Vanilla"
+    "defaultMessage": "Vanille"
   },
   "servers.notice.dismissable": {
     "defaultMessage": "Rejetable"
@@ -2532,7 +2532,7 @@
     "defaultMessage": "Couleur du thème"
   },
   "settings.feature-flags.title": {
-    "defaultMessage": "Feature flags"
+    "defaultMessage": "drapeaux de fonctionnalités"
   },
   "settings.language.description": {
     "defaultMessage": "Choisissez votre langue pour {platform}, traduite par des bénévoles <crowdin-link>sur Crowdin</crowdin-link>."
@@ -2556,7 +2556,7 @@
     "defaultMessage": "Profil public"
   },
   "settings.sessions.title": {
-    "defaultMessage": "Sessions"
+    "defaultMessage": "Séances"
   },
   "tag.category.128x": {
     "defaultMessage": "128x"
@@ -2589,7 +2589,7 @@
     "defaultMessage": "Mode Aventure"
   },
   "tag.category.anarchy": {
-    "defaultMessage": "Anarchy"
+    "defaultMessage": "Anarchie"
   },
   "tag.category.atmosphere": {
     "defaultMessage": "Atmosphère"
@@ -2598,10 +2598,10 @@
     "defaultMessage": "Audio"
   },
   "tag.category.battle-royale": {
-    "defaultMessage": "Battle Royale"
+    "defaultMessage": "Bataille royale"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Guerres de lit"
   },
   "tag.category.blocks": {
     "defaultMessage": "Blocs"
@@ -2619,7 +2619,7 @@
     "defaultMessage": "Épreuves"
   },
   "tag.category.classes": {
-    "defaultMessage": "Classes"
+    "defaultMessage": "Cours"
   },
   "tag.category.colored-lighting": {
     "defaultMessage": "Éclairage coloré"
@@ -2712,7 +2712,7 @@
     "defaultMessage": "Bibliothèque"
   },
   "tag.category.lifesteal": {
-    "defaultMessage": "Lifesteal"
+    "defaultMessage": "Vol de vie"
   },
   "tag.category.lightweight": {
     "defaultMessage": "Léger"
@@ -2766,7 +2766,7 @@
     "defaultMessage": "Mode hors ligne"
   },
   "tag.category.oneblock": {
-    "defaultMessage": "One Block"
+    "defaultMessage": "Un bloc"
   },
   "tag.category.op": {
     "defaultMessage": "OP"
@@ -2799,7 +2799,7 @@
     "defaultMessage": "Prison"
   },
   "tag.category.pve": {
-    "defaultMessage": "PvE"
+    "defaultMessage": "JcE"
   },
   "tag.category.pvp": {
     "defaultMessage": "PvP"
@@ -2847,7 +2847,7 @@
     "defaultMessage": "SMP"
   },
   "tag.category.social": {
-    "defaultMessage": "Social"
+    "defaultMessage": "Sociale"
   },
   "tag.category.storage": {
     "defaultMessage": "Stockage"
@@ -2871,7 +2871,7 @@
     "defaultMessage": "Villages"
   },
   "tag.category.transportation": {
-    "defaultMessage": "Transportation"
+    "defaultMessage": "Transport"
   },
   "tag.category.tweaks": {
     "defaultMessage": "Ajustements"
@@ -2895,16 +2895,16 @@
     "defaultMessage": "Babric"
   },
   "tag.loader.bta-babric": {
-    "defaultMessage": "BTA (Babric)"
+    "defaultMessage": "BTA (Barbique)"
   },
   "tag.loader.bukkit": {
     "defaultMessage": "Bukkit"
   },
   "tag.loader.bungeecord": {
-    "defaultMessage": "BungeeCord"
+    "defaultMessage": "Cordon élastique"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Toile"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Pack de données"
@@ -2919,16 +2919,16 @@
     "defaultMessage": "Forge"
   },
   "tag.loader.geyser": {
-    "defaultMessage": "Geyser Extension"
+    "defaultMessage": "Extension du geyser"
   },
   "tag.loader.iris": {
     "defaultMessage": "Iris"
   },
   "tag.loader.java-agent": {
-    "defaultMessage": "Java Agent"
+    "defaultMessage": "Agent Java"
   },
   "tag.loader.legacy-fabric": {
-    "defaultMessage": "Legacy Fabric"
+    "defaultMessage": "Fabric hérité"
   },
   "tag.loader.liteloader": {
     "defaultMessage": "LiteLoader"
@@ -2937,7 +2937,7 @@
     "defaultMessage": "Pack de ressources"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Chargeur de modules de Risugami"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Modpack"
@@ -2955,31 +2955,31 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Papier"
   },
   "tag.loader.purpur": {
-    "defaultMessage": "Purpur"
+    "defaultMessage": "Pourpur"
   },
   "tag.loader.quilt": {
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Crevasse"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Robinet"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Éponge"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "Shader Vanilla"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Vitesse"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Cascade"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "Vous avez des modifications non sauvegardées qui seront perdues si vous quittez cette page."
@@ -3045,6 +3045,1902 @@
     "defaultMessage": "Taille"
   },
   "version.supplementary-resources.type": {
-    "defaultMessage": "Type"
+    "defaultMessage": "Taper"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Annuler"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Reconnu"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Échoué"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "En attendant"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Balayage"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Omission"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Reconnu {done} de {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Balayage {count, plural, one {Fichier #} other {Fichiers #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Cette instance est liée à «{path}Les modifications affecteront également les fichiers originaux."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Instance partagée"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Recherche propre"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Rien ici pour l&#39;instant"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Aucune connexion"
+  },
+  "browse.retry": {
+    "defaultMessage": "Essayer à nouveau"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "La recherche n&#39;a pas pu aboutir. Veuillez vérifier votre connexion ou vos filtres et réessayer."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Sélectionnez tout ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Sélectionner {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Masquer les projets sélectionnés"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Montrer {count, plural, one {Projet sélectionné #} other {Projets sélectionnés #}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Date de publication"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Date de mise à jour"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Téléchargements"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Première publication"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Abonnés"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Dernière version publiée"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Joueurs"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Projet créé"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Projet modifié"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Projet publié pour la première fois"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Pertinence"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Pièces vérifiées"
+  },
+  "button.collapse": {
+    "defaultMessage": "Effondrement"
+  },
+  "button.confirm": {
+    "defaultMessage": "Confirmer"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Notification de rejet"
+  },
+  "button.expand": {
+    "defaultMessage": "Développer"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Ouvrir dans le navigateur"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Passer à la version"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Sélecteur de couleurs"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Couleurs de teinture"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Noir"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Bleu"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Brun"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Cyan"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Gris"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Vert"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "bleu clair"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Gris clair"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Citron vert"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Magenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Orange"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Rose"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Violet"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Rouge"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Blanc"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Jaune"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Couleur hexadécimale"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Teinte"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Choisissez la couleur"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Utilisé récemment"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Saturation et luminosité"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Saturation {saturation}%, luminosité {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Effondrement"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Développer"
+  },
+  "console.action.share": {
+    "defaultMessage": "Partager"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Saisie de commandes désactivée"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Envoyer une commande"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Le serveur ne fonctionne pas."
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Contexte d&#39;exportation de l&#39;incident"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Installez proprement un pilote graphique AMD à jour et réessayez sans superposition graphique."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Le pilote graphique AMD a planté."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Supprimez ou remplacez les modules Fabric mentionnés dans l&#39;erreur de connecteur par des alternatives compatibles Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Connecteur Sinytra incompatible avec les modifications Fabric"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Supprimez et réinstallez le fichier mentionné dans les preuves à partir d&#39;une source fiable."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Un fichier JAR n&#39;a pas pu être vérifié par signature."
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Mettez à jour ou supprimez temporairement le mod identifié par la preuve du chargeur Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric a identifié une défaillance spécifique du module"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Mettez à jour, réparez ou supprimez temporairement le mod identifié par les preuves et le fichier JAR correspondant."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Un mod spécifique a provoqué le plantage."
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Libérez de l&#39;espace sur le disque contenant l&#39;instance, puis réessayez le lancement ou l&#39;installation."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Le disque n&#39;a plus d&#39;espace libre."
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Ne conservez qu&#39;une seule version compatible de chaque mod dans le dossier mods."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Des mods en double sont installés"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Supprimez le répertoire extrait du dossier mods et installez le fichier jar d&#39;origine."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Un mod extrait a été trouvé"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Appliquez les modifications de dépendances listées dans les preuves avant de relancer l&#39;application."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric a détecté un module incompatible ou une dépendance manquante."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Examinez les preuves ci-dessous et les Mods correspondants de l&#39;instance locale."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Diagnostic inconnu : {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Fermez le programme mentionné dans les preuves, y compris les autres lanceurs, les outils de sauvegarde ou les analyses antivirus, puis réessayez."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Un autre processus consiste à utiliser un fichier requis"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Examinez les preuves de défaillance du Forge et testez le module nommé sans modifications récentes."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge a signalé une erreur de jeu"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Réparez ou réinstallez le chargeur Forge pour cette instance."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "L&#39;installation du Forge est incomplète."
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Utilisez la version Java attendue par cette version Forge ou mettez à jour Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Cette version Forge est incompatible avec l&#39;environnement d&#39;exécution Java sélectionné."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Suivez les instructions de compatibilité fournies et mettez à jour, supprimez ou remplacez les mods en conflit."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Les mods installés sont incompatibles"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Installez un pilote graphique Intel à jour ou exécutez Minecraft sur un autre GPU disponible."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Le pilote graphique Intel a planté."
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Sélectionnez Java 11 ou installez une version Mod compatible avec la version Java sélectionnée."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Un module nécessite Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Installez et sélectionnez un environnement d&#39;exécution Java 64 bits, puis réessayez le lancement."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "Un environnement d&#39;exécution Java 32 bits ne peut pas allouer la mémoire demandée."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Utilisez un environnement d&#39;exécution Java compatible ou installez une version du mod signalé pour cette version Java."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Un mod nécessite une version différente de Java"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Sélectionnez la version majeure Java attendue par cette version Minecraft et de ce chargeur de modules."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "L&#39;environnement d&#39;exécution Java est trop récent pour cette instance."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Sélectionnez un environnement d&#39;exécution HotSpot Java standard pour cette version Minecraft."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Un environnement d&#39;exécution JDK a été sélectionné à la place d&#39;un JRE."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Supprimez l&#39;argument JVM personnalisé signalé, puis relancez l&#39;instance."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Arguments JVM invalides"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Examinez les preuves et les versions associées de Minecraft, du chargeur, de Java, des graphismes ou des mods avant de modifier l&#39;instance."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Une signature de crash connue a été détectée."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Désactivez le pack de ressources ou utilisez une version à résolution inférieure."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Le pack de ressources actif est trop volumineux pour la configuration graphique."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Relancez le programme et évitez de maintenir la combinaison de touches de débogage/plantage manuelle."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Le raccourci de débogage en cas de plantage a été déclenché."
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Mod correspondant : {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Installez la version de dépendance requise ou utilisez une version Mod correspondant à cette version Minecraft."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Une dépendance de module est manquante ou non prise en charge."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Installez la version d&#39;Embeddium requise par Oculus pour cette version Minecraft et Forge."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus nécessite Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Installez la version d&#39;Indium compatible avec le chargeur Fabric et la version de Sodium installés."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Un module nécessite de l&#39;indium"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Réparez l&#39;installation du chargeur de mods et vérifiez que chaque mod cible bien le chargeur installé."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Le module d&#39;amorçage Mixin est manquant."
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Mettez à jour ou supprimez le Mod correspondant et vérifiez que ses versions Minecraft et de chargeur sont compatibles."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Un Mod Mixin n&#39;a pas pu être appliqué"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Sauvegardez et supprimez le fichier de configuration en question afin que le mod puisse le régénérer."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Impossible de lire le fichier de configuration du mod"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Renommez ou réinstallez le fichier jar du mod en utilisant un nom de fichier simple composé de lettres latines."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Le nom d&#39;un fichier Mod contient des caractères non pris en charge"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Supprimez les modules inutilisés ou divisez l&#39;installation en profils compatibles plus petits."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Trop de modérateurs ont dépassé la limite d&#39;identifiants."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Mettez à jour le mod en question et vérifiez que toutes ses dépendances requises sont installées."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Un module n&#39;a pas pu s&#39;initialiser."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Réparez l&#39;installation du chargeur et vérifiez que les fichiers Mod listés correspondent à cette version du jeu."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Le chargeur de modules a signalé une défaillance."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Réparez l&#39;installation du chargeur et suivez les instructions du message d&#39;erreur affiché dans les preuves."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Le chargeur de mods a échoué avant d&#39;identifier un fichier de mod."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Réparez l&#39;instance afin que son profil de version ne contienne qu&#39;une seule installation Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Le profil de version contient plusieurs versions Forge"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Sauvegardez le dossier de configuration, supprimez la configuration endommagée et laissez le mod la régénérer."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig n&#39;a pas pu lire le fichier de configuration."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Installez proprement un pilote graphique NVIDIA à jour et réessayez sans superposition graphique."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Le pilote graphique NVIDIA a planté."
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Installez le pilote graphique du fabricant du GPU et assurez-vous que Minecraft utilise le GPU prévu."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL n&#39;est pas pris en charge par le pilote graphique actif."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Sélectionnez un environnement d&#39;exécution Java basé sur HotSpot tel qu&#39;Eclipse Temurin ou l&#39;environnement d&#39;exécution Minecraft fourni."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "L&#39;environnement d&#39;exécution OpenJ9 sélectionné est incompatible."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Installez une version compatible d&#39;OptiFine ou supprimez OptiFine et le mod de shader conflictuel."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine est incompatible avec le chargeur ou le mod installé."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Supprimez OptiFine ou installez une version compatible avec cette version Minecraft et Forge."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine a empêché le chargement du monde."
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Augmentez la mémoire allouée à l&#39;instance ou supprimez les mods et les packs de ressources gourmands en mémoire."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft a manqué de mémoire"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Mettez à jour ou réinstallez le pilote graphique et désactivez les superpositions conflictuelles avant de réessayer."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Le pilote graphique n&#39;a pas pu définir un format de pixel"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Désactivez le shader et les packs de ressources actifs, puis réactivez-les un par un."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Un shader ou un pack de ressources a déclenché une erreur graphique"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Supprimez le module Shaders séparé car OptiFine prend déjà en charge les shaders."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod et OptiFine sont installés ensemble."
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Réessayez une fois, puis vérifiez Java, l&#39;installation du chargeur et la sortie du lanceur pour une erreur précédente."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Le jeu s&#39;est arrêté avant de produire un journal exploitable."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Utilisez une sauvegarde du monde ou un éditeur de monde pour supprimer le bloc aux coordonnées indiquées dans les preuves."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Un bloc spécifique a provoqué le plantage"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Utilisez une sauvegarde du monde ou un éditeur de monde pour supprimer l&#39;entité aux coordonnées indiquées dans les preuves."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Une entité spécifique a provoqué l&#39;accident"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Mettez à jour ou supprimez temporairement le mod correspondant, puis testez à nouveau l&#39;instance."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "La trace de la pile pointe vers un mod installé"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Mettez à jour ou supprimez temporairement les mods suspects et compatibles localement, puis réessayez."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Le rapport d&#39;incident soupçonne un ou plusieurs mods."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Résultat du diagnostic local #} other {Résultats du diagnostic local #}} depuis {sources, plural, one {Fichier associé à #} other {Fichiers associés à #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Ajouté"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Modifié"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Supprimé"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} ajouté, {removed} supprimé, {modified} modifié"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Les fichiers du mod ont été modifiés depuis le dernier lancement réussi."
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Problème # détecté} other {Problèmes détectés sur #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Événements liés à l&#39;application Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "La suppression de ce fichier journal est irréversible. Voulez-vous vraiment continuer ?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "C&#39;est irréversible."
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Supprimer le fichier journal"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Cliquez sur le bouton Lecture pour commencer à recevoir les journaux en direct."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Aucun journal d&#39;activité pour le moment"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Cliquez sur le bouton Démarrer pour lancer le serveur !"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Bienvenue sur votre serveur Modrinth !"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Erreur"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Info"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Avertir"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Défilez vers le bas"
+  },
+  "console.log.export": {
+    "defaultMessage": "Enregistrer le journal complet"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Basculer le retour à la ligne"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Envelopper"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Échec de la suppression du fichier journal"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Échec du partage des journaux"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Le fichier journal est trop volumineux, seuls les 9 derniers Mo ont donc été téléchargés."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Erreur inconnue."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "journaux de recherche"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Partager les journaux"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Mettre à jour tout"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Dépendance"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Ce mod est installé {count, number} fois."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Mode hardcore"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Pas encore joué"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Dépendance orpheline"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Téléchargement manuel requis"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Retour à {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Impossible de supprimer le contenu sélectionné. Veuillez réessayer."
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Impossible de supprimer le contenu sélectionné et ses dépendances. Veuillez réessayer."
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Doublons"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Auteur"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Clair"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Environnement"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Client"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Client et serveur"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Serveur"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "mode solo"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Fichiers externes"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Fichier externe"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Projet en ligne"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Source d&#39;installation"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Chargeur"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Autre"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Appuyez longuement pour réinitialiser les filtres"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Source libre"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Source fermée"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Source libre"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Propriété du contenu"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Découvert localement"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Pack géré"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Ajouté par l&#39;utilisateur"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Recherche..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Tout sélectionner"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planète Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Filtre"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filtrer ({count, number} actif)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Inconnu"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Impossible de désactiver le contenu dépendant. Veuillez réessayer pour terminer la suppression."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} Correspondance · Toutes les copies : {updates} mises à jour · {disabled} désactivé · {missing} manquant · {installing} en cours"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Épingler la vue actuelle"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Réinitialiser la vue"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Remonter en haut"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Nom du fichier AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Nom du fichier : ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Nom du projet : AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Nom du projet : ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Détacher la vue actuelle"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Consultez les mises à jour pour tous {count, number} copies"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Afficher les dépendances"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Afficher les options"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Vérification de la compatibilité..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Échec de la vérification {loader} compatibilité."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Une version compatible sera sélectionnée avant le téléchargement."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Chargeurs supplémentaires"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Échec de la vérification de la compatibilité OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine nécessite OptiFabric, mais aucune version compatible n&#39;est disponible."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Le chargeur de mods sélectionné ne prend pas en charge cette version du jeu."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Sélectionnez une version du jeu pour vérifier la compatibilité."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Aucune compatibilité {loader} Cette version est disponible pour cette version du jeu."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Répertoire de jeux"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Répertoire Axolotl"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Poisson d&#39;avril"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Ancien"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Libérer"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Instantané"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Impossible de charger les versions du jeu"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Aucune version du jeu ne prend en charge ce chargeur."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Échec de la vérification de la compatibilité du chargeur"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Aucune version de ce type disponible"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Ce chargeur ne prend pas en charge la version du jeu sélectionnée."
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Installation prévue : {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Glissez-déposez les dossiers du lanceur, les fichiers de modpack ou les dossiers .minecraft pour importer une instance en un seul clic."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Sélectionnez le fichier à importer"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Importer un fichier de modpack ou une archive de lanceur"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Sélectionnez le dossier à importer"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Importez un dossier de lancement ou un dossier .minecraft"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Pack de données"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Installez un pack de données sur une sauvegarde"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Scannez un dossier .minecraft pour créer des instances"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "Lanceur HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Exemple"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Importer des instances Minecraft depuis un autre lanceur"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Lanceur"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Installez un fichier JAR de modification sur une instance Minecraft"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Créez une nouvelle instance à partir d&#39;un modpack."
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Pack de ressources"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Installer un pack de ressources sur une instance"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Schématique"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Importer un schéma Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Pack de shaders"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Installer un pack de shaders sur une instance"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Sauver le monde"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Importer une sauvegarde de monde dans une instance"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Annuler"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Que puis-je laisser tomber ?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Oui, ajouter un dossier"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Non, importer des instances"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Cela ressemble à un dossier .minecraft. Souhaitez-vous l&#39;ajouter directement au lanceur ?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Ajouter le dossier .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Importez ceci comme autre chose"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Sous quel format souhaitez-vous l&#39;importer ?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Annuler"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Créer une nouvelle instance..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Installer"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Aucune instance de jeu trouvée"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Rechercher des instances..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Installer {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Instances d&#39;importation"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Annuler"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Désélectionnez tout"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Importer ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Aucune instance de jeu trouvée"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Tout sélectionner"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} choisi"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Numérisé {count} exemples dans {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Importer des instances depuis {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Annuler"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Confirmer"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Défini par l&#39;utilisateur"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "En règle générale, il est déconseillé de le personnaliser, sauf si vous êtes certain qu&#39;il a été détecté par erreur."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Détection..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "L&#39;estimation du téléchargement n&#39;est pas disponible. Vous pouvez toujours importer."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Version du jeu"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Chemin de version"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Chemin d&#39;importation"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Exemple"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Passer à {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Dernier"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Chargeur"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Chargeur non reconnu. Les mods risquent de ne pas se charger correctement."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Version du chargeur"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Version du chargeur non détectée. Une version personnalisée sera utilisée."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Manquant"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Aucun chemin d&#39;importation disponible"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Suivant"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Indisponible"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "L&#39;estimation d&#39;importation a échoué"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Réinitialiser les modifications"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Réessayer"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Racine"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Racine d&#39;exécution"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Rechercher les versions du jeu"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "versions du chargeur de recherche"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Sélectionnez la version du jeu"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Sélectionner une instance"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Sélectionnez la version du chargeur"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Ignorer cette instance"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Estimation"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Cache"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "cache d&#39;axolotl"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} fichiers"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Réutiliser"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "réutilisation locale"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Émigrer"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Nécessite une migration"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Télécharger"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Nécessite un téléchargement"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Importer {n} instance(s)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Méconnu"
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Ce qui suit {count} Des fichiers existent déjà sur votre serveur et seront écrasés si vous procédez à l&#39;extraction."
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Supprimer plusieurs éléments"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Les éléments sélectionnés seront définitivement supprimés. Cette action est irréversible."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Suppression {count} articles"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Vous modifiez des fichiers dans une instance partagée liée à «{path}Les modifications affecteront l&#39;instance d&#39;origine."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Instance partagée"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Éditeur de code indisponible"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Le fichier journal est trop volumineux, seuls les 9 derniers Mo ont donc été téléchargés."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Aucun fichier ne correspond à cette vue"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} choisi"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Journal de partage"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Dossier parent"
+  },
+  "files.select-view": {
+    "defaultMessage": "Sélectionnez tous les fichiers dans cette vue"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Autres catégories CurseForge"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Aperçu animé du résultat"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Utiliser une image"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Rapport d&#39;aspect"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Compression automatique"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Impossible d&#39;ouvrir cette image. Veuillez choisir une autre image."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Faites glisser l&#39;image pour la repositionner."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "L&#39;image recadrée n&#39;a pas pu être créée. Veuillez réessayer."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Faites glisser l&#39;image pour la repositionner. Survolez l&#39;espace de travail avec la souris ou utilisez la commande de zoom pour zoomer."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Conserver l&#39;original"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Chargement de l&#39;image…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "La source est {size} MB ; la limite habituelle est {limit} MB. La poursuite de cette opération peut consommer beaucoup de mémoire."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "L&#39;option « Conserver la version originale » préserve la résolution et la fréquence d&#39;images d&#39;origine ; l&#39;animation peut nécessiter davantage de mémoire et de ressources processeur."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "L&#39;image est {width} × {height} pixels ; la limite habituelle est {limit} mégapixels. La poursuite de cette opération peut consommer beaucoup de mémoire."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Ce fichier est plus volumineux que la limite habituelle"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Aperçu des résultats"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Aperçu du résultat recadré, {width} par {height} pixels"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Recadrer l&#39;image"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Cette image est trop grande pour être recadrée."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Espace de travail pour les cultures"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoom {percent}%, {width} × {height} pixels"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Fermer"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Modifier"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Couleur"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Réinitialiser la culture"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Supprimer l&#39;annotation sélectionnée"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Zone"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Élément"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Mode gomme"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "outils de retouche d&#39;images"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Plus d&#39;options d&#39;épargne"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Écraser"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Refaire"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Enregistrer une copie"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Enregistrer l&#39;image"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Taille"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Flèche"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Censurer"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Recadrer"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellipse"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Gomme"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Souligner"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Stylo"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Rectangle"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Sélectionner"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Texte"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Défaire"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Largeur"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Ajuster"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Adapté à l&#39;espace de travail"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Zoomer"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Dézoomer"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Image suivante"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Image précédente"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Échec du chargement des versions du chargeur"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Ce chargeur ne prend pas en charge la version du jeu sélectionnée."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Chargement de l&#39;éditeur..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Chargement d&#39;autres versions…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Trouver une version compatible"
+  },
+  "label.server-only": {
+    "defaultMessage": "Serveur uniquement"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "L&#39;action n&#39;a pas pu être effectuée. Veuillez réessayer."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Saisissez votre texte ici..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Pour confirmer que vous souhaitez continuer, tapez<confirmation-text>{confirmationText}</confirmation-text>ci-dessous:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Aucun titre défini"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Procéder"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Ce serveur nécessite du contenu modifié pour fonctionner. Acceptez l&#39;installation des fichiers requis depuis Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Instance de serveur partagé"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>J&#39;ai partagé cet exemple avec vous aujourd&#39;hui."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Instance partagée"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Installez pour jouer"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} choisi"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Occurrence #} other {occurrences de #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Lien copié dans le presse-papiers"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "Code QR copié dans le presse-papiers"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Texte copié dans le presse-papiers"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Échec de la copie"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Copier le code QR"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Copier le texte"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Envoyer par courriel"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Partager sur Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Ouvrir le lien dans le navigateur"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Ouvrir dans un nouvel onglet"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Partager sur Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Partager"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Partager sur X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Copier dans le presse-papiers"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Veuillez copier les détails de l&#39;erreur pour obtenir de l&#39;aide."
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Rejeter"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "journaux d&#39;erreurs d&#39;exportation"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Chargement"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Première page"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Aller à la page"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Page"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Un saut couvre jusqu&#39;à {count, plural, one {page #} other {Pages #}} devant."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Dernière page"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Chargement de la page…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Projet créé {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Première publication {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Projet modifié {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Projet publié pour la première fois {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Dernière version publiée {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Schématique} other {Schémas}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Schémas"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {schématique} other {schémas}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "N / A"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Inconnu"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Versions du jeu"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Chaînes"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Activer/désactiver le filtre pour {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Aucune version ne correspond aux filtres sélectionnés."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "Chargeur de mods"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Téléchargements"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Environnement"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Version du jeu"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Plate-forme"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Publié"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Version"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Intégré"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Facultatif"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Requis"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Cela dépend de : {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Rechercher un projet..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Exclut : {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Supprimer le projet"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Rechercher du contenu..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Comprend : {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Avancé"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Exclure les packs de données"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Exclure les mods"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Exclure les plugins"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Cela dépend"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Contenu inclus"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "matériau d&#39;armure"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Cotte de mailles"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Cuivre"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Diamant"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Or"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Fer"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Cuir"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherite"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Carapace de tortue"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Armure et garnitures"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "pièce d&#39;armure"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Retirer {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Pas de garniture d&#39;armure"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Bottes"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Plastron"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Casque"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Guêtres"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "matériau de garniture"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Améthyste"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Émeraude"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Quartz"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Redstone"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Brique en résine"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Motif de garniture"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Garniture Bolt Armor"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Garniture Coast Armor"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Garniture d&#39;armure Dune"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Garniture Eye Armor"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Garniture Flow Armor"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Garniture d&#39;armure hôte"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Garniture d&#39;armure Raiser"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Garniture de blindage de côtes"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Garniture de blindage Sentry"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Garniture d&#39;armure Shaper"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Garniture Silence Armor"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Garniture d&#39;armure de museau"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Garniture Spire Armor"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Garniture Tide Armor"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Garniture Vex Armor"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Garniture d&#39;armure Ward"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Garniture d&#39;armure Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Garniture d&#39;armure sauvage"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Non équipé"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Faites glisser pour faire pivoter"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Annuler"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Appuyez ensuite sur les touches que vous souhaitez utiliser avec ce raccourci."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Cliquez ici pour enregistrer"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Court-circuit actuel"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Clavier"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Souris"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Chiffres"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Touches de fonction"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Courrier"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Boutons"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Touches de navigation"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Ponctuation"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Roue"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Déjà utilisé par {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Maintenez également la touche Ctrl/Cmd, Alt ou Shift enfoncée, ou sélectionnez une touche de fonction ou de navigation."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} est réservé par le lanceur."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Appuyez sur les touches que vous souhaitez utiliser."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Écoute…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Il s&#39;agissait d&#39;une combinaison différente, l&#39;enregistrement a donc recommencé."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Modificateurs"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Bouton Retour"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Bouton Suivant"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "clic gauche"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "clic du milieu"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "clic droit"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Aucune clé n&#39;a été enregistrée."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Restaurer les paramètres par défaut"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Sauvegarder"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Changement"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Les boutons de la souris, la molette et leurs combinaisons ne peuvent être sélectionnés qu&#39;ici."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Définir un raccourci"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Raccourci pour {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Entrées qu&#39;un raccourci peut utiliser"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Non défini"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Enregistrez plutôt une combinaison"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Choisissez une entrée d&#39;une autre manière"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Confirmé. Enregistrez pour utiliser ce raccourci."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Confirmé"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Cela permet de vérifier que la combinaison a été correctement enregistrée."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Appuyez de nouveau pour confirmer"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Roues abaissées"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Roues levées"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Remonter en haut"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Pack de ressources requis"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "fichier de signature"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Pot source"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Autre"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Changements"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Compatibilité"
+  },
+  "version.section.content": {
+    "defaultMessage": "Contenu"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Rechercher du contenu..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Toute version compatible"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Toute version"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Version indisponible"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Cette version a peut-être été supprimée ou est en cours de révision par les modérateurs."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "La version requise a peut-être été supprimée ou est en cours de vérification par les modérateurs."
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Voir la version"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Téléchargé par"
   }
 }

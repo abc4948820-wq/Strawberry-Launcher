@@ -456,7 +456,7 @@
     "defaultMessage": "Klasszikus Minecraft modok és bővítmények nélkül."
   },
   "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
-    "defaultMessage": "Vanilla Minecraft"
+    "defaultMessage": "Vanília Minecraft"
   },
   "creation-flow.modal.setup-type.title.installation": {
     "defaultMessage": "Telepítés típusa"
@@ -798,7 +798,7 @@
     "defaultMessage": "{count, number} MiB"
   },
   "format.bytes.3": {
-    "defaultMessage": "{count, number} GiB"
+    "defaultMessage": "{count, number} Ellenék"
   },
   "format.bytes.4": {
     "defaultMessage": "{count, number} TiB"
@@ -1551,10 +1551,10 @@
     "defaultMessage": "Diners Club"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "Felfedezés"
   },
   "payment-method.eftpos": {
-    "defaultMessage": "EFTPOS"
+    "defaultMessage": "EFPOS"
   },
   "payment-method.gift-card": {
     "defaultMessage": "Ajándékkártya"
@@ -1707,7 +1707,7 @@
     "defaultMessage": "Csak Egyjátékos"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Java kiadás"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Platformok"
@@ -2049,7 +2049,7 @@
     "defaultMessage": "zulu"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} kisasszony"
   },
   "project.server.region.asia": {
     "defaultMessage": "Ázsia"
@@ -2139,10 +2139,10 @@
     "defaultMessage": "Megtekintés"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "Egy"
   },
   "project.versions.channel.beta.symbol": {
-    "defaultMessage": "B"
+    "defaultMessage": "B."
   },
   "project.versions.channel.release.symbol": {
     "defaultMessage": "K"
@@ -2274,7 +2274,7 @@
     "defaultMessage": "Modolt"
   },
   "search.server_content_type.vanilla": {
-    "defaultMessage": "Vanilla"
+    "defaultMessage": "Vanília"
   },
   "servers.notice.dismissable": {
     "defaultMessage": "Elutasítható"
@@ -2340,7 +2340,7 @@
     "defaultMessage": "Világos témát szeretnék"
   },
   "settings.display.theme.retro": {
-    "defaultMessage": "Retro"
+    "defaultMessage": "Retró"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Rendszerbeállítások használata"
@@ -2412,10 +2412,10 @@
     "defaultMessage": "Hang"
   },
   "tag.category.battle-royale": {
-    "defaultMessage": "Battle Royale"
+    "defaultMessage": "Csata királyi"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Ágyháborúk"
   },
   "tag.category.blocks": {
     "defaultMessage": "Blokkok"
@@ -2493,7 +2493,7 @@
     "defaultMessage": "Gens"
   },
   "tag.category.gui": {
-    "defaultMessage": "GUI"
+    "defaultMessage": "Grafikus felhasználói felület"
   },
   "tag.category.hardcore-mode": {
     "defaultMessage": "Hardcore mód"
@@ -2625,7 +2625,7 @@
     "defaultMessage": "Szerepjáték"
   },
   "tag.category.rpg": {
-    "defaultMessage": "RPG"
+    "defaultMessage": "Szerepjáték"
   },
   "tag.category.screenshot": {
     "defaultMessage": "Képernyőkép"
@@ -2643,7 +2643,7 @@
     "defaultMessage": "SkyBlock"
   },
   "tag.category.smp": {
-    "defaultMessage": "SMP"
+    "defaultMessage": "JPE"
   },
   "tag.category.social": {
     "defaultMessage": "Szociális"
@@ -2703,7 +2703,7 @@
     "defaultMessage": "BungeeCord"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Vászon"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Adatcsomag"
@@ -2712,7 +2712,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "Fólia"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2721,10 +2721,10 @@
     "defaultMessage": "Geyser kiterjesztés"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "Írisz"
   },
   "tag.loader.legacy-fabric": {
-    "defaultMessage": "Legacy Fabric"
+    "defaultMessage": "Régi Fabric"
   },
   "tag.loader.liteloader": {
     "defaultMessage": "LiteLoader"
@@ -2733,7 +2733,7 @@
     "defaultMessage": "Forráscsomag"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Risugami ModLoader-je"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Modpack"
@@ -2751,7 +2751,7 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Papír"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2760,22 +2760,22 @@
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Rés"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Csap"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Szivacs"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "Vanilla Shader"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Sebesség"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Vízesés"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "Vannak nem mentett módosításaid, amik elvesznek, ha elhagyod ezt az oldalt."
@@ -2791,5 +2791,2156 @@
   },
   "ui.confirm-leave-modal.title": {
     "defaultMessage": "Elhagyod az oldalt?"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Mégsem"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Elismert"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Sikertelen"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Várakozás"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Szkennelés"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Kihagyva"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Elismert {done} a {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Szkennelés {count, plural, one {# fájl} other {# fájlok}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Ez a példány ehhez kapcsolódik: &quot;{path}&quot;. A változtatások az eredeti fájlokat is érintik."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Megosztott példány"
+  },
+  "badge.release": {
+    "defaultMessage": "Kiadás"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Keresés törlése"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Még semmi sincs itt"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Nincs kapcsolat"
+  },
+  "browse.retry": {
+    "defaultMessage": "Próbáld újra"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "A keresés nem fejezhető be. Ellenőrizd a kapcsolatot vagy a szűrőket, és próbáld újra."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "Keresés {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Összes kijelölése ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Kiválasztás {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Kijelölt projektek elrejtése"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Megmutat {count, plural, one {# kiválasztott projekt} other {# kiválasztott projektek}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Közzététel dátuma"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Frissítés dátuma"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Letöltések"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Első kiadás megjelent"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Követők"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Legújabb kiadás megjelent"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Játékosok"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Projekt létrehozva"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Projekt módosítva"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "A projekt első publikálása"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Relevancia"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Ellenőrzött játékok"
+  },
+  "button.collapse": {
+    "defaultMessage": "Összeomlás"
+  },
+  "button.confirm": {
+    "defaultMessage": "Megerősítés"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Értesítés elvetése"
+  },
+  "button.expand": {
+    "defaultMessage": "Kibontás"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Megnyitás böngészőben"
+  },
+  "button.remove": {
+    "defaultMessage": "Eltávolítás"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Váltás verzióra"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Színválasztó"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Festékszínek"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Fekete"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Kék"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Barna"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Cián"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Szürke"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Zöld"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Világoskék"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Világosszürke"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Mész"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Bíborvörös"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Narancs"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Rózsaszín"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Lila"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Piros"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Fehér"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Sárga"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Hex szín"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Színárnyalat"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Válasszon színt"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Legutóbb használt"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Telítettség és fényerő"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Telítettség {saturation}%, fényerő {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Összeomlás"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Kibontás"
+  },
+  "console.action.share": {
+    "defaultMessage": "Részesedés"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Parancsbevitel letiltva"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Parancs küldése"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "A szerver nem fut"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Összeomlási kontextus exportálása"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Telepítsen tiszta telepítést egy aktuális AMD grafikus illesztőprogramra, és próbálja újra grafikus átfedések nélkül."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Az AMD grafikus illesztőprogramja összeomlott"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Távolítsa el vagy cserélje ki a csatlakozóhibában megnevezett Fabric modulokat Forge-kompatibilis alternatívákra."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "A Sinytra Connector inkompatibilis Fabric Modokat talált"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Távolítsa el, majd telepítse újra a megbízható forrásból származó bizonyítékban megnevezett fájlt."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Egy jar fájl aláírás-ellenőrzése sikertelen volt"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Frissítsd vagy ideiglenesen távolítsd el a Fabric betöltő által azonosított Modot."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric azonosított egy adott Mod hibát"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Frissítsd, javítsd meg, vagy ideiglenesen távolítsd el a bizonyítékok és a párosított üveg által azonosított Modot."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Egy adott mod okozta a balesetet"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Szabadítson fel helyet a példányt tartalmazó meghajtón, majd próbálja meg újra az indítást vagy a telepítést."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Elfogyott a szabad hely a lemezen"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Minden modból csak egy kompatibilis verziót tarts a modok mappájában."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Duplikált modok telepítve"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Töröld ki a kicsomagolt könyvtárat a mods mappából, és telepítsd az eredeti jar fájlt."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Egy kivont Mod-ot találtak"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Alkalmazd a bizonyítékokban felsorolt ​​függőségi módosításokat az újraindítás előtt."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "A Fabric inkompatibilis modot vagy hiányzó függőséget talált."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Tekintsd át az alábbi bizonyítékokat és a helyi példányból illesztett Modokat."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Ismeretlen diagnózis: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Zárja be a bizonyítékban megnevezett programot, beleértve a többi indítóprogramot, biztonsági mentési eszközt vagy víruskeresőt, majd próbálja újra."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Egy másik folyamat egy szükséges fájl használata"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Tekintsd át a Forge hiba bizonyítékát, és teszteld a megnevezett Modot a legutóbbi változtatások nélkül."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge játékhibát jelzett"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Javítsa meg vagy telepítse újra a Forge betöltőt ehhez a példányhoz."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "A Forge telepítése hiányos"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Használja a Forge kiadás által várt Java verziót, vagy frissítse a Forge-t."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Ez a Forge verzió nem kompatibilis a kiválasztott Java futtatókörnyezettel."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Kövesd a bizonyítékokban található kompatibilitási részleteket, és frissítsd, távolítsd el vagy cseréld ki az ütköző modokat."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "A telepített modok nem kompatibilisek"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Telepítsen egy aktuális Intel grafikus illesztőprogramot, vagy futtassa a Minecraft-t egy másik elérhető GPU-n."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Az Intel grafikus illesztőprogramja összeomlott"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Válaszd a Java 11-et, vagy telepíts egy, a kiválasztott Java verzióval kompatibilis Mod buildet."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Egy modhoz Java 11 szükséges"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Telepítsen és válasszon ki egy 64 bites Java futtatókörnyezetet, majd próbálja újra az indítást."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "Egy 32 bites Java futtatókörnyezet nem tudja lefoglalni a kért memóriát."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Használj egy kompatibilis Java futtatókörnyezetet, vagy telepítsd a jelentett mod egy buildjét ehhez a Java verzióhoz."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Egy modhoz más Java verzió szükséges"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Válaszd ki a Java főverzióját, amelyet ez a Minecraft és mod-betöltő verzió vár."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "A Java futtatókörnyezet túl új ehhez a példányhoz"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Válasszon egy szabványos HotSpot Java futtatókörnyezetet ehhez a Minecraft verzióhoz."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "JDK futtatókörnyezetet választottak JRE helyett"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Távolítsa el a jelentett egyéni JVM argumentumot, majd indítsa újra a példányt."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Érvénytelen JVM argumentumok"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "A példány módosítása előtt tekintsd át a bizonyítékokat és a kapcsolódó Minecraft, betöltő, Java, grafikai vagy mod verziókat."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Ismert összeomlási aláírást észleltünk"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Tiltsd le az erőforráscsomagot, vagy használj alacsonyabb felbontású verziót."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Az aktív erőforráscsomag túl nagy a grafikus konfigurációhoz."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Indítsd újra, és kerüld a manuális hibakeresés-összeomlás billentyűkombináció lenyomva tartását."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "A hibakeresési összeomlás parancsikonja aktiválódott"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Párosított mod: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Telepítsd a szükséges függőségi verziót, vagy használj egy ehhez a Minecraft verzióhoz illeszkedő Mod buildet."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Hiányzik vagy nem támogatott egy Mod függőség"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Telepítsd az Oculus által ehhez a Minecraft és Forge verzióhoz megkövetelt Embeddium verziót."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Az Oculushoz Embeddium szükséges."
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Telepítse az Indium verziót, amely kompatibilis a telepített Fabric Loader és Sodium verzióval."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Egy modhoz indium szükséges"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Javítsd ki a mod betöltő telepítését, és ellenőrizd, hogy minden mod a telepített betöltőt célozza-e meg."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Hiányzik a Mixin bootstrap"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Frissítsd vagy távolítsd el a megfelelő Modot, és ellenőrizd, hogy a Minecraft és a betöltő verziói kompatibilisek-e."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Mod Mixin alkalmazása sikertelen"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Készíts biztonsági másolatot a névvel ellátott konfigurációs fájlról, és távolítsd el, hogy a moderátor újra tudja generálni."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Egy mod konfigurációs fájl nem olvasható"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Nevezd át vagy telepítsd újra a Mod jar fájlt egy egyszerű latin betűs fájlnévvel."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "A Mod fájlnév nem támogatott karaktereket tartalmaz"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Távolítsd el a nem használt Mod-okat, vagy oszd fel a telepítést kisebb, kompatibilis profilokra."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Túl sok moderátor lépte túl az ID limitet"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Frissítse a megnevezett Mod-ot, és ellenőrizze, hogy minden szükséges függősége telepítve van-e."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Egy mod inicializálása sikertelen"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Javítsd ki a betöltő telepítését, és ellenőrizd, hogy a felsorolt ​​mod fájlok megegyeznek-e ezzel a játékverzióval."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "A mod betöltője hibát jelzett"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Javítsa meg a rakodó telepítését, és kövesse a bizonyítékon látható hibaüzenetet."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "A mod betöltője hibát jelzett a mod fájl azonosítása előtt."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Javítsa ki a példányt úgy, hogy a verzióprofilja csak egy Forge telepítést tartalmazzon."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "A verzióprofil több Forge verziót tartalmaz"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Készíts biztonsági másolatot a konfigurációs mappáról, távolítsd el a sérült konfigurációt, és hagyd, hogy a moderátor regenerálja azt."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "A NightConfig nem tudta beolvasni a konfigurációs fájlt."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Telepítsen tiszta telepítést egy aktuális NVIDIA grafikus illesztőprogramra, és próbálja újra grafikus átfedések nélkül."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Az NVIDIA grafikus illesztőprogram összeomlott"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Telepítse a GPU gyártójától származó grafikus illesztőprogramot, és győződjön meg arról, hogy a Minecraft a kívánt GPU-t használja."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "Az aktív grafikus illesztőprogram nem támogatja az OpenGL-t"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Válasszon egy HotSpot-alapú Java futtatókörnyezetet, például az Eclipse Temurint vagy a csomagban található Minecraft futtatókörnyezetet."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "A kiválasztott OpenJ9 futtatókörnyezet nem kompatibilis"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Telepíts egy kompatibilis OptiFine buildet, vagy távolítsd el az OptiFine-t és az ütköző shader Modot."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "Az OptiFine ütközik a telepített betöltővel vagy moddal"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Távolítsd el az OptiFine-t, vagy telepíts egy olyan buildet, amely kompatibilis ezzel a Minecraft és Forge verzióval."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "Az OptiFine megakadályozta a világ betöltődését"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Növelje a példány memória-foglalását, vagy távolítson el a memória-igényes modokat és erőforrás-csomagokat."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "A Minecraft-nak elfogyott a memóriája"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Frissítse vagy telepítse újra a grafikus illesztőprogramot, és tiltsa le az ütköző átfedéseket, mielőtt újra próbálkozna."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "A grafikus illesztőprogram nem tudta beállítani a pixelformátumot"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Tiltsd le az aktív shadert és az erőforráscsomagokat, majd engedélyezd őket egyenként."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Egy shader vagy erőforráscsomag grafikus hibát váltott ki"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Távolítsd el a különálló Shaders Modot, mert az OptiFine már biztosít shader támogatást."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "A Shaders Mod és az OptiFine együtt települnek"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Próbáld újra egyszer, majd ellenőrizd a Java-t, a betöltő telepítését és az indító kimenetét korábbi hibák szempontjából."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "A játék megállt, mielőtt hasznos naplót készített volna"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Használj egy világmentést vagy egy világszerkesztőt a bizonyítékban található koordinátáknál lévő blokk eltávolításához."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Egy adott blokk okozta a balesetet"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Használj egy világmentést vagy egy világszerkesztőt az entitás eltávolításához a bizonyítékban található koordinátákon."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Egy adott entitás okozta a balesetet"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Frissítsd vagy ideiglenesen távolítsd el a megfelelő Modot, majd teszteld újra a példányt."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "A veremkövetés egy telepített modra mutat"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Frissítsd vagy ideiglenesen távolítsd el a gyanús és helyileg egyező Modokat, majd próbáld újra."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "A hibajelentés egy vagy több mod jelenlétére gyanakszik."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {# helyi diagnózis eredménye} other {# helyi diagnózis eredményei}} -tól {sources, plural, one {# kapcsolódó fájl} other {# kapcsolódó fájlok}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Hozzáadva"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Módosított"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Eltávolítva"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} hozzátette, {removed} eltávolítva, {modified} módosított"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "A mod fájlok megváltoztak az utolsó sikeres indítás óta"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {# probléma észlelve} other {# problémák észlelve}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Kapcsolódó Windows alkalmazásesemények"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "A naplófájl törlése nem vonható vissza. Biztosan folytatja?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Ez visszafordíthatatlan"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Naplófájl törlése"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Kattintson a Lejátszás gombra az élő naplók fogadásának megkezdéséhez."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Még nincsenek naplók"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Kattints a Start gombra a szerver elindításához!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Üdvözlünk a Modrinth szerveren!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Hiba"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Információ"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Figyelmeztet"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Görgessen lejjebb"
+  },
+  "console.log.export": {
+    "defaultMessage": "Teljes napló mentése"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Sortörés be-/kikapcsolása"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Betakar"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Nem sikerült törölni a naplófájlt"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Nem sikerült megosztani a naplókat"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "A napló túl nagy, ezért csak az utolsó 9 MB került feltöltésre."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Ismeretlen hiba."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Keresési naplók"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Naplók megosztása"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {tétel} other {tételek}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Összes frissítése"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Függőség"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Ez a mod telepítve van {count, number} alkalommal."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Hardcore mód"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Még nem játszották le"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Árva függőség"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Manuális letöltés szükséges"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Visszaállítás erre: {fileName}"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Töröl {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "A kiválasztott tartalom nem törölhető. Próbáld újra."
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "Töröl {itemType}"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Ez a tartalom más tartalomhoz szükséges"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Érintett {count, plural, one {projekt} other {projektek}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Néhány kiválasztott projekt függőségként van telepítve. Törlésük meghibásodást okozhat. {context} vagy megakadályozza a függő tartalom megfelelő betöltését."
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Törlés mindenképpen"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "A kiválasztott tartalom és függőségek nem törölhetők. Próbálja újra."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Töröl {count, number} {itemType} különben is"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Törlés"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Függő személyek letiltása törlés után"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "A függő tartalom betöltése sikertelen lehet, vagy letilthatja magát"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "A te {context} összeomolhat, nem hajlandó elindulni, vagy váratlanul viselkedhet"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} függőségként van telepítve. A törlése meghibásodást okozhat. {context} vagy megakadályozza a függő tartalom megfelelő betöltését."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Mi történik?"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Másodpéldányok"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Szerző"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Világos"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Környezet"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Ügyfél"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Kliens és szerver"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Szerver"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Egyjátékos"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Külső fájlok"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Külső fájl"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Online projekt"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Telepítési forrás"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Rakodó"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Más"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Hosszan nyomva a szűrők visszaállításához"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Nyílt forráskódú"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Zárt forráskódú"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Nyílt forráskódú"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Tartalom tulajdonjoga"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Helyben felfedezett"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Csomagkezelés"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Felhasználó hozzáadva"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Keresés..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Összes kijelölése"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Minecraft bolygó"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Szűrő"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Szűrő ({count, number} aktív)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Ismeretlen"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "A függő tartalom letiltása nem sikerült. Próbáld újra a törlés befejezéséhez."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} egyező · Minden példány: {updates} frissítések · {disabled} fogyatékkal élő · {missing} eltűnt · {installing} folyamatban van"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Aktuális nézet rögzítése"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Nézet visszaállítása"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Görgessen a tetejére"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Keresés {count, number} {contentType}..."
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Fájlnév AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Fájlnév ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Projekt neve AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Projekt neve ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Aktuális nézet rögzítésének feloldása"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Az összes frissítés áttekintése {count, number} másolatok"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Függőségek megtekintése"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Megtekintési beállítások"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Törlés {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Törlés {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "Törlés {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "Letiltás {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Letiltás {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "Letiltás {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Engedélyezés {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Engedélyezés {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "Engedélyezés {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "Frissítés {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Frissítés {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "Frissítés {contentType}..."
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} kiválasztott"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Kompatibilitás ellenőrzése..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Nem sikerült ellenőrizni {loader} kompatibilitás."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Letöltés előtt egy kompatibilis verzió lesz kiválasztva."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "További rakodók"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Nem sikerült ellenőrizni az OptiFabric kompatibilitását."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "Az OptiFine-hez OptiFabric szükséges, de nincs elérhető kompatibilis verzió."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "A kiválasztott mod betöltő nem támogatja ezt a játékverziót."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Válasszon ki egy játékverziót a kompatibilitás ellenőrzéséhez."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Nem kompatibilis {loader} verzió érhető el ehhez a játékverzióhoz."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Játékkönyvtár"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Axolotl könyvtár"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Április elseje"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Ősi"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Kiadás"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Pillanatkép"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Nem sikerült betölteni a játék verzióit"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Egyetlen játékverzió sem támogatja ezt a betöltőt"
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Nem sikerült ellenőrizni a betöltő kompatibilitását"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Nincsenek ilyen verziók elérhetők"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Ez a betöltő nem támogatja a kiválasztott játékverziót"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Telepíti: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Húzd át az indítómappákat, modpack fájlokat vagy .minecraft mappákat egy példány importálásához egyetlen kattintással"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Importálandó fájl kiválasztása"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Modpack fájl vagy indító archívum importálása"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Importálni kívánt mappa kiválasztása"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Indító mappa vagy .minecraft mappa importálása"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Adatcsomag"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Adatcsomag telepítése mentésre"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": ".minecraft mappa beolvasása példányok létrehozásához"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL Indító"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Példány"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Minecraft példányok importálása egy másik indítóprogramból"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Indító"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Mod JAR telepítése egy Minecraft példányra"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Új példány létrehozása egy modpackből"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Erőforráscsomag"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Erőforráscsomag telepítése egy példányra"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Vázlatos"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Litematic kapcsolási rajz importálása"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Árnyékoló csomag"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Shader csomag telepítése egy példányra"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Világmentés"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Világmentés importálása egy példányba"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Mégsem"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Mit dobhatok le?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Igen, mappa hozzáadása"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Nem, példányok importálása"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Ez úgy néz ki, mint egy .minecraft mappa. Szeretnéd közvetlenül hozzáadni az indítóhoz?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": ".minecraft mappa hozzáadása"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Importálja ezt valami másként"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Milyen formátumban szeretnéd ezt importálni?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Mégsem"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Új példány létrehozása..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Telepítés"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Nem találhatók játékpéldányok"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Keresési esetek..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Telepítés {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Példányok importálása"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Mégsem"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Összes kijelölés törlése"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Importálás ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Nem találhatók játékpéldányok"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Összes kijelölése"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} kiválasztott"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Szkennelt {count} példányok {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Példányok importálása innen: {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Mégsem"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Megerősítés"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Felhasználó által definiált"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Általában nem szabad testreszabni, kivéve, ha biztos benne, hogy helytelenül lett észlelve."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Észlelés..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "A letöltési becslés nem érhető el. Továbbra is importálhat."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Játék verziója"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Verzióútvonal"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Importálási útvonal"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Példány"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Váltás erre: {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Legújabb"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Rakodó"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "A betöltő nem ismert fel. Előfordulhat, hogy a modok nem töltődnek be megfelelően."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Betöltő verzió"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "A betöltő verziója nem észlelhető. Egyéni verzió lesz használva."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Hiányzó"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Nincs elérhető importálási útvonal"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Következő"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Nem elérhető"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Importbecslés sikertelen"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Változások visszaállítása"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Újrapróbálkozás"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Gyökér"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Futásidejű gyökér"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Játékverziók keresése"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Keresés betöltő verziók"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Játék verziójának kiválasztása"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Példány kiválasztása"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Válassza ki a betöltő verzióját"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Kihagyja ezt a példányt"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Becslés"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Gyorsítótár"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotl-gyűjtemény"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} fájlok"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Újrafelhasználás"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Helyi újrahasznosítás"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Vándorol"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Migrációra van szükség"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Letöltés"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Letöltés szükséges"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Importálás {n} példány(ok)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Ismeretlen"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "Állandó nem"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "Azonosítatlan"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "Hozzárendeléssel"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "Megjelöléssel és forrással"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "Összefoglaló kivonat"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "Felülírja<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "Több mint 100 fájl kerül felülírásra, ha folytatja a kicsomagolást; íme néhány ezek közül."
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Több elem törlése"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "A kiválasztott elemek véglegesen törlődnek. Ez a művelet nem vonható vissza."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Törlés {count} tételek"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Egy megosztott példányban módosítasz fájlokat, amelyek ehhez a következőhöz vannak csatolva: &quot;{path}&quot;. A változtatások az eredeti példányt érintik."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Megosztott példány"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Kódszerkesztő nem érhető el"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "A naplófájl túl nagy, ezért csak az utolsó 9 MB került feltöltésre."
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "Hiba a próbafuttatás során"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "A száraz futás sikertelen volt"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "Nincsenek fájlok vagy mappák."
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "Lehet, hogy a mappa nem létezik."
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "A kitermelés megkezdődött"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Nincsenek ehhez a nézethez tartozó fájlok"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "Navigáció a navigációs útvonalon"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Megosztási napló"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Szülőmappa"
+  },
+  "files.select-view": {
+    "defaultMessage": "Az összes fájl kijelölése ebben a nézetben"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "További CurseForge kategóriák"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Animált eredmény előnézet"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Kép használata"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Képarány"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Automatikus tömörítés"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Ez a kép nem nyitható meg. Válasszon másik képet."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Húzd a képet az áthelyezéshez."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "A kivágott kép nem hozható létre. Próbáld újra."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Húzd a képet az áthelyezéshez. Görgess a munkaterület fölé, vagy használd a zoom vezérlőt a nagyításhoz."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Eredeti megtartása"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Kép betöltése…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "A forrás az {size} MB; a szokásos korlát {limit} MB. A folytatás sok memóriát fogyaszthat."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Az eredeti megtartása megőrzi a forrás felbontását és képkockasebességét; az animáció több memóriát és CPU-t használhat."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "A kép {width} × {height} pixel; a szokásos határérték {limit} megapixel. A folytatás sok memóriát fogyaszthat."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Ez a fájl nagyobb, mint a szokásos korlát"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Eredmény előnézete"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Vágott eredmény előnézete, {width} által {height} pixelek"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Kép kivágása"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Ez a kép túl nagy a vágáshoz."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Körbevágás munkaterület"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoomolás"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoomolás {percent}%, {width} × {height} pixelek"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Közeli"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Szerkesztés"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Szín"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Körülvágás visszaállítása"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Kijelölt megjegyzés törlése"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Terület"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Elem"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Radír mód"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Képszerkesztő eszközök"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "További mentési lehetőségek"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Átír"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Újra"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Másolat mentése"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Kép mentése"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Méret"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Nyíl"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Cenzor"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Termés"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellipszis"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Radír"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Kiemelés"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Toll"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Téglalap"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Válasszon"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Szöveg"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Visszavonás"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Szélesség"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Fitt"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Munkaterülethez illesztés"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Nagyítás"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Kicsinyítés"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Következő kép"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Előző kép"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "Ütközések letiltása"
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "A rakodógépek cseréje romboló hatású"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Nem sikerült betölteni a betöltő verzióit"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Ez a betöltő nem támogatja a kiválasztott játékverziót"
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "A modpack újratelepítése visszaállítja a {type} visszaállítja a tartalmat eredeti állapotába, eltávolítva az összes hozzáadott modot vagy tartalmat."
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "Eltávolítva (nem kompatibilis)"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "példányok"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "szerver"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "A javítás újratelepíti a betöltőt és a Minecraft függőségeket a tartalom törlése nélkül. Ez megoldhatja a problémákat, ha a játék az indítóval kapcsolatos hibák miatt nem indul el."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "A javítás újratelepíti a betöltőt és a Minecraft függőségeket a tartalom törlése nélkül. Ez megoldhatja a problémákat, ha a szerver nem indul el megfelelően."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Szerkesztő betöltése..."
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Ez a példány egy másik betöltőt vagy játékverziót használ, mint amit ez a projekt támogat."
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Ez a verzió nincs kompatibilisként megjelölve ezzel a példánynal. A függőségek nem települnek automatikusan."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "További verziók betöltése…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Kompatibilis verzió keresése"
+  },
+  "label.server-only": {
+    "defaultMessage": "Csak szerver"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "A művelet nem hajtható végre. Próbáld újra."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Írj ide..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "A folytatás megerősítéséhez írja be<confirmation-text>{confirmationText}</confirmation-text>alatt:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Nincs megadva cím"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Folytatás"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Ehhez a szerverhez mod tartalom szükséges a játékhoz. Fogadd el a szükséges fájlok telepítését Modrinth-ból."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Megosztott szerverpéldány"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>megosztotta veletek ezt az esetet ma."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Megosztott példány"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Telepítés a játékhoz"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} kiválasztott"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {# előfordulás} other {# előfordulások}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Link a vágólapra másolva"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR-kód a vágólapra másolva"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Szöveg másolva a vágólapra"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Másolás sikertelen"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "QR-kód másolása"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Szöveg másolása"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Küldés e-mailben"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Megosztás a Mastodonon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Link megnyitása böngészőben"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Megnyitás új lapon"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Megosztás Redditen"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Részesedés"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Megosztás X-en"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Másolás a vágólapra"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Hiba részleteinek másolása az ügyfélszolgálat számára"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Elvetés"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Hibanaplók exportálása"
+  },
+  "omorphia.component.badge.label.safe": {
+    "defaultMessage": "Átadás"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Terhelés"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Első oldal"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Ugrás az oldalra"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Oldal"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Egy ugrás akár {count, plural, one {# oldal} other {# oldalak}} előre."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Utolsó oldal"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Oldal betöltése…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Projekt létrehozva {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Első kiadás megjelent {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Projekt módosítva {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "A projekt első publikálása {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Legújabb kiadás megjelent {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Vázlatos} other {Kapcsolási rajzok}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Kapcsolási rajzok"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {vázlatos} other {vázlatok}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Platform} other {Platformok}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Nem alkalmazható"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Ismeretlen"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Játék verziók"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Csatornák"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Szűrő be-/kikapcsolása ehhez: {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Egyik verzió sem felel meg a kiválasztott szűrőknek."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Letöltések"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Környezet"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Játék verziója"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Platform"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Közzétett"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Változat"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Visszatartott"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Hiányzó engedélyek miatt visszatartott verzió"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Elhatározás"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Beágyazott"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Választható"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Kívánt"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Attól függ: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Projekt keresése..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Kizárva: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Projekt eltávolítása"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Tartalom keresése..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Tartalmazza: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Fejlett"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Adatcsomagok kizárása"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Modok kizárása"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Bővítmények kizárása"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Attól függ"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Tartalmazott tartalom"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "Ausztrália"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "Közép-Észak-Amerika"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "Kelet-Észak-Amerika"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "Nyugat-Észak-Amerika"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Jellemzőjelzők"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Páncél anyaga"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Láncing"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Réz"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Gyémánt"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Arany"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Vas"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Bőr"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherita"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Teknősbéka teknője"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Páncél és díszítések"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Páncéldarab"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Eltávolítás {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Nincs páncélburkolat"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Csizma"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Mellvért"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Sisak"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Bokavédő"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Vágóanyag"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Ametiszt"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Smaragd"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lazurit"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kvarc"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Vöröskő"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Gyanta tégla"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Vágásminta"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Bolt páncélburkolat"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Parti páncélzat díszítése"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Dűne páncél díszítés"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Szempáncél díszítés"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Flow Armor szegély"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Gazdatest páncéljavítás"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Emelő páncéljavítás"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Bordapáncél díszítés"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Őrszem páncél díszítés"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Shaper páncél díszítés"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Csend páncél díszítés"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Orrpáncél díszítés"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Toronypáncél díszítés"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Árapály páncél díszítés"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex páncélkiegészítés"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Osztálypáncél-kiegészítés"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Wayfinder páncélzat"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Vad páncél díszítés"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Rosszul felszerelt"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Húzd el a forgatáshoz"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "Virágzás"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "Keresztjáték"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "Frakciók"
+  },
+  "tag.category.management": {
+    "defaultMessage": "Vezetés"
+  },
+  "tag.category.path-tracing": {
+    "defaultMessage": "Útvonalkövetés"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "Java ügynök"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alt"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Mégsem"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Ezután nyomja meg azokat a billentyűket, amelyeket ezzel a billentyűparancskal használni szeretne."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Kattintson ide a felvételhez"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Aktuális billentyűparancs"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Billentyűzet"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Egér"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Számjegyek"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Funkcióbillentyűk"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Levelek"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Gombok"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Navigációs billentyűk"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Központozás"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Kerék"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Már használta {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Tartsa lenyomva a Ctrl/Cmd, Alt vagy Shift billentyűket is, vagy válasszon egy funkció- vagy navigációs billentyűt."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} a hordozórakéta által van lefoglalva."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Nyomja meg a használni kívánt billentyűket."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Hallgatás…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Ez egy másik kombináció volt, így a felvétel újraindult."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Módosítók"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Vissza gomb"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Előre gomb"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Bal kattintás"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Középső kattintás"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Jobb klikk"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Nem rögzítettek kulcsot."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Alapértelmezett visszaállítása"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Megtakarítás"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Váltás"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Az egérgombok, a görgő és a hozzájuk tartozó kombinációk csak itt választhatók ki."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Parancsikon beállítása"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Gyorsbillentyű ehhez: {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Parancsikon által használható bemenetek"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Nincs beállítva"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Rögzítsen helyette egy kombinációt"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Válasszon egy bemenetet más módon"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Megerősítve. Mentés a parancsikon használatához."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Megerősített"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Ez ellenőrzi, hogy a kombináció helyesen lett-e rögzítve."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Nyomja meg újra a megerősítéshez"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Kerék le"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Kerék fel"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Görgessen a tetejére"
+  },
+  "version.content.name": {
+    "defaultMessage": "Név"
+  },
+  "version.content.version": {
+    "defaultMessage": "Változat"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Fejlesztői jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Opcionális erőforráscsomag"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Elsődleges"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Szükséges erőforráscsomag"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Aláírásfájl"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Forrásüveg"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Más"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Változások"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Kompatibilitás"
+  },
+  "version.section.content": {
+    "defaultMessage": "Tartalom"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Tartalom keresése..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Bármely kompatibilis verzió"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Bármely verzió"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Nem elérhető verzió"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Lehetséges, hogy ezt a verziót törölték, vagy a moderátorok jelenleg felülvizsgálják."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Lehetséges, hogy a szükséges verziót törölték, vagy a moderátorok jelenleg felülvizsgálják."
+  },
+  "version.section.files": {
+    "defaultMessage": "Fájlok"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Tartalmazott tartalom"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Ismert inkompatibilitások"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Nem érkezett változásnapló."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Nincs mod betöltő"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Opcionális függőségek"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Kötelező tartalom"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Kiegészítő források"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Verzió megtekintése"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Fájl"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Méret"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Típus"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Feltöltötte:"
   }
 }

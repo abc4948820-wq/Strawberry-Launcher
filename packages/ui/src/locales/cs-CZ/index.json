@@ -210,7 +210,7 @@
     "defaultMessage": "Registrovat se"
   },
   "button.stop": {
-    "defaultMessage": "Stop"
+    "defaultMessage": "Zastávka"
   },
   "button.switch-version": {
     "defaultMessage": "Změnit verzi"
@@ -513,7 +513,7 @@
     "defaultMessage": "Klasický Minecraft bez módů nebo pluginů."
   },
   "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
-    "defaultMessage": "Vanilla Minecraft"
+    "defaultMessage": "Vanilka Minecraft"
   },
   "creation-flow.modal.setup-type.title.installation": {
     "defaultMessage": "Vyber typ instalace"
@@ -822,7 +822,7 @@
     "defaultMessage": "Datum narození"
   },
   "form.label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "form.label.first-name": {
     "defaultMessage": "Křestní jméno"
@@ -1074,7 +1074,7 @@
     "defaultMessage": "Typ instance"
   },
   "instances.content-install.loader-label": {
-    "defaultMessage": "Loader"
+    "defaultMessage": "Nakladač"
   },
   "instances.content-install.name-label": {
     "defaultMessage": "Název"
@@ -1212,7 +1212,7 @@
     "defaultMessage": "Stahování selhalo"
   },
   "label.email": {
-    "defaultMessage": "Email"
+    "defaultMessage": "E-mail"
   },
   "label.email-username": {
     "defaultMessage": "Email nebo uživatelské jméno"
@@ -1563,7 +1563,7 @@
     "defaultMessage": "Nezařazeno"
   },
   "omorphia.component.badge.label.unsafe": {
-    "defaultMessage": "Fail"
+    "defaultMessage": "Selhat"
   },
   "omorphia.component.badge.label.withheld": {
     "defaultMessage": "Zneveřejněno moderátory"
@@ -1581,7 +1581,7 @@
     "defaultMessage": "{card_brand} končí v {last_four}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "Aplikace pro hotovost"
   },
   "payment-method.charity": {
     "defaultMessage": "Charita"
@@ -1614,7 +1614,7 @@
     "defaultMessage": "PayPal"
   },
   "payment-method.paypal_international": {
-    "defaultMessage": "PayPal International"
+    "defaultMessage": "Mezinárodní PayPal"
   },
   "payment-method.unionpay": {
     "defaultMessage": "UnionPay"
@@ -1626,13 +1626,13 @@
     "defaultMessage": "Venmo"
   },
   "payment-method.virtual-visa": {
-    "defaultMessage": "Virtual Visa"
+    "defaultMessage": "Virtuální vízum"
   },
   "payment-method.virtual-visa-plural": {
-    "defaultMessage": "Virtual Visas"
+    "defaultMessage": "Virtuální víza"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "Vízum"
   },
   "project-card.date.published.tooltip": {
     "defaultMessage": "Zveřejněno {date}"
@@ -1707,7 +1707,7 @@
     "defaultMessage": "Resource Packy"
   },
   "project-type.resourcepack.lowercase": {
-    "defaultMessage": "{count, plural, one {resource pack} other {resource packs}}"
+    "defaultMessage": "{count, plural, one {balíček zdrojů} other {balíčky zdrojů}}"
   },
   "project-type.server.capital": {
     "defaultMessage": "{count, plural, one {Server} other {Servery}}"
@@ -1740,7 +1740,7 @@
     "defaultMessage": "Pouze dedikované servery"
   },
   "project.about.compatibility.environments.server-side": {
-    "defaultMessage": "Server-side"
+    "defaultMessage": "Na straně serveru"
   },
   "project.about.compatibility.environments.singleplayer": {
     "defaultMessage": "Hra jednoho hráče"
@@ -1896,7 +1896,7 @@
     "defaultMessage": "Angličtina"
   },
   "project.server.language.eo": {
-    "defaultMessage": "Esperanto"
+    "defaultMessage": "esperanto"
   },
   "project.server.language.es": {
     "defaultMessage": "Španělština"
@@ -2028,7 +2028,7 @@
     "defaultMessage": "Zuluština"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} paní"
   },
   "project.server.region.asia": {
     "defaultMessage": "Asie"
@@ -2121,7 +2121,7 @@
     "defaultMessage": "A"
   },
   "project.versions.channel.beta.symbol": {
-    "defaultMessage": "B"
+    "defaultMessage": "B."
   },
   "project.versions.channel.release.symbol": {
     "defaultMessage": "R"
@@ -2262,7 +2262,7 @@
     "defaultMessage": "Modovaný"
   },
   "search.server_content_type.vanilla": {
-    "defaultMessage": "Vanilla"
+    "defaultMessage": "Vanilka"
   },
   "servers.notice.dismissable": {
     "defaultMessage": "Zavíratelné"
@@ -2271,7 +2271,7 @@
     "defaultMessage": "Kritické"
   },
   "servers.notice.level.info.name": {
-    "defaultMessage": "Info"
+    "defaultMessage": "Informace"
   },
   "servers.notice.level.survey.name": {
     "defaultMessage": "Dotazník"
@@ -2394,13 +2394,13 @@
     "defaultMessage": "Dobrodružné"
   },
   "tag.category.audio": {
-    "defaultMessage": "Audio"
+    "defaultMessage": "Zvuk"
   },
   "tag.category.battle-royale": {
     "defaultMessage": "Battle Royale"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Války v postelích"
   },
   "tag.category.blocks": {
     "defaultMessage": "Bloky"
@@ -2466,7 +2466,7 @@
     "defaultMessage": "Frakce"
   },
   "tag.category.fantasy": {
-    "defaultMessage": "Fantasy"
+    "defaultMessage": "Fantazie"
   },
   "tag.category.foliage": {
     "defaultMessage": "Vegetace"
@@ -2481,7 +2481,7 @@
     "defaultMessage": "Herní mechaniky"
   },
   "tag.category.gui": {
-    "defaultMessage": "GUI"
+    "defaultMessage": "Grafické uživatelské rozhraní"
   },
   "tag.category.hardcore-mode": {
     "defaultMessage": "Hardcore režim"
@@ -2499,7 +2499,7 @@
     "defaultMessage": "Všehochuť"
   },
   "tag.category.kitpvp": {
-    "defaultMessage": "Kit PvP"
+    "defaultMessage": "PvP soupravy"
   },
   "tag.category.library": {
     "defaultMessage": "Knihovna"
@@ -2556,7 +2556,7 @@
     "defaultMessage": "Offline režim"
   },
   "tag.category.oneblock": {
-    "defaultMessage": "One Block"
+    "defaultMessage": "Jeden blok"
   },
   "tag.category.op": {
     "defaultMessage": "OP"
@@ -2580,7 +2580,7 @@
     "defaultMessage": "Parcely"
   },
   "tag.category.pokemon": {
-    "defaultMessage": "Pokémon"
+    "defaultMessage": "Pokémoni"
   },
   "tag.category.potato": {
     "defaultMessage": "Brambora"
@@ -2613,7 +2613,7 @@
     "defaultMessage": "Odrazy"
   },
   "tag.category.roleplay": {
-    "defaultMessage": "Roleplay"
+    "defaultMessage": "Hraní rolí"
   },
   "tag.category.rpg": {
     "defaultMessage": "RPG"
@@ -2679,7 +2679,7 @@
     "defaultMessage": "Rozšíření pro Geyser"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "Duhovka"
   },
   "tag.loader.liteloader": {
     "defaultMessage": "LiteLoader"
@@ -2691,13 +2691,13 @@
     "defaultMessage": "NeoForge"
   },
   "tag.loader.nilloader": {
-    "defaultMessage": "NilLoader"
+    "defaultMessage": "NulLoader"
   },
   "tag.loader.optifine": {
     "defaultMessage": "OptiFine"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Papír"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2706,16 +2706,16 @@
     "defaultMessage": "Quilt"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Čep"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Houba"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Rychlost"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Vodopád"
   },
   "ui.confirm-leave-modal.header": {
     "defaultMessage": "Máte neuložené změny"
@@ -2730,7 +2730,7 @@
     "defaultMessage": "Vývojářský jar"
   },
   "version.file-type.javadoc-jar": {
-    "defaultMessage": "Javadoc jar"
+    "defaultMessage": "JAR dokumentace Javadoc"
   },
   "version.file-type.optional-resource-pack": {
     "defaultMessage": "Nepovinný resource pack"
@@ -2809,5 +2809,2138 @@
   },
   "version.supplementary-resources.type": {
     "defaultMessage": "Typ"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Zrušit"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Uznáno"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Selhalo"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Čekání"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Snímání"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Přeskočeno"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Uznáno {done} z {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Snímání {count, plural, one {Soubor #} other {Soubory #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Tato instance je propojena s „{path}&quot;. Změny ovlivní i původní soubory."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Sdílená instance"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Vymazat vyhledávání"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Zatím tu nic není"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Žádné připojení"
+  },
+  "browse.retry": {
+    "defaultMessage": "Zkuste to znovu"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Vyhledávání se nepodařilo dokončit. Zkontrolujte připojení nebo filtry a zkuste to znovu."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Vybrat vše ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Výběr {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Skrýt vybrané projekty"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Show {count, plural, one {Vybraný projekt #} other {Vybrané projekty #}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Datum zveřejnění"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Datum aktualizace"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Stažení"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "První vydání publikováno"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Sledující"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Nejnovější vydání"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Hráči"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Projekt vytvořen"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Projekt upraven"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Projekt poprvé publikován"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Relevance"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Ověřené hry"
+  },
+  "button.collapse": {
+    "defaultMessage": "Kolaps"
+  },
+  "button.confirm": {
+    "defaultMessage": "Potvrdit"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Zavřít oznámení"
+  },
+  "button.expand": {
+    "defaultMessage": "Rozšířit"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Otevřít v prohlížeči"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Přepnout na verzi"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Výběr barev"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Barvy barviv"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Černý"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Modrý"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Hnědý"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Azurová"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Šedá"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Zelený"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Světle modrá"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Světle šedá"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Vápno"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Purpurová"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Pomerančový"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Růžový"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Fialová"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Červený"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Bílý"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Žluť"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Šestiúhelníková barva"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Odstín"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Vyberte barvu"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Nedávno použité"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Sytost a jas"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Nasycení {saturation}%, jas {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Kolaps"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Rozšířit"
+  },
+  "console.action.share": {
+    "defaultMessage": "Podíl"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Zadávání příkazů zakázáno"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Odeslat příkaz"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Server neběží"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Exportovat kontext selhání"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Čistě nainstalujte aktuální ovladač grafické karty AMD a zkuste to znovu bez grafických překryvů."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Ovladač grafické karty AMD se zhroutil"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Odstraňte nebo nahraďte mody Fabric uvedené v chybě konektoru alternativami kompatibilními s Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Konektor Sinytra byl nalezen nekompatibilní s mody Fabric."
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Odeberte a znovu nainstalujte soubor uvedený v důkazech z důvěryhodného zdroje."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Ověření podpisu v JAR selhalo"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Aktualizujte nebo dočasně odstraňte mod identifikovaný záznamem zavaděče Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric identifikoval konkrétní selhání modu."
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Aktualizujte, opravte nebo dočasně odstraňte mod identifikovaný důkazy a odpovídajícím jarem."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Pád způsobil konkrétní mod"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Uvolněte místo na disku obsahujícím instanci a poté zkuste spuštění nebo instalaci zopakovat."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Na disku došlo volné místo"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Ve složce mods uchovávejte pouze jednu kompatibilní verzi každého modu."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Jsou nainstalovány duplicitní mody"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Odstraňte extrahovaný adresář ze složky mods a nainstalujte původní jar soubor."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Byl nalezen extrahovaný mod"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Před opětovným spuštěním aplikujte změny závislostí uvedené v důkazech."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric nalezl nekompatibilní mod nebo chybějící závislost."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Projděte si níže uvedené důkazy a mody odpovídající místní instanci."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Neznámá diagnóza: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Zavřete program uvedený v důkazech, včetně dalších spouštěčů, zálohovacích nástrojů nebo antivirových kontrol, a poté to zkuste znovu."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Dalším procesem je použití požadovaného souboru"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Projděte si důkazy o selhání Forge a otestujte uvedený mod bez nedávných změn."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge nahlásil herní chybu"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Opravte nebo znovu nainstalujte zavaděč Forge pro tuto instanci."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Instalace Forge není dokončena."
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Použijte verzi Java očekávanou pro toto vydání Forge nebo aktualizujte Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Tato verze Forge není kompatibilní s vybraným běhovým prostředím Java."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Řiďte se podrobnostmi o kompatibilitě v důkazech a aktualizujte, odstraňte nebo nahraďte konfliktní mody."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Nainstalované mody jsou nekompatibilní"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Nainstalujte aktuální ovladač grafické karty Intel nebo spusťte Minecraft na jiné dostupné grafické kartě."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Ovladač grafické karty Intel se zhroutil."
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Vyberte Java 11 nebo nainstalujte sestavení Mod kompatibilní s vybranou verzí Java."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Mod vyžaduje Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Nainstalujte a vyberte 64bitový běhový modul Java a poté zkuste spuštění znovu."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "32bitový běhový modul Java nemůže alokovat požadovanou paměť."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Použijte kompatibilní běhové prostředí Java nebo nainstalujte sestavení uvedeného modu pro tuto verzi Java."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Mod vyžaduje jinou verzi Java"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Vyberte hlavní verzi Java očekávanou tímto Minecraft a verzí zavaděče modů."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Běhové prostředí Java je pro tuto instanci příliš nové."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Vyberte standardní běhové prostředí HotSpot Java pro tuto verzi Minecraft."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Místo JRE byl vybrán běhový modul JDK."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Odeberte nahlášený vlastní argument JVM a poté znovu spusťte instanci."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Neplatné argumenty JVM"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Před změnou instance si projděte důkazy a související verze Minecraft, zavaděče, Java, grafiky nebo modů."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Byla detekována známá signatura havárie."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Zakažte balíček zdrojů nebo použijte verzi s nižším rozlišením."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Aktivní balíček zdrojů je pro grafickou konfiguraci příliš velký."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Spusťte znovu a nedržte kombinaci kláves pro ruční ladění a pád."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Byla spuštěna zkratka pro ladicí pád"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Odpovídající mod: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Nainstalujte požadovanou verzi závislostí nebo použijte sestavení Modu odpovídající této verzi Minecraft."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Chybí závislost modu nebo není podporována."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Nainstalujte verzi Embeddium, kterou Oculus vyžaduje pro tuto verzi Minecraft a Forge."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus vyžaduje Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Nainstalujte verzi Indium kompatibilní s nainstalovaným zavaděčem Fabric a verzí Sodium."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Mod vyžaduje indium"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Opravte instalaci zavaděče modů a ověřte, zda každý mod cílí na nainstalovaný zavaděč."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Chybí bootstrap v Mixinu"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Aktualizujte nebo odstraňte odpovídající mod a zkontrolujte, zda jsou jeho verze Minecraft a loaderu kompatibilní."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Použití modu se nepodařilo."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Zálohujte a odstraňte pojmenovaný konfigurační soubor, aby ho moderátor mohl regenerovat."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Konfigurační soubor modu se nepodařilo přečíst."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Přejmenujte nebo znovu nainstalujte soubor Mod JAR pomocí jednoduchého názvu souboru s latinskými písmeny."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Název souboru modu obsahuje nepodporované znaky."
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Odstraňte nepoužívané mody nebo rozdělte instalaci na menší kompatibilní profily."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Příliš mnoho moderátorů překročilo limit ID."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Aktualizujte uvedený mod a ověřte, zda jsou nainstalovány všechny jeho požadované závislosti."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Inicializace modu se nezdařilo."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Opravte instalaci zavaděče a ověřte, zda uvedené soubory modů odpovídají této verzi hry."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Zavaděč modů ohlásil chybu."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Opravte instalaci zavaděče a postupujte podle chybové zprávy zobrazené v důkazech."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Zavaděč modů selhal před identifikací souboru modu."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Opravte instanci tak, aby její profil verze obsahoval pouze jednu instalaci Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Profil verze obsahuje více verzí Forge."
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Zálohujte složku config, odstraňte poškozenou konfiguraci a nechte ji moderátor regenerovat."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig nemohl přečíst konfigurační soubor."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Čistě nainstalujte aktuální ovladač grafické karty NVIDIA a zkuste to znovu bez grafických překryvů."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Ovladač grafické karty NVIDIA se zhroutil"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Nainstalujte ovladač grafické karty od výrobce GPU a ujistěte se, že Minecraft používá určenou GPU."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL není aktivním grafickým ovladačem podporováno."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Vyberte běhové prostředí Java založené na platformě HotSpot, například Eclipse Temurin, nebo dodávané běhové prostředí Minecraft."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Vybraný běhový modul OpenJ9 je nekompatibilní."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Nainstalujte kompatibilní sestavení OptiFine nebo odstraňte OptiFine a konfliktní shader Mod."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine konfliktuje s nainstalovaným zavaděčem nebo modem"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Odeberte OptiFine nebo nainstalujte sestavení kompatibilní s touto verzí Minecraft a Forge."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine zabránil načítání světa"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Zvyšte alokaci paměti instance nebo odeberte mody a balíčky zdrojů, které zabírají hodně paměti."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft došla paměť"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Před opětovným pokusem aktualizujte nebo znovu nainstalujte ovladač grafické karty a deaktivujte konfliktní překryvy."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Ovladač grafické karty nemohl nastavit formát pixelů."
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Zakažte aktivní shader a balíčky zdrojů a poté je postupně znovu povolte."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Shader nebo balíček zdrojů spustil chybu grafiky."
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Odstraňte samostatný mod pro shadery, protože OptiFine již poskytuje podporu pro shadery."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod a OptiFine se instalují společně"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Zkuste to znovu a poté ověřte Java, instalaci zavaděče a výstup spouštěče, zda se v něm nevyskytla dřívější chyba."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Hra se zastavila před vytvořením užitečného protokolu."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Použijte zálohu světa nebo editor světa k odstranění bloku na souřadnicích v důkazech."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Konkrétní blok způsobil havárii"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Pro odstranění entity na souřadnicích uvedených v důkazech použijte zálohu světa nebo editor světa."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Havárii způsobil konkrétní subjekt"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Aktualizujte nebo dočasně odstraňte odpovídající mod a poté instanci znovu otestujte."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Trasování zásobníku ukazuje na nainstalovaný mod"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Aktualizujte nebo dočasně odstraňte podezřelé a lokálně odpovídající mody a poté to zkuste znovu."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Zpráva o pádu podezřívá jeden nebo více modů"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Výsledek lokální diagnózy #} other {Výsledky lokální diagnostiky #}} z {sources, plural, one {Související soubor #} other {Související soubory #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Přidáno"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Upraveno"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Odstraněno"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} přidáno, {removed} odstraněno, {modified} upravený"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Soubory modů změněné od posledního úspěšného spuštění"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Zjištěn problém s #} other {Zjištěny problémy s #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Související události aplikace Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Smazání tohoto souboru protokolu nelze vrátit zpět. Opravdu chcete pokračovat?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "To je nevratné"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Smazat soubor protokolu"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Kliknutím na tlačítko Přehrát spustíte příjem živých protokolů."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Zatím žádné protokoly"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Klikněte na tlačítko Start pro spuštění serveru!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Vítejte na vašem serveru Modrinth!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Chyba"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Informace"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Varovat"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Přejít dolů"
+  },
+  "console.log.export": {
+    "defaultMessage": "Uložit celý protokol"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Přepnout zalamování řádků"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Zabalit"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Nepodařilo se smazat soubor protokolu"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Sdílení protokolů se nezdařilo"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Protokol je příliš velký, takže bylo nahráno pouze posledních 9 MB."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Neznámá chyba."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Vyhledávání v protokolech"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Sdílení protokolů"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Aktualizovat vše"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Závislost"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Tento mod je nainstalován {count, number} krát."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Hardcorový režim"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Zatím nehrané"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Osiřelá závislost"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Vyžadováno ruční stažení"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Vrátit zpět k {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Vybraný obsah se nepodařilo smazat. Zkuste to znovu."
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Vybraný obsah a závislosti se nepodařilo smazat. Zkuste to znovu."
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Váš {context} může se zhroutit, odmítnout spustit nebo se chovat neočekávaně"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} je nainstalován jako závislost. Jeho smazání může poškodit váš {context} nebo zabránit správnému načítání závislého obsahu."
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Duplikáty"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Autor"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Jasný"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Prostředí"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Klient"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Klient a server"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Server"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Singleplayer"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Externí soubory"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Externí soubor"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Online projekt"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Zdroj instalace"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Nakladač"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Ostatní"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Dlouhým stisknutím resetujete filtry"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Otevřený zdrojový kód"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Uzavřený zdroj"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Otevřený zdrojový kód"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Vlastnictví obsahu"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Objeveno lokálně"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Spravováno balením"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Uživatel byl přidán"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Vyhledávání..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Vybrat vše"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchiv"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planeta Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Filtr"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filtr ({count, number} aktivní)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Neznámý"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Závislý obsah se nepodařilo zakázat. Zkuste to znovu a dokončete mazání."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} odpovídající · Všechny kopie: {updates} aktualizace · {disabled} postižený · {missing} chybí · {installing} probíhá"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Připnout aktuální zobrazení"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Obnovit zobrazení"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Přejít nahoru"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Název souboru AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Název souboru ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Název projektu AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Název projektu ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Odepnout aktuální zobrazení"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Zkontrolujte aktualizace pro všechny {count, number} kopie"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Zobrazit závislosti"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Možnosti zobrazení"
+  },
+  "content.selection-bar.all-already-disabled": {
+    "defaultMessage": "Veškerý vybraný obsah je již zakázán."
+  },
+  "content.selection-bar.all-already-enabled": {
+    "defaultMessage": "Veškerý vybraný obsah je již povolen"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Mazání {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Mazání {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "Mazání {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Zakázání {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Povolení {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Povolení {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "Povolení {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Aktualizace {count, number} {contentType}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Kontrola kompatibility..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Ověření se nezdařilo {loader} kompatibilita."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Před stažením bude vybrána kompatibilní verze."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Další nakladače"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Nepodařilo se ověřit kompatibilitu s OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine vyžaduje OptiFabric, ale kompatibilní verze není k dispozici."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Vybraný zavaděč modů tuto verzi hry nepodporuje."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Vyberte verzi hry pro ověření kompatibility."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Žádná kompatibilní {loader} Pro tuto verzi hry je k dispozici verze."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Herní adresář"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Adresář axolotlů"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Apríl"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Starověký"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Uvolnění"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Momentka"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Nepodařilo se načíst verze her"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Žádné verze her tento loader nepodporují."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Nepodařilo se ověřit kompatibilitu zavaděče"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Žádné takové verze nejsou k dispozici"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Tento zavaděč nepodporuje vybranou verzi hry."
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Nainstaluje se: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Přetáhněte složky spouštěče, soubory modpacků nebo složky .minecraft a importujte instanci jedním kliknutím"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Vyberte soubor k importu"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Importujte soubor modpacku nebo archiv spouštěče"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Vyberte složku pro import"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Importujte složku spouštěče nebo složku .minecraft"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Datový balíček"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Instalace datového balíčku do úložiště"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": "Minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Naskenujte složku .minecraft pro vytvoření instancí"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "Spouštěč HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Instance"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Import instancí Minecraft z jiného spouštěče"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Spouštěč"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Instalace JAR souboru modifikace do instance Minecraft"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Vytvořte novou instanci z modpacku"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Balíček zdrojů"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Instalace balíčku zdrojů do instance"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Schéma"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Import schématu Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Balíček shaderů"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Instalace shader packu do instance"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Zachraňte svět"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Importovat uloženou světovou pozici do instance"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Zrušit"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Co můžu upustit?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Ano, přidat složku"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Ne, importovat instance"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Tohle vypadá jako složka .minecraft. Chcete ji přidat přímo do spouštěče?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Přidat složku .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Importovat toto jako něco jiného"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "V jakém formátu byste to chtěli importovat?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Zrušit"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Vytvořit novou instanci..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Instalovat"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Nenalezeny žádné herní instance"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Hledat instance..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Instalovat {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Importovat instance"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Zrušit"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Zrušit výběr všeho"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Import ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Nenalezeny žádné herní instance"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Vybrat vše"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} vybraný"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Naskenováno {count} případy v {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Importovat instance z {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Zrušit"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Potvrdit"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Uživatelsky definované"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Obvykle byste jej neměli upravovat, pokud si nejste jisti, že byl detekován nesprávně."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Detekce..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Odhadovaná hodnota stahování není k dispozici. Stále můžete importovat."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Verze hry"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Cesta k verzi"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Cesta importu"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Instance"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Přepnout na {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Nejnovější"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Nakladač"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Zavaděč nebyl rozpoznán. Mody se nemusí načíst správně."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Verze nakladače"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Verze zavaděče nebyla detekována. Bude použita vlastní verze."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Chybějící"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Není k dispozici žádná cesta importu"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Další"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Nedostupné"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Odhad dovozu selhal"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Obnovit změny"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Zkusit znovu"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Vykořenit"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Runtimový kořenový server"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Vyhledat verze her"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Vyhledat verze zavaděče"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Vyberte verzi hry"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Vyberte instanci"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Vyberte verzi nakladače"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Přeskočit tuto instanci"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Odhad"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Mezipaměť"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotlova keš"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} soubory"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Znovu použít"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Místní opětovné použití"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Migrovat"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Potřebuje migraci"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Stáhnout"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Je třeba stáhnout"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Import {n} instance(e)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Nerozpoznaný"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "Pokud budete pokračovat v extrakci, bude přepsáno více než 100 souborů; zde je několik z nich."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Následující {count} Soubory již na vašem serveru existují a budou přepsány, pokud budete pokračovat v extrakci."
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Smazat více položek"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Vybrané položky budou trvale smazány. Tuto akci nelze vrátit zpět."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Mazání {count} položky"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Upravujete soubory ve sdílené instanci propojené s „{path}&quot;. Změny ovlivní původní instanci."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Sdílená instance"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Editor kódu není k dispozici"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "Přepnout nahrazení"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Soubor protokolu je příliš velký, takže bylo nahráno pouze posledních 9 MB."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Tomuto zobrazení neodpovídají žádné soubory."
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Sdílení protokolu"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Nadřazená složka"
+  },
+  "files.select-view": {
+    "defaultMessage": "Vybrat všechny soubory v tomto zobrazení"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Více kategorií CurseForge"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Animovaný náhled výsledků"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Použít obrázek"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Poměr stran"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Automatická komprese"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Tento obrázek se nepodařilo otevřít. Vyberte jiný obrázek."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} pixelů"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Přetažením obrázku změňte jeho umístění."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Oříznutý obrázek se nepodařilo vytvořit. Zkuste to znovu."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Přetažením obrázku změňte jeho polohu. Pro přiblížení posouvejte pracovní plochu nebo použijte ovládací prvek přiblížení."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Zachovat originál"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Načítání obrázku…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Zdroj je {size} MB; obvyklý limit je {limit} MB. Pokračování může spotřebovat hodně paměti."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Možnost Zachovat originál zachovává zdrojové rozlišení a snímkovou frekvenci; animace může využívat více paměti a procesoru."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Obrázek je {width} × {height} pixelů; obvyklý limit je {limit} megapixelů. Pokračování může spotřebovat hodně paměti."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Tento soubor je větší než obvyklý limit"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Náhled výsledků"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Oříznutý náhled výsledku, {width} podle {height} pixely"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Oříznout obrázek"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Tento obrázek je na oříznutí příliš velký."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Pracovní prostor oříznutí"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Přiblížení"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Přiblížení {percent}%, {width} × {height} pixely"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Blízko"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Upravit"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Barva"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} pixelů"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Obnovit oříznutí"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Smazat vybranou anotaci"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Plocha"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Živel"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Režim mazání"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Nástroje pro úpravu obrázků"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Další možnosti ukládání"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Přepsat"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Předělat"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Uložit kopii"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Uložit obrázek"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Velikost"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Šipka"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Cenzurovat"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Plodina"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Elipsa"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Guma"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Zvýraznit"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Pero"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Obdélník"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Vybrat"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Text"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Zpět"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Šířka"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Fit"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Přizpůsobit pracovnímu prostoru"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Přiblížit"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Oddálit"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} pixelů"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Další obrázek"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Předchozí obrázek"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "Změna na {gameVersion} upraví následující obsah na vašem serveru."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "Změny obsahu recenze"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "Nedoporučujeme upravovat nastavení instalace po instalaci obsahu. Pokud je chcete upravit, buďte opatrní, protože to může způsobit problémy."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "Nedoporučujeme upravovat nastavení instalace po instalaci obsahu. Pokud je chcete upravit, resetujte server."
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "Při změně verze hry můžeme buď deaktivovat nekompatibilní nainstalovaný obsah, nebo se pokusit nekompatibility vyřešit."
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "Při změně zavaděče bude veškerý nainstalovaný obsah deaktivován. Doporučujeme místo toho resetovat server."
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Nepodařilo se načíst verze zavaděče"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Tento zavaděč nepodporuje vybranou verzi hry."
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "Budete muset resetovat server, abyste mohli přepnout zavaděč."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Opětovná instalace modpacku resetuje {type} obsah do původního stavu a odstranění všech modifikací nebo obsahu, které jste přidali."
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "Znovu nainstaluje závislosti Minecraft a zkontroluje poškození. To může vyřešit problémy, pokud se hra nespustí kvůli chybám souvisejícím se spouštěčem."
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "Znovu nainstaluje zavaděč a závislosti Minecraft bez smazání obsahu. To může vyřešit problémy, pokud se váš server nespustí správně."
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Odpojení trvale odpojí toto {type} z {projectType} projekt, což vám umožní změnit zavaděč a verzi Minecraft, ale nebudete dostávat budoucí aktualizace."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "Přeinstalace resetuje veškerý nainstalovaný nebo upravený obsah na stav poskytovaný balíčkem modů a odstraní všechny mody nebo obsah, které jste přidali nad rámec původní instalace."
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Oprava přeinstalací zavaděče a závislostí Minecraft bez smazání obsahu. To může vyřešit problémy, pokud se hra nespustí kvůli chybám souvisejícím se spouštěčem."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Oprava přeinstalací závislostí zavaděče a Minecraft bez smazání obsahu. To může vyřešit problémy, pokud se váš server nespustí správně."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Načítání editoru..."
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Tato instance používá jiný zavaděč nebo verzi hry, než jakou tento projekt podporuje."
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Tato verze není označena jako kompatibilní s touto instancí. Závislosti nebudou nainstalovány automaticky."
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} není označen jako kompatibilní s touto instalací. Může se stát, že se nespustí nebo se bude chovat neočekávaně."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Načítání dalších verzí…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Najít kompatibilní verzi"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "Aktualizace může poškodit vaši instanci. Nejprve si projděte protokoly změn verzí a vytvořte si zálohu."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "Aktualizace vám může zničit svět. Nejprve si projděte protokoly změn verzí a vytvořte si zálohu."
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "Tento mod závisí na modu na straně klienta a může způsobovat problémy při spouštění serveru."
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "Toto je modifikace na straně klienta a může způsobit problémy při spuštění serveru."
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "Toto je klientský mod, který byl nainstalován jako závislost a může způsobovat problémy při spouštění serveru."
+  },
+  "label.create-failed": {
+    "defaultMessage": "Vytvoření se nezdařilo"
+  },
+  "label.server-only": {
+    "defaultMessage": "Pouze server"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Akci se nepodařilo dokončit. Zkuste to znovu."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Zde napište..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Chcete-li potvrdit, že chcete pokračovat, zadejte<confirmation-text>{confirmationText}</confirmation-text>níže:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Není definován žádný název"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Pokračovat"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Tento server vyžaduje pro hraní upravený obsah. Souhlasím s instalací potřebných souborů z Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Sdílená instance serveru"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>s vámi dnes sdílel/a tento případ."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Sdílená instance"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Nainstalujte pro přehrávání"
+  },
+  "modal.open-in-app.benefit.install": {
+    "defaultMessage": "Automaticky nainstalovat požadovaný obsah"
+  },
+  "modal.open-in-app.benefit.launch": {
+    "defaultMessage": "Spusťte hru přímo na serveru"
+  },
+  "modal.open-in-app.benefit.update": {
+    "defaultMessage": "Udržovat soubory aktualizované při změně serveru"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} vybraný"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Výskyt #} other {Výskyty #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Odkaz zkopírován do schránky"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR kód zkopírován do schránky"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Text zkopírován do schránky"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Kopírování se nezdařilo"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Zkopírovat QR kód"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Kopírovat text"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Odeslat jako e-mail"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Sdílet na Mastodonovi"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Otevřít odkaz v prohlížeči"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Otevřít v nové kartě"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Sdílet na Redditu"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Podíl"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Sdílet na X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Kopírovat do schránky"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Zkopírujte podrobnosti o chybě pro podporu"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Propustit"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Exportovat protokoly chyb"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Načítání"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "První stránka"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Přejít na stránku"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Strana"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Jeden skok pokrývá až {count, plural, one {Stránka #} other {Stránky #}} napřed."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Poslední stránka"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Načítání stránky…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Projekt vytvořen {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "První vydání publikováno {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Projekt upraven {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Projekt poprvé publikován {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Nejnovější vydání {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Schéma} other {Schémata}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Schémata"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {schématický} other {schémata}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Není k dispozici"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Neznámý"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {nedávná hra} other {nedávné hry}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {nedávná hra} other {nedávné hry}} od Modrinth za poslední 2 týdny"
+  },
+  "project.server.language.af": {
+    "defaultMessage": "afrikánština"
+  },
+  "project.server.language.am": {
+    "defaultMessage": "Amharština"
+  },
+  "project.server.language.az": {
+    "defaultMessage": "Ázerbájdžánština"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "bengálský"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "Bosenština"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "baskičtina"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "galicijština"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "Arménština"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "islandský"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "Gruzínština"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "Khmerština"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "Kannadština"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "Laoština"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "Makedonština"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "Malajálamština"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "mongolský"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "Maráthština"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "Barmština"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "Nepálština"
+  },
+  "project.server.language.pa": {
+    "defaultMessage": "pandžábština"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Herní verze"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Kanály"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Přepnout filtr pro {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Vybraným filtrům neodpovídají žádné verze."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "Zavaděč modů"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Stažení"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Prostředí"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Verze hry"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Platforma"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Publikováno"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Verze"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Vložené"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Volitelný"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Požadovaný"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Záleží na: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Hledat projekt..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Nezahrnuje: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Odebrat projekt"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Vyhledat obsah..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Zahrnuje: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Moderní"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Vyloučit datové balíčky"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Vyloučit mody"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Vyloučit pluginy"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Záleží na"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Zahrnutý obsah"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "Během nahrávání prosím nezavírejte tuto stránku."
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Vlajky funkcí"
+  },
+  "settings.language.warning": {
+    "defaultMessage": "Změna {platform} Jazyk může způsobit, že se některý obsah zobrazí v angličtině, pokud není k dispozici překlad. {platform} ještě není plně přeložen, takže část obsahu může pro určité jazyky zůstat v angličtině."
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Materiál pancíře"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Řetězová zbroj"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Měď"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Diamant"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Zlato"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Železo"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Kůže"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherit"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Želví krunýř"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Pancéřování a ozdoby"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Kus brnění"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Odstranit {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Bez pancéřových ozdob"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Boty"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Hrudní plát"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Helma"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Legíny"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Materiál lišty"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Ametyst"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Smaragd"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Křemen"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Redstone"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Pryskyřičná cihla"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Vzor oříznutí"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Okraj pancéřování šroubů"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Pobřežní pancéřová úprava"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Obložení brnění Dune"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Ochranný lem na oči"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Okraj Flow Armor"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Ořez hostitelského brnění"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Obložení pancéřového zbroje Raiser"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Okraj žebra"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Ozdoba brnění Sentry"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Ozdoba tvarovacího brnění"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Obložení tichého brnění"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Ozdoba čenichu"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Obložení věžového brnění"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Trim brnění Tide"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Okraj brnění Vex"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Ozdoba zbroje Ward"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Obložení brnění Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Ozdoba divokého brnění"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Nevybavený"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Přetažením otočíte"
+  },
+  "tag.category.adventure-mode": {
+    "defaultMessage": "Dobrodružný režim"
+  },
+  "tag.category.anarchy": {
+    "defaultMessage": "Anarchie"
+  },
+  "tag.category.atmosphere": {
+    "defaultMessage": "Atmosféra"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "Květ"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "Gens"
+  },
+  "tag.category.lifesteal": {
+    "defaultMessage": "Krádež života"
+  },
+  "tag.category.transportation": {
+    "defaultMessage": "Přeprava"
+  },
+  "tag.category.tweaks": {
+    "defaultMessage": "Vylepšení"
+  },
+  "tag.category.vanilla-like": {
+    "defaultMessage": "Vanilkový jako"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "Na bílou listinu"
+  },
+  "tag.category.world-resets": {
+    "defaultMessage": "Obnovení světa"
+  },
+  "tag.loader.babric": {
+    "defaultMessage": "Babrić"
+  },
+  "tag.loader.bta-babric": {
+    "defaultMessage": "BTA (Babrić)"
+  },
+  "tag.loader.bukkit": {
+    "defaultMessage": "Bukkit"
+  },
+  "tag.loader.bungeecord": {
+    "defaultMessage": "BungeeCord"
+  },
+  "tag.loader.canvas": {
+    "defaultMessage": "Plátno"
+  },
+  "tag.loader.folia": {
+    "defaultMessage": "Folia"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "Agent Java"
+  },
+  "tag.loader.legacy-fabric": {
+    "defaultMessage": "Legacy Fabric"
+  },
+  "tag.loader.modloader": {
+    "defaultMessage": "Zavaděč modů od Risugami"
+  },
+  "tag.loader.mrpack": {
+    "defaultMessage": "Modpack"
+  },
+  "tag.loader.ornithe": {
+    "defaultMessage": "Ornithe"
+  },
+  "tag.loader.rift": {
+    "defaultMessage": "Trhlina"
+  },
+  "tag.loader.vanilla": {
+    "defaultMessage": "Vanilkový shader"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Máte neuložené změny, které budou ztraceny, pokud tuto stránku opustíte."
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "Opustit stránku"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "Zůstaňte na stránce"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "Opustit stránku?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alternativní"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Zrušit"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Pak stiskněte klávesy, které chcete tuto zkratku použít."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Klikněte zde pro nahrávání"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Aktuální zkratka"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Klávesnice"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Myš"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Číslice"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Funkční klávesy"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Dopisy"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Tlačítka"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Navigační klávesy"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Interpunkce"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Kolo"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Již používá {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Podržte také Ctrl/Cmd, Alt nebo Shift, případně vyberte funkční či navigační klávesu."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} je rezervováno spouštěčem."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Stiskněte klávesy, které chcete použít."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Naslouchání…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "To byla jiná kombinace, takže nahrávání začalo znovu."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Modifikátory"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Tlačítko Zpět"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Tlačítko Vpřed"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Kliknutí levým tlačítkem myši"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Prostřední kliknutí"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Klikněte pravým tlačítkem myši"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Nebyl zaznamenán žádný klíč."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Obnovit výchozí nastavení"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Uložit"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Posun"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Tlačítka myši, kolečko a jejich kombinace lze zde pouze vybírat."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Nastavení zkratky"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Zkratka pro {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Vstupy, které může zkratka použít"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Není nastaveno"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Zaznamenejte místo toho kombinaci"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Vyberte vstup jiným způsobem"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Potvrzeno. Uložte pro použití této zkratky."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Potvrzeno"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Tím se ověří, zda byla kombinace zaznamenána správně."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Stiskněte znovu pro potvrzení"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Kolo dolů"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Kolo nahoru"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Přejít nahoru"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Zobrazit verzi"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Nahráno uživatelem"
   }
 }

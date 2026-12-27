@@ -1626,7 +1626,7 @@
     "defaultMessage": "Amazon Pay"
   },
   "payment-method.amex": {
-    "defaultMessage": "American Express"
+    "defaultMessage": "Американская Экспресс"
   },
   "payment-method.card_display": {
     "defaultMessage": "{card_brand} ·· {last_four}"
@@ -1644,7 +1644,7 @@
     "defaultMessage": "Diners Club"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "Обнаружить"
   },
   "payment-method.eftpos": {
     "defaultMessage": "EFTPOS"
@@ -1656,7 +1656,7 @@
     "defaultMessage": "Подарочные карты"
   },
   "payment-method.jcb": {
-    "defaultMessage": "JCB"
+    "defaultMessage": "Дж.К."
   },
   "payment-method.mastercard": {
     "defaultMessage": "Mastercard"
@@ -1674,7 +1674,7 @@
     "defaultMessage": "Неизвестный способ оплаты"
   },
   "payment-method.venmo": {
-    "defaultMessage": "Venmo"
+    "defaultMessage": "Венмо"
   },
   "payment-method.virtual-visa": {
     "defaultMessage": "Виртуальная Visa"
@@ -1683,7 +1683,7 @@
     "defaultMessage": "Виртуальные Visa"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "Виза"
   },
   "project-card.date.published.tooltip": {
     "defaultMessage": "Опубликован {date}"
@@ -1800,7 +1800,7 @@
     "defaultMessage": "Только одиночная игра"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Издание Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Платформы"
@@ -1839,7 +1839,7 @@
     "defaultMessage": "Вступить в Discord"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Купи мне кофе"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Поддержать"
@@ -2535,7 +2535,7 @@
     "defaultMessage": "Королевская битва"
   },
   "tag.category.bedwars": {
-    "defaultMessage": "Bed Wars"
+    "defaultMessage": "Войны кроватей"
   },
   "tag.category.blocks": {
     "defaultMessage": "Блоки"
@@ -2619,7 +2619,7 @@
     "defaultMessage": "Игровые механики"
   },
   "tag.category.gens": {
-    "defaultMessage": "Gens"
+    "defaultMessage": "Гены"
   },
   "tag.category.gui": {
     "defaultMessage": "Интерфейс"
@@ -2640,13 +2640,13 @@
     "defaultMessage": "Всё подряд"
   },
   "tag.category.kitpvp": {
-    "defaultMessage": "Kit PvP"
+    "defaultMessage": "Набор для PvP"
   },
   "tag.category.library": {
     "defaultMessage": "Библиотеки"
   },
   "tag.category.lifesteal": {
-    "defaultMessage": "Lifesteal"
+    "defaultMessage": "кража жизни"
   },
   "tag.category.lightweight": {
     "defaultMessage": "Легковесные"
@@ -2760,7 +2760,7 @@
     "defaultMessage": "Ролевые"
   },
   "tag.category.rpg": {
-    "defaultMessage": "RPG"
+    "defaultMessage": "ролевая игра"
   },
   "tag.category.screenshot": {
     "defaultMessage": "Суперкомпьютер"
@@ -2775,7 +2775,7 @@
     "defaultMessage": "Простые"
   },
   "tag.category.skyblock": {
-    "defaultMessage": "Skyblock"
+    "defaultMessage": "Скайблок"
   },
   "tag.category.smp": {
     "defaultMessage": "Выживание"
@@ -2826,19 +2826,19 @@
     "defaultMessage": "Генерация мира"
   },
   "tag.loader.babric": {
-    "defaultMessage": "Babric"
+    "defaultMessage": "Бабрик"
   },
   "tag.loader.bta-babric": {
-    "defaultMessage": "BTA (Babric)"
+    "defaultMessage": "БТА (Бабрик)"
   },
   "tag.loader.bukkit": {
-    "defaultMessage": "Bukkit"
+    "defaultMessage": "Буккит"
   },
   "tag.loader.bungeecord": {
-    "defaultMessage": "BungeeCord"
+    "defaultMessage": "Банджи-корд"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Холст"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Набор данных"
@@ -2847,7 +2847,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "Фолия"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2856,16 +2856,16 @@
     "defaultMessage": "Расширение Geyser"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "Ирис"
   },
   "tag.loader.java-agent": {
-    "defaultMessage": "Java Agent"
+    "defaultMessage": "Агент Java"
   },
   "tag.loader.legacy-fabric": {
     "defaultMessage": "Legacy Fabric"
   },
   "tag.loader.liteloader": {
-    "defaultMessage": "LiteLoader"
+    "defaultMessage": "ЛайтЛоадер"
   },
   "tag.loader.minecraft": {
     "defaultMessage": "Набор ресурсов"
@@ -2883,37 +2883,37 @@
     "defaultMessage": "NilLoader"
   },
   "tag.loader.optifine": {
-    "defaultMessage": "OptiFine"
+    "defaultMessage": "ОптиФайн"
   },
   "tag.loader.ornithe": {
-    "defaultMessage": "Ornithe"
+    "defaultMessage": "Орнит"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Бумага"
   },
   "tag.loader.purpur": {
-    "defaultMessage": "Purpur"
+    "defaultMessage": "пурпурный"
   },
   "tag.loader.quilt": {
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Разлом"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Кран"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Губка"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "Ванильный шейдер"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Скорость"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Водопад"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "Если уйти со страницы, несохранённые изменения будут потеряны."
@@ -3019,5 +3019,1928 @@
   },
   "version.supplementary-resources.type": {
     "defaultMessage": "Тип"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Отмена"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Признанный"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Неуспешный"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Ожидающий"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Сканирование"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Пропущено"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Признанный {done} из {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Сканирование {count, plural, one {файл #} other {файлы #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Данный случай связан с &quot;{path}Изменения также затронут исходные файлы."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Общий экземпляр"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Очистить поиск"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Здесь пока ничего нет."
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Нет соединения"
+  },
+  "browse.retry": {
+    "defaultMessage": "Попробуйте еще раз"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Поиск не удалось завершить. Проверьте подключение или фильтры и повторите попытку."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "Поиск {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Выбрать все ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Выбор {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Скрыть выбранные проекты"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Показывать {count, plural, one {# выбранный проект} other {# избранные проекты}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Дата публикации"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Дата обновления"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Загрузки"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Опубликован первый релиз"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Подписчики"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Опубликован последний релиз"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Игроки"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Проект создан"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Проект изменен"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Проект впервые опубликован."
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Релевантность"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Проверенные игры"
+  },
+  "button.collapse": {
+    "defaultMessage": "Крах"
+  },
+  "button.confirm": {
+    "defaultMessage": "Подтверждать"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Отклонить уведомление"
+  },
+  "button.expand": {
+    "defaultMessage": "Расширять"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Открыть в браузере"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Переключиться на версию"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Выбор цвета"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Красители"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Черный"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Синий"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Коричневый"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Голубой"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Серый"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Зеленый"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Светло-голубой"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Светло-серый"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Лайм"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Пурпурный"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Апельсин"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Розовый"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Фиолетовый"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Красный"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Белый"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Желтый"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "шестиугольный цвет"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Оттенок"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Выберите цвет"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Недавно использовано"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Насыщенность и яркость"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Насыщенность {saturation}%, яркость {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Крах"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Расширять"
+  },
+  "console.action.share": {
+    "defaultMessage": "Делиться"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Ввод команд отключен"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Отправить команду"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Сервер не запущен"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Экспорт контекста сбоя"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Выполните чистую установку актуального драйвера видеокарты AMD и попробуйте снова, отключив графические наложения."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Драйвер графической карты AMD завершился с ошибкой."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Удалите или замените модули Fabric, указанные в сообщении об ошибке коннектора, на совместимые с Forge альтернативы."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Обнаружен несовместимый с Fabric мод коннектор Sinytra."
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Удалите и переустановите файл, указанный в доказательствах, из надежного источника."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Проверка подписи JAR-файла не удалась."
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Обновите или временно удалите модификацию, идентифицированную по данным загрузчика Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric выявил конкретный сбой модуля."
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Обновите, исправьте или временно удалите модификацию, идентифицированную по найденным данным и соответствующему JAR-файлу."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Причиной сбоя стал конкретный мод."
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Освободите место на диске, где находится экземпляр, затем повторите попытку запуска или установки."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "На диске закончилось свободное место."
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "В папке mods следует хранить только одну совместимую версию каждого мода."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Установлены дубликаты модов."
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Удалите извлеченную директорию из папки mods и установите оригинальный jar-файл."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Был обнаружен извлеченный мод."
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Перед повторным запуском внесите изменения в зависимости, указанные в подтверждающих документах."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric обнаружил несовместимый модуль или отсутствующую зависимость."
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Ознакомьтесь с представленными ниже доказательствами и сопоставьте модификации с локального экземпляра системы."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Диагноз неизвестен: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Закройте программу, указанную в доказательствах, включая другие программы запуска, средства резервного копирования или антивирусные программы, а затем повторите попытку."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Другой процесс заключается в использовании необходимого файла."
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Проанализируйте данные об ошибке Forge и протестируйте указанный модуль без недавних изменений."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge сообщил об ошибке в игре."
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Восстановите или переустановите загрузчик Forge для данного экземпляра."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Установка Forge не завершена."
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Используйте версию Java, ожидаемую в этом выпуске Forge, или обновите Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Данная версия Forge несовместима с выбранной средой выполнения Java."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Следуйте инструкциям по совместимости, указанным в подтверждающих документах, и обновите, удалите или замените конфликтующие моды."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Установленные моды несовместимы."
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Установите актуальный драйвер графического процессора Intel или запустите Minecraft на другом доступном графическом процессоре."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Драйвер графики Intel завершился с ошибкой."
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Выберите Java 11 или установите сборку Mod, совместимую с выбранной версией Java."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Для работы модификации требуется Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Установите и выберите 64-битную среду выполнения Java, затем повторите попытку запуска."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "32-битная среда выполнения Java не может выделить запрошенную память."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Используйте совместимую среду выполнения Java или установите сборку указанного мода для этой версии Java."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Для модификации требуется другая версия Java."
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Выберите основную версию Java, ожидаемую для данной версии Minecraft и версии загрузчика модулей."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Среда выполнения Java слишком новая для данного экземпляра."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Для этой версии Minecraft выберите стандартную среду выполнения HotSpot Java."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Вместо среды выполнения JRE была выбрана среда выполнения JDK."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Удалите указанный пользовательский аргумент JVM, затем запустите экземпляр снова."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Недопустимые аргументы JVM"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Перед изменением экземпляра проверьте доказательства и соответствующие версии Minecraft, загрузчика, Java, графики или мода."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Был обнаружен известный признак аварии."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Отключите пакет ресурсов или используйте версию с более низким разрешением."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Активный пакет ресурсов слишком велик для конфигурации графики."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Запустите программу снова и избегайте удерживания комбинации клавиш для ручной отладки, которая может привести к сбою."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Был запущен ярлык для отладки при возникновении ошибки."
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Соответствующий мод: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Установите необходимую версию зависимостей или используйте сборку Mod, соответствующую этой версии Minecraft."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Отсутствует или не поддерживается зависимость от модуля."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Установите версию Embeddium, необходимую для работы Oculus с данной версией Minecraft и Forge."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Для работы Oculus требуется Embeddium."
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Установите версию Indium, совместимую с установленным загрузчиком Fabric и версией Sodium."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Для работы мода требуется индий."
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Восстановите установку загрузчика модов и убедитесь, что каждый мод нацелен на установленный загрузчик."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Отсутствует загрузчик Mixin."
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Обновите или удалите соответствующий мод и убедитесь, что его версии Minecraft и загрузчика совместимы."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Модификация Mixin не была применена."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Создайте резервную копию и удалите указанный файл конфигурации, чтобы мод мог его сгенерировать заново."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Не удалось прочитать файл конфигурации модуля."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Переименуйте или переустановите JAR-файл мода, используя простое имя файла, состоящее из латинских букв."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Имя файла мода содержит неподдерживаемые символы."
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Удалите неиспользуемые моды или разделите установку на более мелкие совместимые профили."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Слишком много модов превысили лимит идентификаторов."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Обновите указанный мод и убедитесь, что установлены все необходимые зависимости."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Мод не удалось инициализировать."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Восстановите установку загрузчика и убедитесь, что указанные файлы мода соответствуют данной версии игры."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Загрузчик модов сообщил о сбое."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Отремонтируйте установку погрузчика и следуйте инструкциям, указанным в сообщении об ошибке, приведенном в материалах дела."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Загрузчик модов не смог распознать файл мода."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Восстановите экземпляр таким образом, чтобы его профиль версии содержал только одну установку Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Профиль версий содержит несколько версий Forge."
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Создайте резервную копию папки с конфигурационными файлами, удалите поврежденные файлы конфигурации и позвольте моду сгенерировать их заново."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig не удалось прочитать файл конфигурации."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Выполните чистую установку актуального драйвера видеокарты NVIDIA и попробуйте снова, отключив графические наложения."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Драйвер графической карты NVIDIA завершился с ошибкой."
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Установите графический драйвер от производителя видеокарты и убедитесь, что Minecraft использует нужную видеокарту."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "Активный графический драйвер не поддерживает OpenGL."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Выберите среду выполнения Java на основе HotSpot, например Eclipse Temurin или входящую в комплект среду выполнения Minecraft."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Выбранная среда выполнения OpenJ9 несовместима."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Установите совместимую сборку OptiFine или удалите OptiFine и конфликтующий шейдерный мод."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine конфликтует с установленным загрузчиком или модом."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Удалите OptiFine или установите сборку, совместимую с этой версией Minecraft и Forge."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine помешал загрузке мира."
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Увеличьте объем памяти, выделяемой экземпляру игры, или удалите ресурсоемкие моды и пакеты ресурсов."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft исчерпал память"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Обновите или переустановите драйвер видеокарты и отключите конфликтующие наложения, прежде чем повторить попытку."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Драйвер видеокарты не смог задать формат пикселей."
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Отключите активные шейдеры и пакеты ресурсов, а затем включайте их по одному."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Шейдер или пакет ресурсов вызвал графическую ошибку."
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Удалите отдельный мод Shaders Mod, поскольку OptiFine уже обеспечивает поддержку шейдеров."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Моды Shaders Mod и OptiFine установлены одновременно."
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Повторите попытку, затем проверьте Java, установку загрузчика и вывод программы запуска на наличие более ранней ошибки."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Игра остановилась, не успев создать полезный журнал."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Используйте резервную копию мира или редактор миров, чтобы удалить блок по координатам, указанным в доказательствах."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Причиной сбоя стал конкретный блок."
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Используйте резервную копию мира или редактор миров, чтобы удалить объект по координатам, указанным в доказательствах."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Причиной крушения стал конкретный субъект."
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Обновите или временно удалите соответствующий мод, затем снова протестируйте экземпляр."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Трассировка стека указывает на установленный мод."
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Обновите или временно удалите подозрительные и локально соответствующие модификации, затем повторите попытку."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "В отчете о ДТП подозревается один или несколько модификаций."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Результат локальной диагностики #} other {Результаты локальной диагностики #}} от {sources, plural, one {файл, связанный с #} other {файлы, связанные с #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Добавлен"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Модифицированный"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Удаленный"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} добавлен, {removed} удаленный, {modified} модифицированный"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Файлы мода были изменены с момента последнего успешного запуска."
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Обнаружена проблема #} other {Обнаружены проблемы #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Соответствующие события приложения Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Удаление этого файла журнала необратимо. Вы уверены, что хотите продолжить?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Это необратимо."
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Удалить файл журнала"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Нажмите кнопку «Воспроизвести», чтобы начать получать данные в режиме реального времени."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Журналы пока отсутствуют."
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Нажмите кнопку «Старт», чтобы запустить сервер!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Добро пожаловать на ваш сервер Modrinth!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Ошибка"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Информация"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Предупреждать"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Прокрутите вниз"
+  },
+  "console.log.export": {
+    "defaultMessage": "Сохранить полный журнал"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Включить перенос строк"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Сворачивать"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Не удалось удалить файл журнала."
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Не удалось предоставить журналы."
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Файл журнала слишком большой, поэтому загружены были только последние 9 МБ."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Неизвестная ошибка."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Журналы поиска"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Журналы обмена"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Обновить все"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Зависимость"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Этот мод установлен. {count, number} раз."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Хардкорный режим"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Ещё не играли"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Зависимость от осиротевшего ребенка"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Требуется ручная загрузка."
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Откатить к {fileName}"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Удалить {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Выбранный контент удалить не удалось. Попробуйте еще раз."
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Некоторые выбранные проекты установлены в качестве зависимостей. Удаление этих проектов может привести к сбоям в работе вашей системы. {context} или препятствовать корректной загрузке зависимого контента."
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Выбранное содержимое и зависимости не удалось удалить. Попробуйте еще раз."
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Твой {context} может зависнуть, не завестись или вести себя непредсказуемо."
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} устанавливается как зависимость. Удаление может привести к сбоям в работе вашего приложения. {context} или препятствовать корректной загрузке зависимого контента."
+  },
+  "content.diff-modal.added-count": {
+    "defaultMessage": "{count} добавлен"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} удаленный"
+  },
+  "content.diff-modal.updated-count": {
+    "defaultMessage": "{count} обновлено"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Дубликаты"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Автор"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Прозрачный"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Среда"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Клиент"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Клиент и сервер"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Сервер"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Одиночная игра"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Внешние файлы"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Внешний файл"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Онлайн-проект"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Источник установки"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Погрузчик"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Другой"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Нажмите и удерживайте, чтобы сбросить фильтры."
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Открытый исходный код"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Закрытый исходный код"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Открытый исходный код"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Право собственности на контент"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Локально обнаруженный"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Упаковка управляемая"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Пользователь добавил"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Поиск..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Выбрать все"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Планета Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Фильтр"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Фильтр ({count, number} активный)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Неизвестный"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Не удалось отключить зависимый контент. Повторите попытку удаления."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} Соответствующие · Все экземпляры: {updates} обновления · {disabled} неполноценный · {missing} отсутствующий · {installing} в ходе выполнения"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Закрепить текущий вид"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Сбросить вид"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Прокрутить вверх"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Поиск {count, number} {contentType}..."
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Имя файла AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Имя файла ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Название проекта: AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Название проекта: ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Открепить текущий вид"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Просмотрите обновления для всех. {count, number} копии"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Просмотреть зависимости"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Варианты просмотра"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Удаление {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Удаление {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "Отключение {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Отключение {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Включение {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Включение {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "Обновление {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Обновление {count, number} {contentType}"
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} выбранный"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Проверка совместимости..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Не удалось проверить {loader} совместимость."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Перед загрузкой будет выбрана совместимая версия."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Дополнительные погрузчики"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Не удалось проверить совместимость с OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "Для работы OptiFine требуется OptiFabric, но совместимой версии нет."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Выбранный загрузчик модов не поддерживает эту версию игры."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Выберите версию игры, чтобы проверить совместимость."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Нет совместимых {loader} Для этой версии игры доступна соответствующая версия."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Каталог игр"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Каталог аксолотлей"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Первое апреля"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Древний"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Выпускать"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Снимок"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Не удалось загрузить версии игры."
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Ни одна версия игры не поддерживает этот загрузчик."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Не удалось проверить совместимость погрузчика."
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Таких версий нет в наличии."
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Этот загрузчик не поддерживает выбранную версию игры."
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Будет установлено: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Перетащите папки лаунчера, файлы модпака или папки .minecraft, чтобы импортировать экземпляр игры одним щелчком мыши."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Выберите файл для импорта"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Импортируйте файл модпака или архив лаунчера."
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Выберите папку для импорта"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Импортируйте папку запуска или папку .minecraft."
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Пакет данных"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Установите пакет данных в сохранение."
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".Шахтерское ремесло"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Просканируйте папку .minecraft, чтобы создать экземпляры Minecraft."
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "Запуск HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Пример"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Импортировать экземпляры Minecraft из другого лаунчера"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Пусковая программа"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Мод"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Установите JAR-файл модуля в экземпляр Minecraft."
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Модпак"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Создайте новый экземпляр из модпака."
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Пакет ресурсов"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Установите пакет ресурсов для экземпляра."
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Схема"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Импорт схемы Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Набор шейдеров"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Установите пакет шейдеров для экземпляра игры."
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Сохранение мира"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Импортируйте сохранение мира в игровой мир."
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Отмена"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Что я могу убрать?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Да, добавьте папку."
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Нет, импортировать экземпляры."
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Похоже, это папка .minecraft. Хотите добавить её непосредственно в лаунчер?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Добавьте папку .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Импортируйте это как что-нибудь другое."
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "В каком формате вы хотите импортировать эти данные?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Отмена"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Создать новый экземпляр..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Установить"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Игровые экземпляры не найдены"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Поиск экземпляров..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Установить {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Импорт экземпляров"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Отмена"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Снять выделение со всех элементов"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Импорт ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Игровые экземпляры не найдены"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Выбрать все"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} выбранный"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Отсканировано {count} примеры в {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Импорт экземпляров из {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Отмена"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Подтверждать"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Пользовательский"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Обычно не следует вносить в него изменения, если вы не уверены, что он был обнаружен неправильно."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Обнаружение..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Предварительная оценка объема загрузки недоступна. Импорт по-прежнему возможен."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Игровая версия"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Путь к версии"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "путь импорта"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Пример"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Переключиться на {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Последний"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Погрузчик"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Загрузчик не распознан. Моды могут загружаться некорректно."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Версия загрузчика"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Версия загрузчика не определена. Будет использована пользовательская версия."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Отсутствующий"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Путь импорта недоступен"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Следующий"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Недоступно"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Оценка импорта не удалась"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Сбросить изменения"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Повторить попытку"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Корень"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Корневая среда выполнения"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Поиск версий игры"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Версии загрузчика поиска"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Выберите версию игры"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Выберите экземпляр"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Выберите версию загрузчика"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Пропустить этот экземпляр"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Оценивать"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Кэш"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Кэш аксолотля"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} файлы"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Повторное использование"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Местное повторное использование"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Мигрировать"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Требуется миграция"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Скачать"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Требуется загрузка"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Импорт {n} экземпляр(ы)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Непризнанный"
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Следующее {count} Файлы уже существуют на вашем сервере и будут перезаписаны, если вы продолжите извлечение."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} перезаписано"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "Создавать {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "Создать {type}"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Удалить несколько элементов"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Выбранные элементы будут безвозвратно удалены. Это действие необратимо."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Удаление {count} предметы"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Вы изменяете файлы в общем экземпляре, связанном с &quot;{path}Изменения затронут исходный экземпляр."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Общий экземпляр"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Редактор кода недоступен"
+  },
+  "files.editor.find-match-count": {
+    "defaultMessage": "{current} из {total}"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Файл журнала слишком большой, поэтому были загружены только последние 9 МБ."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Файлы, соответствующие этому представлению, отсутствуют."
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} выбранный"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Журнал обмена"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Родительская папка"
+  },
+  "files.select-view": {
+    "defaultMessage": "Выделите все файлы в этом представлении"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Больше категорий CurseForge"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Анимированный предварительный просмотр результатов"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Используйте изображение"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Соотношение сторон"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Автоматическое сжатие"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Это изображение не удалось открыть. Выберите другое изображение."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Перетащите изображение, чтобы изменить его положение."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Не удалось создать обрезанное изображение. Попробуйте еще раз."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Перетащите изображение, чтобы изменить его положение. Наведите курсор на рабочую область или используйте элемент управления масштабированием для увеличения масштаба."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Сохраняйте оригинал"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Загрузка изображения…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Источник — {size} МБ; обычное ограничение составляет {limit} МБ. Продолжение может потребовать большого объема памяти."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Функция «Сохранить оригинал» сохраняет исходное разрешение и частоту кадров; анимация может потреблять больше памяти и ресурсов процессора."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Изображение {width} × {height} пикселей; обычное ограничение составляет {limit} мегапикселей. Продолжение может потребовать большого объема памяти."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Размер этого файла превышает обычный лимит."
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Предварительный просмотр результатов"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Предварительный просмотр обрезанного результата, {width} к {height} пиксели"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Обрезанное изображение"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Это изображение слишком велико, чтобы его обрезать."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Рабочее пространство для выращивания урожая"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Зум"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Зум {percent}%, {width} × {height} пиксели"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Закрывать"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Редактировать"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Цвет"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Перезагрузка урожая"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Удалить выбранную аннотацию"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Область"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Элемент"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Режим ластика"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "инструменты для редактирования изображений"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Дополнительные параметры сохранения"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Перезаписать"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Переделать"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Сохранить копию"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Сохранить изображение"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Размер"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Стрелка"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Цензор"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Обрезать"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Эллипс"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Ластик"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Выделять"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Ручка"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Прямоугольник"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Выбирать"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Текст"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Отменить"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Ширина"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Соответствовать"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Подходит для рабочего пространства"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Увеличить масштаб"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Отдалиться"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Следующее изображение"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Предыдущее изображение"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Не удалось загрузить версии загрузчика."
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Этот загрузчик не поддерживает выбранную версию игры."
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Загрузка редактора..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Загрузка дополнительных версий…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Найти совместимую версию"
+  },
+  "label.server-only": {
+    "defaultMessage": "Только для сервера"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Действие не удалось завершить. Попробуйте еще раз."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Введите здесь..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Для подтверждения продолжения введите<confirmation-text>{confirmationText}</confirmation-text>ниже:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Название не определено"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Продолжить"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Для игры на этом сервере требуется модифицированный контент. Согласитесь установить необходимые файлы с сайта Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Экземпляр общего сервера"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>Сегодня я поделился с вами этим случаем."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Общий экземпляр"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Установите, чтобы играть"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} выбранный"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {# событие} other {Встречи #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Ссылка скопирована в буфер обмена"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR-код скопирован в буфер обмена"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Текст скопирован в буфер обмена"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Копирование не удалось"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Скопировать QR-код"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Скопировать текст"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Отправить по электронной почте"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Поделиться на Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Откройте ссылку в браузере"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Открыть в новой вкладке"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Поделиться на Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Делиться"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Поделиться на X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Скопировать в буфер обмена"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Скопируйте подробности ошибки для службы поддержки."
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Увольнять"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Экспорт журналов ошибок"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Загрузка"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Первая страница"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Перейти на страницу"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Страница"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Один прыжок покрывает до {count, plural, one {страница #} other {страницы #}} предстоящий."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Последняя страница"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Загрузка страницы…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Проект создан {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Опубликован первый релиз {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Проект изменен {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Проект впервые опубликован. {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Опубликован последний релиз {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Схема} other {Схемы}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Схемы"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {схема} other {схемы}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Mod"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Н/Д"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Неизвестный"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "игровые версии"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Каналы"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Переключить фильтр для {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Ни одна версия не соответствует выбранным фильтрам."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "МодЗагрузчик"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Загрузки"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Среда"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Игровая версия"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Платформа"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Опубликовано"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Версия"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Встроенный"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Необязательный"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Необходимый"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Зависит от: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Поиск проекта..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Исключения: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Удалить проект"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Поиск контента..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Включает в себя: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Передовой"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Исключить пакеты данных"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Исключить моды"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Исключить плагины"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Зависит от"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Включенный контент"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Броневой материал"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Кольчуга"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Медь"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Бриллиант"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Золото"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Железо"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Кожа"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Незерит"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Черепаший панцирь"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Броня и отделка"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "элемент доспехов"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Удалять {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Без броневого покрытия"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Ботинки"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Нагрудник"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Шлем"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Леггинсы"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Отделочный материал"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Аметист"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Изумруд"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Лазурит"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Кварц"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Редстоун"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Кирпич из смолы"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Схема отделки"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Отделка болтовой брони"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Отделка Coast Armor"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Отделка брони «Дюна»"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Декоративная отделка глаз"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Отделка Flow Armor"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Отделка брони хоста"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Декоративная отделка подъёмной брони"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Отделка ребер жесткости"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Декоративная отделка брони часового"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Отделка брони формирователя"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Отделка брони Silence"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Отделка брони морды"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Декоративная отделка Spire Armor"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Отделка Tide Armor"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Отделка брони Vex"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Отделка брони Ward"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Декоративная отделка брони Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Отделка Wild Armor"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Необорудованный"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Перетащите для поворота"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Альт"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Отмена"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Затем нажмите клавиши, которые вы хотите использовать для этой комбинации клавиш."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Нажмите здесь для записи"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Текущая комбинация клавиш"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Клавиатура"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Мышь"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Цифры"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Функциональные клавиши"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Письма"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Кнопки"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Навигационные клавиши"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Пунктуация"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Колесо"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Уже использовано {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Удерживайте одновременно клавиши Ctrl/Cmd, Alt или Shift, или выберите функциональную клавишу или клавишу навигации."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} резервируется пусковой установкой."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Нажмите нужные клавиши."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Слушаю…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Это была другая комбинация, поэтому запись началась заново."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Модификаторы"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Кнопка «Назад»"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Кнопка «Вперед»"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Щелчок левой кнопкой мыши"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Средняя кнопка мыши"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Щелкните правой кнопкой мыши"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Ключ не был записан."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Восстановить настройки по умолчанию"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Сохранять"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Сдвиг"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Здесь можно выбирать только кнопки мыши, колесико мыши и их комбинации."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Установить ярлык"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Быстрый способ для {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Входные данные, которые может использовать сочетание клавиш"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Не задано"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Вместо этого запишите комбинацию."
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Выберите другой способ ввода."
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Подтверждено. Сохраните, чтобы использовать этот ярлык."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Подтвержденный"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Это проверяет правильность записи комбинации."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Нажмите еще раз для подтверждения."
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Колесо вниз"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Колесо вверх"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Прокрутить вверх"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Просмотреть версию"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Загружено пользователем"
   }
 }

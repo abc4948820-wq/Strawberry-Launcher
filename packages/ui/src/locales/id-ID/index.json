@@ -3,7 +3,7 @@
     "defaultMessage": "Anda tidak memiliki izin."
   },
   "badge.alpha": {
-    "defaultMessage": "Alpha"
+    "defaultMessage": "Alfa"
   },
   "badge.beta": {
     "defaultMessage": "Beta"
@@ -627,7 +627,7 @@
     "defaultMessage": "berkas"
   },
   "files.item-type.folder": {
-    "defaultMessage": "folder"
+    "defaultMessage": "map"
   },
   "files.item-type.folders": {
     "defaultMessage": "folder"
@@ -1176,7 +1176,7 @@
     "defaultMessage": "{card_brand} dengan digit terakhir {last_four}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "Aplikasi Tunai"
   },
   "payment-method.charity": {
     "defaultMessage": "Donasi"
@@ -1185,10 +1185,10 @@
     "defaultMessage": "Donasi"
   },
   "payment-method.diners": {
-    "defaultMessage": "Diners Club"
+    "defaultMessage": "Klub Makan Malam"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "Menemukan"
   },
   "payment-method.eftpos": {
     "defaultMessage": "EFTPOS"
@@ -1341,7 +1341,7 @@
     "defaultMessage": "Bermain sendiri saja"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Edisi Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Platform"
@@ -1374,7 +1374,7 @@
     "defaultMessage": "Gabung ke server Discord"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Belikan saya kopi."
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Donasi"
@@ -1449,7 +1449,7 @@
     "defaultMessage": "Bulgaria"
   },
   "project.server.language.bn": {
-    "defaultMessage": "Bengali"
+    "defaultMessage": "Benggala"
   },
   "project.server.language.bs": {
     "defaultMessage": "Bosnia"
@@ -1536,7 +1536,7 @@
     "defaultMessage": "Khmer"
   },
   "project.server.language.kn": {
-    "defaultMessage": "Kannada"
+    "defaultMessage": "Bahasa Kannada"
   },
   "project.server.language.ko": {
     "defaultMessage": "Korea"
@@ -1554,7 +1554,7 @@
     "defaultMessage": "Masedonia"
   },
   "project.server.language.ml": {
-    "defaultMessage": "Malayalam"
+    "defaultMessage": "Bahasa Malayalam"
   },
   "project.server.language.mn": {
     "defaultMessage": "Mongol"
@@ -1569,7 +1569,7 @@
     "defaultMessage": "Burma"
   },
   "project.server.language.ne": {
-    "defaultMessage": "Nepali"
+    "defaultMessage": "orang Nepal"
   },
   "project.server.language.nl": {
     "defaultMessage": "Belanda"
@@ -1578,7 +1578,7 @@
     "defaultMessage": "Norwegia"
   },
   "project.server.language.pa": {
-    "defaultMessage": "Punjabi"
+    "defaultMessage": "Bahasa Punjabi"
   },
   "project.server.language.pl": {
     "defaultMessage": "Polandia"
@@ -1593,7 +1593,7 @@
     "defaultMessage": "Rusia"
   },
   "project.server.language.si": {
-    "defaultMessage": "Sinhala"
+    "defaultMessage": "Bahasa Sinhala"
   },
   "project.server.language.sk": {
     "defaultMessage": "Slowakia"
@@ -1611,19 +1611,19 @@
     "defaultMessage": "Swedia"
   },
   "project.server.language.sw": {
-    "defaultMessage": "Swahili"
+    "defaultMessage": "Bahasa Swahili"
   },
   "project.server.language.ta": {
     "defaultMessage": "Tamil"
   },
   "project.server.language.te": {
-    "defaultMessage": "Telugu"
+    "defaultMessage": "Bahasa Telugu"
   },
   "project.server.language.th": {
     "defaultMessage": "Thai"
   },
   "project.server.language.tl": {
-    "defaultMessage": "Filipino"
+    "defaultMessage": "Orang Filipina"
   },
   "project.server.language.tr": {
     "defaultMessage": "Turki"
@@ -1632,10 +1632,10 @@
     "defaultMessage": "Ukraina"
   },
   "project.server.language.ur": {
-    "defaultMessage": "Urdu"
+    "defaultMessage": "Bahasa Urdu"
   },
   "project.server.language.uz": {
-    "defaultMessage": "Uzbek"
+    "defaultMessage": "Uzbekistan"
   },
   "project.server.language.vi": {
     "defaultMessage": "Vietnam"
@@ -1650,7 +1650,7 @@
     "defaultMessage": "Zulu"
   },
   "project.server.ping.ms": {
-    "defaultMessage": "{ping, number} ms"
+    "defaultMessage": "{ping, number} MS"
   },
   "project.server.region.asia": {
     "defaultMessage": "Asia"
@@ -1848,7 +1848,7 @@
     "defaultMessage": "Kritis"
   },
   "servers.notice.level.info.name": {
-    "defaultMessage": "Info"
+    "defaultMessage": "Informasi"
   },
   "servers.notice.level.survey.name": {
     "defaultMessage": "Angket"
@@ -2274,10 +2274,10 @@
     "defaultMessage": "Bukkit"
   },
   "tag.loader.bungeecord": {
-    "defaultMessage": "BungeeCord"
+    "defaultMessage": "Tali Bungee"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Kanvas"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Paket Data"
@@ -2286,7 +2286,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "Daun"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2301,7 +2301,7 @@
     "defaultMessage": "Agen Java"
   },
   "tag.loader.legacy-fabric": {
-    "defaultMessage": "Legacy Fabric"
+    "defaultMessage": "Warisan Fabric"
   },
   "tag.loader.liteloader": {
     "defaultMessage": "LiteLoader"
@@ -2310,7 +2310,7 @@
     "defaultMessage": "Paket Sumber"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "ModLoader Risugami"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Paket Mod"
@@ -2328,7 +2328,7 @@
     "defaultMessage": "Ornithe"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Kertas"
   },
   "tag.loader.purpur": {
     "defaultMessage": "Purpur"
@@ -2337,21 +2337,2610 @@
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Keretakan"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Keran"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Sepon"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "Efek Gambar Vanila"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Kecepatan"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Air terjun"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Membatalkan"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Dikenali"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Gagal"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Menunggu"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Pemindaian"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Dilewati"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Dikenali {done} dari {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Pemindaian {count, plural, one {berkas #} other {Berkas #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Kasus ini terkait dengan &quot;{path}&quot;. Perubahan ini juga akan memengaruhi file asli.&quot;"
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Instansi bersama"
+  },
+  "badge.release": {
+    "defaultMessage": "Melepaskan"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Hapus pencarian"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Belum ada apa-apa di sini"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Tidak ada koneksi"
+  },
+  "browse.retry": {
+    "defaultMessage": "Coba lagi"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Pencarian tidak dapat diselesaikan. Periksa koneksi atau filter Anda dan coba lagi."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Pilih semua ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Memilih {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Sembunyikan proyek yang dipilih"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Menunjukkan {count, plural, one {Proyek terpilih #} other {Proyek terpilih #}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Tanggal publikasi"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Tanggal diperbarui"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Unduhan"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Rilis pertama diterbitkan"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Pengikut"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Rilis terbaru telah diterbitkan."
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Pemain"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Proyek dibuat"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Proyek dimodifikasi"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Proyek pertama kali dipublikasikan"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Relevansi"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Tayangan terverifikasi"
+  },
+  "button.collapse": {
+    "defaultMessage": "Runtuh"
+  },
+  "button.confirm": {
+    "defaultMessage": "Mengonfirmasi"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Abaikan pemberitahuan"
+  },
+  "button.expand": {
+    "defaultMessage": "Memperluas"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Buka di browser"
+  },
+  "button.remove": {
+    "defaultMessage": "Menghapus"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Beralih ke versi"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Pemilih warna"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Warna pewarna"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Hitam"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Biru"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Cokelat"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Biru muda"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Abu-abu"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Hijau"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Biru muda"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Abu-abu muda"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Kapur"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Magenta"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Oranye"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Berwarna merah muda"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Ungu"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Merah"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Putih"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Kuning"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Warna heksadesimal"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Warna"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Pilih warna"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Baru-baru ini digunakan"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Kejenuhan dan kecerahan"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Kejenuhan {saturation}%, kecerahan {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Runtuh"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Memperluas"
+  },
+  "console.action.share": {
+    "defaultMessage": "Membagikan"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Input perintah dinonaktifkan"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Kirim perintah"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Server tidak berjalan"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Ekspor konteks kerusakan"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Lakukan instalasi bersih driver grafis AMD terbaru dan coba lagi tanpa overlay grafis."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Driver grafis AMD mengalami kerusakan."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Hapus atau ganti Mod Fabric yang disebutkan dalam kesalahan Konektor dengan alternatif yang kompatibel dengan Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Konektor Sinytra menemukan Mod Fabric yang tidak kompatibel"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Hapus dan instal ulang file yang disebutkan dalam bukti dari sumber tepercaya."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Sebuah toples gagal dalam verifikasi tanda tangan."
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Perbarui atau hapus sementara Mod yang diidentifikasi oleh bukti loader Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric mengidentifikasi kegagalan Mod tertentu."
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Perbarui, perbaiki, atau hapus sementara Mod yang diidentifikasi berdasarkan bukti dan file jar yang cocok."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Mod tertentu menyebabkan crash."
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Kosongkan ruang pada drive yang berisi instance tersebut, lalu coba lagi peluncuran atau instalasi."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Ruang kosong pada disk telah habis."
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Simpan hanya satu versi yang kompatibel dari setiap Mod di folder mods."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Modifikasi duplikat terpasang."
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Hapus direktori yang diekstrak dari folder mods dan instal file jar asli."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Sebuah Mod yang telah diekstrak ditemukan."
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Terapkan perubahan dependensi yang tercantum dalam bukti sebelum meluncurkan kembali."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric menemukan Mod yang tidak kompatibel atau ketergantungan yang hilang"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Tinjau bukti di bawah ini dan Modifikasi yang cocok dari instance lokal."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Diagnosis tidak diketahui: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Tutup program yang disebutkan dalam bukti, termasuk peluncur lain, alat pencadangan, atau pemindaian antivirus, lalu coba lagi."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Proses lainnya adalah menggunakan file yang dibutuhkan."
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Tinjau bukti kegagalan Forge dan uji Mod yang disebutkan tanpa perubahan terbaru."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge melaporkan kesalahan permainan."
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Perbaiki atau instal ulang loader Forge untuk instance ini."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Instalasi Forge belum selesai"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Gunakan versi Java yang diharapkan oleh rilis Forge ini atau perbarui Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Versi Forge ini tidak kompatibel dengan runtime Java yang dipilih."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Ikuti detail kompatibilitas dalam bukti dan perbarui, hapus, atau ganti Mod yang bertentangan."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Mod yang terpasang tidak kompatibel."
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Instal driver grafis Intel terbaru atau jalankan Minecraft pada GPU lain yang tersedia."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Driver grafis Intel mengalami kerusakan."
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Pilih Java 11 atau instal Mod build yang kompatibel dengan versi Java yang dipilih."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Mod ini membutuhkan Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Instal dan pilih runtime Java 64-bit, lalu coba luncurkan kembali."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "Runtime Java 32-bit tidak dapat mengalokasikan memori yang diminta."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Gunakan runtime Java yang kompatibel atau instal build dari mod yang dilaporkan untuk versi Java ini."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Modifikasi ini membutuhkan versi Java yang berbeda."
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Pilih versi utama Java yang diharapkan oleh versi Minecraft dan mod-loader ini."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Runtime Java terlalu baru untuk instance ini."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Pilih runtime HotSpot Java standar untuk versi Minecraft ini."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Runtime JDK dipilih sebagai pengganti JRE."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Hapus argumen JVM kustom yang dilaporkan, lalu jalankan kembali instance tersebut."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Argumen JVM tidak valid"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Tinjau bukti dan versi Minecraft, loader, Java, grafis, atau Mod yang terkait sebelum mengubah instance."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Pola tabrakan yang sudah dikenal terdeteksi."
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Nonaktifkan paket sumber daya atau gunakan versi resolusi yang lebih rendah."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Paket sumber daya aktif terlalu besar untuk konfigurasi grafis."
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Luncurkan kembali dan hindari menekan kombinasi tombol debug-crash manual."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Pintasan debug crash telah diaktifkan."
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Mod yang cocok: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Instal versi dependensi yang dibutuhkan atau gunakan build Mod yang sesuai dengan versi Minecraft ini."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Ketergantungan Mod hilang atau tidak didukung."
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Instal versi Embeddium yang dibutuhkan oleh Oculus untuk versi Minecraft dan Forge ini."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus membutuhkan Embeddium."
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Instal versi Indium yang kompatibel dengan Loader Fabric dan versi Sodium yang terpasang."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Mod ini membutuhkan Indium."
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Perbaiki instalasi mod loader dan verifikasi bahwa setiap mod menargetkan loader yang terpasang."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin bootstrap hilang"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Perbarui atau hapus Mod yang sesuai dan periksa apakah versi Minecraft dan loader-nya kompatibel."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Mod Mixin gagal diterapkan"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Cadangkan dan hapus file konfigurasi yang disebutkan agar Mod dapat membuatnya ulang."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "File konfigurasi Mod tidak dapat dibaca."
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Ganti nama atau instal ulang file JAR Mod menggunakan nama file huruf Latin sederhana."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Nama file Mod mengandung karakter yang tidak didukung."
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Hapus mod yang tidak digunakan atau bagi instalasi menjadi profil yang lebih kecil dan kompatibel."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Terlalu banyak Mod yang melebihi batas ID."
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Perbarui Mod yang dimaksud dan pastikan semua dependensi yang dibutuhkan telah terinstal."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Mod gagal diinisialisasi."
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Perbaiki instalasi loader dan verifikasi bahwa file Mod yang terdaftar sesuai dengan versi game ini."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Pengunggah Mod melaporkan kegagalan."
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Perbaiki instalasi loader dan ikuti pesan kesalahan yang ditampilkan pada bukti."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Pengunggah Mod gagal sebelum mengidentifikasi file Mod."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Perbaiki instance tersebut sehingga profil versinya hanya berisi satu instalasi Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Profil versi tersebut berisi beberapa versi Forge."
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Cadangkan folder konfigurasi, hapus konfigurasi yang rusak, dan biarkan Mod membuatnya ulang."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig tidak dapat membaca file konfigurasi."
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Lakukan instalasi bersih driver grafis NVIDIA terbaru dan coba lagi tanpa overlay grafis."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Driver grafis NVIDIA mengalami kerusakan."
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Instal driver grafis dari produsen GPU dan pastikan Minecraft menggunakan GPU yang dimaksudkan."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL tidak didukung oleh driver grafis aktif."
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Pilih runtime Java berbasis HotSpot seperti Eclipse Temurin atau runtime Minecraft yang disertakan."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Runtime OpenJ9 yang dipilih tidak kompatibel."
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Instal versi OptiFine yang kompatibel atau hapus OptiFine dan mod shader yang bertentangan."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine bertentangan dengan loader atau Mod yang terpasang."
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Hapus OptiFine atau instal versi yang kompatibel dengan versi Minecraft dan Forge ini."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine mencegah dunia dimuat."
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Tingkatkan alokasi memori instance atau hapus mod dan paket sumber daya yang memakan banyak memori."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft kehabisan memori"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Perbarui atau instal ulang driver grafis dan nonaktifkan overlay yang bertentangan sebelum mencoba lagi."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Driver grafis tidak dapat mengatur format piksel."
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Nonaktifkan shader dan resource pack yang aktif, lalu aktifkan kembali satu per satu."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Shader atau resource pack memicu kesalahan grafis."
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Hapus Mod Shader terpisah karena OptiFine sudah menyediakan dukungan shader."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod dan OptiFine diinstal bersamaan."
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Coba lagi sekali, lalu verifikasi Java, instalasi loader, dan output launcher untuk kesalahan sebelumnya."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Permainan terhenti sebelum menghasilkan catatan yang bermanfaat."
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Gunakan cadangan dunia atau editor dunia untuk menghapus blok pada koordinat yang ada di bukti."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Blok tertentu menyebabkan kerusakan tersebut."
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Gunakan cadangan dunia atau editor dunia untuk menghapus entitas pada koordinat yang ada dalam bukti."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Suatu entitas spesifik menyebabkan kecelakaan tersebut."
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Perbarui atau hapus sementara Mod yang cocok, lalu uji kembali instance tersebut."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Jejak tumpukan (stack trace) mengarah ke Mod yang terpasang."
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Perbarui atau hapus sementara Mod yang dicurigai dan cocok secara lokal, lalu coba lagi."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Laporan kerusakan mencurigai satu atau lebih Modifikasi."
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Hasil diagnosis lokal #} other {Hasil diagnosis lokal #}} dari {sources, plural, one {berkas terkait #} other {berkas terkait #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Ditambahkan"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Dimodifikasi"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "DIHAPUS"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} menambahkan, {removed} DIHAPUS, {modified} dimodifikasi"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "File mod telah berubah sejak peluncuran sukses terakhir."
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Masalah # terdeteksi} other {Masalah # terdeteksi}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Peristiwa aplikasi Windows terkait"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Penghapusan berkas log ini tidak dapat dibatalkan. Apakah Anda yakin ingin melanjutkan?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Ini tidak dapat diubah."
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Hapus file log"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Klik tombol Putar untuk mulai menerima log langsung."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Belum ada log"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Klik tombol mulai untuk menjalankan server!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Selamat datang di server Modrinth Anda!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Kesalahan"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Informasi"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Memperingatkan"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Gulir ke bawah"
+  },
+  "console.log.export": {
+    "defaultMessage": "Simpan log lengkap"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Alihkan pembungkus baris"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Membungkus"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Gagal menghapus file log"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Gagal berbagi log"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Ukuran file log terlalu besar, jadi hanya 9 MB terakhir yang diunggah."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Kesalahan tidak dikenal."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Log pencarian"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Bagikan Log"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Perbarui semuanya"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Ketergantungan"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Mod ini sudah terpasang. {count, number} kali."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Mode hardcore"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Belum dimainkan"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Ketergantungan yatim piatu"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Unduhan manual diperlukan."
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Kembali ke {fileName}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Konten yang dipilih tidak dapat dihapus. Coba lagi."
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Konten ini dibutuhkan oleh konten lain."
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Terpengaruh {count, plural, one {proyek} other {proyek}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Beberapa proyek terpilih diinstal sebagai dependensi. Menghapusnya dapat menyebabkan masalah pada aplikasi Anda. {context} atau menghentikan konten yang bergantung agar tidak dimuat dengan benar."
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Konten dan dependensi yang dipilih tidak dapat dihapus. Coba lagi."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Menghapus {count, number} {itemType} Bagaimanapun"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Nonaktifkan tanggungan setelah menghapus"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Konten yang bergantung mungkin gagal dimuat atau menonaktifkan dirinya sendiri."
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Milikmu {context} mungkin mogok, menolak untuk menyala, atau berperilaku tidak terduga."
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Peringatan ketergantungan"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} diinstal sebagai dependensi. Menghapusnya dapat menyebabkan masalah pada aplikasi Anda. {context} atau menghentikan konten yang bergantung agar tidak dimuat dengan benar."
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Duplikat"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Pengarang"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Jernih"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Lingkungan"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Klien"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Klien &amp; server"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Server"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Pemain tunggal"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "File eksternal"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "File eksternal"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Proyek daring"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Sumber instalasi"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Pemuat"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Lainnya"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Tekan lama untuk mengatur ulang filter"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Sumber terbuka"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Sumber tertutup"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Sumber terbuka"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Kepemilikan konten"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Ditemukan secara lokal"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Paket dikelola"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Pengguna menambahkan"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Mencari..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Pilih semua"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "Arsip MC"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planet Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Menyaring"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Filter ({count, number} aktif)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Tidak dikenal"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Konten yang bergantung tidak dapat dinonaktifkan. Coba lagi untuk menyelesaikan penghapusan."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} pencocokan · Semua salinan: {updates} Pembaruan · {disabled} dengan disabilitas · {missing} hilang · {installing} sedang berlangsung"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Sematkan tampilan saat ini"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Atur ulang tampilan"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Gulir ke atas"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Nama berkas AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Nama berkas ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Nama proyek AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Nama proyek ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Lepaskan pin tampilan saat ini"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Tinjau pembaruan untuk semuanya {count, number} salinan"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Lihat dependensi"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Lihat opsi"
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Menghapus {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Menonaktifkan {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Memungkinkan {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Memperbarui {count, number} {contentType}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Memeriksa kompatibilitas..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Gagal memverifikasi {loader} kesesuaian."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Versi yang kompatibel akan dipilih sebelum pengunduhan."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Pemuat tambahan"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Gagal memverifikasi kompatibilitas OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine membutuhkan OptiFabric, tetapi belum ada versi yang kompatibel yang tersedia."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Aplikasi pemuat mod yang dipilih tidak mendukung versi game ini."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Pilih versi game untuk memeriksa kompatibilitas."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Tidak kompatibel {loader} Versi ini tersedia untuk versi game ini."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "Nomor bangunan"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "Pilih nomor build"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "Cari nomor build..."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Direktori game"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Direktori Axolotl"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "April Mop"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Kuno"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Melepaskan"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Foto"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Gagal memuat versi game"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Tidak ada versi game yang mendukung loader ini."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Gagal memverifikasi kompatibilitas loader."
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Tidak ada versi seperti itu yang tersedia."
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Loader ini tidak mendukung versi game yang dipilih."
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Akan dipasang: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Seret dan lepas folder peluncur, file modpack, atau folder .minecraft untuk mengimpor instance dalam satu klik."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Pilih file yang akan diimpor"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Impor file modpack atau arsip peluncur."
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Pilih folder yang akan diimpor"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Impor folder peluncur atau folder .minecraft"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "Sebuah instance adalah konfigurasi Minecraft dengan loader, versi, dan mod tertentu."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Mulailah dari awal dengan memilih loader dan versi game."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "Pengaturan khusus"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "Impor instance dari Prism, CurseForge, atau yang serupa."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "Impor contoh"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Telusuri modpack di Modrinth atau impor modpack dari sebuah file."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "Instal modpack"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Pilih jenis instance"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Pilih jenis dunia"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Pilih paket mod"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "Buat instance"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "Ciptakan dunia"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Impor contoh"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Paket Data"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Instal paket data ke dalam file penyimpanan."
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Pindai folder .minecraft untuk membuat instance."
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "Peluncur HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Contoh"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Impor instance Minecraft dari peluncur lain."
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Peluncur"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Mod"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Instal JAR mod ke instance Minecraft."
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Buat instance baru dari modpack."
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Paket Sumber Daya"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Instal paket sumber daya ke sebuah instance."
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Skema"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Impor skema Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Paket Shader"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Instal paket shader ke sebuah instance."
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Selamatkan Dunia"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Impor data simpanan dunia ke dalam sebuah instance."
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Membatalkan"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Apa yang bisa saya jatuhkan?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Ya, tambahkan folder"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Tidak, impor instance"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Ini sepertinya folder .minecraft. Apakah Anda ingin menambahkannya langsung ke peluncur?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Tambahkan folder .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Impor ini sebagai sesuatu yang lain"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Anda ingin mengimpor ini sebagai apa?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Membatalkan"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Buat instance baru..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Memasang"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Tidak ditemukan instance game."
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Cari contoh..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Memasang {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Impor instance"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Membatalkan"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Batalkan Pilihan Semua"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Impor ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Tidak ditemukan instance game."
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Pilih Semua"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} terpilih"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Dipindai {count} contoh dalam {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Impor instance dari {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Membatalkan"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Mengonfirmasi"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Didefinisikan oleh pengguna"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Biasanya Anda tidak perlu menyesuaikannya, kecuali Anda yakin itu terdeteksi secara tidak benar."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Mendeteksi..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Estimasi waktu unduhan tidak tersedia. Anda masih dapat mengimpor."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Versi game"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Jalur versi"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Jalur impor"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Contoh"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Beralih ke {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Terbaru"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Pemuat"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Loader tidak dikenali. Mod mungkin tidak dimuat dengan benar."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Versi pemuat"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Versi loader tidak terdeteksi. Versi kustom akan digunakan."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Hilang"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Tidak ada jalur impor yang tersedia."
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Berikutnya"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Tidak tersedia"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Estimasi impor gagal"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Atur ulang perubahan"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Mencoba kembali"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Akar"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Akar runtime"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Cari versi game"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Cari versi pemuat"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Pilih versi game"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Pilih contoh"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Pilih versi loader"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Lewati contoh ini"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Memperkirakan"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Cache"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Tempat persembunyian axolotl"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} berkas"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Gunakan kembali"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Penggunaan kembali lokal"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Bermigrasi"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Membutuhkan migrasi"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Unduh"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Perlu diunduh"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Pengimporan {n} contoh(contoh)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Tidak dikenali"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "Buat {type}"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Hapus beberapa item"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Item yang dipilih akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Menghapus {count} barang-barang"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Anda sedang memodifikasi file di instance bersama yang terhubung ke &quot;{path}&quot;. Perubahan akan memengaruhi instance aslinya.&quot;"
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Instansi bersama"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "Berkas ini akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Folder ini dan seluruh isinya akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Editor kode tidak tersedia"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Ukuran file log terlalu besar, jadi hanya 9 MB terakhir yang diunggah."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "Folder ini kosong"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "Folder tersebut mungkin tidak ada."
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "Tidak dapat memuat file"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "Ekstraksi dimulai"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Tidak ada berkas yang cocok dengan tampilan ini"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} terpilih"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "Anda memiliki perubahan yang belum disimpan."
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "Lokasi saat ini"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "Jalur tujuan"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "misalnya /folder-saya"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "Bergerak {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "Kembali ke halaman utama"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "Navigasi remah roti"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "Buat yang baru..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "Navigasi berkas"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "Cari di dalam file"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Bagikan log"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {Barang #} other {Barang #}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Folder induk"
+  },
+  "files.select-view": {
+    "defaultMessage": "Pilih semua file dalam tampilan ini"
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {byte #} other {byte #}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} KiB"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} MiB"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} GiB"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} TiB"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Kategori CurseForge lainnya"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Pratinjau hasil animasi"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Gunakan gambar"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Rasio aspek"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Kompres otomatis"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Gambar ini tidak dapat dibuka. Pilih gambar lain."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Seret gambar untuk mengubah posisinya."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Gambar yang dipotong tidak dapat dibuat. Coba lagi."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Seret gambar untuk memposisikannya kembali. Gulirkan kursor di atas area kerja atau gunakan kontrol zoom untuk memperbesar."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Pertahankan keasliannya"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Sedang memuat gambar…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Sumbernya adalah {size} MB; batas biasanya adalah {limit} MB. Melanjutkan proses ini mungkin akan menggunakan banyak memori."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Opsi &quot;Keep original&quot; mempertahankan resolusi dan kecepatan bingkai sumber; animasi mungkin menggunakan lebih banyak memori dan CPU."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Gambar tersebut adalah {width} × {height} piksel; batas biasanya adalah {limit} megapiksel. Melanjutkan proses ini mungkin akan menggunakan banyak memori."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Ukuran file ini melebihi batas normal."
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Pratinjau hasil"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Pratinjau hasil yang dipangkas, {width} oleh {height} piksel"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Pangkas gambar"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Gambar ini terlalu besar untuk dipotong."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Ruang kerja tanaman"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoom"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoom {percent}%, {width} × {height} piksel"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Menutup"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Edit"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Warna"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Atur ulang tanaman"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Hapus anotasi yang dipilih"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Daerah"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Elemen"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Mode penghapus"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Alat pengeditan gambar"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Opsi penyimpanan lainnya"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Timpa"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Mengulangi"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Simpan salinan"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Simpan gambar"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Ukuran"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Anak panah"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Sensor"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Tanaman"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Elips"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Penghapus"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Menyorot"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Pena"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Persegi panjang"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Memilih"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Teks"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Membuka"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Lebar"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Bugar"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Sesuai dengan ruang kerja"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Perbesar"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Perbesar tampilan"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Gambar berikutnya"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Gambar sebelumnya"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "Cari versi..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "Pilih versi"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "Pilih versi game"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "Memilih {loader} versi"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "Pilih platform"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "Mengonfirmasi"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "Berubah menjadi {gameVersion} akan memodifikasi konten berikut di server Anda."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "Tinjau perubahan konten"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "Edit instalasi"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "Kami tidak menyarankan untuk mengedit pengaturan instalasi Anda setelah menginstal konten. Jika Anda ingin mengeditnya, berhati-hatilah karena dapat menyebabkan masalah."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "Kami tidak menyarankan untuk mengedit pengaturan instalasi Anda setelah menginstal konten. Jika Anda ingin mengeditnya, reset server Anda."
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "Perbaikan otomatis"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "Pemuat perubahan"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "Nonaktifkan konflik"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "Saat mengubah versi game, kita dapat menonaktifkan konten terinstal yang tidak kompatibel atau mencoba menyelesaikan ketidakkompatibelan tersebut."
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "Peringatan ketidakcocokan"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "Konten yang terpasang tidak kompatibel."
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "Saat mengganti loader, semua konten yang terpasang akan dinonaktifkan. Kami menyarankan untuk mereset server Anda sebagai gantinya."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "Mengganti loader bersifat merusak."
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Terhubung {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "paket modifikasi"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "proyek server"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} versi"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Gagal memuat versi loader"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Loader ini tidak mendukung versi game yang dipilih."
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "Anda perlu mereset server Anda untuk mengganti loader."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Menginstal ulang modpack akan mengatur ulang {type} Kembalikan konten ke keadaan semula, dengan menghapus semua modifikasi atau konten yang telah Anda tambahkan."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "Instal ulang modpack"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "Menginstal ulang modpack"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "Dihapus (tidak kompatibel)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "Menginstal ulang dependensi Minecraft dan memeriksa kerusakan. Ini dapat menyelesaikan masalah jika game Anda tidak diluncurkan karena kesalahan terkait peluncur."
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "Perbaikan contoh"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "Menginstal ulang loader dan dependensi Minecraft tanpa menghapus konten Anda. Ini dapat menyelesaikan masalah jika server Anda tidak memulai dengan benar."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "Perbaikan server"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "Penghematan..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "Cari versi game..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "contoh"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "contoh"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "server"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "server"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "Putuskan tautan"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Melepaskan tautan akan memutuskan koneksi ini secara permanen. {type} dari {projectType} proyek ini memungkinkan Anda untuk mengubah loader dan versi Minecraft, tetapi Anda tidak akan menerima pembaruan di masa mendatang."
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "Memverifikasi..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "Menginstal ulang akan mengatur ulang semua konten yang terpasang atau dimodifikasi ke apa yang disediakan oleh modpack, menghapus semua mod atau konten yang telah Anda tambahkan di atas instalasi asli."
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "Peringatan instalasi ulang"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "Instal ulang modpack"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "Instal ulang modpack"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Memperbaiki akan menginstal ulang loader dan dependensi Minecraft tanpa menghapus konten Anda. Ini dapat menyelesaikan masalah jika game Anda tidak diluncurkan karena kesalahan yang terkait dengan peluncur."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Memperbaiki akan menginstal ulang loader dan dependensi Minecraft tanpa menghapus konten Anda. Ini dapat menyelesaikan masalah jika server Anda tidak memulai dengan benar."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "Memperbaiki {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "contoh"
+  },
+  "instance.confirm-repair.repair-button": {
+    "defaultMessage": "Memperbaiki"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "server"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Sedang memuat editor..."
+  },
+  "instances.content-install.compatible-count": {
+    "defaultMessage": "{count} kompatibel {count, plural, one {contoh} other {contoh}}"
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "Instansi yang sudah ada"
+  },
+  "instances.content-install.game-version-placeholder": {
+    "defaultMessage": "Pilih versi game"
+  },
+  "instances.content-install.header": {
+    "defaultMessage": "Instal proyek"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Instans ini menggunakan loader atau versi game yang berbeda dari yang didukung oleh proyek ini."
+  },
+  "instances.content-install.install-button": {
+    "defaultMessage": "Memasang"
+  },
+  "instances.content-install.installed-badge": {
+    "defaultMessage": "Terpasang"
+  },
+  "instances.content-install.instance-type": {
+    "defaultMessage": "Tipe instans"
+  },
+  "instances.content-install.loader-label": {
+    "defaultMessage": "Pemuat"
+  },
+  "instances.content-install.name-label": {
+    "defaultMessage": "Nama"
+  },
+  "instances.content-install.name-placeholder": {
+    "defaultMessage": "Masukkan nama instance"
+  },
+  "instances.content-install.new-tab": {
+    "defaultMessage": "Instansi baru"
+  },
+  "instances.content-install.no-instances": {
+    "defaultMessage": "Tidak ditemukan instance yang kompatibel."
+  },
+  "instances.content-install.remove-icon": {
+    "defaultMessage": "Hapus ikon"
+  },
+  "instances.content-install.search-placeholder": {
+    "defaultMessage": "Cari contoh"
+  },
+  "instances.content-install.select-icon": {
+    "defaultMessage": "Pilih ikon"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "Turunkan versi ke {version}"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "Versi modpack Switch"
+  },
+  "instances.updater-modal.header-switch": {
+    "defaultMessage": "Beralih versi"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Versi ini tidak ditandai sebagai kompatibel dengan instance ini. Dependensi tidak akan diinstal secara otomatis."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "Pilih versi"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} Tidak ditandai sebagai kompatibel dengan instalasi ini. Mungkin gagal diluncurkan atau berperilaku tidak terduga."
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "Memperbarui ke versi yang tidak kompatibel?"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "Tetap perbarui saja"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "Tetap instal saja."
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "Memuat catatan perubahan..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Memuat versi lainnya…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "Memuat versi..."
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Temukan versi yang kompatibel"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "Beralih ke {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "Pembaruan untuk {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "Pembaruan dapat merusak instance Anda. Tinjau catatan perubahan versi dan buat cadangan terlebih dahulu."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "Pembaruan dapat merusak dunia Anda. Tinjau catatan perubahan versi dan buat cadangan terlebih dahulu."
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "Mod ini bergantung pada mod sisi klien dan dapat menyebabkan masalah saat memulai server Anda."
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "Ini adalah mod sisi klien dan dapat menyebabkan masalah saat memulai server Anda."
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "Ini adalah mod sisi klien yang diinstal sebagai dependensi dan dapat menyebabkan masalah saat memulai server Anda."
+  },
+  "label.copied-filename": {
+    "defaultMessage": "Nama file disalin"
+  },
+  "label.copied-path": {
+    "defaultMessage": "Jalur disalin"
+  },
+  "label.create-failed": {
+    "defaultMessage": "Pembuatan gagal"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "Penghapusan gagal"
+  },
+  "label.delete-immediately": {
+    "defaultMessage": "Hapus segera"
+  },
+  "label.done": {
+    "defaultMessage": "Selesai"
+  },
+  "label.download-failed": {
+    "defaultMessage": "Pengunduhan gagal"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "Ekstraksi gagal"
+  },
+  "label.filters": {
+    "defaultMessage": "Filter"
+  },
+  "label.game-version": {
+    "defaultMessage": "Versi game"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "Sembunyikan konten yang sudah terpasang"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "Sembunyikan konten yang dipilih"
+  },
+  "label.installation-info": {
+    "defaultMessage": "Informasi instalasi"
+  },
+  "label.installed": {
+    "defaultMessage": "Terpasang"
+  },
+  "label.installed-modpack": {
+    "defaultMessage": "Modpack sudah terpasang."
+  },
+  "label.installing": {
+    "defaultMessage": "Sedang memasang..."
+  },
+  "label.installing-content": {
+    "defaultMessage": "Memasang konten"
+  },
+  "label.modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "label.move-failed": {
+    "defaultMessage": "Upaya tersebut gagal."
+  },
+  "label.plan-custom": {
+    "defaultMessage": "Didefinisikan oleh pengguna"
+  },
+  "label.plan-large": {
+    "defaultMessage": "Besar"
+  },
+  "label.plan-medium": {
+    "defaultMessage": "Sedang"
+  },
+  "label.plan-small": {
+    "defaultMessage": "Kecil"
+  },
+  "label.plan-unknown": {
+    "defaultMessage": "Tidak dikenal"
+  },
+  "label.platform": {
+    "defaultMessage": "Platform"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "Penggantian nama gagal"
+  },
+  "label.select-all": {
+    "defaultMessage": "Pilih semua"
+  },
+  "label.selected": {
+    "defaultMessage": "Terpilih"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "Tindakan pemilihan"
+  },
+  "label.server-only": {
+    "defaultMessage": "Hanya server"
+  },
+  "label.unknown": {
+    "defaultMessage": "Tidak dikenal"
+  },
+  "label.updating": {
+    "defaultMessage": "Sedang memperbarui..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "Unggahan gagal"
+  },
+  "label.validating": {
+    "defaultMessage": "Memvalidasi"
+  },
+  "label.view": {
+    "defaultMessage": "Melihat"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Tindakan tidak dapat diselesaikan. Coba lagi."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Ketik di sini..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Untuk mengkonfirmasi bahwa Anda ingin melanjutkan, ketik<confirmation-text>{confirmationText}</confirmation-text>di bawah:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Tidak ada judul yang ditentukan"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Melanjutkan"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Server ini membutuhkan konten modifikasi untuk dimainkan. Setujui untuk menginstal file yang dibutuhkan dari Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Instans server bersama"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>Saya membagikan kejadian ini kepada Anda hari ini."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Instansi bersama"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Instal untuk bermain"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} terpilih"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Kejadian #} other {Kejadian #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Tautan disalin ke papan klip"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "Kode QR disalin ke papan klip"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Teks disalin ke papan klip"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Penyalinan gagal"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Salin kode QR"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Salin teks"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Kirim sebagai email"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Bagikan di Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Buka tautan di browser"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Buka di tab baru"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Bagikan di Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Membagikan"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Bagikan di X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Salin ke papan klip"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Salin detail kesalahan untuk dukungan."
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Membubarkan"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Ekspor log kesalahan"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "Publik"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "Tidak tercantum oleh staf"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Memuat"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Halaman pertama"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Buka halaman"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Halaman"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Satu lompatan mencakup hingga {count, plural, one {Halaman #} other {Halaman #}} di depan."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Halaman terakhir"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Sedang memuat halaman…"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "MasterCard"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Proyek dibuat {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Rilis pertama diterbitkan {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Proyek dimodifikasi {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Proyek pertama kali dipublikasikan {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Rilis terbaru telah diterbitkan. {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Skema} other {Skema}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Skema"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {skema} other {skema}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Platform} other {Platform}}"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "Organisasi"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "Modifikasi MC"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "Salin alamat server Java"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "Alamat server disalin ke papan klip."
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "Unduh modpack"
+  },
+  "project.about.server.recommendedVersion": {
+    "defaultMessage": "(Direkomendasikan)"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "Konten yang dibutuhkan"
+  },
+  "project.about.tags.title": {
+    "defaultMessage": "Tag"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Tidak tersedia"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Tidak dikenal"
+  },
+  "project.online-player-count.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {pemain} other {pemain}} on line"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {permainan baru-baru ini} other {drama terbaru}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {permainan baru-baru ini} other {drama terbaru}} dari Modrinth dalam 2 minggu terakhir"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "Proyek ini menggunakan modpack kustom."
+  },
+  "project.server.status.offline": {
+    "defaultMessage": "Offline"
+  },
+  "project.server.status.offline.tooltip": {
+    "defaultMessage": "Server sedang offline"
+  },
+  "project.server.status.online": {
+    "defaultMessage": "On line"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "Izin"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Versi game"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Saluran"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Alihkan filter untuk {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Tidak ada versi yang sesuai dengan filter yang dipilih."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Unduhan"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Lingkungan"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Versi game"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Platform"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Diterbitkan"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Versi"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Ditahan"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Versi ditahan karena kurangnya izin."
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Menyelesaikan"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "isi"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "proyek"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "pengguna"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "versi"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Tertanam"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Opsional"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Diperlukan"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Tergantung pada: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Cari proyek..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Tidak termasuk: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Hapus proyek"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Cari konten..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Termasuk: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Canggih"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Tidak termasuk paket data"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Kecualikan modifikasi"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Kecualikan plugin"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Tergantung pada"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Konten yang disertakan"
+  },
+  "search.filter_type.server_content_type": {
+    "defaultMessage": "Jenis"
+  },
+  "search.filter_type.server_status": {
+    "defaultMessage": "Status"
+  },
+  "search.server_content_type.modpack": {
+    "defaultMessage": "Dimodifikasi"
+  },
+  "search.server_content_type.vanilla": {
+    "defaultMessage": "Vanila"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "Mohon jangan tutup halaman ini saat mengunggah."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "Mengunggah modpack"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Bendera fitur"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Bahan pelindung"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Baju zirah"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Tembaga"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Berlian"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Emas"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Besi"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Kulit"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netherite"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Cangkang Kura-kura"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Pelindung dan hiasan"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Bagian baju zirah"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Menghapus {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Tidak ada trim pelindung."
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Sepatu bot"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Pelindung dada"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Helm"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Pembalut kaki"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Bahan potong"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Kecubung"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Zamrud"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis Lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kuarsa"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Batu Merah"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Batu Bata Resin"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Pola trim"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Trim Pelindung Baut"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Trim Pelindung Pantai"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Hiasan Armor Bukit Pasir"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Trim Pelindung Mata"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Trim Pelindung Aliran"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Trim Pelindung Host"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Trim Pelindung Pengangkat"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Trim Pelindung Tulang Rusuk"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Trim Pelindung Sentry"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Trim Pelindung Pembentuk"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Trim Pelindung Senyap"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Trim Pelindung Moncong"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Trim Pelindung Puncak"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Trim Pelindung Pasang Surut"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Trim Pelindung Vex"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Hiasan Pelindung Bangsal"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Trim Pelindung Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Hiasan Armor Liar"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Tidak dilengkapi"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Geser untuk memutar"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "Kit PvP"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "Pokémon"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "PvE"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "PvP"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Anda memiliki perubahan yang belum disimpan yang akan hilang jika Anda meninggalkan halaman ini."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "Anda memiliki perubahan yang belum disimpan."
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "Tinggalkan halaman"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "Tetap di halaman ini"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "Tinggalkan halaman?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Alternatif"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Membatalkan"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Kemudian tekan tombol yang ingin Anda gunakan untuk pintasan ini."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Klik di sini untuk merekam"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Jalan pintas saat ini"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Keyboard"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Mouse"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Angka"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Tombol fungsi"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Surat-surat"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Tombol"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Tombol navigasi"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Tanda baca"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Roda"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Sudah digunakan oleh {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Tekan juga Ctrl/Cmd, Alt atau Shift, atau pilih tombol fungsi atau navigasi."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} Dicadangkan oleh peluncur."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Tekan tombol yang ingin Anda gunakan."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Mendengarkan…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Itu kombinasi yang berbeda, jadi perekaman dimulai lagi."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Pengubah"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Tombol kembali"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Tombol maju"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Klik kiri"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Klik tengah"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Klik kanan"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Tidak ada kunci yang tercatat."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Pulihkan ke pengaturan default"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Menyimpan"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Menggeser"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Tombol mouse, roda mouse, dan kombinasinya hanya dapat dipilih di sini."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Buat pintasan"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Jalan pintas untuk {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Input yang dapat digunakan oleh pintasan."
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Belum diatur"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Rekam kombinasinya saja."
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Pilih input dengan cara lain."
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Dikonfirmasi. Simpan untuk menggunakan pintasan ini."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Dikonfirmasi"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Ini untuk memeriksa apakah kombinasi tersebut telah dicatat dengan benar."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Tekan lagi untuk konfirmasi"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Roda ke bawah"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Roda ke atas"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Gulir ke atas"
+  },
+  "version.content.name": {
+    "defaultMessage": "Nama"
+  },
+  "version.content.version": {
+    "defaultMessage": "Versi"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Dev jar"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc jar"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Paket sumber daya opsional"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Utama"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Paket sumber daya yang dibutuhkan"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Berkas tanda tangan"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Jar sumber"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Lainnya"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Perubahan"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Kesesuaian"
+  },
+  "version.section.content": {
+    "defaultMessage": "Isi"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Cari konten..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Versi apa pun yang kompatibel"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Versi apa pun"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Versi tidak tersedia"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Versi ini mungkin telah dihapus atau sedang ditinjau oleh moderator."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Versi yang dibutuhkan mungkin telah dihapus atau sedang ditinjau oleh moderator."
+  },
+  "version.section.files": {
+    "defaultMessage": "Berkas"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Konten yang disertakan"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Ketidakcocokan yang diketahui"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Tidak ada catatan perubahan yang diberikan."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Tidak ada pemuat mod."
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Dependensi opsional"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Konten yang dibutuhkan"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Sumber daya tambahan"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Lihat versi"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Mengajukan"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Ukuran"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Jenis"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Diunggah oleh"
   }
 }

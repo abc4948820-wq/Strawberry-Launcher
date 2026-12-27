@@ -1,6 +1,6 @@
 {
   "badge.beta": {
-    "defaultMessage": "Beta"
+    "defaultMessage": "Beeta"
   },
   "badge.beta-release": {
     "defaultMessage": "Betajulkaisu"
@@ -496,5 +496,4451 @@
   },
   "settings.sessions.title": {
     "defaultMessage": "Istunnot"
+  },
+  "action.no-permission": {
+    "defaultMessage": "Sinulla ei ole lupaa."
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Peruuttaa"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Tunnustettu"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Epäonnistui"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Odotus"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Skannaus"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Ohitettu"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Tunnustettu {done} jostakin {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Skannaus {count, plural, one {#-tiedosto} other {#-tiedostot}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Tämä instanssi on linkitetty kohteeseen &quot;{path}&quot;. Muutokset vaikuttavat myös alkuperäisiin tiedostoihin."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Jaettu instanssi"
+  },
+  "badge.alpha": {
+    "defaultMessage": "Alfa"
+  },
+  "badge.release": {
+    "defaultMessage": "Vapautus"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Tyhjennä haku"
+  },
+  "browse.filter-results": {
+    "defaultMessage": "Suodata tulokset..."
+  },
+  "browse.no-results": {
+    "defaultMessage": "Haullasi ei löytynyt tuloksia!"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Ei mitään vielä täällä"
+  },
+  "browse.offline": {
+    "defaultMessage": "Olet tällä hetkellä offline-tilassa. Yhdistä internetiin selataksesi Modrinth:ta!"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Ei yhteyttä"
+  },
+  "browse.retry": {
+    "defaultMessage": "Yritä uudelleen"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Hakua ei voitu suorittaa loppuun. Tarkista yhteytesi tai suodattimet ja yritä uudelleen."
+  },
+  "browse.search.placeholder": {
+    "defaultMessage": "Haku {projectType}..."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Valitse kaikki ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Valitseminen {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.aria-label": {
+    "defaultMessage": "Valitut projektit"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Piilota valitut projektit"
+  },
+  "browse.selected-projects-floating-bar.install": {
+    "defaultMessage": "Asentaa {count, plural, one {#-projekti} other {#-projektit}}"
+  },
+  "browse.selected-projects-floating-bar.selected-count": {
+    "defaultMessage": "{count, plural, one {#-projekti valittu} other {#-projektit valittu}}"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Show {count, plural, one {# valittu projekti} other {# valitut projektit}}"
+  },
+  "browse.selected-projects-leave-modal.admonition-body": {
+    "defaultMessage": "Olet valinnut {count, plural, one {#-projekti} other {#-projektit}} asennettavaksi. Asenna ne nyt tai palaa takaisin asentamatta niitä."
+  },
+  "browse.selected-projects-leave-modal.admonition-header": {
+    "defaultMessage": "Valittuja projekteja ei ole vielä asennettu"
+  },
+  "browse.selected-projects-leave-modal.discard": {
+    "defaultMessage": "Hylkää"
+  },
+  "browse.selected-projects-leave-modal.header": {
+    "defaultMessage": "Valittuja projekteja ei ole vielä asennettu"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Julkaisupäivämäärä"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Päivityspäivämäärä"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Lataukset"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Ensimmäinen julkaisu julkaistu"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Seuraajat"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Viimeisin julkaistu julkaisu"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Pelaajat"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Projekti luotu"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Projektia muokattu"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Projekti julkaistiin ensimmäisen kerran"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Merkityksellisyys"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Vahvistetut näytelmät"
+  },
+  "browse.view-prefix": {
+    "defaultMessage": "Näytä:"
+  },
+  "button.add-server-to-instance": {
+    "defaultMessage": "Lisää palvelin instanssiin"
+  },
+  "button.affiliate-links": {
+    "defaultMessage": "Affiliate-linkit"
+  },
+  "button.collapse": {
+    "defaultMessage": "Romahdus"
+  },
+  "button.confirm": {
+    "defaultMessage": "Vahvistaa"
+  },
+  "button.copy-filename": {
+    "defaultMessage": "Kopioi tiedostonimi"
+  },
+  "button.copy-full-path": {
+    "defaultMessage": "Kopioi koko polku"
+  },
+  "button.copy-link": {
+    "defaultMessage": "Kopioi linkki"
+  },
+  "button.disable": {
+    "defaultMessage": "Poista käytöstä"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Hylkää ilmoitus"
+  },
+  "button.enable": {
+    "defaultMessage": "Ota käyttöön"
+  },
+  "button.expand": {
+    "defaultMessage": "Laajentaa"
+  },
+  "button.extract": {
+    "defaultMessage": "Ote"
+  },
+  "button.install": {
+    "defaultMessage": "Asentaa"
+  },
+  "button.move": {
+    "defaultMessage": "Liikkua"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Avaa selaimessa"
+  },
+  "button.open-in-folder": {
+    "defaultMessage": "Avaa kansiossa"
+  },
+  "button.open-in-modrinth": {
+    "defaultMessage": "Avaa Modrinth:ssa"
+  },
+  "button.reinstall-modpack": {
+    "defaultMessage": "Asenna modpack uudelleen"
+  },
+  "button.remove": {
+    "defaultMessage": "Poistaa"
+  },
+  "button.rename": {
+    "defaultMessage": "Nimeä uudelleen"
+  },
+  "button.repair": {
+    "defaultMessage": "Korjaus"
+  },
+  "button.repairing": {
+    "defaultMessage": "Korjataan..."
+  },
+  "button.show-all-versions": {
+    "defaultMessage": "Näytä kaikki versiot"
+  },
+  "button.show-file": {
+    "defaultMessage": "Näytä tiedosto"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Vaihda versioon"
+  },
+  "button.switch-version": {
+    "defaultMessage": "Kytkinversio"
+  },
+  "button.unlink-modpack": {
+    "defaultMessage": "Poista modpackin linkitys"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Värivalitsin"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Väriaineet"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Musta"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Sininen"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Ruskea"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Syaani"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Harmaa"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Vihreä"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Vaaleansininen"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Vaaleanharmaa"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Lime"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Purppura"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Oranssi"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Vaaleanpunainen"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Violetti"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Punainen"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Valkoinen"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Keltainen"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Heksaväri"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Värisävy"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Valitse väri"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Äskettäin käytetty"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Kylläisyys ja kirkkaus"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Kylläisyys {saturation}%, kirkkaus {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Romahdus"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Laajentaa"
+  },
+  "console.action.share": {
+    "defaultMessage": "Jakaa"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Komentosyöttö poistettu käytöstä"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Lähetä komento"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Palvelin ei ole käynnissä"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Vie kaatumisen konteksti"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Asenna puhtaasti nykyinen AMD-näytönohjain ja yritä uudelleen ilman näytönohjainten päällekkäisyyksiä."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "AMD-näytönohjain kaatui"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Poista tai korvaa liitinvirheessä mainitut Fabric-modit Forge-yhteensopivilla vaihtoehdoilla."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Sinytra Connector löysi yhteensopimattomia Fabric-modeja"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Poista luotettavasta lähteestä peräisin olevassa todisteessa nimetty tiedosto ja asenna se uudelleen."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Jar-tiedoston allekirjoituksen vahvistus epäonnistui"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Päivitä tai poista väliaikaisesti Fabric-lataajan todisteiden tunnistama modi."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric tunnisti tietyn Mod-vian"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Päivitä, korjaa tai poista väliaikaisesti todisteiden ja vastaavan purkin tunnistama modi."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Tietty modi aiheutti kaatumisen"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Vapauta tilaa instanssin sisältävällä asemalla ja yritä sitten käynnistystä tai asennusta uudelleen."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "Levyltä loppui vapaa tila"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Pidä vain yksi yhteensopiva versio kustakin modista modikansiossa."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Kaksoiskappaleet on asennettu"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Poista purettu hakemisto mods-kansiosta ja asenna alkuperäinen jar-tiedosto."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Poimittu modi löytyi"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Käytä todisteissa lueteltuja riippuvuusmuutoksia ennen uudelleenkäynnistystä."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric löysi yhteensopimattoman modin tai puuttuvan riippuvuuden"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Tarkastele alla olevia todisteita ja paikallisesta instanssista löydettyjä modeja."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Tuntematon diagnoosi: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Sulje todisteissa mainittu ohjelma, mukaan lukien muut käynnistysohjelmat, varmuuskopiointityökalut tai virustorjuntaohjelmat, ja yritä uudelleen."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Toinen prosessi käyttää pakollista tiedostoa"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Tarkista Forge:n vikaantumisen todisteet ja testaa nimettyä modia ilman viimeaikaisia ​​muutoksia."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge raportoi pelivirheestä"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Korjaa tai asenna uudelleen Forge-lataaja tässä instanssissa."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Forge-asennus on keskeneräinen"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Käytä tässä Forge-julkaisussa odotettua Java-versiota tai päivitä Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Tämä Forge-versio ei ole yhteensopiva valitun Java-suoritusympäristön kanssa."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Noudata yhteensopivuustietoja todisteissa ja päivitä, poista tai korvaa ristiriitaiset modit."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Asennetut modit eivät ole yhteensopivia"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Asenna nykyinen Intel-näytönohjaimen ohjain tai suorita Minecraft toisella käytettävissä olevalla näytönohjaimella."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Intelin näytönohjain kaatui"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Valitse Java 11 tai asenna valitun Java-version kanssa yhteensopiva mod-versio."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Modi vaatii Java 11:n"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Asenna ja valitse 64-bittinen Java-suoritusympäristö ja yritä sitten käynnistystä uudelleen."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "32-bittinen Java-ajonaikainen ympäristö ei voi varata pyydettyä muistia."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Käytä yhteensopivaa Java-suoritusympäristöä tai asenna ilmoitetun modin koontiversio tälle Java-versiolle."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Modi vaatii eri Java-version"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Valitse tämän Minecraft:n odottama Java-pääversio ja mod-lataajan versio."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Java-ajoympäristö on liian uusi tälle instanssille"
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Valitse tälle Minecraft-versiolle HotSpot Java -standardin mukainen suoritusympäristö."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "JDK-ajonaikainen ympäristö valittiin JRE:n sijaan"
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Poista raportoitu mukautettu JVM-argumentti ja käynnistä instanssi uudelleen."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Virheelliset JVM-argumentit"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Tarkista todisteet ja niihin liittyvät Minecraft:n, latausohjelman, Java:n, grafiikan tai modin versiot ennen instanssin muuttamista."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Tunnettu kaatumistunniste havaittiin"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Poista resurssipaketti käytöstä tai käytä pieniresoluutioisempaa versiota."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Aktiivinen resurssipaketti on liian suuri grafiikkakokoonpanolle"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Käynnistä uudelleen ja vältä manuaalisen debug-crash-näppäinyhdistelmän pitämistä painettuna."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Virheenkorjauskaatumisen pikanäppäin aktivoitui"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Vastaava modi: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Asenna vaadittu riippuvuusversio tai käytä tätä Minecraft-versiota vastaavaa mod-koontiversiota."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Modifikaatioriippuvuus puuttuu tai sitä ei tueta"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Asenna Oculuksen vaatima Embeddium-versio tälle Minecraft- ja Forge-versiolle."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus vaatii Embeddiumin"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Asenna Indium-versio, joka on yhteensopiva asennetun Fabric Loader- ja Sodium-version kanssa."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Mod vaatii indiumia"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Korjaa modilataajan asennus ja varmista, että jokainen modi kohdistaa asennettuun lataajaan."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Mixin-käynnistystiedosto puuttuu"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Päivitä tai poista vastaava modi ja tarkista, että sen Minecraft- ja latausversiot ovat yhteensopivia."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Mod Mixinin käyttöönotto epäonnistui."
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Varmuuskopioi ja poista nimetty asetustiedosto, jotta moderaattori voi luoda sen uudelleen."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Mod-asetustiedostoa ei voitu lukea"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Nimeä Mod-jar uudelleen tai asenna se uudelleen käyttämällä yksinkertaista latinalaisista kirjaimista koostuvaa tiedostonimeä."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Mod-tiedostonimi sisältää tukemattomia merkkejä"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Poista käyttämättömät modit tai jaa asennus pienempiin yhteensopiviin profiileihin."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Liian monta moderaattoria ylitti ID-rajan"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Päivitä nimetty mod ja varmista, että kaikki sen vaaditut riippuvuudet on asennettu."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Modin alustus epäonnistui"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Korjaa latausohjelman asennus ja varmista, että luetellut mod-tiedostot vastaavat tätä peliversiota."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Modifikaatioiden lataaja ilmoitti virheestä"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Korjaa kuormaajan asennus ja noudata todisteissa näkyvää vikailmoitusta."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Mod-lataaja epäonnistui ennen mod-tiedoston tunnistamista"
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Korjaa instanssi niin, että sen versioprofiili sisältää vain yhden Forge-asennuksen."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Versioprofiili sisältää useita Forge-versioita"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Varmuuskopioi asetuskansio, poista vioittunut asetus ja anna moderaattorin luoda se uudelleen."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig ei voinut lukea asetustiedostoa"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Asenna puhtaasti nykyinen NVIDIA-näytönohjain ja yritä uudelleen ilman grafiikkakerrostumia."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "NVIDIA-näytönohjain kaatui"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Asenna näytönohjaimen valmistajan näytönohjain ja varmista, että Minecraft käyttää aiottua näytönohjainta."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "Aktiivinen näytönohjain ei tue OpenGL:ää"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Valitse HotSpot-pohjainen Java-ajonaikainen ympäristö, kuten Eclipse Temurin tai mukana tuleva Minecraft-ajonaikainen ympäristö."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Valittu OpenJ9-suoritusympäristö ei ole yhteensopiva"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Asenna yhteensopiva OptiFine-koontiversio tai poista OptiFine ja ristiriitainen shader-modi."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine on ristiriidassa asennetun latausohjelman tai modin kanssa"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Poista OptiFine tai asenna tämän Minecraft- ja Forge-version kanssa yhteensopiva versio."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine esti maailmaa latautumasta"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Lisää instanssin muistin allokointia tai poista muistia kuluttavia modeja ja resurssipaketteja."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "Minecraft:n muisti loppui kesken."
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Päivitä tai asenna näytönohjain uudelleen ja poista ristiriitaiset peittokuvat käytöstä ennen uudelleenyritystä."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Näytönohjain ei voinut asettaa pikselimuotoa"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Poista aktiivinen varjostin ja resurssipaketit käytöstä ja ota ne sitten uudelleen käyttöön yksi kerrallaan."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Shader tai resurssipaketti laukaisi grafiikkavirheen"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Poista erillinen Shaders Mod, koska OptiFine tarjoaa jo shader-tuen."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod ja OptiFine asennetaan yhdessä"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Yritä uudelleen kerran ja tarkista sitten Java, latausohjelman asennus ja käynnistysohjelman tuloste aiemman virheen varalta."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Peli pysähtyi ennen hyödyllisen lokin tuottamista"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Käytä maailman varmuuskopiota tai maailmaneditoria poistaaksesi lohkon todisteiden koordinaateista."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Tietty lohko aiheutti kaatumisen"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Käytä maailman varmuuskopiota tai maailmaneditoria poistaaksesi entiteetin todisteiden koordinaateista."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Tietty taho aiheutti onnettomuuden"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Päivitä tai poista väliaikaisesti vastaava modi ja testaa sitten instanssia uudelleen."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Pinon jäljitys osoittaa asennettuun modiin"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Päivitä tai poista väliaikaisesti epäillyt ja paikallisesti osuvat modit ja yritä uudelleen."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "Kaatumisraportti epäilee yhtä tai useampaa modia"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {# paikallisen diagnoosin tulos} other {# paikalliset diagnoositulokset}} alkaen {sources, plural, one {#-tiedostoon liittyvä tiedosto} other {#:een liittyvät tiedostot}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Lisätty"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Muokattu"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Poistettu"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} lisätty, {removed} poistettu, {modified} muokattu"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Mod-tiedostot muuttuneet viimeisimmän onnistuneen käynnistyksen jälkeen"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {#-ongelma havaittu} other {#-ongelmia havaittu}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Aiheeseen liittyvät Windows-sovellustapahtumat"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Tämän lokitiedoston poistamista ei voi perua. Haluatko varmasti jatkaa?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Tämä on peruuttamatonta"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Poista lokitiedosto"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Aloita reaaliaikaisten lokien vastaanottaminen napsauttamalla Toista-painiketta."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Ei vielä lokeja"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Käynnistä palvelin napsauttamalla käynnistyspainiketta!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Tervetuloa Modrinth-palvelimellesi!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Virhe"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Tiedot"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Varoittaa"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Vieritä alas"
+  },
+  "console.log.export": {
+    "defaultMessage": "Tallenna koko loki"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Rivinvaihto päälle/pois"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Kääri"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Lokitiedoston poistaminen epäonnistui"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Lokien jakaminen epäonnistui"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Loki on liian suuri, joten vain viimeiset 9 Mt ladattiin."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Tuntematon virhe."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Hakulokit"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Jaa lokit"
+  },
+  "content-type.content.lowercase": {
+    "defaultMessage": "sisältö"
+  },
+  "content-type.item.lowercase": {
+    "defaultMessage": "{count, plural, one {esine} other {esineet}}"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Päivitä kaikki"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Riippuvuus"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Tämä modi on asennettu {count, number} kertaa."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Hardcore-tila"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Ei vielä pelattu"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Orpo riippuvuus"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Manuaalinen lataus vaaditaan"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Palaa takaisin {fileName}"
+  },
+  "content.card.select-project": {
+    "defaultMessage": "Valitse {project}"
+  },
+  "content.confirm-bulk-update.admonition-body": {
+    "defaultMessage": "Oletko varma, että haluat päivittää {count, plural, one {#-projekti} other {#-projektit}} uusimpaan yhteensopivaan versioonsa? On suositeltavaa päivittää sisältö yksi kerrallaan."
+  },
+  "content.confirm-bulk-update.admonition-header": {
+    "defaultMessage": "Päivitysvaroitus"
+  },
+  "content.confirm-bulk-update.header": {
+    "defaultMessage": "Päivitä projekteja"
+  },
+  "content.confirm-bulk-update.update-button": {
+    "defaultMessage": "Päivittää {count, plural, one {#-projekti} other {#-projektit}}"
+  },
+  "content.confirm-deletion.admonition-body": {
+    "defaultMessage": "Poistetaan {contentType, select, mod {modi} resourcepack {resurssipaketti} shader {varjostin} datapack {datapaketti} other {sisältö}} voi vaikuttaa pysyvästi maailmaasi ja aiheuttaa puuttuvaa sisältöä tai odottamattomia ongelmia, kun se latautuu uudelleen."
+  },
+  "content.confirm-deletion.admonition-header": {
+    "defaultMessage": "Poistovaroitus"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Poistaa {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Valittua sisältöä ei voitu poistaa. Yritä uudelleen."
+  },
+  "content.confirm-deletion.header": {
+    "defaultMessage": "Poistaa {itemType}"
+  },
+  "content.confirm-modpack-update.admonition-body": {
+    "defaultMessage": "{action, select, downgrade {Alentaa luokkaa} other {Päivittäminen}} saattaa aiheuttaa yhteensopivuusongelmia. Modpackin päälle lisäämäsi modit tai sisältö säilytetään, mutta ne eivät välttämättä ole yhteensopivia uuden version kanssa."
+  },
+  "content.confirm-modpack-update.admonition-header": {
+    "defaultMessage": "{action, select, downgrade {Alentaa} other {Päivittää}} Varoitus"
+  },
+  "content.confirm-modpack-update.confirm-button": {
+    "defaultMessage": "{action, select, downgrade {Alentaa} other {Päivittää}} modipaketti"
+  },
+  "content.confirm-modpack-update.header": {
+    "defaultMessage": "{action, select, downgrade {Alentaa} other {Päivittää}} modipaketti"
+  },
+  "content.confirm-unlink.admonition-body": {
+    "defaultMessage": "Modit ja sisältö yhdistetään modipaketin päälle lisäämiesi sisältöjen kanssa, eikä sitä enää päivitetä."
+  },
+  "content.confirm-unlink.admonition-header": {
+    "defaultMessage": "Modpackin linkityksen poistaminen"
+  },
+  "content.confirm-unlink.header": {
+    "defaultMessage": "Poista modpackin linkitys"
+  },
+  "content.confirm-unlink.unlink-button": {
+    "defaultMessage": "Irrota linkitys"
+  },
+  "content.dependency-warning.admonition-header": {
+    "defaultMessage": "Tämä sisältö on pakollinen muulle sisällölle"
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Vaikuttavat {count, plural, one {projekti} other {projektit}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Jotkin valitut projektit on asennettu riippuvuuksina. Niiden poistaminen voi rikkoa {context} tai estää riippuvaisen sisällön latautumisen oikein."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "esimerkki"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "palvelin"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Poista joka tapauksessa"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Valittua sisältöä ja riippuvuuksia ei voitu poistaa. Yritä uudelleen."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Poistaa {count, number} {itemType} joka tapauksessa"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Poistetaan"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Poista huollettavat käytöstä poistamisen jälkeen"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Riippuvainen sisältö ei välttämättä lataudu tai se voi poistua käytöstä"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Sinun {context} voi kaatua, kieltäytyä käynnistymästä tai käyttäytyä odottamattomasti"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Riippuvuusvaroitus"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} on asennettu riippuvuutena. Sen poistaminen voi rikkoa {context} tai estää riippuvaisen sisällön latautumisen oikein."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Mitä tapahtuu?"
+  },
+  "content.diff-modal.diff-type.added": {
+    "defaultMessage": "Lisätty (riippuvuus)"
+  },
+  "content.diff-modal.diff-type.removed": {
+    "defaultMessage": "Liikuntarajoitteinen"
+  },
+  "content.diff-modal.diff-type.updated": {
+    "defaultMessage": "Päivitetty"
+  },
+  "content.diff-modal.removed-count": {
+    "defaultMessage": "{count} poistettu"
+  },
+  "content.diff-modal.unknown-content-body": {
+    "defaultMessage": "Joitakin palvelimesi sisältöjä ei voitu analysoida, ja tämä muutos saattaa vaikuttaa niihin."
+  },
+  "content.filter.disabled": {
+    "defaultMessage": "Liikuntarajoitteinen"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Kaksoiskappaleet"
+  },
+  "content.filter.enabled": {
+    "defaultMessage": "Käytössä"
+  },
+  "content.filter.updates": {
+    "defaultMessage": "Päivitys saatavilla"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Kirjoittaja"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Tyhjennä"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Ympäristö"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Asiakas"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Asiakas ja palvelin"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Palvelin"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Yksinpeli"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Ulkoiset tiedostot"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Ulkoinen tiedosto"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Verkkoprojekti"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Asennuslähde"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Kuormaaja"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Muut"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Pitkä painallus nollaa suodattimet"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Avoin lähdekoodi"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Suljettu lähdekoodi"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Avoin lähdekoodi"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Sisällön omistajuus"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Paikallisesti löydetty"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Pakkaus hallittu"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Käyttäjä lisätty"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Haku..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Valitse kaikki"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Planeetta Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Suodattaa"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Suodatin ({count, number} aktiivinen)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Tuntematon"
+  },
+  "content.page-layout.browse-content": {
+    "defaultMessage": "Selaa sisältöä"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Riippuvaa sisältöä ei voitu poistaa käytöstä. Yritä uudelleen poistaaksesi sen."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} vastaavat · Kaikki kopiot: {updates} päivitykset · {disabled} vammainen · {missing} puuttuu · {installing} käynnissä"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "Selaa tai lataa {contentType} aloittaa"
+  },
+  "content.page-layout.empty.no-content-installed": {
+    "defaultMessage": "Ei asennettua sisältöä"
+  },
+  "content.page-layout.failed-to-load": {
+    "defaultMessage": "Sisällön lataaminen epäonnistui"
+  },
+  "content.page-layout.no-content-found": {
+    "defaultMessage": "Ei sisältöä."
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Kiinnitä nykyinen näkymä"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Palauta näkymä"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Vieritä ylös"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Haku {count, number} {contentType}..."
+  },
+  "content.page-layout.share.file-names": {
+    "defaultMessage": "Tiedostonimet"
+  },
+  "content.page-layout.share.label": {
+    "defaultMessage": "Jakaa"
+  },
+  "content.page-layout.share.markdown-links": {
+    "defaultMessage": "Markdown-linkit"
+  },
+  "content.page-layout.share.project-links": {
+    "defaultMessage": "Projektilinkit"
+  },
+  "content.page-layout.share.project-names": {
+    "defaultMessage": "Projektien nimet"
+  },
+  "content.page-layout.sort.alphabetical": {
+    "defaultMessage": "Aakkosjärjestyksessä"
+  },
+  "content.page-layout.sort.date-added-newest": {
+    "defaultMessage": "Uusin ensin"
+  },
+  "content.page-layout.sort.date-added-oldest": {
+    "defaultMessage": "Vanhimmat ensin"
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Tiedoston nimi A-Z"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Tiedoston nimi ZA"
+  },
+  "content.page-layout.sort.label": {
+    "defaultMessage": "Lajittele {mode}"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Projektin nimi AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Projektin nimi ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Irrota nykyinen näkymä"
+  },
+  "content.page-layout.update-all": {
+    "defaultMessage": "Päivitä kaikki"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Tarkista kaikkien päivitykset {count, number} kopiot"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Näytä riippuvuudet"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Näytä asetukset"
+  },
+  "content.selection-bar.all-already-disabled": {
+    "defaultMessage": "Kaikki valittu sisältö on jo poistettu käytöstä"
+  },
+  "content.selection-bar.all-already-enabled": {
+    "defaultMessage": "Kaikki valittu sisältö on jo käytössä"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Poistetaan {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Poistetaan {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "Poistetaan {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "Poistaminen käytöstä {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Poistaminen käytöstä {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "Poistaminen käytöstä {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Mahdollistaminen {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Mahdollistaminen {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "Mahdollistaminen {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "Päivittäminen {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Päivittäminen {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "Päivittäminen {contentType}..."
+  },
+  "content.selection-bar.selected-count": {
+    "defaultMessage": "{count, number} {contentType} valittu"
+  },
+  "content.selection-bar.selected-count-simple": {
+    "defaultMessage": "{count, number} valittu"
+  },
+  "creation-flow.button.create-instance": {
+    "defaultMessage": "Luo instanssi"
+  },
+  "creation-flow.button.create-world": {
+    "defaultMessage": "Luo maailma"
+  },
+  "creation-flow.button.finish": {
+    "defaultMessage": "Valmis"
+  },
+  "creation-flow.button.import": {
+    "defaultMessage": "Tuoda"
+  },
+  "creation-flow.button.import-instances": {
+    "defaultMessage": "Tuoda {count, plural, one {#-instanssi} other {#-instanssit}}"
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Tarkistetaan yhteensopivuutta..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Vahvistus epäonnistui {loader} yhteensopivuus."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Yhteensopiva versio valitaan ennen lataamista."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Lisäkuormaajat"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "OptiFabricin yhteensopivuuden varmistaminen epäonnistui."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "OptiFine vaatii OptiFabricin, mutta yhteensopivaa versiota ei ole saatavilla."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Valittu mod-lataaja ei tue tätä peliversiota."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Valitse peliversio tarkistaaksesi yhteensopivuuden."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Ei yhteensopiva {loader} versio on saatavilla tälle peliversiolle."
+  },
+  "creation-flow.modal.custom-setup.build-number.label": {
+    "defaultMessage": "Rakennenumero"
+  },
+  "creation-flow.modal.custom-setup.build-number.placeholder": {
+    "defaultMessage": "Valitse versionumero"
+  },
+  "creation-flow.modal.custom-setup.build-number.search-placeholder": {
+    "defaultMessage": "Hae rakennusnumeroa..."
+  },
+  "creation-flow.modal.custom-setup.content-loader.label": {
+    "defaultMessage": "Sisällönlataaja"
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Pelihakemisto"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Axolotl-hakemisto"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Aprillin pilkkapäivä"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Muinainen"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Vapautus"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Tilannekuva"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Peliversioiden lataaminen epäonnistui"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Yksikään peliversio ei tue tätä latausohjelmaa"
+  },
+  "creation-flow.modal.custom-setup.game-version.placeholder": {
+    "defaultMessage": "Valitse peliversio"
+  },
+  "creation-flow.modal.custom-setup.game-version.search-placeholder": {
+    "defaultMessage": "Hae pelin versiota..."
+  },
+  "creation-flow.modal.custom-setup.icon.remove": {
+    "defaultMessage": "Poista kuvake"
+  },
+  "creation-flow.modal.custom-setup.icon.select": {
+    "defaultMessage": "Valitse kuvake"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.latest": {
+    "defaultMessage": "Uusin"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.other": {
+    "defaultMessage": "Käyttäjän määrittämä"
+  },
+  "creation-flow.modal.custom-setup.loader-version-type.stable": {
+    "defaultMessage": "Vakaa"
+  },
+  "creation-flow.modal.custom-setup.loader-version.label": {
+    "defaultMessage": "Mod Loaderin versio"
+  },
+  "creation-flow.modal.custom-setup.loader-version.placeholder": {
+    "defaultMessage": "Valitse latauslaitteen versio"
+  },
+  "creation-flow.modal.custom-setup.loader-version.search-placeholder": {
+    "defaultMessage": "Hakulataajan versio..."
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Latauksen yhteensopivuuden varmistaminen epäonnistui"
+  },
+  "creation-flow.modal.custom-setup.loader.label": {
+    "defaultMessage": "Mod-lataaja"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Ei saatavilla tällaisia ​​versioita"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Tämä latausohjelma ei tue valittua peliversiota"
+  },
+  "creation-flow.modal.custom-setup.name.label": {
+    "defaultMessage": "Nimi"
+  },
+  "creation-flow.modal.custom-setup.name.placeholder": {
+    "defaultMessage": "Anna instanssin nimi"
+  },
+  "creation-flow.modal.custom-setup.options.no-versions-available": {
+    "defaultMessage": "Ei saatavilla olevia versioita"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Asennetaan: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Vedä ja pudota käynnistyskansioita, modpack-tiedostoja tai .minecraft-kansioita tuodaksesi instanssin yhdellä napsautuksella"
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Valitse tuotava tiedosto"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Tuo modpack-tiedosto tai käynnistysohjelman arkisto"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Valitse tuotava kansio"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Tuo käynnistyskansio tai .minecraft-kansio"
+  },
+  "creation-flow.modal.setup-type.instance.description": {
+    "defaultMessage": "Instanssi on Minecraft-kokoonpano, jolla on tietty lataaja, versio ja modit."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.description": {
+    "defaultMessage": "Aloita alusta valitsemalla latausohjelma ja peliversio."
+  },
+  "creation-flow.modal.setup-type.option.custom-setup.title": {
+    "defaultMessage": "Mukautettu asennus"
+  },
+  "creation-flow.modal.setup-type.option.import-instance.description": {
+    "defaultMessage": "Tuo instanssi Prismistä, CurseForge:sta tai vastaavasta."
+  },
+  "creation-flow.modal.setup-type.option.import-instance.title": {
+    "defaultMessage": "Tuo instanssi"
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.description": {
+    "defaultMessage": "Selaa mod-paketteja Modrinth:ssa tai tuo yksi tiedostosta."
+  },
+  "creation-flow.modal.setup-type.option.modpack-base.title": {
+    "defaultMessage": "Asenna modpack"
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.description": {
+    "defaultMessage": "Klassinen Minecraft ilman modeja tai laajennuksia."
+  },
+  "creation-flow.modal.setup-type.option.vanilla-minecraft.title": {
+    "defaultMessage": "Vanilja Minecraft"
+  },
+  "creation-flow.modal.setup-type.title.installation": {
+    "defaultMessage": "Valitse asennustyyppi"
+  },
+  "creation-flow.modal.setup-type.title.instance": {
+    "defaultMessage": "Valitse instanssityyppi"
+  },
+  "creation-flow.modal.setup-type.title.world": {
+    "defaultMessage": "Valitse maailman tyyppi"
+  },
+  "creation-flow.title.choose-modpack": {
+    "defaultMessage": "Valitse modipaketti"
+  },
+  "creation-flow.title.create-instance": {
+    "defaultMessage": "Luo instanssi"
+  },
+  "creation-flow.title.create-world": {
+    "defaultMessage": "Luo maailma"
+  },
+  "creation-flow.title.import-instance": {
+    "defaultMessage": "Tuo instanssi"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Datapaketti"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Asenna datapaketti tallennukseen"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Skannaa .minecraft-kansio luodaksesi instansseja"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "HMCL-käynnistysohjelma"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Instanssi"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Tuo Minecraft-instanssit toisesta käynnistysohjelmasta"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Käynnistysohjelma"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Modifikaatio"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Asenna mod-JAR Minecraft-instanssiin"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Luo uusi instanssi modpackista"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Resurssipaketti"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Asenna resurssipaketti instanssiin"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Kaavio"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Tuo Litematic-kaavio"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Varjostinpaketti"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Asenna shader-paketti instanssiin"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Maailman pelastus"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Tuo maailmantallennus instanssiin"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Peruuttaa"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Mitä voin pudottaa?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Kyllä, lisää kansio"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Ei, tuo esiintymät"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Tämä näyttää .minecraft-kansiolta. Haluatko lisätä sen suoraan käynnistysohjelmaan?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Lisää .minecraft-kansio"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Tuo tämä jonain muuna"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Millä nimellä haluat tuoda tämän?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Peruuttaa"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Luo uusi instanssi..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Asentaa"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Peli-instansseja ei löytynyt"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Hae esiintymiä..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Asentaa {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Tuo instanssit"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Peruuttaa"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Poista kaikkien valinta"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Tuo ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Peli-instansseja ei löytynyt"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Valitse kaikki"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} valittu"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Skannattu {count} esiintymiä {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Tuo instanssit osoitteesta {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Peruuttaa"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Vahvistaa"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Käyttäjän määrittämä"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Yleensä sitä ei pitäisi mukauttaa, ellet ole varma, että se on havaittu väärin."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Havaitaan..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Latausarvio ei ole saatavilla. Voit silti tuoda tiedostot."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Pelin versio"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Versiopolku"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Tuontipolku"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Instanssi"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Vaihda {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Uusin"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Kuormaaja"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Lataajaa ei tunnistettu. Modit eivät välttämättä lataudu oikein."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Kuormaajan versio"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Latausohjelman versiota ei havaittu. Käytetään mukautettua versiota."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Puuttuva"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Tuontipolkua ei ole saatavilla"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Seuraava"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Ei saatavilla"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Tuontiarvio epäonnistui"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Palauta muutokset"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Yritä uudelleen"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Juuri"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Suoritusajan juuri"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Hae peliversioita"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Hakulataajan versiot"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Valitse peliversio"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Valitse instanssi"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Valitse latauslaitteen versio"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Ohita tämä esiintymä"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Arvio"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Välimuisti"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Axolotl-kätkö"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} tiedostot"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Uudelleenkäyttö"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Paikallinen uudelleenkäyttö"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Siirrä"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Tarvitsee muuton"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Lataa"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Tarvitsee latauksen"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Tuonti {n} esiintymä(t)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Tunnistamaton"
+  },
+  "external-project-license-status.no": {
+    "defaultMessage": "Ei"
+  },
+  "external-project-license-status.permanent-no": {
+    "defaultMessage": "Pysyvä ei"
+  },
+  "external-project-license-status.unidentified": {
+    "defaultMessage": "Tunnistamaton"
+  },
+  "external-project-license-status.with-attribution": {
+    "defaultMessage": "Nimeämisen kanssa"
+  },
+  "external-project-license-status.with-attribution-and-source": {
+    "defaultMessage": "Attribuutiolla ja lähteellä"
+  },
+  "external-project-license-status.yes": {
+    "defaultMessage": "Kyllä"
+  },
+  "files.conflict-modal.header": {
+    "defaultMessage": "Yhteenvedon ote"
+  },
+  "files.conflict-modal.overwrite-button": {
+    "defaultMessage": "Korvaa"
+  },
+  "files.conflict-modal.overwrite-file-label": {
+    "defaultMessage": "Ylikirjoitetaan<file-path>{path}</file-path>"
+  },
+  "files.conflict-modal.overwrite-many-warning": {
+    "defaultMessage": "Yli 100 tiedostoa korvataan, jos jatkat purkamista; tässä on joitakin niistä."
+  },
+  "files.conflict-modal.overwrite-warning": {
+    "defaultMessage": "Seuraavat {count} tiedostot ovat jo palvelimellasi, ja ne korvataan, jos jatkat purkamista."
+  },
+  "files.conflict-modal.overwritten-count": {
+    "defaultMessage": "{count} päällekirjoitettu"
+  },
+  "files.conflict-modal.warning-header": {
+    "defaultMessage": "Tiedostot korvataan"
+  },
+  "files.create-modal.create-button": {
+    "defaultMessage": "Luoda {type}"
+  },
+  "files.create-modal.header": {
+    "defaultMessage": "Luo {type}"
+  },
+  "files.create-modal.placeholder-directory": {
+    "defaultMessage": "esim. oma-kansio"
+  },
+  "files.create-modal.placeholder-file": {
+    "defaultMessage": "esim. config.yml"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Useiden kohteiden poistaminen"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Valitut kohteet poistetaan pysyvästi. Tätä toimintoa ei voi perua."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Poistetaan {count} esineet"
+  },
+  "files.delete-modal.deleting-name": {
+    "defaultMessage": "Poistetaan &quot;{name}\""
+  },
+  "files.delete-modal.header": {
+    "defaultMessage": "Poista tiedosto"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Muokkaat tiedostoja jaetussa instanssissa, joka on linkitetty kohteeseen &quot;{path}&quot;. Muutokset vaikuttavat alkuperäiseen instanssiin."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Jaettu instanssi"
+  },
+  "files.delete-modal.warning.file": {
+    "defaultMessage": "Tämä tiedosto poistetaan pysyvästi. Tätä toimintoa ei voi perua."
+  },
+  "files.delete-modal.warning.folder": {
+    "defaultMessage": "Tämä kansio ja kaikki sen sisältö poistetaan pysyvästi. Tätä toimintoa ei voi perua."
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Koodieditori ei ole käytettävissä"
+  },
+  "files.editor.failed-to-open-text": {
+    "defaultMessage": "Tiedoston sisällön lataaminen epäonnistui."
+  },
+  "files.editor.failed-to-open-title": {
+    "defaultMessage": "Tiedoston avaaminen epäonnistui"
+  },
+  "files.editor.failed-to-share-text": {
+    "defaultMessage": "Lokitiedostoa ei voitu jakaa."
+  },
+  "files.editor.failed-to-share-title": {
+    "defaultMessage": "Tiedoston jakaminen epäonnistui"
+  },
+  "files.editor.file-saved-text": {
+    "defaultMessage": "Tiedostosi on tallennettu."
+  },
+  "files.editor.file-saved-title": {
+    "defaultMessage": "Tiedosto tallennettu"
+  },
+  "files.editor.find-close": {
+    "defaultMessage": "Lähellä"
+  },
+  "files.editor.find-in-file": {
+    "defaultMessage": "Löytää"
+  },
+  "files.editor.find-match-count": {
+    "defaultMessage": "{current} jostakin {total}"
+  },
+  "files.editor.find-next-match": {
+    "defaultMessage": "Seuraava ottelu"
+  },
+  "files.editor.find-no-results": {
+    "defaultMessage": "Ei tuloksia"
+  },
+  "files.editor.find-previous-match": {
+    "defaultMessage": "Edellinen ottelu"
+  },
+  "files.editor.find-toggle-replace": {
+    "defaultMessage": "Vaihda"
+  },
+  "files.editor.log-url-copied-text": {
+    "defaultMessage": "Lokitiedostosi URL-osoite on kopioitu leikepöydälle."
+  },
+  "files.editor.log-url-copied-title": {
+    "defaultMessage": "Lokin URL-osoite kopioitu"
+  },
+  "files.editor.replace": {
+    "defaultMessage": "Korvata"
+  },
+  "files.editor.replace-all": {
+    "defaultMessage": "Korvaa kaikki"
+  },
+  "files.editor.replace-in-file": {
+    "defaultMessage": "Korvata"
+  },
+  "files.editor.save-failed-text": {
+    "defaultMessage": "Tiedostoa ei voitu tallentaa."
+  },
+  "files.editor.save-failed-title": {
+    "defaultMessage": "Tallennus epäonnistui"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Lokitiedosto on liian suuri, joten vain viimeiset 9 Mt ladattiin."
+  },
+  "files.error.go-to-home": {
+    "defaultMessage": "Siirry kotikansioon"
+  },
+  "files.error.try-again": {
+    "defaultMessage": "Yritä uudelleen"
+  },
+  "files.image_viewer.image_too_large": {
+    "defaultMessage": "Kuva on liian suuri katseltavaksi (maks. {maxDimension}x{maxDimension} pikseliä)"
+  },
+  "files.image_viewer.invalid_image": {
+    "defaultMessage": "Virheellinen tai tyhjä kuvatiedosto."
+  },
+  "files.image_viewer.load_failed": {
+    "defaultMessage": "Kuvan lataaminen epäonnistui"
+  },
+  "files.image_viewer.reset_zoom": {
+    "defaultMessage": "Palauta zoomaus"
+  },
+  "files.image_viewer.viewed_image_alt": {
+    "defaultMessage": "Nähty kuva"
+  },
+  "files.image_viewer.zoom_in": {
+    "defaultMessage": "Lähennä"
+  },
+  "files.image_viewer.zoom_out": {
+    "defaultMessage": "Loitonna"
+  },
+  "files.item-type.file": {
+    "defaultMessage": "tiedosto"
+  },
+  "files.item-type.files": {
+    "defaultMessage": "tiedostot"
+  },
+  "files.item-type.folder": {
+    "defaultMessage": "kansio"
+  },
+  "files.item-type.folders": {
+    "defaultMessage": "kansiot"
+  },
+  "files.layout.dry-run-failed-text": {
+    "defaultMessage": "Virhe koeajon suorittamisessa"
+  },
+  "files.layout.dry-run-failed-title": {
+    "defaultMessage": "Koeajo epäonnistui"
+  },
+  "files.layout.empty-folder-description": {
+    "defaultMessage": "Tiedostoja tai kansioita ei ole."
+  },
+  "files.layout.empty-folder-title": {
+    "defaultMessage": "Tämä kansio on tyhjä"
+  },
+  "files.layout.error-message": {
+    "defaultMessage": "Kansiota ei ehkä ole olemassa."
+  },
+  "files.layout.error-title": {
+    "defaultMessage": "Tiedostojen lataaminen epäonnistui"
+  },
+  "files.layout.extraction-started-title": {
+    "defaultMessage": "Uutto aloitettu"
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Ei tiedostoja, jotka vastaavat tätä näkymää"
+  },
+  "files.layout.selected-count": {
+    "defaultMessage": "{count} valittu"
+  },
+  "files.layout.unsaved-changes": {
+    "defaultMessage": "Sinulla on tallentamattomia muutoksia."
+  },
+  "files.move-modal.current-location": {
+    "defaultMessage": "Nykyinen sijainti"
+  },
+  "files.move-modal.destination-path": {
+    "defaultMessage": "Kohdepolku"
+  },
+  "files.move-modal.destination-placeholder": {
+    "defaultMessage": "esim. /oma-kansio"
+  },
+  "files.move-modal.header": {
+    "defaultMessage": "Liikkua {type}"
+  },
+  "files.navbar.back-to-home": {
+    "defaultMessage": "Takaisin kotiin"
+  },
+  "files.navbar.breadcrumb-navigation": {
+    "defaultMessage": "Navigointipolun navigointi"
+  },
+  "files.navbar.create-new": {
+    "defaultMessage": "Luo uusi..."
+  },
+  "files.navbar.file-navigation": {
+    "defaultMessage": "Tiedoston navigointi"
+  },
+  "files.navbar.find-in-file": {
+    "defaultMessage": "Etsi tiedostosta"
+  },
+  "files.navbar.home": {
+    "defaultMessage": "Kotiin"
+  },
+  "files.navbar.new-file": {
+    "defaultMessage": "Uusi tiedosto"
+  },
+  "files.navbar.new-folder": {
+    "defaultMessage": "Uusi kansio"
+  },
+  "files.navbar.search-files": {
+    "defaultMessage": "Hae tiedostoja"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Jaa loki"
+  },
+  "files.rename-modal.header": {
+    "defaultMessage": "Nimeä uudelleen {name}"
+  },
+  "files.rename-modal.new-name-label": {
+    "defaultMessage": "Uusi nimi"
+  },
+  "files.row.item-count": {
+    "defaultMessage": "{count, plural, one {#-tuote} other {#-esineet}}"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Yläkansio"
+  },
+  "files.select-view": {
+    "defaultMessage": "Valitse kaikki tiedostot tässä näkymässä"
+  },
+  "files.table-header.created": {
+    "defaultMessage": "Luotu"
+  },
+  "files.table-header.modified": {
+    "defaultMessage": "Muokattu"
+  },
+  "files.table-header.name": {
+    "defaultMessage": "Nimi"
+  },
+  "files.table-header.size": {
+    "defaultMessage": "Koko"
+  },
+  "files.unsaved-changes-modal.body": {
+    "defaultMessage": "Sinulla on tallentamattomia muutoksia, jotka menetetään, jos poistut. Haluatko tallentaa ne ennen poistumista?"
+  },
+  "files.unsaved-changes-modal.discard": {
+    "defaultMessage": "Hylkää"
+  },
+  "files.unsaved-changes-modal.header": {
+    "defaultMessage": "Tallentamattomat muutokset"
+  },
+  "files.validation.name-invalid-directory": {
+    "defaultMessage": "Nimen tulee sisältää vain aakkosnumeerisia merkkejä, viivoja, alaviivoja, pisteitä tai välilyöntejä."
+  },
+  "files.validation.name-invalid-file": {
+    "defaultMessage": "Nimen tulee sisältää vain aakkosnumeerisia merkkejä, viivoja, alaviivoja, pisteitä tai välilyöntejä."
+  },
+  "files.validation.name-label": {
+    "defaultMessage": "Nimi"
+  },
+  "files.validation.name-required": {
+    "defaultMessage": "Nimi on pakollinen."
+  },
+  "form.label.address-line": {
+    "defaultMessage": "Osoiterivi"
+  },
+  "form.label.address-line-2": {
+    "defaultMessage": "Osoiterivi 2 (valinnainen)"
+  },
+  "form.label.amount": {
+    "defaultMessage": "Määrä"
+  },
+  "form.label.bank-name": {
+    "defaultMessage": "Pankin nimi"
+  },
+  "form.label.business-name": {
+    "defaultMessage": "Yrityksen nimi"
+  },
+  "form.label.city": {
+    "defaultMessage": "Kaupunki"
+  },
+  "form.label.country": {
+    "defaultMessage": "Maa"
+  },
+  "form.label.date-of-birth": {
+    "defaultMessage": "Syntymäaika"
+  },
+  "form.label.email": {
+    "defaultMessage": "Sähköposti"
+  },
+  "form.placeholder.address": {
+    "defaultMessage": "Anna osoite"
+  },
+  "form.placeholder.address-2": {
+    "defaultMessage": "Huoneisto, sviitti jne."
+  },
+  "form.placeholder.bank-name": {
+    "defaultMessage": "Anna pankin nimi"
+  },
+  "form.placeholder.bank-name-dropdown": {
+    "defaultMessage": "Valitse pankin nimi"
+  },
+  "format.bytes.0": {
+    "defaultMessage": "{count, plural, one {#-tavu} other {# tavua}}"
+  },
+  "format.bytes.1": {
+    "defaultMessage": "{count, number} KiB"
+  },
+  "format.bytes.2": {
+    "defaultMessage": "{count, number} MiB"
+  },
+  "format.bytes.3": {
+    "defaultMessage": "{count, number} GiB"
+  },
+  "format.bytes.4": {
+    "defaultMessage": "{count, number} TiB"
+  },
+  "header.category.category": {
+    "defaultMessage": "Kategoria"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Lisää CurseForge-kategorioita"
+  },
+  "header.category.feature": {
+    "defaultMessage": "Ominaisuus"
+  },
+  "header.category.minecraft-server-community": {
+    "defaultMessage": "Yhteisö"
+  },
+  "header.category.minecraft-server-features": {
+    "defaultMessage": "Ominaisuudet"
+  },
+  "header.category.minecraft-server-gameplay": {
+    "defaultMessage": "Pelin kulku"
+  },
+  "header.category.minecraft-server-meta": {
+    "defaultMessage": "Meta"
+  },
+  "header.category.performance-impact": {
+    "defaultMessage": "Vaikutus suorituskykyyn"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Animoitu tulosten esikatselu"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Käytä kuvaa"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Kuvasuhde"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Automaattinen pakkaus"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Tätä kuvaa ei voitu avata. Valitse toinen kuva."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Vedä kuvaa siirtääksesi sen paikkaa."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Rajattua kuvaa ei voitu luoda. Yritä uudelleen."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Vedä kuvaa siirtääksesi sitä. Vieritä työtilan yli tai käytä zoomaussäädintä zoomaamiseen."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Säilytä alkuperäinen"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Kuvaa ladataan…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Lähde on {size} MB; tavallinen raja on {limit} Mt. Jatkaminen voi käyttää paljon muistia."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "Säilytä alkuperäinen -vaihtoehto säilyttää lähteen resoluution ja kuvataajuuden; animaatio saattaa käyttää enemmän muistia ja prosessoria."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Kuva on {width} × {height} pikseliä; tavallinen raja on {limit} megapikseleitä. Jatkaminen voi käyttää paljon muistia."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Tämä tiedosto on tavallista suurempi"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Tuloksen esikatselu"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Rajatun tuloksen esikatselu, {width} kirjoittanut {height} pikseliä"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Rajaa kuvaa"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Tämä kuva on liian suuri rajattavaksi."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Rajaa työtila"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Zoomaus"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Zoomaus {percent}%, {width} × {height} pikseliä"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Lähellä"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Muokata"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Väri"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} px"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Palauta rajaus"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Poista valittu merkintä"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Alue"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Elementti"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Pyyhekumitila"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Kuvanmuokkaustyökalut"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Lisää tallennusvaihtoehtoja"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Korvaa"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Tee uudelleen"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Tallenna kopio"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Tallenna kuva"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Koko"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Nuoli"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Sensuroida"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Sato"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Ellipsi"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Pyyhekumi"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Kohokohta"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Kynä"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Suorakulmio"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Valitse"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Teksti"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Kumoa"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Leveys"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Sopii"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Sovita työtilaan"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Lähennä"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Loitonna"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} px"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Seuraava kuva"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Edellinen kuva"
+  },
+  "input.search-version.placeholder": {
+    "defaultMessage": "Hae versiota..."
+  },
+  "input.select-version.placeholder": {
+    "defaultMessage": "Valitse versio"
+  },
+  "installation-settings.aria.select-game-version": {
+    "defaultMessage": "Valitse peliversio"
+  },
+  "installation-settings.aria.select-loader-version": {
+    "defaultMessage": "Valitse {loader} versio"
+  },
+  "installation-settings.aria.select-platform": {
+    "defaultMessage": "Valitse alusta"
+  },
+  "installation-settings.confirm-version-change": {
+    "defaultMessage": "Vahvistaa"
+  },
+  "installation-settings.confirm-version-change-description": {
+    "defaultMessage": "Vaihtoehto {gameVersion} muokkaa seuraavaa sisältöä palvelimellasi."
+  },
+  "installation-settings.confirm-version-change-header": {
+    "defaultMessage": "Tarkista sisällön muutokset"
+  },
+  "installation-settings.edit-installation.title": {
+    "defaultMessage": "Muokkaa asennusta"
+  },
+  "installation-settings.edit.warning-instance": {
+    "defaultMessage": "Emme suosittele asennusasetusten muokkaamista sisällön asentamisen jälkeen. Jos haluat muokata niitä, ole varovainen, sillä se voi aiheuttaa ongelmia."
+  },
+  "installation-settings.edit.warning-server": {
+    "defaultMessage": "Emme suosittele asennusasetusten muokkaamista sisällön asentamisen jälkeen. Jos haluat muokata niitä, nollaa palvelimesi."
+  },
+  "installation-settings.incompatible-content.auto-fix-button": {
+    "defaultMessage": "Automaattinen korjaus"
+  },
+  "installation-settings.incompatible-content.change-loader-button": {
+    "defaultMessage": "Muutoslataaja"
+  },
+  "installation-settings.incompatible-content.disable-conflicts-button": {
+    "defaultMessage": "Poista ristiriidat käytöstä"
+  },
+  "installation-settings.incompatible-content.game-version-warning-body": {
+    "defaultMessage": "Peliversiota vaihdettaessa voimme joko poistaa käytöstä yhteensopimattoman asennetun sisällön tai yrittää ratkaista yhteensopimattomuudet."
+  },
+  "installation-settings.incompatible-content.game-version-warning-title": {
+    "defaultMessage": "Yhteensopimattomuusvaroitus"
+  },
+  "installation-settings.incompatible-content.header": {
+    "defaultMessage": "Yhteensopimaton sisältö asennettu"
+  },
+  "installation-settings.incompatible-content.loader-change-body": {
+    "defaultMessage": "Kun latausohjelmaa vaihdetaan, kaikki asennettu sisältö poistetaan käytöstä. Suosittelemme sen sijaan palvelimen nollaamista."
+  },
+  "installation-settings.incompatible-content.loader-change-title": {
+    "defaultMessage": "Kuormaajien vaihtaminen on tuhoisaa"
+  },
+  "installation-settings.linked-instance.title": {
+    "defaultMessage": "Linkitetty {projectType}"
+  },
+  "installation-settings.linked.modpack": {
+    "defaultMessage": "modipaketti"
+  },
+  "installation-settings.linked.server-project": {
+    "defaultMessage": "palvelinprojekti"
+  },
+  "installation-settings.loader-version": {
+    "defaultMessage": "{loader} versio"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Latausohjelman versioiden lataaminen epäonnistui"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Tämä latausohjelma ei tue valittua peliversiota"
+  },
+  "installation-settings.platform-lock-tooltip": {
+    "defaultMessage": "Sinun on nollattava palvelimesi vaihtaaksesi latausohjelman."
+  },
+  "installation-settings.reinstall-modpack.description": {
+    "defaultMessage": "Modpackin uudelleenasennus nollaa {type} sisällön alkuperäiseen tilaansa poistaen kaikki lisäämäsi modit tai sisällön."
+  },
+  "installation-settings.reinstall-modpack.title": {
+    "defaultMessage": "Asenna modpack uudelleen"
+  },
+  "installation-settings.reinstalling-modpack": {
+    "defaultMessage": "Modpackin uudelleenasentaminen"
+  },
+  "installation-settings.removed-incompatible": {
+    "defaultMessage": "Poistettu (ei yhteensopiva)"
+  },
+  "installation-settings.repair.instance-description": {
+    "defaultMessage": "Asentaa Minecraft-riippuvuudet uudelleen ja tarkistaa vioittumisen. Tämä voi ratkaista ongelmia, jos peli ei käynnisty käynnistysohjelmaan liittyvien virheiden vuoksi."
+  },
+  "installation-settings.repair.instance-title": {
+    "defaultMessage": "Korjausinstanssi"
+  },
+  "installation-settings.repair.server-description": {
+    "defaultMessage": "Asentaa latausohjelman ja Minecraft-riippuvuudet uudelleen poistamatta sisältöäsi. Tämä voi ratkaista ongelmia, jos palvelimesi ei käynnisty oikein."
+  },
+  "installation-settings.repair.server-title": {
+    "defaultMessage": "Korjaa palvelin"
+  },
+  "installation-settings.saving": {
+    "defaultMessage": "Tallennetaan..."
+  },
+  "installation-settings.search-game-version": {
+    "defaultMessage": "Hae pelin versiota..."
+  },
+  "installation-settings.type.instance": {
+    "defaultMessage": "esimerkki"
+  },
+  "installation-settings.type.instance-possessive": {
+    "defaultMessage": "instanssin"
+  },
+  "installation-settings.type.server": {
+    "defaultMessage": "palvelin"
+  },
+  "installation-settings.type.server-possessive": {
+    "defaultMessage": "palvelimen"
+  },
+  "installation-settings.unlink": {
+    "defaultMessage": "Irrota linkitys"
+  },
+  "installation-settings.unlink.description": {
+    "defaultMessage": "Yhteyden poistaminen katkaisee tämän pysyvästi. {type} alkaen {projectType} projekti, jonka avulla voit vaihtaa latausohjelman ja Minecraft-version, mutta et saa tulevia päivityksiä."
+  },
+  "installation-settings.verifying": {
+    "defaultMessage": "Vahvistetaan..."
+  },
+  "instance.confirm-reinstall.admonition-body": {
+    "defaultMessage": "Uudelleenasennus palauttaa kaiken asennetun tai muokatun sisällön modpackin mukaiseksi, poistaen kaikki modit tai sisällön, jonka olet lisännyt alkuperäisen asennuksen päälle."
+  },
+  "instance.confirm-reinstall.admonition-header": {
+    "defaultMessage": "Uudelleenasennusvaroitus"
+  },
+  "instance.confirm-reinstall.header": {
+    "defaultMessage": "Asenna modpack uudelleen"
+  },
+  "instance.confirm-reinstall.reinstall-button": {
+    "defaultMessage": "Asenna modpack uudelleen"
+  },
+  "instance.confirm-repair.body.instance": {
+    "defaultMessage": "Korjaaminen asentaa latausohjelman ja Minecraft-riippuvuudet uudelleen poistamatta sisältöäsi. Tämä voi ratkaista ongelmia, jos pelisi ei käynnisty käynnistysohjelmaan liittyvien virheiden vuoksi."
+  },
+  "instance.confirm-repair.body.server": {
+    "defaultMessage": "Korjaaminen asentaa latausohjelman ja Minecraft-riippuvuudet uudelleen poistamatta sisältöäsi. Tämä voi ratkaista ongelmia, jos palvelimesi ei käynnisty oikein."
+  },
+  "instance.confirm-repair.header": {
+    "defaultMessage": "Korjaus {type}"
+  },
+  "instance.confirm-repair.instance-label": {
+    "defaultMessage": "esimerkki"
+  },
+  "instance.confirm-repair.repair-button": {
+    "defaultMessage": "Korjaus"
+  },
+  "instance.confirm-repair.server-label": {
+    "defaultMessage": "palvelin"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Ladataan editoria..."
+  },
+  "instances.content-install.compatible-count": {
+    "defaultMessage": "{count} yhteensopiva {count, plural, one {esimerkki} other {esiintymät}}"
+  },
+  "instances.content-install.existing-tab": {
+    "defaultMessage": "Olemassa oleva instanssi"
+  },
+  "instances.content-install.game-version-placeholder": {
+    "defaultMessage": "Valitse peliversio"
+  },
+  "instances.content-install.header": {
+    "defaultMessage": "Asenna projekti"
+  },
+  "instances.content-install.incompatible-tooltip": {
+    "defaultMessage": "Tämä instanssi käyttää eri latausohjelmaa tai peliversiota kuin mitä tämä projekti tukee."
+  },
+  "instances.content-install.install-button": {
+    "defaultMessage": "Asentaa"
+  },
+  "instances.content-install.installed-badge": {
+    "defaultMessage": "Asennettu"
+  },
+  "instances.content-install.instance-type": {
+    "defaultMessage": "Instanssityyppi"
+  },
+  "instances.content-install.loader-label": {
+    "defaultMessage": "Kuormaaja"
+  },
+  "instances.content-install.name-label": {
+    "defaultMessage": "Nimi"
+  },
+  "instances.content-install.name-placeholder": {
+    "defaultMessage": "Anna instanssin nimi"
+  },
+  "instances.content-install.new-tab": {
+    "defaultMessage": "Uusi instanssi"
+  },
+  "instances.content-install.no-instances": {
+    "defaultMessage": "Yhteensopivia instansseja ei löytynyt"
+  },
+  "instances.content-install.remove-icon": {
+    "defaultMessage": "Poista kuvake"
+  },
+  "instances.content-install.search-placeholder": {
+    "defaultMessage": "Hakuinstanssi"
+  },
+  "instances.content-install.select-icon": {
+    "defaultMessage": "Valitse kuvake"
+  },
+  "instances.updater-modal.badge.current": {
+    "defaultMessage": "Nykyinen"
+  },
+  "instances.updater-modal.badge.incompatible": {
+    "defaultMessage": "Yhteensopimaton"
+  },
+  "instances.updater-modal.downgrade-to": {
+    "defaultMessage": "Alenna tasoa {version}"
+  },
+  "instances.updater-modal.header": {
+    "defaultMessage": "Päivitä versio"
+  },
+  "instances.updater-modal.header-modpack": {
+    "defaultMessage": "Switch-modpack-versio"
+  },
+  "instances.updater-modal.header-switch": {
+    "defaultMessage": "Kytkinversio"
+  },
+  "instances.updater-modal.hide-incompatible": {
+    "defaultMessage": "Piilota yhteensopimattomat"
+  },
+  "instances.updater-modal.incompatibility-warning": {
+    "defaultMessage": "Tätä versiota ei ole merkitty yhteensopivaksi tämän instanssin kanssa. Riippuvuuksia ei asenneta automaattisesti."
+  },
+  "instances.updater-modal.incompatibility-warning-header": {
+    "defaultMessage": "Valitse versio"
+  },
+  "instances.updater-modal.incompatible-update.description": {
+    "defaultMessage": "{version} ei ole merkitty yhteensopivaksi tämän asennuksen kanssa. Se ei välttämättä käynnisty tai toimii odottamattomalla tavalla."
+  },
+  "instances.updater-modal.incompatible-update.header": {
+    "defaultMessage": "Päivitä yhteensopimattomaan versioon?"
+  },
+  "instances.updater-modal.incompatible-update.proceed": {
+    "defaultMessage": "Päivitä joka tapauksessa"
+  },
+  "instances.updater-modal.install-anyway": {
+    "defaultMessage": "Asenna silti"
+  },
+  "instances.updater-modal.loading-changelog": {
+    "defaultMessage": "Muutoslokia ladataan..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Ladataan lisää versioita…"
+  },
+  "instances.updater-modal.loading-versions": {
+    "defaultMessage": "Versioita ladataan..."
+  },
+  "instances.updater-modal.no-changelog": {
+    "defaultMessage": "Tälle versiolle ei ole annettu muutoslokia."
+  },
+  "instances.updater-modal.no-versions": {
+    "defaultMessage": "Ei versioita"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Etsi yhteensopiva versio"
+  },
+  "instances.updater-modal.search-placeholder": {
+    "defaultMessage": "Hae versiota..."
+  },
+  "instances.updater-modal.select-version": {
+    "defaultMessage": "Valitse versio nähdäksesi sen muutoslokin"
+  },
+  "instances.updater-modal.show-incompatible": {
+    "defaultMessage": "Näytä yhteensopimattomat"
+  },
+  "instances.updater-modal.switch-to": {
+    "defaultMessage": "Vaihda {version}"
+  },
+  "instances.updater-modal.update-to": {
+    "defaultMessage": "Päivitä {version}"
+  },
+  "instances.updater-modal.warning-app": {
+    "defaultMessage": "Päivittäminen voi rikkoa instanssisi. Tarkista ensin versiomuutoslokit ja varmuuskopioi ne."
+  },
+  "instances.updater-modal.warning-web": {
+    "defaultMessage": "Päivittäminen voi rikkoa maailmasi. Tarkista versiomuutoslokit ja ota ensin varmuuskopiot."
+  },
+  "label.actions": {
+    "defaultMessage": "Toiminnot"
+  },
+  "label.available": {
+    "defaultMessage": "{amount} saatavilla."
+  },
+  "label.changelog": {
+    "defaultMessage": "Muutosloki"
+  },
+  "label.client-depends-warning": {
+    "defaultMessage": "Tämä modi on riippuvainen asiakaspuolen modista ja saattaa aiheuttaa ongelmia palvelimen käynnistyksessä."
+  },
+  "label.client-only-warning": {
+    "defaultMessage": "Tämä on asiakaspuolen modi ja saattaa aiheuttaa ongelmia palvelimen käynnistyksessä."
+  },
+  "label.client-retained-warning": {
+    "defaultMessage": "Tämä on asiakaspuolen modi, joka asennettiin riippuvuutena ja saattaa aiheuttaa ongelmia palvelimen käynnistyksessä."
+  },
+  "label.confirm-password": {
+    "defaultMessage": "Vahvista salasana"
+  },
+  "label.content": {
+    "defaultMessage": "Sisältö"
+  },
+  "label.copied-filename": {
+    "defaultMessage": "Kopioitu tiedostonimi"
+  },
+  "label.copied-path": {
+    "defaultMessage": "Kopioitu polku"
+  },
+  "label.create-failed": {
+    "defaultMessage": "Luonti epäonnistui"
+  },
+  "label.delete-failed": {
+    "defaultMessage": "Poisto epäonnistui"
+  },
+  "label.delete-immediately": {
+    "defaultMessage": "Poista heti"
+  },
+  "label.done": {
+    "defaultMessage": "Tehty"
+  },
+  "label.download-failed": {
+    "defaultMessage": "Lataus epäonnistui"
+  },
+  "label.extract-failed": {
+    "defaultMessage": "Poiminta epäonnistui"
+  },
+  "label.filters": {
+    "defaultMessage": "Suodattimet"
+  },
+  "label.game-version": {
+    "defaultMessage": "Pelin versio"
+  },
+  "label.hide-installed-content": {
+    "defaultMessage": "Piilota jo asennettu sisältö"
+  },
+  "label.hide-selected-content": {
+    "defaultMessage": "Piilota valittu sisältö"
+  },
+  "label.installation-info": {
+    "defaultMessage": "Asennustiedot"
+  },
+  "label.installed": {
+    "defaultMessage": "Asennettu"
+  },
+  "label.installed-modpack": {
+    "defaultMessage": "Asennettu modipaketti"
+  },
+  "label.installing": {
+    "defaultMessage": "Asennetaan..."
+  },
+  "label.installing-content": {
+    "defaultMessage": "Sisällön asentaminen"
+  },
+  "label.modpack": {
+    "defaultMessage": "Modpack"
+  },
+  "label.move-failed": {
+    "defaultMessage": "Siirto epäonnistui"
+  },
+  "label.no-items": {
+    "defaultMessage": "Ei kohteita"
+  },
+  "label.plan-custom": {
+    "defaultMessage": "Käyttäjän määrittämä"
+  },
+  "label.plan-large": {
+    "defaultMessage": "Suuri"
+  },
+  "label.plan-medium": {
+    "defaultMessage": "Keskikokoinen"
+  },
+  "label.plan-small": {
+    "defaultMessage": "Pieni"
+  },
+  "label.plan-unknown": {
+    "defaultMessage": "Tuntematon"
+  },
+  "label.platform": {
+    "defaultMessage": "Alusta"
+  },
+  "label.played": {
+    "defaultMessage": "Pelattu {ago}"
+  },
+  "label.rename-failed": {
+    "defaultMessage": "Uudelleennimeäminen epäonnistui"
+  },
+  "label.rewards-program-terms-agreement": {
+    "defaultMessage": "Olen samaa mieltä<terms-link> Palkitsemisohjelman ehdot</terms-link>"
+  },
+  "label.select-all": {
+    "defaultMessage": "Valitse kaikki"
+  },
+  "label.selected": {
+    "defaultMessage": "Valittu"
+  },
+  "label.selection-actions": {
+    "defaultMessage": "Valintatoiminnot"
+  },
+  "label.server-only": {
+    "defaultMessage": "Vain palvelin"
+  },
+  "label.sort-by": {
+    "defaultMessage": "Lajittele: "
+  },
+  "label.unknown": {
+    "defaultMessage": "Tuntematon"
+  },
+  "label.updating": {
+    "defaultMessage": "Päivitetään..."
+  },
+  "label.upload-failed": {
+    "defaultMessage": "Lataus epäonnistui"
+  },
+  "label.validating": {
+    "defaultMessage": "Vahvistetaan"
+  },
+  "label.view": {
+    "defaultMessage": "Näytä"
+  },
+  "locale.cs-CZ": {
+    "defaultMessage": "tšekki"
+  },
+  "locale.da-DK": {
+    "defaultMessage": "tanskalainen"
+  },
+  "locale.de-CH": {
+    "defaultMessage": "saksa (Sveitsi)"
+  },
+  "locale.de-DE": {
+    "defaultMessage": "saksa (Saksa)"
+  },
+  "locale.en-US": {
+    "defaultMessage": "Englanti (Yhdysvallat)"
+  },
+  "locale.es-419": {
+    "defaultMessage": "Espanja (Latinalainen Amerikka)"
+  },
+  "locale.es-ES": {
+    "defaultMessage": "espanja (Espanja)"
+  },
+  "locale.fi-FI": {
+    "defaultMessage": "suomi"
+  },
+  "locale.fil-PH": {
+    "defaultMessage": "Filippiiniläinen"
+  },
+  "locale.fr-FR": {
+    "defaultMessage": "ranskalainen"
+  },
+  "locale.he-IL": {
+    "defaultMessage": "heprealainen"
+  },
+  "locale.hu-HU": {
+    "defaultMessage": "Unkari"
+  },
+  "locale.id-ID": {
+    "defaultMessage": "Indonesia"
+  },
+  "locale.it-IT": {
+    "defaultMessage": "Italia (Italia)"
+  },
+  "locale.ja-JP": {
+    "defaultMessage": "Japani"
+  },
+  "locale.ko-KR": {
+    "defaultMessage": "Korealainen"
+  },
+  "locale.ms-MY": {
+    "defaultMessage": "Malaiji"
+  },
+  "locale.nl-NL": {
+    "defaultMessage": "hollantilainen"
+  },
+  "locale.no-NO": {
+    "defaultMessage": "norjan bokmål"
+  },
+  "locale.pl-PL": {
+    "defaultMessage": "Kiillottaa"
+  },
+  "locale.pt-BR": {
+    "defaultMessage": "portugali (Brasilia)"
+  },
+  "locale.pt-PT": {
+    "defaultMessage": "portugali (Portugali)"
+  },
+  "locale.ro-RO": {
+    "defaultMessage": "Romania"
+  },
+  "locale.ru-RU": {
+    "defaultMessage": "venäjä"
+  },
+  "locale.sr-CS": {
+    "defaultMessage": "Serbia (latina)"
+  },
+  "locale.sv-SE": {
+    "defaultMessage": "Ruotsin"
+  },
+  "locale.th-TH": {
+    "defaultMessage": "thaimaalainen"
+  },
+  "locale.tr-TR": {
+    "defaultMessage": "Turkki"
+  },
+  "locale.uk-UA": {
+    "defaultMessage": "Ukrainalainen"
+  },
+  "locale.vi-VN": {
+    "defaultMessage": "vietnam"
+  },
+  "locale.zh-CN": {
+    "defaultMessage": "Kiina (yksinkertaistettu)"
+  },
+  "locale.zh-TW": {
+    "defaultMessage": "Kiina (perinteinen)"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Toimintoa ei voitu suorittaa. Yritä uudelleen."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Kirjoita tähän..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Vahvistaaksesi, että haluat jatkaa, kirjoita<confirmation-text>{confirmationText}</confirmation-text>alla:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Ei määriteltyä otsikkoa"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Edetä"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Tämä palvelin vaatii muokattua sisältöä toimiakseen. Hyväksy tarvittavien tiedostojen asentaminen Modrinth:sta."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Jaettu palvelininstanssi"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>jakoi tämän esimerkin kanssasi tänään."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Jaettu instanssi"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Asenna pelataksesi"
+  },
+  "modal.open-in-app.benefit.install": {
+    "defaultMessage": "Asenna tarvittava sisältö automaattisesti"
+  },
+  "modal.open-in-app.benefit.launch": {
+    "defaultMessage": "Käynnistä peli suoraan palvelimelle"
+  },
+  "modal.open-in-app.benefit.update": {
+    "defaultMessage": "Pidä tiedostot ajan tasalla palvelimen muuttuessa"
+  },
+  "modal.open-in-app.get-app": {
+    "defaultMessage": "Hanki Modrinth-sovellus"
+  },
+  "modal.open-in-app.opening-automatically": {
+    "defaultMessage": "Modrinth-sovellus avautuu automaattisesti..."
+  },
+  "modal.open-in-app.title": {
+    "defaultMessage": "Modrinth-sovelluksen avaaminen"
+  },
+  "modal.open-in-app.why-use": {
+    "defaultMessage": "Miksi käyttää Modrinth-sovellusta"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} valittu"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {#-esiintymä} other {#-esiintymät}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Linkki kopioitu leikepöydälle"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR-koodi kopioitu leikepöydälle"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Teksti kopioitu leikepöydälle"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Kopiointi epäonnistui"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Kopioi QR-koodi"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Kopioi teksti"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Lähetä sähköpostina"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Jaa Mastodonissa"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Avaa linkki selaimessa"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Avaa uudessa välilehdessä"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Jaa Redditissä"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Jakaa"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Jaa X:ssä"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Kopioi leikepöydälle"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Kopioi virhetiedot tukea varten"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Hylkää"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Vie virhelokit"
+  },
+  "omorphia.component.badge.label.failed": {
+    "defaultMessage": "Epäonnistui"
+  },
+  "omorphia.component.badge.label.listed": {
+    "defaultMessage": "Julkinen"
+  },
+  "omorphia.component.badge.label.safe": {
+    "defaultMessage": "Syöttö"
+  },
+  "omorphia.component.badge.label.unsafe": {
+    "defaultMessage": "Epäonnistunut"
+  },
+  "omorphia.component.badge.label.withheld": {
+    "defaultMessage": "Henkilökunnan listaamaton"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Ladataan"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Ensimmäinen sivu"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Siirry sivulle"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Sivu"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Yksi hyppy kattaa jopa {count, plural, one {#-sivu} other {#-sivut}} eteenpäin."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Viimeinen sivu"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Sivua ladataan…"
+  },
+  "payment-method.amazon_pay": {
+    "defaultMessage": "Amazon Pay"
+  },
+  "payment-method.amex": {
+    "defaultMessage": "American Express"
+  },
+  "payment-method.card_display": {
+    "defaultMessage": "{card_brand} päättyy {last_four}"
+  },
+  "payment-method.cashapp": {
+    "defaultMessage": "Cash-sovellus"
+  },
+  "payment-method.charity": {
+    "defaultMessage": "Hyväntekeväisyys"
+  },
+  "payment-method.charity-plural": {
+    "defaultMessage": "Hyväntekeväisyysjärjestöt"
+  },
+  "payment-method.diners": {
+    "defaultMessage": "Diners Club"
+  },
+  "payment-method.discover": {
+    "defaultMessage": "Tutustu"
+  },
+  "payment-method.eftpos": {
+    "defaultMessage": "Sähköinen kassapääte"
+  },
+  "payment-method.gift-card": {
+    "defaultMessage": "Lahjakortti"
+  },
+  "payment-method.gift-card-plural": {
+    "defaultMessage": "Lahjakortit"
+  },
+  "payment-method.jcb": {
+    "defaultMessage": "JCB"
+  },
+  "payment-method.mastercard": {
+    "defaultMessage": "Mastercard"
+  },
+  "payment-method.paypal": {
+    "defaultMessage": "PayPal"
+  },
+  "payment-method.paypal_international": {
+    "defaultMessage": "PayPal International"
+  },
+  "payment-method.unionpay": {
+    "defaultMessage": "UnionPay"
+  },
+  "payment-method.unknown": {
+    "defaultMessage": "Tuntematon maksutapa"
+  },
+  "payment-method.venmo": {
+    "defaultMessage": "Venmo"
+  },
+  "payment-method.virtual-visa": {
+    "defaultMessage": "Virtuaalinen viisumi"
+  },
+  "payment-method.virtual-visa-plural": {
+    "defaultMessage": "Virtuaaliviisumit"
+  },
+  "payment-method.visa": {
+    "defaultMessage": "Visa"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Projekti luotu {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Ensimmäinen julkaisu julkaistu {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Projektia muokattu {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Projekti julkaistiin ensimmäisen kerran {date}"
+  },
+  "project-card.date.published.tooltip": {
+    "defaultMessage": "Julkaistu {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Viimeisin julkaistu julkaisu {date}"
+  },
+  "project-card.date.updated.tooltip": {
+    "defaultMessage": "Päivitetty {date}"
+  },
+  "project-card.environment.client": {
+    "defaultMessage": "Asiakas"
+  },
+  "project-card.environment.client-and-server": {
+    "defaultMessage": "Asiakas ja palvelin"
+  },
+  "project-card.environment.client-or-server": {
+    "defaultMessage": "Asiakas tai palvelin"
+  },
+  "project-card.environment.server": {
+    "defaultMessage": "Palvelin"
+  },
+  "project-type.datapack.capital": {
+    "defaultMessage": "{count, plural, one {Datapaketti} other {Datapaketit}}"
+  },
+  "project-type.datapack.category": {
+    "defaultMessage": "Datapaketit"
+  },
+  "project-type.datapack.lowercase": {
+    "defaultMessage": "{count, plural, one {datapaketti} other {datapaketit}}"
+  },
+  "project-type.mod.capital": {
+    "defaultMessage": "{count, plural, one {Modifikaatio} other {Modit}}"
+  },
+  "project-type.mod.category": {
+    "defaultMessage": "Modit"
+  },
+  "project-type.mod.lowercase": {
+    "defaultMessage": "{count, plural, one {modi} other {modit}}"
+  },
+  "project-type.modpack.capital": {
+    "defaultMessage": "{count, plural, one {Modpack} other {Modpackit}}"
+  },
+  "project-type.modpack.category": {
+    "defaultMessage": "Modpackit"
+  },
+  "project-type.modpack.lowercase": {
+    "defaultMessage": "{count, plural, one {modipaketti} other {mod-pakkaukset}}"
+  },
+  "project-type.plugin.capital": {
+    "defaultMessage": "{count, plural, one {Liitännäinen} other {Liitännäiset}}"
+  },
+  "project-type.plugin.category": {
+    "defaultMessage": "Liitännäiset"
+  },
+  "project-type.plugin.lowercase": {
+    "defaultMessage": "{count, plural, one {laajennus} other {laajennukset}}"
+  },
+  "project-type.project.capital": {
+    "defaultMessage": "{count, plural, one {Projekti} other {Projektit}}"
+  },
+  "project-type.project.category": {
+    "defaultMessage": "Projektit"
+  },
+  "project-type.project.lowercase": {
+    "defaultMessage": "{count, plural, one {projekti} other {projektit}}"
+  },
+  "project-type.resourcepack.capital": {
+    "defaultMessage": "{count, plural, one {Resurssipaketti} other {Resurssipaketit}}"
+  },
+  "project-type.resourcepack.category": {
+    "defaultMessage": "Resurssipaketit"
+  },
+  "project-type.resourcepack.lowercase": {
+    "defaultMessage": "{count, plural, one {resurssipaketti} other {resurssipaketit}}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Kaavio} other {Kaaviot}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Kaaviot"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {kaaviomainen} other {kaaviot}}"
+  },
+  "project-type.server.capital": {
+    "defaultMessage": "{count, plural, one {Palvelin} other {Palvelimet}}"
+  },
+  "project-type.server.category": {
+    "defaultMessage": "Palvelimet"
+  },
+  "project-type.server.lowercase": {
+    "defaultMessage": "{count, plural, one {palvelin} other {palvelimet}}"
+  },
+  "project-type.shader.capital": {
+    "defaultMessage": "{count, plural, one {Varjostin} other {Varjostimet}}"
+  },
+  "project-type.shader.category": {
+    "defaultMessage": "Varjostimet"
+  },
+  "project-type.shader.lowercase": {
+    "defaultMessage": "{count, plural, one {varjostin} other {varjostimet}}"
+  },
+  "project.about.compatibility.environments": {
+    "defaultMessage": "Tuetut ympäristöt"
+  },
+  "project.about.compatibility.environments.client-and-server": {
+    "defaultMessage": "Asiakas ja palvelin"
+  },
+  "project.about.compatibility.environments.client-side": {
+    "defaultMessage": "Asiakaspuolella"
+  },
+  "project.about.compatibility.environments.dedicated-servers-only": {
+    "defaultMessage": "Vain dedikoidut palvelimet"
+  },
+  "project.about.compatibility.environments.server-side": {
+    "defaultMessage": "Palvelinpuolella"
+  },
+  "project.about.compatibility.environments.singleplayer": {
+    "defaultMessage": "Yksinpeli"
+  },
+  "project.about.compatibility.environments.singleplayer-only": {
+    "defaultMessage": "Vain yksinpeli"
+  },
+  "project.about.compatibility.game.minecraftJava": {
+    "defaultMessage": "Minecraft: Java-versio"
+  },
+  "project.about.compatibility.platforms": {
+    "defaultMessage": "Alustat"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Alusta} other {Alustat}}"
+  },
+  "project.about.compatibility.title": {
+    "defaultMessage": "Yhteensopivuus"
+  },
+  "project.about.creators.organization": {
+    "defaultMessage": "Organisaatio"
+  },
+  "project.about.creators.owner": {
+    "defaultMessage": "Projektin omistaja"
+  },
+  "project.about.creators.title": {
+    "defaultMessage": "Luojat"
+  },
+  "project.about.details.created": {
+    "defaultMessage": "Luotu {date}"
+  },
+  "project.about.details.licensed": {
+    "defaultMessage": "Lisensoitu {license}"
+  },
+  "project.about.details.submitted": {
+    "defaultMessage": "Lähetetty {date}"
+  },
+  "project.about.links.donate.bmac": {
+    "defaultMessage": "Osta minulle kahvi"
+  },
+  "project.about.links.donate.kofi": {
+    "defaultMessage": "Lahjoita Ko-fissä"
+  },
+  "project.about.links.donate.paypal": {
+    "defaultMessage": "Lahjoita PayPalilla"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC-modi"
+  },
+  "project.about.links.site": {
+    "defaultMessage": "Käy verkkosivustolla"
+  },
+  "project.about.links.source": {
+    "defaultMessage": "Näytä lähdekoodi"
+  },
+  "project.about.links.store": {
+    "defaultMessage": "Siirry kauppasivulle"
+  },
+  "project.about.server.address.tooltip": {
+    "defaultMessage": "Kopioi Java-palvelimen osoite"
+  },
+  "project.about.server.copied": {
+    "defaultMessage": "Kopioitu!"
+  },
+  "project.about.server.copiedText": {
+    "defaultMessage": "Palvelimen osoite kopioitu leikepöydälle"
+  },
+  "project.about.server.downloadModpack": {
+    "defaultMessage": "Lataa modpack"
+  },
+  "project.about.server.languages": {
+    "defaultMessage": "Kielet"
+  },
+  "project.about.server.recommendedVersion": {
+    "defaultMessage": "(Suositeltu)"
+  },
+  "project.about.server.region": {
+    "defaultMessage": "Alue"
+  },
+  "project.about.server.requiredContent": {
+    "defaultMessage": "Pakollinen sisältö"
+  },
+  "project.about.server.title": {
+    "defaultMessage": "Palvelimen tiedot"
+  },
+  "project.about.tags.title": {
+    "defaultMessage": "Tunnisteet"
+  },
+  "project.download-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {lataa} other {lataukset}}"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Ei saatavilla"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Tuntematon"
+  },
+  "project.follower-count-tooltip": {
+    "defaultMessage": "{count, number} {count, plural, one {seuraaja} other {seuraajia}}"
+  },
+  "project.online-player-count": {
+    "defaultMessage": "{count, number} verkossa"
+  },
+  "project.online-player-count.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {pelaaja} other {pelaajat}} verkossa"
+  },
+  "project.recent-plays": {
+    "defaultMessage": "{count} {countPlural, plural, one {viimeisin peli} other {viimeaikaiset näytelmät}}"
+  },
+  "project.recent-plays.tooltip": {
+    "defaultMessage": "{count} {countPlural, plural, one {viimeisin peli} other {viimeaikaiset näytelmät}} Modrinth:lta kahden viime viikon aikana"
+  },
+  "project.server.customModpackTooltip": {
+    "defaultMessage": "Tämä projekti käyttää mukautettua modpackia"
+  },
+  "project.server.language.af": {
+    "defaultMessage": "afrikaans"
+  },
+  "project.server.language.am": {
+    "defaultMessage": "amhara"
+  },
+  "project.server.language.ar": {
+    "defaultMessage": "arabia"
+  },
+  "project.server.language.az": {
+    "defaultMessage": "Azerbaidžanin"
+  },
+  "project.server.language.be": {
+    "defaultMessage": "Valko-Venäjän"
+  },
+  "project.server.language.bg": {
+    "defaultMessage": "Bulgaria"
+  },
+  "project.server.language.bn": {
+    "defaultMessage": "bengali"
+  },
+  "project.server.language.bs": {
+    "defaultMessage": "Bosnia"
+  },
+  "project.server.language.ca": {
+    "defaultMessage": "katalaani"
+  },
+  "project.server.language.cs": {
+    "defaultMessage": "tšekki"
+  },
+  "project.server.language.da": {
+    "defaultMessage": "tanskalainen"
+  },
+  "project.server.language.de": {
+    "defaultMessage": "saksa"
+  },
+  "project.server.language.el": {
+    "defaultMessage": "kreikkalainen"
+  },
+  "project.server.language.en": {
+    "defaultMessage": "englanti"
+  },
+  "project.server.language.eo": {
+    "defaultMessage": "Esperanto"
+  },
+  "project.server.language.es": {
+    "defaultMessage": "espanjaa"
+  },
+  "project.server.language.et": {
+    "defaultMessage": "Viro"
+  },
+  "project.server.language.eu": {
+    "defaultMessage": "baski"
+  },
+  "project.server.language.fa": {
+    "defaultMessage": "Persialainen"
+  },
+  "project.server.language.fi": {
+    "defaultMessage": "suomi"
+  },
+  "project.server.language.fr": {
+    "defaultMessage": "ranskalainen"
+  },
+  "project.server.language.ga": {
+    "defaultMessage": "Irlantilainen"
+  },
+  "project.server.language.gl": {
+    "defaultMessage": "Galicialainen"
+  },
+  "project.server.language.he": {
+    "defaultMessage": "heprealainen"
+  },
+  "project.server.language.hi": {
+    "defaultMessage": "Hindi"
+  },
+  "project.server.language.hr": {
+    "defaultMessage": "Kroatia"
+  },
+  "project.server.language.hu": {
+    "defaultMessage": "Unkari"
+  },
+  "project.server.language.hy": {
+    "defaultMessage": "Armenialainen"
+  },
+  "project.server.language.id": {
+    "defaultMessage": "Indonesia"
+  },
+  "project.server.language.is": {
+    "defaultMessage": "islantilainen"
+  },
+  "project.server.language.it": {
+    "defaultMessage": "italialainen"
+  },
+  "project.server.language.ja": {
+    "defaultMessage": "Japani"
+  },
+  "project.server.language.ka": {
+    "defaultMessage": "Georgialainen"
+  },
+  "project.server.language.kk": {
+    "defaultMessage": "Kazakstani"
+  },
+  "project.server.language.km": {
+    "defaultMessage": "Khmer"
+  },
+  "project.server.language.kn": {
+    "defaultMessage": "kannada"
+  },
+  "project.server.language.ko": {
+    "defaultMessage": "Korealainen"
+  },
+  "project.server.language.lo": {
+    "defaultMessage": "Lao"
+  },
+  "project.server.language.lt": {
+    "defaultMessage": "Liettuan"
+  },
+  "project.server.language.lv": {
+    "defaultMessage": "Latvia"
+  },
+  "project.server.language.mk": {
+    "defaultMessage": "makedonialainen"
+  },
+  "project.server.language.ml": {
+    "defaultMessage": "malajalam"
+  },
+  "project.server.language.mn": {
+    "defaultMessage": "Mongolialainen"
+  },
+  "project.server.language.mr": {
+    "defaultMessage": "marathi"
+  },
+  "project.server.language.ms": {
+    "defaultMessage": "Malaiji"
+  },
+  "project.server.language.my": {
+    "defaultMessage": "burmalainen"
+  },
+  "project.server.language.ne": {
+    "defaultMessage": "Nepalilainen"
+  },
+  "project.server.language.nl": {
+    "defaultMessage": "hollantilainen"
+  },
+  "project.server.language.no": {
+    "defaultMessage": "Norja"
+  },
+  "project.server.language.pa": {
+    "defaultMessage": "pandžabi"
+  },
+  "project.server.language.pl": {
+    "defaultMessage": "Kiillottaa"
+  },
+  "project.server.language.pt": {
+    "defaultMessage": "portugali"
+  },
+  "project.server.language.ro": {
+    "defaultMessage": "Romania"
+  },
+  "project.server.language.ru": {
+    "defaultMessage": "venäjä"
+  },
+  "project.server.language.si": {
+    "defaultMessage": "sinhali"
+  },
+  "project.server.language.sk": {
+    "defaultMessage": "Slovakian"
+  },
+  "project.server.language.sl": {
+    "defaultMessage": "Slovenia"
+  },
+  "project.server.language.sq": {
+    "defaultMessage": "albanialainen"
+  },
+  "project.server.language.sr": {
+    "defaultMessage": "Serbialainen"
+  },
+  "project.server.language.sv": {
+    "defaultMessage": "Ruotsin"
+  },
+  "project.server.language.sw": {
+    "defaultMessage": "swahili"
+  },
+  "project.server.language.ta": {
+    "defaultMessage": "tamili"
+  },
+  "project.server.language.te": {
+    "defaultMessage": "telugu"
+  },
+  "project.server.language.th": {
+    "defaultMessage": "thaimaalainen"
+  },
+  "project.server.language.tl": {
+    "defaultMessage": "Filippiiniläinen"
+  },
+  "project.server.language.tr": {
+    "defaultMessage": "Turkki"
+  },
+  "project.server.language.uk": {
+    "defaultMessage": "Ukrainalainen"
+  },
+  "project.server.language.ur": {
+    "defaultMessage": "urdu"
+  },
+  "project.server.language.uz": {
+    "defaultMessage": "uzbekki"
+  },
+  "project.server.language.vi": {
+    "defaultMessage": "vietnam"
+  },
+  "project.server.language.yo": {
+    "defaultMessage": "joruba"
+  },
+  "project.server.language.zh": {
+    "defaultMessage": "kiinalainen"
+  },
+  "project.server.language.zu": {
+    "defaultMessage": "zulu"
+  },
+  "project.server.ping.ms": {
+    "defaultMessage": "{ping, number} neiti"
+  },
+  "project.server.region.asia": {
+    "defaultMessage": "Aasia"
+  },
+  "project.server.region.australia": {
+    "defaultMessage": "Australia"
+  },
+  "project.server.region.europe": {
+    "defaultMessage": "Eurooppa"
+  },
+  "project.server.region.middle_east": {
+    "defaultMessage": "Lähi-itä"
+  },
+  "project.server.region.russia": {
+    "defaultMessage": "Venäjä"
+  },
+  "project.server.region.south_america": {
+    "defaultMessage": "Etelä-Amerikka"
+  },
+  "project.server.region.tooltip": {
+    "defaultMessage": "Palvelin isännöity {regionName}"
+  },
+  "project.server.region.us_east": {
+    "defaultMessage": "Yhdysvaltain itäosa"
+  },
+  "project.server.region.us_west": {
+    "defaultMessage": "Yhdysvaltain länsi"
+  },
+  "project.server.status.offline": {
+    "defaultMessage": "Offline-tilassa"
+  },
+  "project.server.status.offline.tooltip": {
+    "defaultMessage": "Palvelin on offline-tilassa"
+  },
+  "project.server.status.online": {
+    "defaultMessage": "Verkossa"
+  },
+  "project.settings.content.title": {
+    "defaultMessage": "Sisältö"
+  },
+  "project.settings.general.title": {
+    "defaultMessage": "Yleistä"
+  },
+  "project.settings.server.title": {
+    "defaultMessage": "Palvelin"
+  },
+  "project.settings.versions.permissions": {
+    "defaultMessage": "Käyttöoikeudet"
+  },
+  "project.settings.view.title": {
+    "defaultMessage": "Näytä"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Peliversiot"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Kanavat"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Näytä suodatin: {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Yksikään versio ei vastaa valittuja suodattimia."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "ModLoader"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Lataukset"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Ympäristö"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Pelin versio"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Alusta"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Julkaistu"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Versio"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Pidätetty"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Versio pidätetty puuttuvien käyttöoikeuksien vuoksi"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Ratkaista"
+  },
+  "project.visibility.private": {
+    "defaultMessage": "Yksityinen"
+  },
+  "project.visibility.public": {
+    "defaultMessage": "Julkinen"
+  },
+  "project.visibility.rejected": {
+    "defaultMessage": "Hylätty"
+  },
+  "project.visibility.scheduled": {
+    "defaultMessage": "Ajoitettu"
+  },
+  "project.visibility.under-review": {
+    "defaultMessage": "Tarkistuksen alla"
+  },
+  "project.visibility.unknown": {
+    "defaultMessage": "Tuntematon"
+  },
+  "project.visibility.unlisted": {
+    "defaultMessage": "Ei listattu"
+  },
+  "project.visibility.unlisted-by-staff": {
+    "defaultMessage": "Henkilökunnan listaamaton"
+  },
+  "report.item-type.content": {
+    "defaultMessage": "sisältö"
+  },
+  "report.item-type.project": {
+    "defaultMessage": "projekti"
+  },
+  "report.item-type.user": {
+    "defaultMessage": "käyttäjä"
+  },
+  "report.item-type.version": {
+    "defaultMessage": "versio"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Upotettu"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Valinnainen"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Pakollinen"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Riippuu seuraavista: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Hae projektia..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Ei sisällä: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Poista projekti"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Hae sisältöä..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Sisältää: {projects}"
+  },
+  "search.filter.locked.default": {
+    "defaultMessage": "Suodatin lukittu"
+  },
+  "search.filter.locked.default.description": {
+    "defaultMessage": "Tämän suodattimen lukituksen avaaminen voi mahdollistaa yhteensopimattoman sisällön asentamisen."
+  },
+  "search.filter.locked.default.sync": {
+    "defaultMessage": "Synkronointisuodatin"
+  },
+  "search.filter.locked.default.title": {
+    "defaultMessage": "{type} on lukittu"
+  },
+  "search.filter.locked.default.unlock": {
+    "defaultMessage": "Avaa suodatin"
+  },
+  "search.filter.option.exclusion.add.tooltip": {
+    "defaultMessage": "Sulje pois"
+  },
+  "search.filter.option.search.clear.aria_label": {
+    "defaultMessage": "Tyhjennä haku"
+  },
+  "search.filter.option.search.placeholder": {
+    "defaultMessage": "Haku..."
+  },
+  "search.filter.option.show_fewer": {
+    "defaultMessage": "Näytä vähemmän"
+  },
+  "search.filter.option.show_more": {
+    "defaultMessage": "Näytä lisää"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Edistynyt"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Sulje pois datapaketit"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Sulje pois modit"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Sulje pois laajennukset"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Riippuu"
+  },
+  "search.filter_type.environment": {
+    "defaultMessage": "Ympäristö"
+  },
+  "search.filter_type.environment.client": {
+    "defaultMessage": "Asiakas"
+  },
+  "search.filter_type.environment.server": {
+    "defaultMessage": "Palvelin"
+  },
+  "search.filter_type.game_version": {
+    "defaultMessage": "Pelin versio"
+  },
+  "search.filter_type.game_version.all_versions": {
+    "defaultMessage": "Näytä kaikki versiot"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Sisältyvä sisältö"
+  },
+  "search.filter_type.license": {
+    "defaultMessage": "Lisenssi"
+  },
+  "search.filter_type.license.open_source": {
+    "defaultMessage": "Avoin lähdekoodi"
+  },
+  "search.filter_type.mod_loader": {
+    "defaultMessage": "Kuormaaja"
+  },
+  "search.filter_type.modpack_loader": {
+    "defaultMessage": "Kuormaaja"
+  },
+  "search.filter_type.plugin_loader": {
+    "defaultMessage": "Kuormaaja"
+  },
+  "search.filter_type.plugin_platform": {
+    "defaultMessage": "Alusta"
+  },
+  "search.filter_type.project_id": {
+    "defaultMessage": "Projektin tunnus"
+  },
+  "search.filter_type.server_content_type": {
+    "defaultMessage": "Tyyppi"
+  },
+  "search.filter_type.server_language": {
+    "defaultMessage": "Kieli"
+  },
+  "search.filter_type.server_region": {
+    "defaultMessage": "Alue"
+  },
+  "search.filter_type.server_status": {
+    "defaultMessage": "Status"
+  },
+  "search.filter_type.shader_loader": {
+    "defaultMessage": "Kuormaaja"
+  },
+  "search.server_content_type.modpack": {
+    "defaultMessage": "Modattu"
+  },
+  "search.server_content_type.vanilla": {
+    "defaultMessage": "Vanilja"
+  },
+  "servers.notice.dismissable": {
+    "defaultMessage": "Hylättävä"
+  },
+  "servers.notice.level.info.name": {
+    "defaultMessage": "Tiedot"
+  },
+  "servers.notice.undismissable": {
+    "defaultMessage": "Hylättävää"
+  },
+  "servers.region.australia": {
+    "defaultMessage": "Australia"
+  },
+  "servers.region.north-america-central": {
+    "defaultMessage": "Keski-Pohjois-Amerikka"
+  },
+  "servers.region.north-america-east": {
+    "defaultMessage": "Itäinen Pohjois-Amerikka"
+  },
+  "servers.region.north-america-west": {
+    "defaultMessage": "Länsi-Pohjois-Amerikka"
+  },
+  "servers.region.southeast-asia": {
+    "defaultMessage": "Kaakkois-Aasia"
+  },
+  "servers.setup.upload-warning": {
+    "defaultMessage": "Älä sulje tätä sivua latauksen aikana."
+  },
+  "servers.setup.uploading-modpack.header": {
+    "defaultMessage": "Modpackin lataaminen"
+  },
+  "settings.display.theme.description": {
+    "defaultMessage": "Valitse Modrinth:lle haluamasi väriteema tällä laitteella."
+  },
+  "settings.display.theme.preferred-dark-theme": {
+    "defaultMessage": "Ensisijainen tumma teema"
+  },
+  "settings.display.theme.preferred-light-theme": {
+    "defaultMessage": "Ensisijainen vaalea teema"
+  },
+  "settings.feature-flags.title": {
+    "defaultMessage": "Ominaisuusliput"
+  },
+  "settings.language.description": {
+    "defaultMessage": "Valitse haluamasi kieli {platform}Käännökset ovat vapaaehtoisten tekemiä.<crowdin-link> Crowdinissa</crowdin-link> ."
+  },
+  "settings.language.languages.search-field.placeholder": {
+    "defaultMessage": "Hae kieltä..."
+  },
+  "settings.language.platform.app": {
+    "defaultMessage": "sovellus"
+  },
+  "settings.language.warning": {
+    "defaultMessage": "Muuttaminen {platform} kieli voi aiheuttaa sen, että osa sisällöstä näkyy englanniksi, jos käännöstä ei ole saatavilla. {platform} ei ole vielä kokonaan käännetty, joten osa sisällöstä saattaa jäädä englanniksi tietyillä kielillä."
+  },
+  "settings.pats.title": {
+    "defaultMessage": "Henkilökohtaiset käyttöoikeustunnukset"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Panssarimateriaali"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Ketjupanssari"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Kupari"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Timantti"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Kulta"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Rauta"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Nahka"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Netheriitti"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Kilpikonnan kuori"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Panssari ja verhoilut"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Panssarikappale"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Poistaa {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Ei panssariverhoilua"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Saappaat"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Rintapanssari"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Kypärä"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Leggingsit"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Leikkausmateriaali"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Ametisti"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Smaragdi"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Lapis lazuli"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Kvartsi"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Punakivi"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Hartsitiili"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "Leikkauskuvio"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Pultin panssarin verhoilu"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Rannikkopanssarin verhoilu"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Dyynihaarniskan verhoilu"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Silmäsuojan leikkaus"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Flow Armor -somiste"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Isännän panssarin leikkaus"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Raiserin panssarin trimmaus"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Kylkiluiden panssariverhoilu"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Vartiopanssarin verhoilu"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Shaper-panssarin verhoilu"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Hiljaisuuspanssarin verhoilu"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Kuonopanssarin verhoilu"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Tornin haarniskan verhoilu"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Tide-panssarin trimmaus"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Vex-haarniskan trimmaus"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Suojan haarniskan leikkaus"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Wayfinder-panssarin verhoilu"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Villihaarniskan trimmaus"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Varustamaton"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Vedä kiertääksesi"
+  },
+  "tag.category.128x": {
+    "defaultMessage": "128x"
+  },
+  "tag.category.16x": {
+    "defaultMessage": "16 kertaa"
+  },
+  "tag.category.256x": {
+    "defaultMessage": "256x"
+  },
+  "tag.category.32x": {
+    "defaultMessage": "32x"
+  },
+  "tag.category.48x": {
+    "defaultMessage": "48 kertaa"
+  },
+  "tag.category.512x+": {
+    "defaultMessage": "512x tai uudempi"
+  },
+  "tag.category.64x": {
+    "defaultMessage": "64x"
+  },
+  "tag.category.8x-": {
+    "defaultMessage": "8x tai alempi"
+  },
+  "tag.category.adventure": {
+    "defaultMessage": "Seikkailu"
+  },
+  "tag.category.adventure-mode": {
+    "defaultMessage": "Seikkailutila"
+  },
+  "tag.category.anarchy": {
+    "defaultMessage": "Anarkia"
+  },
+  "tag.category.atmosphere": {
+    "defaultMessage": "Tunnelma"
+  },
+  "tag.category.audio": {
+    "defaultMessage": "Audio"
+  },
+  "tag.category.battle-royale": {
+    "defaultMessage": "Taistelu Royale"
+  },
+  "tag.category.bedwars": {
+    "defaultMessage": "Sänkysodat"
+  },
+  "tag.category.blocks": {
+    "defaultMessage": "Lohkot"
+  },
+  "tag.category.bloom": {
+    "defaultMessage": "Kukinta"
+  },
+  "tag.category.bosses": {
+    "defaultMessage": "Pomot"
+  },
+  "tag.category.cartoon": {
+    "defaultMessage": "Sarjakuva"
+  },
+  "tag.category.challenging": {
+    "defaultMessage": "Haastava"
+  },
+  "tag.category.classes": {
+    "defaultMessage": "Kurssit"
+  },
+  "tag.category.colored-lighting": {
+    "defaultMessage": "Värillinen valaistus"
+  },
+  "tag.category.combat": {
+    "defaultMessage": "Taistelu"
+  },
+  "tag.category.competitive": {
+    "defaultMessage": "Kilpailukykyinen"
+  },
+  "tag.category.core-shaders": {
+    "defaultMessage": "Ydinvarjostimet"
+  },
+  "tag.category.creative-mode": {
+    "defaultMessage": "Luova tila"
+  },
+  "tag.category.creator-community": {
+    "defaultMessage": "Luojayhteisö"
+  },
+  "tag.category.crossplay": {
+    "defaultMessage": "Ristipeli"
+  },
+  "tag.category.cursed": {
+    "defaultMessage": "Kirottu"
+  },
+  "tag.category.custom-content": {
+    "defaultMessage": "Mukautettu sisältö"
+  },
+  "tag.category.decoration": {
+    "defaultMessage": "Koristelu"
+  },
+  "tag.category.dungeons": {
+    "defaultMessage": "Luolastoja"
+  },
+  "tag.category.economy": {
+    "defaultMessage": "Talous"
+  },
+  "tag.category.entities": {
+    "defaultMessage": "Yksiköt"
+  },
+  "tag.category.environment": {
+    "defaultMessage": "Ympäristö"
+  },
+  "tag.category.equipment": {
+    "defaultMessage": "Laitteet"
+  },
+  "tag.category.factions": {
+    "defaultMessage": "Ryhmittymät"
+  },
+  "tag.category.fantasy": {
+    "defaultMessage": "Fantasia"
+  },
+  "tag.category.foliage": {
+    "defaultMessage": "Lehvistö"
+  },
+  "tag.category.fonts": {
+    "defaultMessage": "Fontit"
+  },
+  "tag.category.food": {
+    "defaultMessage": "Ruoka"
+  },
+  "tag.category.game-mechanics": {
+    "defaultMessage": "Pelimekaniikka"
+  },
+  "tag.category.gens": {
+    "defaultMessage": "Sukupolvet"
+  },
+  "tag.category.gui": {
+    "defaultMessage": "Käyttöliittymä"
+  },
+  "tag.category.hardcore-mode": {
+    "defaultMessage": "Hardcore-tila"
+  },
+  "tag.category.high": {
+    "defaultMessage": "Korkea"
+  },
+  "tag.category.items": {
+    "defaultMessage": "Kohteet"
+  },
+  "tag.category.keep-inventory": {
+    "defaultMessage": "Pidä varastoa"
+  },
+  "tag.category.kitchen-sink": {
+    "defaultMessage": "Keittiön pesuallas"
+  },
+  "tag.category.kitpvp": {
+    "defaultMessage": "Pakkaus PvP"
+  },
+  "tag.category.library": {
+    "defaultMessage": "Instanssikirjasto"
+  },
+  "tag.category.lifesteal": {
+    "defaultMessage": "Elämänvarastus"
+  },
+  "tag.category.lightweight": {
+    "defaultMessage": "Kevyt"
+  },
+  "tag.category.locale": {
+    "defaultMessage": "Kieliasetus"
+  },
+  "tag.category.low": {
+    "defaultMessage": "Matala"
+  },
+  "tag.category.magic": {
+    "defaultMessage": "Taika"
+  },
+  "tag.category.management": {
+    "defaultMessage": "Johtaminen"
+  },
+  "tag.category.media": {
+    "defaultMessage": "Media"
+  },
+  "tag.category.medium": {
+    "defaultMessage": "Keskikokoinen"
+  },
+  "tag.category.microgames": {
+    "defaultMessage": "Mikropelit"
+  },
+  "tag.category.minigame": {
+    "defaultMessage": "Minipeli"
+  },
+  "tag.category.minigames": {
+    "defaultMessage": "Minipelit"
+  },
+  "tag.category.mmo": {
+    "defaultMessage": "MMO"
+  },
+  "tag.category.mobs": {
+    "defaultMessage": "Väkijoukot"
+  },
+  "tag.category.modded": {
+    "defaultMessage": "Modattu"
+  },
+  "tag.category.models": {
+    "defaultMessage": "Mallit"
+  },
+  "tag.category.multiplayer": {
+    "defaultMessage": "Moninpeli"
+  },
+  "tag.category.network": {
+    "defaultMessage": "Verkko"
+  },
+  "tag.category.offline-mode": {
+    "defaultMessage": "Offline-tila"
+  },
+  "tag.category.oneblock": {
+    "defaultMessage": "Yksi lohko"
+  },
+  "tag.category.op": {
+    "defaultMessage": "OP"
+  },
+  "tag.category.optimization": {
+    "defaultMessage": "Optimointi"
+  },
+  "tag.category.parkour": {
+    "defaultMessage": "Parkour"
+  },
+  "tag.category.path-tracing": {
+    "defaultMessage": "Polun jäljitys"
+  },
+  "tag.category.pbr": {
+    "defaultMessage": "PBR"
+  },
+  "tag.category.personal-worlds": {
+    "defaultMessage": "Henkilökohtaiset maailmat"
+  },
+  "tag.category.plots": {
+    "defaultMessage": "Tontit"
+  },
+  "tag.category.pokemon": {
+    "defaultMessage": "Pokémon"
+  },
+  "tag.category.potato": {
+    "defaultMessage": "Peruna"
+  },
+  "tag.category.prison": {
+    "defaultMessage": "Vankila"
+  },
+  "tag.category.pve": {
+    "defaultMessage": "PvE"
+  },
+  "tag.category.pvp": {
+    "defaultMessage": "PvP"
+  },
+  "tag.category.questing": {
+    "defaultMessage": "Kysymysten tekeminen"
+  },
+  "tag.category.quests": {
+    "defaultMessage": "Tehtävät"
+  },
+  "tag.category.racing": {
+    "defaultMessage": "Kilpa"
+  },
+  "tag.category.realistic": {
+    "defaultMessage": "Realistinen"
+  },
+  "tag.category.recording-smp": {
+    "defaultMessage": "SMP-tallennus"
+  },
+  "tag.category.reflections": {
+    "defaultMessage": "Heijastukset"
+  },
+  "tag.category.roleplay": {
+    "defaultMessage": "Roolipeli"
+  },
+  "tag.category.rpg": {
+    "defaultMessage": "Roolipeli"
+  },
+  "tag.category.screenshot": {
+    "defaultMessage": "Kuvakaappaus"
+  },
+  "tag.category.semi-realistic": {
+    "defaultMessage": "Puolirealistista"
+  },
+  "tag.category.shadows": {
+    "defaultMessage": "Varjot"
+  },
+  "tag.category.simplistic": {
+    "defaultMessage": "Yksinkertainen"
+  },
+  "tag.category.skyblock": {
+    "defaultMessage": "Skyblock"
+  },
+  "tag.category.smp": {
+    "defaultMessage": "SMP"
+  },
+  "tag.category.social": {
+    "defaultMessage": "Sosiaalinen"
+  },
+  "tag.category.storage": {
+    "defaultMessage": "Säilytys"
+  },
+  "tag.category.survival-mode": {
+    "defaultMessage": "Selviytymistila"
+  },
+  "tag.category.teams": {
+    "defaultMessage": "Joukkueet"
+  },
+  "tag.category.technical": {
+    "defaultMessage": "Tekninen"
+  },
+  "tag.category.technology": {
+    "defaultMessage": "Teknologia"
+  },
+  "tag.category.themed": {
+    "defaultMessage": "Teemalla"
+  },
+  "tag.category.towns": {
+    "defaultMessage": "Kaupungit"
+  },
+  "tag.category.transportation": {
+    "defaultMessage": "Kuljetus"
+  },
+  "tag.category.tweaks": {
+    "defaultMessage": "Hienosäädöt"
+  },
+  "tag.category.utility": {
+    "defaultMessage": "Apuohjelma"
+  },
+  "tag.category.vanilla-like": {
+    "defaultMessage": "Vaniljamainen"
+  },
+  "tag.category.whitelisted": {
+    "defaultMessage": "Valkoiselle listalle"
+  },
+  "tag.category.world-resets": {
+    "defaultMessage": "Maailman nollaukset"
+  },
+  "tag.category.worldgen": {
+    "defaultMessage": "Maailman sukupolvi"
+  },
+  "tag.loader.babric": {
+    "defaultMessage": "Babric"
+  },
+  "tag.loader.bta-babric": {
+    "defaultMessage": "BTA (Babric)"
+  },
+  "tag.loader.bukkit": {
+    "defaultMessage": "Bukkit"
+  },
+  "tag.loader.bungeecord": {
+    "defaultMessage": "Benji-naru"
+  },
+  "tag.loader.canvas": {
+    "defaultMessage": "Kangas"
+  },
+  "tag.loader.datapack": {
+    "defaultMessage": "Datapaketti"
+  },
+  "tag.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "tag.loader.folia": {
+    "defaultMessage": "Folia"
+  },
+  "tag.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "tag.loader.geyser": {
+    "defaultMessage": "Geysirin laajennus"
+  },
+  "tag.loader.iris": {
+    "defaultMessage": "Iiris"
+  },
+  "tag.loader.java-agent": {
+    "defaultMessage": "Java-agentti"
+  },
+  "tag.loader.legacy-fabric": {
+    "defaultMessage": "Perinteinen Fabric"
+  },
+  "tag.loader.liteloader": {
+    "defaultMessage": "LiteLoader"
+  },
+  "tag.loader.minecraft": {
+    "defaultMessage": "Resurssipaketti"
+  },
+  "tag.loader.modloader": {
+    "defaultMessage": "Risugamin ModLoader"
+  },
+  "tag.loader.mrpack": {
+    "defaultMessage": "Modpack"
+  },
+  "tag.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "tag.loader.nilloader": {
+    "defaultMessage": "NilLoader"
+  },
+  "tag.loader.optifine": {
+    "defaultMessage": "OptiFine"
+  },
+  "tag.loader.ornithe": {
+    "defaultMessage": "Ornithe"
+  },
+  "tag.loader.paper": {
+    "defaultMessage": "Paperi"
+  },
+  "tag.loader.purpur": {
+    "defaultMessage": "Purpura"
+  },
+  "tag.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "tag.loader.rift": {
+    "defaultMessage": "Halkeama"
+  },
+  "tag.loader.spigot": {
+    "defaultMessage": "Hana"
+  },
+  "tag.loader.sponge": {
+    "defaultMessage": "Sieni"
+  },
+  "tag.loader.vanilla": {
+    "defaultMessage": "Vanilja-varjostin"
+  },
+  "tag.loader.velocity": {
+    "defaultMessage": "Nopeus"
+  },
+  "tag.loader.waterfall": {
+    "defaultMessage": "Vesiputous"
+  },
+  "ui.confirm-leave-modal.body": {
+    "defaultMessage": "Sinulla on tallentamattomia muutoksia, jotka menetetään, jos poistut tältä sivulta."
+  },
+  "ui.confirm-leave-modal.header": {
+    "defaultMessage": "Sinulla on tallentamattomia muutoksia"
+  },
+  "ui.confirm-leave-modal.leave": {
+    "defaultMessage": "Poistu sivulta"
+  },
+  "ui.confirm-leave-modal.stay": {
+    "defaultMessage": "Pysy sivulla"
+  },
+  "ui.confirm-leave-modal.title": {
+    "defaultMessage": "Poistu sivulta?"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Vaihtoehto"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Peruuttaa"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Paina sitten näppäimiä, joita haluat tämän pikanäppäimen käyttävän."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Klikkaa tästä tallentaaksesi"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Nykyinen pikanäppäin"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Näppäimistö"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Hiiri"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Numerot"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Toimintonäppäimet"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Kirjeet"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Painikkeet"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Navigointinäppäimet"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Välimerkit"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Pyörä"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Jo käytössä {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Pidä myös Ctrl/Cmd-, Alt- tai Shift-näppäimiä painettuna tai valitse toiminto- tai navigointinäppäin."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} on kantoraketin varaama."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Paina haluamiasi näppäimiä."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Kuuntelen…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Se oli erilainen yhdistelmä, joten äänitys aloitettiin alusta."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Muokkaajat"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Takaisin-painike"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Eteenpäin-painike"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Vasen napsautus"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Keskimmäinen napsautus"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Hiiren oikea painike"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Avainta ei tallennettu."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Palauta oletusarvo"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Tallentaa"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Siirtää"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Hiiren painikkeet, rulla ja niiden yhdistelmiä voi valita vain täältä."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Aseta pikakuvake"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Pikanäppäin kohteelle {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Pikanäppäimen käytettävissä olevat syötteet"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Ei asetettu"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Tallenna yhdistelmä sen sijaan"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Valitse syöte toisella tavalla"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Vahvistettu. Tallenna käyttääksesi tätä pikakuvaketta."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Vahvistettu"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Tämä tarkistaa, että yhdistelmä on tallennettu oikein."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Vahvista painamalla uudelleen"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Pyörä alas"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Pyörä ylös"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Vieritä ylös"
+  },
+  "version.content.name": {
+    "defaultMessage": "Nimi"
+  },
+  "version.content.version": {
+    "defaultMessage": "Versio"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Kehittäjän purkki"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "Javadoc-jar-tiedosto"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Valinnainen resurssipaketti"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Ensisijainen"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Vaadittu resurssipaketti"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Allekirjoitustiedosto"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Lähdepurkki"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Muut"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Muutokset"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Yhteensopivuus"
+  },
+  "version.section.content": {
+    "defaultMessage": "Sisältö"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Hae sisältöä..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Mikä tahansa yhteensopiva versio"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Mikä tahansa versio"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Ei saatavilla oleva versio"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Tämä versio on saatettu poistaa tai moderaattorit tarkistavat sitä parhaillaan."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Vaadittu versio on saatettu poistaa tai moderaattorit tarkistavat sitä parhaillaan."
+  },
+  "version.section.files": {
+    "defaultMessage": "Tiedostot"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Sisältyvä sisältö"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Tunnetut yhteensopimattomuudet"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Muutoslokia ei toimitettu."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Ei mod-lataajaa"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Valinnaiset riippuvuudet"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Pakollinen sisältö"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Lisäresurssit"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Näytä versio"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Tiedosto"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Koko"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Tyyppi"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Lähettäjä"
   }
 }

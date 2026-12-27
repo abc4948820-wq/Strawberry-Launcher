@@ -1608,13 +1608,13 @@
     "defaultMessage": "Amazon Pay"
   },
   "payment-method.amex": {
-    "defaultMessage": "American Express"
+    "defaultMessage": "Американ Експрес"
   },
   "payment-method.card_display": {
     "defaultMessage": "{card_brand}, що закінчується на {last_four}"
   },
   "payment-method.cashapp": {
-    "defaultMessage": "Cash App"
+    "defaultMessage": "Додаток для готівки"
   },
   "payment-method.charity": {
     "defaultMessage": "Благодійність"
@@ -1623,10 +1623,10 @@
     "defaultMessage": "Благодійність"
   },
   "payment-method.diners": {
-    "defaultMessage": "Diners Club"
+    "defaultMessage": "Дайнерс Клаб"
   },
   "payment-method.discover": {
-    "defaultMessage": "Discover"
+    "defaultMessage": "Відкрийте"
   },
   "payment-method.eftpos": {
     "defaultMessage": "EFTPOS"
@@ -1656,7 +1656,7 @@
     "defaultMessage": "Невідомий спосіб оплати"
   },
   "payment-method.venmo": {
-    "defaultMessage": "Venmo"
+    "defaultMessage": "Венмо"
   },
   "payment-method.virtual-visa": {
     "defaultMessage": "Віртуальна карта Visa"
@@ -1665,7 +1665,7 @@
     "defaultMessage": "Віртуальні карти Visa"
   },
   "payment-method.visa": {
-    "defaultMessage": "Visa"
+    "defaultMessage": "Віза"
   },
   "project-card.date.published.tooltip": {
     "defaultMessage": "Опубліковано {date}"
@@ -1782,7 +1782,7 @@
     "defaultMessage": "Лише гра наодинці"
   },
   "project.about.compatibility.game.minecraftJava": {
-    "defaultMessage": "Minecraft: Java Edition"
+    "defaultMessage": "Minecraft: Видання Java"
   },
   "project.about.compatibility.platforms": {
     "defaultMessage": "Платформи"
@@ -1818,7 +1818,7 @@
     "defaultMessage": "Приєднатися до Discord"
   },
   "project.about.links.donate.bmac": {
-    "defaultMessage": "Buy Me a Coffee"
+    "defaultMessage": "Купи мені кави"
   },
   "project.about.links.donate.generic": {
     "defaultMessage": "Підтримати"
@@ -2214,13 +2214,13 @@
     "defaultMessage": "Переглянути"
   },
   "project.versions.channel.alpha.symbol": {
-    "defaultMessage": "A"
+    "defaultMessage": "А"
   },
   "project.versions.channel.beta.symbol": {
-    "defaultMessage": "B"
+    "defaultMessage": "Б"
   },
   "project.versions.channel.release.symbol": {
-    "defaultMessage": "R"
+    "defaultMessage": "Р"
   },
   "project.visibility.archived": {
     "defaultMessage": "Архівовано"
@@ -2670,10 +2670,10 @@
     "defaultMessage": "Режим «не в мережі»"
   },
   "tag.category.oneblock": {
-    "defaultMessage": "One Block"
+    "defaultMessage": "Один блок"
   },
   "tag.category.op": {
-    "defaultMessage": "OP"
+    "defaultMessage": "ОП"
   },
   "tag.category.optimization": {
     "defaultMessage": "Оптимізація"
@@ -2685,7 +2685,7 @@
     "defaultMessage": "Трасування шляхів"
   },
   "tag.category.pbr": {
-    "defaultMessage": "PBR"
+    "defaultMessage": "ПБР"
   },
   "tag.category.personal-worlds": {
     "defaultMessage": "Особисті світи"
@@ -2694,7 +2694,7 @@
     "defaultMessage": "Ділянки"
   },
   "tag.category.pokemon": {
-    "defaultMessage": "Pokémon"
+    "defaultMessage": "Покемон"
   },
   "tag.category.potato": {
     "defaultMessage": "Картопля"
@@ -2730,7 +2730,7 @@
     "defaultMessage": "Рольова гра"
   },
   "tag.category.rpg": {
-    "defaultMessage": "RPG"
+    "defaultMessage": "РПГ"
   },
   "tag.category.screenshot": {
     "defaultMessage": "Лише для фото"
@@ -2745,10 +2745,10 @@
     "defaultMessage": "Простий"
   },
   "tag.category.skyblock": {
-    "defaultMessage": "Skyblock"
+    "defaultMessage": "Скайблок"
   },
   "tag.category.smp": {
-    "defaultMessage": "SMP"
+    "defaultMessage": "СМП"
   },
   "tag.category.social": {
     "defaultMessage": "Взаємодія"
@@ -2796,19 +2796,19 @@
     "defaultMessage": "Генерація світу"
   },
   "tag.loader.babric": {
-    "defaultMessage": "Babric"
+    "defaultMessage": "Бабрич"
   },
   "tag.loader.bta-babric": {
-    "defaultMessage": "BTA (Babric)"
+    "defaultMessage": "БТА (Бабрич)"
   },
   "tag.loader.bukkit": {
-    "defaultMessage": "Bukkit"
+    "defaultMessage": "Буккіт"
   },
   "tag.loader.bungeecord": {
-    "defaultMessage": "BungeeCord"
+    "defaultMessage": "Еспандер"
   },
   "tag.loader.canvas": {
-    "defaultMessage": "Canvas"
+    "defaultMessage": "Полотно"
   },
   "tag.loader.datapack": {
     "defaultMessage": "Пакет даних"
@@ -2817,7 +2817,7 @@
     "defaultMessage": "Fabric"
   },
   "tag.loader.folia": {
-    "defaultMessage": "Folia"
+    "defaultMessage": "Фолія"
   },
   "tag.loader.forge": {
     "defaultMessage": "Forge"
@@ -2826,13 +2826,13 @@
     "defaultMessage": "Розширення Geyser"
   },
   "tag.loader.iris": {
-    "defaultMessage": "Iris"
+    "defaultMessage": "Ірис"
   },
   "tag.loader.java-agent": {
-    "defaultMessage": "Java Agent"
+    "defaultMessage": "Агент Java"
   },
   "tag.loader.legacy-fabric": {
-    "defaultMessage": "Legacy Fabric"
+    "defaultMessage": "Спадщина Fabric"
   },
   "tag.loader.liteloader": {
     "defaultMessage": "LiteLoader"
@@ -2841,7 +2841,7 @@
     "defaultMessage": "Пакет ресурсів"
   },
   "tag.loader.modloader": {
-    "defaultMessage": "Risugami's ModLoader"
+    "defaultMessage": "Завантажувач модів від Risugami"
   },
   "tag.loader.mrpack": {
     "defaultMessage": "Збірка"
@@ -2850,40 +2850,40 @@
     "defaultMessage": "NeoForge"
   },
   "tag.loader.nilloader": {
-    "defaultMessage": "NilLoader"
+    "defaultMessage": "Нульовий завантажувач"
   },
   "tag.loader.optifine": {
-    "defaultMessage": "OptiFine"
+    "defaultMessage": "ОптіФайн"
   },
   "tag.loader.ornithe": {
-    "defaultMessage": "Ornithe"
+    "defaultMessage": "Орніт"
   },
   "tag.loader.paper": {
-    "defaultMessage": "Paper"
+    "defaultMessage": "Папір"
   },
   "tag.loader.purpur": {
-    "defaultMessage": "Purpur"
+    "defaultMessage": "Пурпур"
   },
   "tag.loader.quilt": {
     "defaultMessage": "Quilt"
   },
   "tag.loader.rift": {
-    "defaultMessage": "Rift"
+    "defaultMessage": "Розлом"
   },
   "tag.loader.spigot": {
-    "defaultMessage": "Spigot"
+    "defaultMessage": "Кран"
   },
   "tag.loader.sponge": {
-    "defaultMessage": "Sponge"
+    "defaultMessage": "Губка"
   },
   "tag.loader.vanilla": {
     "defaultMessage": "Стандартна гра"
   },
   "tag.loader.velocity": {
-    "defaultMessage": "Velocity"
+    "defaultMessage": "Швидкість"
   },
   "tag.loader.waterfall": {
-    "defaultMessage": "Waterfall"
+    "defaultMessage": "Водоспад"
   },
   "ui.confirm-leave-modal.body": {
     "defaultMessage": "У вас є незбережені зміни, які буде втрачено, якщо ви закриєте цю сторінку."
@@ -2899,5 +2899,2048 @@
   },
   "ui.confirm-leave-modal.title": {
     "defaultMessage": "Покинути сторінку?"
+  },
+  "app.drop.batch.scan.cancel": {
+    "defaultMessage": "Скасувати"
+  },
+  "app.drop.batch.scan.done": {
+    "defaultMessage": "Визнаний"
+  },
+  "app.drop.batch.scan.error": {
+    "defaultMessage": "Не вдалося"
+  },
+  "app.drop.batch.scan.pending": {
+    "defaultMessage": "Очікування"
+  },
+  "app.drop.batch.scan.scanning": {
+    "defaultMessage": "Сканування"
+  },
+  "app.drop.batch.scan.skipped": {
+    "defaultMessage": "Пропущено"
+  },
+  "app.drop.batch.scan.subtitle": {
+    "defaultMessage": "Визнаний {done} з {total}"
+  },
+  "app.drop.batch.scan.title": {
+    "defaultMessage": "Сканування {count, plural, one {Файл #} other {Файли #}}…"
+  },
+  "app.symlink-warning.write.body": {
+    "defaultMessage": "Цей екземпляр пов&#39;язаний з &quot;{path}&quot;. Зміни також вплинуть на оригінальні файли."
+  },
+  "app.symlink-warning.write.header": {
+    "defaultMessage": "Спільний екземпляр"
+  },
+  "badge.release": {
+    "defaultMessage": "Реліз"
+  },
+  "browse.clear-search": {
+    "defaultMessage": "Очистити пошук"
+  },
+  "browse.no-results.heading": {
+    "defaultMessage": "Тут ще нічого немає"
+  },
+  "browse.offline.heading": {
+    "defaultMessage": "Немає з&#39;єднання"
+  },
+  "browse.retry": {
+    "defaultMessage": "Спробуйте ще раз"
+  },
+  "browse.search.failed": {
+    "defaultMessage": "Пошук не вдалося завершити. Перевірте з’єднання або фільтри та повторіть спробу."
+  },
+  "browse.select-all-button.label": {
+    "defaultMessage": "Вибрати все ({count})"
+  },
+  "browse.select-all-button.selecting": {
+    "defaultMessage": "Вибір {completed}/{total}"
+  },
+  "browse.selected-projects-floating-bar.hide-projects": {
+    "defaultMessage": "Приховати вибрані проекти"
+  },
+  "browse.selected-projects-floating-bar.show-projects": {
+    "defaultMessage": "Показати {count, plural, one {Вибраний проект #} other {Вибрані проекти #}}"
+  },
+  "browse.sort.date-published": {
+    "defaultMessage": "Дата публікації"
+  },
+  "browse.sort.date-updated": {
+    "defaultMessage": "Дата оновлення"
+  },
+  "browse.sort.downloads": {
+    "defaultMessage": "Завантаження"
+  },
+  "browse.sort.first-release": {
+    "defaultMessage": "Перший реліз опубліковано"
+  },
+  "browse.sort.followers": {
+    "defaultMessage": "Підписники"
+  },
+  "browse.sort.latest-release": {
+    "defaultMessage": "Останній опублікований реліз"
+  },
+  "browse.sort.players": {
+    "defaultMessage": "Гравці"
+  },
+  "browse.sort.project-created": {
+    "defaultMessage": "Проєкт створено"
+  },
+  "browse.sort.project-modified": {
+    "defaultMessage": "Проєкт змінено"
+  },
+  "browse.sort.project-published": {
+    "defaultMessage": "Проєкт вперше опубліковано"
+  },
+  "browse.sort.relevance": {
+    "defaultMessage": "Релевантність"
+  },
+  "browse.sort.verified-plays": {
+    "defaultMessage": "Перевірені п&#39;єси"
+  },
+  "button.collapse": {
+    "defaultMessage": "Згорнути"
+  },
+  "button.confirm": {
+    "defaultMessage": "Підтвердити"
+  },
+  "button.dismiss-notification": {
+    "defaultMessage": "Відхилити сповіщення"
+  },
+  "button.expand": {
+    "defaultMessage": "Розгорнути"
+  },
+  "button.open-in-browser": {
+    "defaultMessage": "Відкрити у браузері"
+  },
+  "button.remove": {
+    "defaultMessage": "Видалити"
+  },
+  "button.switch-to-version": {
+    "defaultMessage": "Перейти до версії"
+  },
+  "color-picker.dialog-label": {
+    "defaultMessage": "Вибір кольору"
+  },
+  "color-picker.dye-presets": {
+    "defaultMessage": "Кольори барвників"
+  },
+  "color-picker.dye.black": {
+    "defaultMessage": "Чорний"
+  },
+  "color-picker.dye.blue": {
+    "defaultMessage": "Синій"
+  },
+  "color-picker.dye.brown": {
+    "defaultMessage": "Коричневий"
+  },
+  "color-picker.dye.cyan": {
+    "defaultMessage": "Блакитний"
+  },
+  "color-picker.dye.gray": {
+    "defaultMessage": "Сірий"
+  },
+  "color-picker.dye.green": {
+    "defaultMessage": "Зелений"
+  },
+  "color-picker.dye.light-blue": {
+    "defaultMessage": "Світло-блакитний"
+  },
+  "color-picker.dye.light-gray": {
+    "defaultMessage": "Світло-сірий"
+  },
+  "color-picker.dye.lime": {
+    "defaultMessage": "Лайм"
+  },
+  "color-picker.dye.magenta": {
+    "defaultMessage": "Магента"
+  },
+  "color-picker.dye.orange": {
+    "defaultMessage": "Помаранчевий"
+  },
+  "color-picker.dye.pink": {
+    "defaultMessage": "Рожевий"
+  },
+  "color-picker.dye.purple": {
+    "defaultMessage": "Фіолетовий"
+  },
+  "color-picker.dye.red": {
+    "defaultMessage": "Червоний"
+  },
+  "color-picker.dye.white": {
+    "defaultMessage": "Білий"
+  },
+  "color-picker.dye.yellow": {
+    "defaultMessage": "Жовтий"
+  },
+  "color-picker.hex": {
+    "defaultMessage": "Шістнадцятковий колір"
+  },
+  "color-picker.hue": {
+    "defaultMessage": "Хюе"
+  },
+  "color-picker.open": {
+    "defaultMessage": "Виберіть колір"
+  },
+  "color-picker.recent-colors": {
+    "defaultMessage": "Нещодавно використано"
+  },
+  "color-picker.saturation-brightness": {
+    "defaultMessage": "Насиченість та яскравість"
+  },
+  "color-picker.saturation-brightness.value": {
+    "defaultMessage": "Насиченість {saturation}%, яскравість {brightness}%"
+  },
+  "console.action.collapse": {
+    "defaultMessage": "Згорнути"
+  },
+  "console.action.expand": {
+    "defaultMessage": "Розгорнути"
+  },
+  "console.action.share": {
+    "defaultMessage": "Поділитися"
+  },
+  "console.command.disabled-placeholder": {
+    "defaultMessage": "Введення команд вимкнено"
+  },
+  "console.command.placeholder": {
+    "defaultMessage": "Надіслати команду"
+  },
+  "console.command.server-not-running-placeholder": {
+    "defaultMessage": "Сервер не працює"
+  },
+  "console.crash.export-context": {
+    "defaultMessage": "Експортувати контекст збою"
+  },
+  "console.crash.finding.amd-driver.action": {
+    "defaultMessage": "Виконайте чисту інсталяцію поточного драйвера графіки AMD та повторіть спробу без графічних накладок."
+  },
+  "console.crash.finding.amd-driver.title": {
+    "defaultMessage": "Драйвер графіки AMD вийшов з ладу"
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.action": {
+    "defaultMessage": "Видаліть або замініть моди Fabric, зазначені в помилці роз&#39;єму, на альтернативи, сумісні з Forge."
+  },
+  "console.crash.finding.connector-incompatible-fabric-mods.title": {
+    "defaultMessage": "Роз&#39;єм Sinytra знайдено несумісними модами Fabric"
+  },
+  "console.crash.finding.content-verification.action": {
+    "defaultMessage": "Видаліть та перевстановіть файл, зазначений у доказах, з надійного джерела."
+  },
+  "console.crash.finding.content-verification.title": {
+    "defaultMessage": "Не вдалося перевірити підпис банки"
+  },
+  "console.crash.finding.definite-mod-fabric.action": {
+    "defaultMessage": "Оновіть або тимчасово видаліть мод, ідентифікований за допомогою свідчень завантажувача Fabric."
+  },
+  "console.crash.finding.definite-mod-fabric.title": {
+    "defaultMessage": "Fabric виявив певний збій модератора"
+  },
+  "console.crash.finding.definite-mod.action": {
+    "defaultMessage": "Оновіть, відремонтуйте або тимчасово видаліть мод, ідентифікований за допомогою доказів та відповідного jar-файлу."
+  },
+  "console.crash.finding.definite-mod.title": {
+    "defaultMessage": "Збій спричинив певний мод"
+  },
+  "console.crash.finding.disk-space.action": {
+    "defaultMessage": "Звільніть місце на диску, що містить екземпляр, а потім повторіть спробу запуску або встановлення."
+  },
+  "console.crash.finding.disk-space.title": {
+    "defaultMessage": "На диску закінчилося вільне місце"
+  },
+  "console.crash.finding.duplicate-mod.action": {
+    "defaultMessage": "Зберігайте лише одну сумісну версію кожного мода в папці mods."
+  },
+  "console.crash.finding.duplicate-mod.title": {
+    "defaultMessage": "Встановлено дублікати модів"
+  },
+  "console.crash.finding.extracted-mod.action": {
+    "defaultMessage": "Видаліть розпакований каталог з папки mods та встановіть оригінальний jar-файл."
+  },
+  "console.crash.finding.extracted-mod.title": {
+    "defaultMessage": "Було знайдено витягнутий мод"
+  },
+  "console.crash.finding.fabric-solution.action": {
+    "defaultMessage": "Застосуйте зміни залежностей, перелічені в доказах, перед повторним запуском."
+  },
+  "console.crash.finding.fabric-solution.title": {
+    "defaultMessage": "Fabric знайшов несумісний мод або відсутню залежність"
+  },
+  "console.crash.finding.fallback-action": {
+    "defaultMessage": "Перегляньте наведені нижче докази та модифікації, зіставлені з локального екземпляра."
+  },
+  "console.crash.finding.fallback-title": {
+    "defaultMessage": "Невідомий діагноз: {finding}"
+  },
+  "console.crash.finding.file-in-use.action": {
+    "defaultMessage": "Закрийте програму, зазначену в доказах, включаючи інші програми запуску, засоби резервного копіювання або антивірусні сканування, а потім повторіть спробу."
+  },
+  "console.crash.finding.file-in-use.title": {
+    "defaultMessage": "Інший процес використовує необхідний файл"
+  },
+  "console.crash.finding.forge-error.action": {
+    "defaultMessage": "Перегляньте докази несправності Forge та протестуйте названий мод без останніх змін."
+  },
+  "console.crash.finding.forge-error.title": {
+    "defaultMessage": "Forge повідомив про ігрову помилку"
+  },
+  "console.crash.finding.forge-incomplete.action": {
+    "defaultMessage": "Відремонтуйте або перевстановіть завантажувач Forge для цього екземпляра."
+  },
+  "console.crash.finding.forge-incomplete.title": {
+    "defaultMessage": "Встановлення Forge не завершено"
+  },
+  "console.crash.finding.forge-java-incompatible.action": {
+    "defaultMessage": "Використовуйте версію Java, очікувану для цього випуску Forge, або оновіть Forge."
+  },
+  "console.crash.finding.forge-java-incompatible.title": {
+    "defaultMessage": "Ця версія Forge несумісна з вибраним середовищем виконання Java."
+  },
+  "console.crash.finding.incompatible-mods.action": {
+    "defaultMessage": "Дотримуйтесь інструкцій щодо сумісності, наведених у доказах, та оновіть, видаліть або замініть конфліктуючі моди."
+  },
+  "console.crash.finding.incompatible-mods.title": {
+    "defaultMessage": "Встановлені моди несумісні"
+  },
+  "console.crash.finding.intel-driver.action": {
+    "defaultMessage": "Встановіть поточний драйвер графіки Intel або запустіть Minecraft на іншому доступному графічному процесорі."
+  },
+  "console.crash.finding.intel-driver.title": {
+    "defaultMessage": "Збій драйвера графіки Intel"
+  },
+  "console.crash.finding.java-11-required.action": {
+    "defaultMessage": "Виберіть Java 11 або встановіть збірку модів, сумісну з вибраною версією Java."
+  },
+  "console.crash.finding.java-11-required.title": {
+    "defaultMessage": "Для модифікації потрібен Java 11"
+  },
+  "console.crash.finding.java-32bit.action": {
+    "defaultMessage": "Встановіть та виберіть 64-розрядне середовище виконання Java, а потім повторіть спробу запуску."
+  },
+  "console.crash.finding.java-32bit.title": {
+    "defaultMessage": "32-бітне середовище виконання Java не може виділити запитувану пам&#39;ять."
+  },
+  "console.crash.finding.java-incompatible.action": {
+    "defaultMessage": "Використовуйте сумісне середовище виконання Java або встановіть збірку зазначеного моду для цієї версії Java."
+  },
+  "console.crash.finding.java-incompatible.title": {
+    "defaultMessage": "Мод вимагає іншої версії Java"
+  },
+  "console.crash.finding.java-too-new.action": {
+    "defaultMessage": "Виберіть основну версію Java, яку очікує цей Minecraft, та версію завантажувача модів."
+  },
+  "console.crash.finding.java-too-new.title": {
+    "defaultMessage": "Середовище виконання Java занадто нове для цього екземпляра."
+  },
+  "console.crash.finding.jdk-runtime.action": {
+    "defaultMessage": "Виберіть стандартне середовище виконання HotSpot Java для цієї версії Minecraft."
+  },
+  "console.crash.finding.jdk-runtime.title": {
+    "defaultMessage": "Замість JRE було вибрано середовище виконання JDK."
+  },
+  "console.crash.finding.jvm-arguments.action": {
+    "defaultMessage": "Видаліть повідомлений користувацький аргумент JVM, а потім знову запустіть екземпляр."
+  },
+  "console.crash.finding.jvm-arguments.title": {
+    "defaultMessage": "Недійсні аргументи JVM"
+  },
+  "console.crash.finding.known-signature.action": {
+    "defaultMessage": "Перш ніж змінювати екземпляр, перегляньте докази та пов&#39;язані версії Minecraft, завантажувача, Java, графіки або модів."
+  },
+  "console.crash.finding.known-signature.title": {
+    "defaultMessage": "Виявлено відому сигнатуру збою"
+  },
+  "console.crash.finding.large-resource-pack.action": {
+    "defaultMessage": "Вимкніть пакет ресурсів або використовуйте версію з нижчою роздільною здатністю."
+  },
+  "console.crash.finding.large-resource-pack.title": {
+    "defaultMessage": "Активний пакет ресурсів занадто великий для конфігурації графіки"
+  },
+  "console.crash.finding.manual-debug-crash.action": {
+    "defaultMessage": "Запустіть знову та уникайте утримання комбінації клавіш ручного налагодження-аварійного завершення роботи."
+  },
+  "console.crash.finding.manual-debug-crash.title": {
+    "defaultMessage": "Спрацював ярлик налагодження для збою"
+  },
+  "console.crash.finding.matched-mod": {
+    "defaultMessage": "Зіставлений мод: {identity}{modId} - {fileName}"
+  },
+  "console.crash.finding.missing-dependency.action": {
+    "defaultMessage": "Встановіть потрібну версію залежності або використовуйте збірку мода, що відповідає цій версії Minecraft."
+  },
+  "console.crash.finding.missing-dependency.title": {
+    "defaultMessage": "Залежність мода відсутня або не підтримується"
+  },
+  "console.crash.finding.missing-embeddium.action": {
+    "defaultMessage": "Встановіть версію Embeddium, необхідну Oculus для цих версій Minecraft та Forge."
+  },
+  "console.crash.finding.missing-embeddium.title": {
+    "defaultMessage": "Oculus вимагає Embeddium"
+  },
+  "console.crash.finding.missing-indium.action": {
+    "defaultMessage": "Встановіть версію Indium, сумісну з встановленим завантажувачем Fabric та версією Sodium."
+  },
+  "console.crash.finding.missing-indium.title": {
+    "defaultMessage": "Мод вимагає індію"
+  },
+  "console.crash.finding.mixin-bootstrap.action": {
+    "defaultMessage": "Виправте встановлення завантажувача модів та перевірте, чи кожен мод орієнтований на встановлений завантажувач."
+  },
+  "console.crash.finding.mixin-bootstrap.title": {
+    "defaultMessage": "Відсутній завантажувальний модуль Mixin"
+  },
+  "console.crash.finding.mixin-failure.action": {
+    "defaultMessage": "Оновіть або видаліть відповідний мод і перевірте сумісність його версій Minecraft та завантажувача."
+  },
+  "console.crash.finding.mixin-failure.title": {
+    "defaultMessage": "Не вдалося застосувати модифікацію Mixin"
+  },
+  "console.crash.finding.mod-config.action": {
+    "defaultMessage": "Зробіть резервну копію та видаліть названий файл конфігурації, щоб модератор міг його відновити."
+  },
+  "console.crash.finding.mod-config.title": {
+    "defaultMessage": "Не вдалося прочитати файл конфігурації мода"
+  },
+  "console.crash.finding.mod-filename.action": {
+    "defaultMessage": "Перейменуйте або перевстановіть Mod jar, використовуючи просте ім&#39;я файлу з латинських літер."
+  },
+  "console.crash.finding.mod-filename.title": {
+    "defaultMessage": "Ім&#39;я файлу модифікації містить непідтримувані символи"
+  },
+  "console.crash.finding.mod-id-limit.action": {
+    "defaultMessage": "Видаліть невикористовувані моди або розділіть інсталяцію на менші сумісні профілі."
+  },
+  "console.crash.finding.mod-id-limit.title": {
+    "defaultMessage": "Забагато модів перевищили ліміт ідентифікаторів"
+  },
+  "console.crash.finding.mod-initialization.action": {
+    "defaultMessage": "Оновіть названий мод і перевірте, чи встановлено всі необхідні залежності."
+  },
+  "console.crash.finding.mod-initialization.title": {
+    "defaultMessage": "Не вдалося ініціалізувати мод"
+  },
+  "console.crash.finding.mod-loader-error.action": {
+    "defaultMessage": "Відновіть інсталяцію завантажувача та перевірте, чи відповідають перелічені файли модів цій версії гри."
+  },
+  "console.crash.finding.mod-loader-error.title": {
+    "defaultMessage": "Завантажувач модів повідомив про помилку"
+  },
+  "console.crash.finding.mod-loader-failure.action": {
+    "defaultMessage": "Відремонтуйте установку завантажувача та дотримуйтесь інструкцій у повідомленні про несправність, що відображаються у доказах."
+  },
+  "console.crash.finding.mod-loader-failure.title": {
+    "defaultMessage": "Завантажувач модів не вдався до ідентифікації файлу мода."
+  },
+  "console.crash.finding.multiple-forge-versions.action": {
+    "defaultMessage": "Відновіть екземпляр, щоб його профіль версії містив лише одну інсталяцію Forge."
+  },
+  "console.crash.finding.multiple-forge-versions.title": {
+    "defaultMessage": "Профіль версії містить кілька версій Forge"
+  },
+  "console.crash.finding.nightconfig-bug.action": {
+    "defaultMessage": "Зробіть резервну копію папки конфігурації, видаліть пошкоджену конфігурацію та дозвольте модератору її відновити."
+  },
+  "console.crash.finding.nightconfig-bug.title": {
+    "defaultMessage": "NightConfig не зміг прочитати файл конфігурації"
+  },
+  "console.crash.finding.nvidia-driver.action": {
+    "defaultMessage": "Виконайте чисту інсталяцію поточного драйвера графіки NVIDIA та повторіть спробу без графічних накладок."
+  },
+  "console.crash.finding.nvidia-driver.title": {
+    "defaultMessage": "Збій драйвера графіки NVIDIA"
+  },
+  "console.crash.finding.opengl-unsupported.action": {
+    "defaultMessage": "Встановіть драйвер графіки від виробника графічного процесора та переконайтеся, що Minecraft використовує призначений графічний процесор."
+  },
+  "console.crash.finding.opengl-unsupported.title": {
+    "defaultMessage": "OpenGL не підтримується активним графічним драйвером"
+  },
+  "console.crash.finding.openj9.action": {
+    "defaultMessage": "Виберіть середовище виконання Java на основі HotSpot, таке як Eclipse Temurin, або середовище виконання Minecraft, що входить до комплекту."
+  },
+  "console.crash.finding.openj9.title": {
+    "defaultMessage": "Вибране середовище виконання OpenJ9 несумісне"
+  },
+  "console.crash.finding.optifine-incompatible.action": {
+    "defaultMessage": "Встановіть сумісну збірку OptiFine або видаліть OptiFine та конфліктуючий шейдерний мод."
+  },
+  "console.crash.finding.optifine-incompatible.title": {
+    "defaultMessage": "OptiFine конфліктує з встановленим завантажувачем або модом"
+  },
+  "console.crash.finding.optifine-world.action": {
+    "defaultMessage": "Видаліть OptiFine або встановіть збірку, сумісну з цією версією Minecraft та Forge."
+  },
+  "console.crash.finding.optifine-world.title": {
+    "defaultMessage": "OptiFine запобіг завантаженню світу"
+  },
+  "console.crash.finding.out-of-memory.action": {
+    "defaultMessage": "Збільште розподіл пам&#39;яті екземпляра або видаліть моди та пакети ресурсів, що потребують багато пам&#39;яті."
+  },
+  "console.crash.finding.out-of-memory.title": {
+    "defaultMessage": "У Minecraft закінчилася пам&#39;ять"
+  },
+  "console.crash.finding.pixel-format.action": {
+    "defaultMessage": "Оновіть або перевстановіть драйвер графіки та вимкніть конфліктуючі накладання, перш ніж повторити спробу."
+  },
+  "console.crash.finding.pixel-format.title": {
+    "defaultMessage": "Драйвер графіки не зміг встановити формат пікселів"
+  },
+  "console.crash.finding.resource-pack.action": {
+    "defaultMessage": "Вимкніть активний шейдер та пакети ресурсів, а потім знову ввімкніть їх по черзі."
+  },
+  "console.crash.finding.resource-pack.title": {
+    "defaultMessage": "Шейдер або пакет ресурсів спричинив помилку графіки"
+  },
+  "console.crash.finding.shaders-optifine.action": {
+    "defaultMessage": "Видаліть окремий мод шейдерів, оскільки OptiFine вже забезпечує підтримку шейдерів."
+  },
+  "console.crash.finding.shaders-optifine.title": {
+    "defaultMessage": "Shaders Mod та OptiFine встановлюються разом"
+  },
+  "console.crash.finding.short-output.action": {
+    "defaultMessage": "Повторіть спробу один раз, потім перевірте Java, встановлення завантажувача та вивід програми запуску на наявність попередньої помилки."
+  },
+  "console.crash.finding.short-output.title": {
+    "defaultMessage": "Гра зупинилася до створення корисного журналу"
+  },
+  "console.crash.finding.specific-block.action": {
+    "defaultMessage": "Використайте резервну копію світу або редактор світу, щоб видалити блок за координатами, зазначеними в доказах."
+  },
+  "console.crash.finding.specific-block.title": {
+    "defaultMessage": "Певний блок спричинив аварію"
+  },
+  "console.crash.finding.specific-entity.action": {
+    "defaultMessage": "Використайте резервну копію світу або редактор світу, щоб видалити об&#39;єкт за координатами, зазначеними в доказах."
+  },
+  "console.crash.finding.specific-entity.title": {
+    "defaultMessage": "Конкретна сутність спричинила аварію"
+  },
+  "console.crash.finding.stack-analysis.action": {
+    "defaultMessage": "Оновіть або тимчасово видаліть відповідний мод, а потім знову перевірте екземпляр."
+  },
+  "console.crash.finding.stack-analysis.title": {
+    "defaultMessage": "Трасування стека вказує на встановлений мод"
+  },
+  "console.crash.finding.suspected-mod.action": {
+    "defaultMessage": "Оновіть або тимчасово видаліть підозрілі та локально збігаючі моди, а потім повторіть спробу."
+  },
+  "console.crash.finding.suspected-mod.title": {
+    "defaultMessage": "У звіті про збій підозрюється один або декілька модифікацій"
+  },
+  "console.crash.local-header": {
+    "defaultMessage": "{findings, plural, one {Результат локальної діагностики #} other {Результати локальної діагностики #}} з {sources, plural, one {Файл, пов&#39;язаний з #} other {Файли, пов&#39;язані з #}}"
+  },
+  "console.crash.mod-change": {
+    "defaultMessage": "{kind}: {filename}"
+  },
+  "console.crash.mod-change.added": {
+    "defaultMessage": "Додано"
+  },
+  "console.crash.mod-change.modified": {
+    "defaultMessage": "Змінено"
+  },
+  "console.crash.mod-change.removed": {
+    "defaultMessage": "Видалено"
+  },
+  "console.crash.mod-changes.summary": {
+    "defaultMessage": "{added} додано, {removed} видалено, {modified} модифікований"
+  },
+  "console.crash.mod-changes.title": {
+    "defaultMessage": "Файли модів змінено з моменту останнього успішного запуску"
+  },
+  "console.crash.problems-detected": {
+    "defaultMessage": "{count, plural, one {Виявлено проблему з #} other {Виявлено проблеми з #}}"
+  },
+  "console.crash.windows-events.title": {
+    "defaultMessage": "Пов’язані події застосування Windows"
+  },
+  "console.delete-modal.confirmation": {
+    "defaultMessage": "Видалення цього файлу журналу не можна скасувати. Ви впевнені, що хочете продовжити?"
+  },
+  "console.delete-modal.irreversible-title": {
+    "defaultMessage": "Це незворотно"
+  },
+  "console.delete-modal.title": {
+    "defaultMessage": "Видалити файл журналу"
+  },
+  "console.empty.instance-description": {
+    "defaultMessage": "Натисніть кнопку «Відтворити», щоб почати отримувати журнали в реальному часі."
+  },
+  "console.empty.instance-title": {
+    "defaultMessage": "Журналів поки що немає"
+  },
+  "console.empty.server-description": {
+    "defaultMessage": "Натисніть кнопку «Пуск», щоб запустити сервер!"
+  },
+  "console.empty.server-title": {
+    "defaultMessage": "Ласкаво просимо на ваш сервер Modrinth!"
+  },
+  "console.filter.error": {
+    "defaultMessage": "Помилка"
+  },
+  "console.filter.info": {
+    "defaultMessage": "Інформація"
+  },
+  "console.filter.warn": {
+    "defaultMessage": "Попередити"
+  },
+  "console.log-viewport.scroll-to-bottom": {
+    "defaultMessage": "Прокрутіть униз"
+  },
+  "console.log.export": {
+    "defaultMessage": "Зберегти повний журнал"
+  },
+  "console.log.toggle-wrap": {
+    "defaultMessage": "Перемикання переносу рядків"
+  },
+  "console.log.wrap-label": {
+    "defaultMessage": "Обгортка"
+  },
+  "console.notification.delete-failed": {
+    "defaultMessage": "Не вдалося видалити файл журналу"
+  },
+  "console.notification.share-failed": {
+    "defaultMessage": "Не вдалося поділитися журналами"
+  },
+  "console.notification.share-truncated": {
+    "defaultMessage": "Журнал занадто великий, тому завантажено лише останні 9 МБ."
+  },
+  "console.notification.unknown-error": {
+    "defaultMessage": "Невідома помилка."
+  },
+  "console.search.placeholder": {
+    "defaultMessage": "Пошук журналів"
+  },
+  "console.share-modal.title": {
+    "defaultMessage": "Спільний доступ до журналів"
+  },
+  "content.actions.update-all": {
+    "defaultMessage": "Оновити все"
+  },
+  "content.card.dependency-badge": {
+    "defaultMessage": "Залежність"
+  },
+  "content.card.duplicate-mod": {
+    "defaultMessage": "Цей мод встановлено {count, number} рази."
+  },
+  "content.card.group.hardcore": {
+    "defaultMessage": "Хардкорний режим"
+  },
+  "content.card.group.not-played-yet": {
+    "defaultMessage": "Ще не грали"
+  },
+  "content.card.orphaned-dependency-badge": {
+    "defaultMessage": "Осиротіла залежність"
+  },
+  "content.card.pending-manual-download": {
+    "defaultMessage": "Потрібне ручне завантаження"
+  },
+  "content.card.rollback-tooltip": {
+    "defaultMessage": "Відкотитися до {fileName}"
+  },
+  "content.confirm-deletion.delete-button": {
+    "defaultMessage": "Видалити {count, number} {itemType}"
+  },
+  "content.confirm-deletion.failed": {
+    "defaultMessage": "Не вдалося видалити вибраний вміст. Спробуйте ще раз."
+  },
+  "content.dependency-warning.affected-dependents-label": {
+    "defaultMessage": "Постраждали {count, plural, one {демонструвати} other {проекти}}"
+  },
+  "content.dependency-warning.bulk-admonition-body": {
+    "defaultMessage": "Деякі вибрані проекти встановлено як залежності. Їх видалення може призвести до порушення роботи {context} або зупинити коректне завантаження залежного контенту."
+  },
+  "content.dependency-warning.context.instance": {
+    "defaultMessage": "екземпляр"
+  },
+  "content.dependency-warning.context.server": {
+    "defaultMessage": "сервер"
+  },
+  "content.dependency-warning.delete-anyway-button": {
+    "defaultMessage": "Видалити все одно"
+  },
+  "content.dependency-warning.delete-failed": {
+    "defaultMessage": "Не вдалося видалити вибраний вміст і залежності. Спробуйте ще раз."
+  },
+  "content.dependency-warning.delete-many-anyway-button": {
+    "defaultMessage": "Видалити {count, number} {itemType} у будь-якому разі"
+  },
+  "content.dependency-warning.deleting-label": {
+    "defaultMessage": "Видалення"
+  },
+  "content.dependency-warning.disable-dependents-label": {
+    "defaultMessage": "Вимкнення залежних після видалення"
+  },
+  "content.dependency-warning.effect-dependent-content": {
+    "defaultMessage": "Залежний контент може не завантажуватися або самостійно вимикатися"
+  },
+  "content.dependency-warning.effect-instance": {
+    "defaultMessage": "Ваш {context} може аварійно завершувати роботу, відмовлятися запускатися або поводитися непередбачувано"
+  },
+  "content.dependency-warning.header": {
+    "defaultMessage": "Попередження про залежність"
+  },
+  "content.dependency-warning.single-admonition-body": {
+    "defaultMessage": "{project} встановлено як залежність. Його видалення може призвести до пошкодження вашої {context} або зупинити коректне завантаження залежного контенту."
+  },
+  "content.dependency-warning.what-happens-label": {
+    "defaultMessage": "Що відбувається?"
+  },
+  "content.filter.duplicates": {
+    "defaultMessage": "Дублікати"
+  },
+  "content.metadata-filter.author": {
+    "defaultMessage": "Автор"
+  },
+  "content.metadata-filter.clear": {
+    "defaultMessage": "Очистити"
+  },
+  "content.metadata-filter.environment": {
+    "defaultMessage": "Навколишнє середовище"
+  },
+  "content.metadata-filter.environment.client": {
+    "defaultMessage": "Клієнт"
+  },
+  "content.metadata-filter.environment.client-and-server": {
+    "defaultMessage": "Клієнт і сервер"
+  },
+  "content.metadata-filter.environment.server": {
+    "defaultMessage": "Сервер"
+  },
+  "content.metadata-filter.environment.singleplayer": {
+    "defaultMessage": "Одиночна гра"
+  },
+  "content.metadata-filter.external": {
+    "defaultMessage": "Зовнішні файли"
+  },
+  "content.metadata-filter.external.external": {
+    "defaultMessage": "Зовнішній файл"
+  },
+  "content.metadata-filter.external.linked": {
+    "defaultMessage": "Онлайн-проект"
+  },
+  "content.metadata-filter.installed-source": {
+    "defaultMessage": "Джерело встановлення"
+  },
+  "content.metadata-filter.loader": {
+    "defaultMessage": "Навантажувач"
+  },
+  "content.metadata-filter.loader.fabric": {
+    "defaultMessage": "Fabric"
+  },
+  "content.metadata-filter.loader.forge": {
+    "defaultMessage": "Forge"
+  },
+  "content.metadata-filter.loader.neoforge": {
+    "defaultMessage": "NeoForge"
+  },
+  "content.metadata-filter.loader.other": {
+    "defaultMessage": "Інше"
+  },
+  "content.metadata-filter.loader.quilt": {
+    "defaultMessage": "Quilt"
+  },
+  "content.metadata-filter.long-press-reset": {
+    "defaultMessage": "Довге натискання для скидання фільтрів"
+  },
+  "content.metadata-filter.open-source": {
+    "defaultMessage": "Відкритий код"
+  },
+  "content.metadata-filter.open-source.closed": {
+    "defaultMessage": "Закритий код"
+  },
+  "content.metadata-filter.open-source.open": {
+    "defaultMessage": "Відкритий код"
+  },
+  "content.metadata-filter.ownership": {
+    "defaultMessage": "Володіння контентом"
+  },
+  "content.metadata-filter.ownership.local-discovered": {
+    "defaultMessage": "Локально виявлено"
+  },
+  "content.metadata-filter.ownership.pack-managed": {
+    "defaultMessage": "Керований пакет"
+  },
+  "content.metadata-filter.ownership.user-added": {
+    "defaultMessage": "Користувача додано"
+  },
+  "content.metadata-filter.search": {
+    "defaultMessage": "Пошук..."
+  },
+  "content.metadata-filter.select-all": {
+    "defaultMessage": "Вибрати все"
+  },
+  "content.metadata-filter.source.curseforge": {
+    "defaultMessage": "CurseForge"
+  },
+  "content.metadata-filter.source.mcarchive": {
+    "defaultMessage": "MCArchive"
+  },
+  "content.metadata-filter.source.modrinth": {
+    "defaultMessage": "Modrinth"
+  },
+  "content.metadata-filter.source.planet-minecraft": {
+    "defaultMessage": "Планета Minecraft"
+  },
+  "content.metadata-filter.toggle": {
+    "defaultMessage": "Фільтр"
+  },
+  "content.metadata-filter.toggle-active": {
+    "defaultMessage": "Фільтр ({count, number} активний)"
+  },
+  "content.metadata-filter.unknown": {
+    "defaultMessage": "Невідомо"
+  },
+  "content.page-layout.dependency-disable-failed": {
+    "defaultMessage": "Не вдалося вимкнути залежний вміст. Повторіть спробу, щоб завершити видалення."
+  },
+  "content.page-layout.duplicate-status": {
+    "defaultMessage": "{visible} відповідність · Усі копії: {updates} оновлення · {disabled} інвалід · {missing} відсутній · {installing} у процесі"
+  },
+  "content.page-layout.empty.hint": {
+    "defaultMessage": "Переглянути або завантажити {contentType} щоб розпочати"
+  },
+  "content.page-layout.pin-view": {
+    "defaultMessage": "Закріпити поточний вигляд"
+  },
+  "content.page-layout.reset-view": {
+    "defaultMessage": "Скинути вигляд"
+  },
+  "content.page-layout.scroll-to-top": {
+    "defaultMessage": "Прокрутити вгору"
+  },
+  "content.page-layout.search-placeholder": {
+    "defaultMessage": "Пошук {count, number} {contentType}..."
+  },
+  "content.page-layout.sort.file-name-ascending": {
+    "defaultMessage": "Ім&#39;я файлу AZ"
+  },
+  "content.page-layout.sort.file-name-descending": {
+    "defaultMessage": "Ім&#39;я файлу ZA"
+  },
+  "content.page-layout.sort.project-name-ascending": {
+    "defaultMessage": "Назва проекту AZ"
+  },
+  "content.page-layout.sort.project-name-descending": {
+    "defaultMessage": "Назва проекту ZA"
+  },
+  "content.page-layout.unpin-view": {
+    "defaultMessage": "Відкріпити поточний перегляд"
+  },
+  "content.page-layout.update-duplicate-group": {
+    "defaultMessage": "Переглянути оновлення для всіх {count, number} копії"
+  },
+  "content.page-layout.view-dependencies": {
+    "defaultMessage": "Переглянути залежності"
+  },
+  "content.page-layout.view-options": {
+    "defaultMessage": "Переглянути параметри"
+  },
+  "content.selection-bar.bulk.deleting": {
+    "defaultMessage": "Видалення {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.deleting-count": {
+    "defaultMessage": "Видалення {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.deleting-waiting": {
+    "defaultMessage": "Видалення {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling": {
+    "defaultMessage": "Вимкнення {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.disabling-count": {
+    "defaultMessage": "Вимкнення {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.disabling-waiting": {
+    "defaultMessage": "Вимкнення {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling": {
+    "defaultMessage": "Увімкнення {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.enabling-count": {
+    "defaultMessage": "Увімкнення {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.enabling-waiting": {
+    "defaultMessage": "Увімкнення {contentType}..."
+  },
+  "content.selection-bar.bulk.updating": {
+    "defaultMessage": "Оновлення {progress}/{total} {contentType}..."
+  },
+  "content.selection-bar.bulk.updating-count": {
+    "defaultMessage": "Оновлення {count, number} {contentType}"
+  },
+  "content.selection-bar.bulk.updating-waiting": {
+    "defaultMessage": "Оновлення {contentType}..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.checking-compatibility": {
+    "defaultMessage": "Перевірка сумісності..."
+  },
+  "creation-flow.modal.custom-setup.adjunct.compatibility-load-failed": {
+    "defaultMessage": "Не вдалося перевірити {loader} сумісність."
+  },
+  "creation-flow.modal.custom-setup.adjunct.hint": {
+    "defaultMessage": "Сумісна версія буде вибрана перед завантаженням."
+  },
+  "creation-flow.modal.custom-setup.adjunct.label": {
+    "defaultMessage": "Додаткові навантажувачі"
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-load-failed": {
+    "defaultMessage": "Не вдалося перевірити сумісність з OptiFabric."
+  },
+  "creation-flow.modal.custom-setup.adjunct.optifabric-unsupported": {
+    "defaultMessage": "Для OptiFine потрібен OptiFabric, але сумісної версії немає."
+  },
+  "creation-flow.modal.custom-setup.adjunct.primary-unsupported": {
+    "defaultMessage": "Вибраний завантажувач модів не підтримує цю версію гри."
+  },
+  "creation-flow.modal.custom-setup.adjunct.select-game-version": {
+    "defaultMessage": "Виберіть версію гри, щоб перевірити сумісність."
+  },
+  "creation-flow.modal.custom-setup.adjunct.unsupported": {
+    "defaultMessage": "Немає сумісності {loader} Для цієї версії гри доступна версія."
+  },
+  "creation-flow.modal.custom-setup.game-dir.label": {
+    "defaultMessage": "Каталог ігор"
+  },
+  "creation-flow.modal.custom-setup.game-dir.managed": {
+    "defaultMessage": "Довідник аксолотля"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.alpha": {
+    "defaultMessage": "Перше квітня"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.ancient": {
+    "defaultMessage": "Стародавній"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.release": {
+    "defaultMessage": "Реліз"
+  },
+  "creation-flow.modal.custom-setup.game-version-type.snapshot": {
+    "defaultMessage": "Знімок"
+  },
+  "creation-flow.modal.custom-setup.game-version.load-failed": {
+    "defaultMessage": "Не вдалося завантажити версії гри"
+  },
+  "creation-flow.modal.custom-setup.game-version.no-supported-versions": {
+    "defaultMessage": "Жодна версія гри не підтримує цей завантажувач"
+  },
+  "creation-flow.modal.custom-setup.loader.compatibility-load-failed": {
+    "defaultMessage": "Не вдалося перевірити сумісність завантажувача"
+  },
+  "creation-flow.modal.custom-setup.loader.no-such-versions-available": {
+    "defaultMessage": "Таких версій немає"
+  },
+  "creation-flow.modal.custom-setup.loader.unsupported-tooltip": {
+    "defaultMessage": "Цей завантажувач не підтримує вибрану версію гри"
+  },
+  "creation-flow.modal.custom-setup.will-install-loader-version": {
+    "defaultMessage": "Встановлю: {loader} {version}"
+  },
+  "creation-flow.modal.import-instance.import-prompt": {
+    "defaultMessage": "Перетягуйте папки лаунчера, файли модпаків або папки .minecraft, щоб імпортувати екземпляр одним клацанням миші."
+  },
+  "creation-flow.modal.import-instance.select-file": {
+    "defaultMessage": "Виберіть файл для імпорту"
+  },
+  "creation-flow.modal.import-instance.select-file.description": {
+    "defaultMessage": "Імпортуйте файл модпака або архів лаунчера"
+  },
+  "creation-flow.modal.import-instance.select-folder": {
+    "defaultMessage": "Виберіть папку для імпорту"
+  },
+  "creation-flow.modal.import-instance.select-folder.description": {
+    "defaultMessage": "Імпортуйте папку лаунчера або папку .minecraft"
+  },
+  "drop.confirm.as-data-pack": {
+    "defaultMessage": "Пакет даних"
+  },
+  "drop.confirm.as-data-pack-desc": {
+    "defaultMessage": "Встановлення пакета даних для збереження"
+  },
+  "drop.confirm.as-dot-minecraft": {
+    "defaultMessage": ".minecraft"
+  },
+  "drop.confirm.as-dot-minecraft-desc": {
+    "defaultMessage": "Скануйте папку .minecraft для створення екземплярів"
+  },
+  "drop.confirm.as-hmcl-launcher": {
+    "defaultMessage": "Пускова установка HMCL"
+  },
+  "drop.confirm.as-instance": {
+    "defaultMessage": "Екземпляр"
+  },
+  "drop.confirm.as-instance-desc": {
+    "defaultMessage": "Імпорт екземплярів Minecraft з іншого лаунчера"
+  },
+  "drop.confirm.as-launcher": {
+    "defaultMessage": "Запуск"
+  },
+  "drop.confirm.as-mod": {
+    "defaultMessage": "Мод"
+  },
+  "drop.confirm.as-mod-desc": {
+    "defaultMessage": "Встановлення JAR-файлу модифікації на екземпляр Minecraft"
+  },
+  "drop.confirm.as-modpack": {
+    "defaultMessage": "Модпак"
+  },
+  "drop.confirm.as-modpack-desc": {
+    "defaultMessage": "Створення нового екземпляра з модпаку"
+  },
+  "drop.confirm.as-resource-pack": {
+    "defaultMessage": "Пакет ресурсів"
+  },
+  "drop.confirm.as-resource-pack-desc": {
+    "defaultMessage": "Встановлення пакета ресурсів до екземпляра"
+  },
+  "drop.confirm.as-schematic": {
+    "defaultMessage": "Схема"
+  },
+  "drop.confirm.as-schematic-desc": {
+    "defaultMessage": "Імпорт схеми Litematic"
+  },
+  "drop.confirm.as-shader-pack": {
+    "defaultMessage": "Набір шейдерів"
+  },
+  "drop.confirm.as-shader-pack-desc": {
+    "defaultMessage": "Встановлення пакета шейдерів до екземпляра"
+  },
+  "drop.confirm.as-world": {
+    "defaultMessage": "Зберегти світ"
+  },
+  "drop.confirm.as-world-desc": {
+    "defaultMessage": "Імпортувати збережений світ у екземпляр"
+  },
+  "drop.confirm.cancel": {
+    "defaultMessage": "Скасувати"
+  },
+  "drop.confirm.help": {
+    "defaultMessage": "Що я можу скинути?"
+  },
+  "drop.confirm.minecraft-root.add": {
+    "defaultMessage": "Так, додати папку"
+  },
+  "drop.confirm.minecraft-root.import": {
+    "defaultMessage": "Ні, імпортувати екземпляри"
+  },
+  "drop.confirm.minecraft-root.prompt": {
+    "defaultMessage": "Це схоже на папку .minecraft. Ви хочете додати її безпосередньо до панелі запуску?"
+  },
+  "drop.confirm.minecraft-root.title": {
+    "defaultMessage": "Додати папку .minecraft"
+  },
+  "drop.confirm.not-this": {
+    "defaultMessage": "Імпортуйте це як щось інше"
+  },
+  "drop.confirm.title": {
+    "defaultMessage": "Як ви хочете це імпортувати?"
+  },
+  "drop.generic_install.cancel": {
+    "defaultMessage": "Скасувати"
+  },
+  "drop.generic_install.create_new": {
+    "defaultMessage": "Створити новий екземпляр..."
+  },
+  "drop.generic_install.install": {
+    "defaultMessage": "Встановити"
+  },
+  "drop.generic_install.no_instances": {
+    "defaultMessage": "Не знайдено екземплярів гри"
+  },
+  "drop.generic_install.search": {
+    "defaultMessage": "Пошук екземплярів..."
+  },
+  "drop.generic_install.title": {
+    "defaultMessage": "Встановити {type}"
+  },
+  "drop.instance-import.title": {
+    "defaultMessage": "Імпорт екземплярів"
+  },
+  "drop.launcher_import.cancel": {
+    "defaultMessage": "Скасувати"
+  },
+  "drop.launcher_import.deselect_all": {
+    "defaultMessage": "Зняти вибір усіх"
+  },
+  "drop.launcher_import.import": {
+    "defaultMessage": "Імпорт ({n})"
+  },
+  "drop.launcher_import.no_instances": {
+    "defaultMessage": "Не знайдено екземплярів гри"
+  },
+  "drop.launcher_import.select_all": {
+    "defaultMessage": "Вибрати все"
+  },
+  "drop.launcher_import.selected": {
+    "defaultMessage": "{n} вибраний"
+  },
+  "drop.launcher_import.subtitle": {
+    "defaultMessage": "Відскановано {count} випадків у {basePath}"
+  },
+  "drop.launcher_import.title": {
+    "defaultMessage": "Імпортувати екземпляри з {launcherName}"
+  },
+  "drop.symlink_method.cancel": {
+    "defaultMessage": "Скасувати"
+  },
+  "drop.symlink_method.confirm": {
+    "defaultMessage": "Підтвердити"
+  },
+  "drop.symlink_method.custom": {
+    "defaultMessage": "Визначено користувачем"
+  },
+  "drop.symlink_method.custom_tooltip": {
+    "defaultMessage": "Зазвичай не слід налаштовувати його, якщо ви не впевнені, що його було виявлено неправильно."
+  },
+  "drop.symlink_method.detecting": {
+    "defaultMessage": "Виявлення..."
+  },
+  "drop.symlink_method.estimate_unavailable": {
+    "defaultMessage": "Оцінка завантаження недоступна. Ви все ще можете імпортувати."
+  },
+  "drop.symlink_method.game_version": {
+    "defaultMessage": "Версія гри"
+  },
+  "drop.symlink_method.import_path": {
+    "defaultMessage": "Шлях до версії"
+  },
+  "drop.symlink_method.import_path_tooltip": {
+    "defaultMessage": "Шлях імпорту"
+  },
+  "drop.symlink_method.instance": {
+    "defaultMessage": "Екземпляр"
+  },
+  "drop.symlink_method.instance_nav_label": {
+    "defaultMessage": "Перейти до {name}"
+  },
+  "drop.symlink_method.latest": {
+    "defaultMessage": "Найновіші"
+  },
+  "drop.symlink_method.loader": {
+    "defaultMessage": "Навантажувач"
+  },
+  "drop.symlink_method.loader_type_unknown_tooltip": {
+    "defaultMessage": "Завантажувач не розпізнано. Моди можуть завантажуватися неправильно."
+  },
+  "drop.symlink_method.loader_version": {
+    "defaultMessage": "Версія завантажувача"
+  },
+  "drop.symlink_method.loader_version_unknown_tooltip": {
+    "defaultMessage": "Версію завантажувача не виявлено. Буде використано користувацьку версію."
+  },
+  "drop.symlink_method.missing": {
+    "defaultMessage": "Відсутній"
+  },
+  "drop.symlink_method.missing_path": {
+    "defaultMessage": "Шлях імпорту недоступний"
+  },
+  "drop.symlink_method.next": {
+    "defaultMessage": "Далі"
+  },
+  "drop.symlink_method.not_available": {
+    "defaultMessage": "Недоступно"
+  },
+  "drop.symlink_method.plan_failed": {
+    "defaultMessage": "Не вдалося оцінити імпорт"
+  },
+  "drop.symlink_method.reset_changes": {
+    "defaultMessage": "Скинути зміни"
+  },
+  "drop.symlink_method.retry": {
+    "defaultMessage": "Повторити спробу"
+  },
+  "drop.symlink_method.runtime_root": {
+    "defaultMessage": "Корінь"
+  },
+  "drop.symlink_method.runtime_root_tooltip": {
+    "defaultMessage": "Кореневий сервер виконання"
+  },
+  "drop.symlink_method.search_game_version": {
+    "defaultMessage": "Пошук версій гри"
+  },
+  "drop.symlink_method.search_loader_version": {
+    "defaultMessage": "Пошук версій завантажувача"
+  },
+  "drop.symlink_method.select_game_version": {
+    "defaultMessage": "Виберіть версію гри"
+  },
+  "drop.symlink_method.select_instance": {
+    "defaultMessage": "Виберіть екземпляр"
+  },
+  "drop.symlink_method.select_loader_version": {
+    "defaultMessage": "Виберіть версію завантажувача"
+  },
+  "drop.symlink_method.skip_instance": {
+    "defaultMessage": "Пропустити цей екземпляр"
+  },
+  "drop.symlink_method.stats": {
+    "defaultMessage": "Оцінка"
+  },
+  "drop.symlink_method.stats_cache": {
+    "defaultMessage": "Кеш"
+  },
+  "drop.symlink_method.stats_cache_tooltip": {
+    "defaultMessage": "Кеш аксолотля"
+  },
+  "drop.symlink_method.stats_files": {
+    "defaultMessage": "{files} файли"
+  },
+  "drop.symlink_method.stats_local": {
+    "defaultMessage": "Повторне використання"
+  },
+  "drop.symlink_method.stats_local_tooltip": {
+    "defaultMessage": "Локальне повторне використання"
+  },
+  "drop.symlink_method.stats_migrate": {
+    "defaultMessage": "Міграція"
+  },
+  "drop.symlink_method.stats_migrate_tooltip": {
+    "defaultMessage": "Потребує міграції"
+  },
+  "drop.symlink_method.stats_network": {
+    "defaultMessage": "Завантажити"
+  },
+  "drop.symlink_method.stats_network_tooltip": {
+    "defaultMessage": "Потрібно завантажити"
+  },
+  "drop.symlink_method.subtitle": {
+    "defaultMessage": "Імпорт {n} екземпляр(и)"
+  },
+  "drop.symlink_method.unrecognized": {
+    "defaultMessage": "Нерозпізнаний"
+  },
+  "files.delete-modal.bulk-header": {
+    "defaultMessage": "Видалити кілька елементів"
+  },
+  "files.delete-modal.bulk-warning": {
+    "defaultMessage": "Вибрані елементи будуть видалені назавжди. Цю дію не можна скасувати."
+  },
+  "files.delete-modal.deleting-multiple": {
+    "defaultMessage": "Видалення {count} предмети"
+  },
+  "files.delete-modal.symlink-warning-body": {
+    "defaultMessage": "Ви змінюєте файли у спільному екземплярі, пов&#39;язаному з &quot;{path}&quot;. Зміни вплинуть на початковий екземпляр."
+  },
+  "files.delete-modal.symlink-warning-header": {
+    "defaultMessage": "Спільний екземпляр"
+  },
+  "files.editor.editor-unavailable-placeholder": {
+    "defaultMessage": "Редактор коду недоступний"
+  },
+  "files.editor.share-truncated-warning": {
+    "defaultMessage": "Файл журналу занадто великий, тому було завантажено лише останні 9 МБ."
+  },
+  "files.layout.no-matches": {
+    "defaultMessage": "Немає файлів, що відповідають цьому перегляду"
+  },
+  "files.navbar.share-log": {
+    "defaultMessage": "Поділитися журналом"
+  },
+  "files.row.parent-folder": {
+    "defaultMessage": "Батьківська папка"
+  },
+  "files.select-view": {
+    "defaultMessage": "Вибрати всі файли в цьому поданні"
+  },
+  "header.category.cf-extra": {
+    "defaultMessage": "Більше категорій CurseForge"
+  },
+  "image-crop.animated-preview": {
+    "defaultMessage": "Анімований попередній перегляд результатів"
+  },
+  "image-crop.apply": {
+    "defaultMessage": "Використати зображення"
+  },
+  "image-crop.aspect-ratio": {
+    "defaultMessage": "Співвідношення сторін"
+  },
+  "image-crop.auto-compress": {
+    "defaultMessage": "Автоматичне стиснення"
+  },
+  "image-crop.decode-error": {
+    "defaultMessage": "Це зображення не вдалося відкрити. Виберіть інше зображення."
+  },
+  "image-crop.dimensions": {
+    "defaultMessage": "{width} × {height} пікселів"
+  },
+  "image-crop.drag-hint": {
+    "defaultMessage": "Перетягніть зображення, щоб змінити його положення."
+  },
+  "image-crop.export-error": {
+    "defaultMessage": "Не вдалося створити обрізане зображення. Спробуйте ще раз."
+  },
+  "image-crop.help": {
+    "defaultMessage": "Перетягніть зображення, щоб змінити його положення. Прокрутіть робочу область або скористайтеся елементом керування масштабуванням для масштабування."
+  },
+  "image-crop.keep-original": {
+    "defaultMessage": "Зберегти оригінал"
+  },
+  "image-crop.loading": {
+    "defaultMessage": "Завантаження зображення…"
+  },
+  "image-crop.oversized-bytes": {
+    "defaultMessage": "Джерело є {size} МБ; звичайний ліміт становить {limit} МБ. Продовження може зайняти багато пам&#39;яті."
+  },
+  "image-crop.oversized-keep-original-hint": {
+    "defaultMessage": "«Зберегти оригінал» зберігає роздільну здатність джерела та частоту кадрів; анімація може використовувати більше пам’яті та процесора."
+  },
+  "image-crop.oversized-pixels": {
+    "defaultMessage": "Зображення є {width} × {height} пікселів; звичайне обмеження становить {limit} мегапікселів. Продовження може використовувати багато пам’яті."
+  },
+  "image-crop.oversized-title": {
+    "defaultMessage": "Цей файл більший за звичайний ліміт"
+  },
+  "image-crop.preview": {
+    "defaultMessage": "Попередній перегляд результатів"
+  },
+  "image-crop.preview-label": {
+    "defaultMessage": "Попередній перегляд обрізаного результату, {width} від {height} пікселі"
+  },
+  "image-crop.title": {
+    "defaultMessage": "Обрізати зображення"
+  },
+  "image-crop.too-large": {
+    "defaultMessage": "Це зображення занадто велике для обрізання."
+  },
+  "image-crop.workspace": {
+    "defaultMessage": "Робоче середовище для обрізання"
+  },
+  "image-crop.zoom": {
+    "defaultMessage": "Збільшити"
+  },
+  "image-crop.zoom-status": {
+    "defaultMessage": "Збільшити {percent}%, {width} × {height} пікселі"
+  },
+  "image-viewer.close": {
+    "defaultMessage": "Закрити"
+  },
+  "image-viewer.edit": {
+    "defaultMessage": "Редагувати"
+  },
+  "image-viewer.editor.colour": {
+    "defaultMessage": "Колір"
+  },
+  "image-viewer.editor.crop.dimensions": {
+    "defaultMessage": "{width} × {height} пікселів"
+  },
+  "image-viewer.editor.crop.reset": {
+    "defaultMessage": "Скинути обрізку"
+  },
+  "image-viewer.editor.delete-selection": {
+    "defaultMessage": "Видалити вибрану анотацію"
+  },
+  "image-viewer.editor.eraser.area": {
+    "defaultMessage": "Площа"
+  },
+  "image-viewer.editor.eraser.element": {
+    "defaultMessage": "Елемент"
+  },
+  "image-viewer.editor.eraser.mode": {
+    "defaultMessage": "Режим гумки"
+  },
+  "image-viewer.editor.image-editing-tools": {
+    "defaultMessage": "Інструменти редагування зображень"
+  },
+  "image-viewer.editor.more-save-options": {
+    "defaultMessage": "Більше опцій збереження"
+  },
+  "image-viewer.editor.overwrite": {
+    "defaultMessage": "Перезаписати"
+  },
+  "image-viewer.editor.redo": {
+    "defaultMessage": "Повторити"
+  },
+  "image-viewer.editor.save-as-new": {
+    "defaultMessage": "Зберегти копію"
+  },
+  "image-viewer.editor.save-image": {
+    "defaultMessage": "Зберегти зображення"
+  },
+  "image-viewer.editor.size": {
+    "defaultMessage": "Розмір"
+  },
+  "image-viewer.editor.tool.arrow": {
+    "defaultMessage": "Стрілка"
+  },
+  "image-viewer.editor.tool.censor": {
+    "defaultMessage": "Цензор"
+  },
+  "image-viewer.editor.tool.crop": {
+    "defaultMessage": "Урожай"
+  },
+  "image-viewer.editor.tool.ellipse": {
+    "defaultMessage": "Еліпс"
+  },
+  "image-viewer.editor.tool.eraser": {
+    "defaultMessage": "Гумка"
+  },
+  "image-viewer.editor.tool.highlight": {
+    "defaultMessage": "Виділити"
+  },
+  "image-viewer.editor.tool.pen": {
+    "defaultMessage": "Ручка"
+  },
+  "image-viewer.editor.tool.rectangle": {
+    "defaultMessage": "Прямокутник"
+  },
+  "image-viewer.editor.tool.select": {
+    "defaultMessage": "Виберіть"
+  },
+  "image-viewer.editor.tool.text": {
+    "defaultMessage": "Текст"
+  },
+  "image-viewer.editor.undo": {
+    "defaultMessage": "Скасувати"
+  },
+  "image-viewer.editor.width": {
+    "defaultMessage": "Ширина"
+  },
+  "image-viewer.editor.zoom-fit": {
+    "defaultMessage": "Підходить"
+  },
+  "image-viewer.editor.zoom-fit-workspace": {
+    "defaultMessage": "Пристосувати до робочого простору"
+  },
+  "image-viewer.editor.zoom-in": {
+    "defaultMessage": "Збільшити масштаб"
+  },
+  "image-viewer.editor.zoom-out": {
+    "defaultMessage": "Зменшити масштаб"
+  },
+  "image-viewer.metadata": {
+    "defaultMessage": "{size} · {width} × {height} пікселів"
+  },
+  "image-viewer.next": {
+    "defaultMessage": "Наступне зображення"
+  },
+  "image-viewer.previous": {
+    "defaultMessage": "Попереднє зображення"
+  },
+  "installation-settings.loader-version.error": {
+    "defaultMessage": "Не вдалося завантажити версії завантажувача"
+  },
+  "installation-settings.loader-version.unsupported": {
+    "defaultMessage": "Цей завантажувач не підтримує вибрану версію гри"
+  },
+  "instance.files.studio.editor-loading": {
+    "defaultMessage": "Завантаження редактора..."
+  },
+  "instances.updater-modal.loading-more-versions": {
+    "defaultMessage": "Завантаження інших версій…"
+  },
+  "instances.updater-modal.search-compat": {
+    "defaultMessage": "Знайти сумісну версію"
+  },
+  "label.server-only": {
+    "defaultMessage": "Тільки сервер"
+  },
+  "modal.confirm-action.failed": {
+    "defaultMessage": "Дію не вдалося завершити. Спробуйте ще раз."
+  },
+  "modal.confirm.confirmation-placeholder": {
+    "defaultMessage": "Введіть тут..."
+  },
+  "modal.confirm.confirmation-prompt": {
+    "defaultMessage": "Щоб підтвердити, що ви хочете продовжити, введіть<confirmation-text>{confirmationText}</confirmation-text>нижче:"
+  },
+  "modal.confirm.no-title": {
+    "defaultMessage": "Заголовок не визначено"
+  },
+  "modal.confirm.proceed": {
+    "defaultMessage": "Продовжити"
+  },
+  "modal.install-to-play.admonition-body": {
+    "defaultMessage": "Для відтворення цього сервера потрібен модифікований контент. Погодьтеся на встановлення необхідних файлів з Modrinth."
+  },
+  "modal.install-to-play.admonition-header": {
+    "defaultMessage": "Спільний екземпляр сервера"
+  },
+  "modal.install-to-play.shared-by": {
+    "defaultMessage": "<name>{name}</name>поділився з вами цим випадком сьогодні."
+  },
+  "modal.install-to-play.shared-instance-label": {
+    "defaultMessage": "Спільний екземпляр"
+  },
+  "modal.install-to-play.title": {
+    "defaultMessage": "Встановіть, щоб грати"
+  },
+  "multiselect.selection-actions.label": {
+    "defaultMessage": "{count, number} вибраний"
+  },
+  "notification.error-announcement.repeated": {
+    "defaultMessage": "{title}. {text} ({count, plural, one {Виникнення #} other {Випадки #}})"
+  },
+  "notification.error-announcement.text-only": {
+    "defaultMessage": "{text}"
+  },
+  "notification.error-announcement.title-only": {
+    "defaultMessage": "{title}"
+  },
+  "notification.error-announcement.title-text": {
+    "defaultMessage": "{title}. {text}"
+  },
+  "modal.share.copied-link": {
+    "defaultMessage": "Посилання скопійовано в буфер обміну"
+  },
+  "modal.share.copied-qr": {
+    "defaultMessage": "QR-код скопійовано в буфер обміну"
+  },
+  "modal.share.copied-text": {
+    "defaultMessage": "Текст скопійовано в буфер обміну"
+  },
+  "modal.share.copy-failed": {
+    "defaultMessage": "Не вдалося скопіювати"
+  },
+  "modal.share.copy-qr": {
+    "defaultMessage": "Скопіювати QR-код"
+  },
+  "modal.share.copy-text": {
+    "defaultMessage": "Копіювати текст"
+  },
+  "modal.share.email": {
+    "defaultMessage": "Надіслати як електронний лист"
+  },
+  "modal.share.mastodon": {
+    "defaultMessage": "Поділитися на Mastodon"
+  },
+  "modal.share.open-browser": {
+    "defaultMessage": "Відкрити посилання у браузері"
+  },
+  "modal.share.open-tab": {
+    "defaultMessage": "Відкрити в новій вкладці"
+  },
+  "modal.share.reddit": {
+    "defaultMessage": "Поділитися на Reddit"
+  },
+  "modal.share.share": {
+    "defaultMessage": "Поділитися"
+  },
+  "modal.share.twitter": {
+    "defaultMessage": "Поділитися на X"
+  },
+  "notification.panel.copy": {
+    "defaultMessage": "Копіювати в буфер обміну"
+  },
+  "notification.panel.copy-support": {
+    "defaultMessage": "Скопіюйте деталі помилки для підтримки"
+  },
+  "notification.panel.dismiss": {
+    "defaultMessage": "Відхилити"
+  },
+  "notification.panel.export-error-logs": {
+    "defaultMessage": "Експорт журналів помилок"
+  },
+  "omorphia.component.loading-indicator.label": {
+    "defaultMessage": "Завантаження"
+  },
+  "pagination.first-page": {
+    "defaultMessage": "Перша сторінка"
+  },
+  "pagination.go-to-page": {
+    "defaultMessage": "Перейти на сторінку"
+  },
+  "pagination.go-to-page.placeholder": {
+    "defaultMessage": "Сторінка"
+  },
+  "pagination.jump-limit": {
+    "defaultMessage": "Один стрибок охоплює до {count, plural, one {Сторінка #} other {Сторінки #}} попереду."
+  },
+  "pagination.last-page": {
+    "defaultMessage": "Остання сторінка"
+  },
+  "pagination.loading-page": {
+    "defaultMessage": "Завантаження сторінки…"
+  },
+  "project-card.date.created.tooltip": {
+    "defaultMessage": "Проєкт створено {date}"
+  },
+  "project-card.date.first-release.tooltip": {
+    "defaultMessage": "Перший реліз опубліковано {date}"
+  },
+  "project-card.date.project-modified.tooltip": {
+    "defaultMessage": "Проєкт змінено {date}"
+  },
+  "project-card.date.project-published.tooltip": {
+    "defaultMessage": "Проєкт вперше опубліковано {date}"
+  },
+  "project-card.date.release-updated.tooltip": {
+    "defaultMessage": "Останній опублікований реліз {date}"
+  },
+  "project-type.schematic.capital": {
+    "defaultMessage": "{count, plural, one {Схема} other {Схеми}}"
+  },
+  "project-type.schematic.category": {
+    "defaultMessage": "Схеми"
+  },
+  "project-type.schematic.lowercase": {
+    "defaultMessage": "{count, plural, one {схематичний} other {схеми}}"
+  },
+  "project.about.compatibility.platforms-plural": {
+    "defaultMessage": "{count, plural, one {Платформа} other {Платформи}}"
+  },
+  "project.about.links.mcmod": {
+    "defaultMessage": "MC Мод"
+  },
+  "project.environment.tag.not-applicable": {
+    "defaultMessage": "Немає даних"
+  },
+  "project.environment.tag.unknown": {
+    "defaultMessage": "Невідомо"
+  },
+  "project.versions.filter.gameVersions": {
+    "defaultMessage": "Версії гри"
+  },
+  "project.versions.filter.projectChannels": {
+    "defaultMessage": "Канали"
+  },
+  "project.versions.filter.toggle-tooltip": {
+    "defaultMessage": "Увімкнути/вимкнути фільтр для {filter}"
+  },
+  "project.versions.no-matching-versions": {
+    "defaultMessage": "Жодна версія не відповідає вибраним фільтрам."
+  },
+  "project.versions.platform.modloader.short": {
+    "defaultMessage": "Завантажувач модів"
+  },
+  "project.versions.table.downloads": {
+    "defaultMessage": "Завантаження"
+  },
+  "project.versions.table.environment": {
+    "defaultMessage": "Навколишнє середовище"
+  },
+  "project.versions.table.game-version": {
+    "defaultMessage": "Версія гри"
+  },
+  "project.versions.table.platform": {
+    "defaultMessage": "Платформа"
+  },
+  "project.versions.table.published": {
+    "defaultMessage": "Опубліковано"
+  },
+  "project.versions.table.version": {
+    "defaultMessage": "Версія"
+  },
+  "project.versions.version.withheld": {
+    "defaultMessage": "Утримано"
+  },
+  "project.versions.version.withheld.tooltip": {
+    "defaultMessage": "Версія прихована через відсутність дозволів"
+  },
+  "project.versions.withheld-versions-warning.resolve-button": {
+    "defaultMessage": "Вирішити"
+  },
+  "search.filter.dependency_type.embedded": {
+    "defaultMessage": "Вбудований"
+  },
+  "search.filter.dependency_type.optional": {
+    "defaultMessage": "Необов&#39;язково"
+  },
+  "search.filter.dependency_type.required": {
+    "defaultMessage": "Обов&#39;язково"
+  },
+  "search.filter.dependent_project": {
+    "defaultMessage": "Залежить від: {project}"
+  },
+  "search.filter.dependent_project.search_placeholder": {
+    "defaultMessage": "Пошук проекту..."
+  },
+  "search.filter.excluded_projects": {
+    "defaultMessage": "Виключає: {projects}"
+  },
+  "search.filter.included_content.remove_project.tooltip": {
+    "defaultMessage": "Видалити проєкт"
+  },
+  "search.filter.included_content.search_placeholder": {
+    "defaultMessage": "Пошук контенту..."
+  },
+  "search.filter.included_projects": {
+    "defaultMessage": "Включає: {projects}"
+  },
+  "search.filter_type.advanced": {
+    "defaultMessage": "Розширений"
+  },
+  "search.filter_type.advanced.exclude_datapack": {
+    "defaultMessage": "Виключити пакети даних"
+  },
+  "search.filter_type.advanced.exclude_mod": {
+    "defaultMessage": "Виключити модифікації"
+  },
+  "search.filter_type.advanced.exclude_plugin": {
+    "defaultMessage": "Виключити плагіни"
+  },
+  "search.filter_type.compatible_dependency_project_ids": {
+    "defaultMessage": "Залежить від"
+  },
+  "search.filter_type.included_content": {
+    "defaultMessage": "Включений контент"
+  },
+  "skin.preview.armor.equip-material": {
+    "defaultMessage": "{material} {slot}"
+  },
+  "skin.preview.armor.material": {
+    "defaultMessage": "Матеріал броні"
+  },
+  "skin.preview.armor.material.chainmail": {
+    "defaultMessage": "Кольчуга"
+  },
+  "skin.preview.armor.material.copper": {
+    "defaultMessage": "Мідь"
+  },
+  "skin.preview.armor.material.diamond": {
+    "defaultMessage": "Діамант"
+  },
+  "skin.preview.armor.material.gold": {
+    "defaultMessage": "Золото"
+  },
+  "skin.preview.armor.material.iron": {
+    "defaultMessage": "Залізо"
+  },
+  "skin.preview.armor.material.leather": {
+    "defaultMessage": "Шкіра"
+  },
+  "skin.preview.armor.material.netherite": {
+    "defaultMessage": "Незерит"
+  },
+  "skin.preview.armor.material.turtle": {
+    "defaultMessage": "Панцир черепахи"
+  },
+  "skin.preview.armor.open": {
+    "defaultMessage": "Броня та оздоблення"
+  },
+  "skin.preview.armor.piece": {
+    "defaultMessage": "Броня"
+  },
+  "skin.preview.armor.remove-piece": {
+    "defaultMessage": "Видалити {slot}"
+  },
+  "skin.preview.armor.remove-trim": {
+    "defaultMessage": "Без броньової обробки"
+  },
+  "skin.preview.armor.slot-state": {
+    "defaultMessage": "{slot}: {state}"
+  },
+  "skin.preview.armor.slot.boots": {
+    "defaultMessage": "Чоботи"
+  },
+  "skin.preview.armor.slot.chestplate": {
+    "defaultMessage": "Нагрудник"
+  },
+  "skin.preview.armor.slot.helmet": {
+    "defaultMessage": "Шолом"
+  },
+  "skin.preview.armor.slot.leggings": {
+    "defaultMessage": "Легінси"
+  },
+  "skin.preview.armor.trim-material": {
+    "defaultMessage": "Матеріал оздоблення"
+  },
+  "skin.preview.armor.trim-material.amethyst": {
+    "defaultMessage": "Аметист"
+  },
+  "skin.preview.armor.trim-material.emerald": {
+    "defaultMessage": "Смарагд"
+  },
+  "skin.preview.armor.trim-material.lapis": {
+    "defaultMessage": "Лазурит"
+  },
+  "skin.preview.armor.trim-material.quartz": {
+    "defaultMessage": "Кварц"
+  },
+  "skin.preview.armor.trim-material.redstone": {
+    "defaultMessage": "Редстоун"
+  },
+  "skin.preview.armor.trim-material.resin": {
+    "defaultMessage": "Цегла зі смоли"
+  },
+  "skin.preview.armor.trim-pattern": {
+    "defaultMessage": "візерунок обрізки"
+  },
+  "skin.preview.armor.trim.bolt": {
+    "defaultMessage": "Оздоблення броні болтів"
+  },
+  "skin.preview.armor.trim.coast": {
+    "defaultMessage": "Оздоблення берегової броні"
+  },
+  "skin.preview.armor.trim.dune": {
+    "defaultMessage": "Оздоблення броні Dune"
+  },
+  "skin.preview.armor.trim.eye": {
+    "defaultMessage": "Озброєння для очей"
+  },
+  "skin.preview.armor.trim.flow": {
+    "defaultMessage": "Оздоблення Flow Armor"
+  },
+  "skin.preview.armor.trim.host": {
+    "defaultMessage": "Обшивка броні господаря"
+  },
+  "skin.preview.armor.trim.raiser": {
+    "defaultMessage": "Обшивка броні Raiser"
+  },
+  "skin.preview.armor.trim.rib": {
+    "defaultMessage": "Оздоблення ребер бронею"
+  },
+  "skin.preview.armor.trim.sentry": {
+    "defaultMessage": "Обшивка броні Sentry"
+  },
+  "skin.preview.armor.trim.shaper": {
+    "defaultMessage": "Обшивка броні Shaper"
+  },
+  "skin.preview.armor.trim.silence": {
+    "defaultMessage": "Обшивка броні Silence"
+  },
+  "skin.preview.armor.trim.snout": {
+    "defaultMessage": "Оздоблення морди"
+  },
+  "skin.preview.armor.trim.spire": {
+    "defaultMessage": "Оздоблення шпилевої броні"
+  },
+  "skin.preview.armor.trim.tide": {
+    "defaultMessage": "Оздоблення броні Tide"
+  },
+  "skin.preview.armor.trim.vex": {
+    "defaultMessage": "Обшивка броні Vex"
+  },
+  "skin.preview.armor.trim.ward": {
+    "defaultMessage": "Оздоблення броні Ward"
+  },
+  "skin.preview.armor.trim.wayfinder": {
+    "defaultMessage": "Оздоблення броні Wayfinder"
+  },
+  "skin.preview.armor.trim.wild": {
+    "defaultMessage": "Оздоблення «Дикі обладунки»"
+  },
+  "skin.preview.armor.unequipped": {
+    "defaultMessage": "Неоснащений"
+  },
+  "skin.preview.drag-to-rotate": {
+    "defaultMessage": "Перетягніть, щоб повернути"
+  },
+  "ui.keybinding-modal.alt": {
+    "defaultMessage": "Альтернативний"
+  },
+  "ui.keybinding-modal.cancel": {
+    "defaultMessage": "Скасувати"
+  },
+  "ui.keybinding-modal.capture-hint": {
+    "defaultMessage": "Потім натисніть клавіші, які ви хочете використовувати для цього скорочення."
+  },
+  "ui.keybinding-modal.capture-title": {
+    "defaultMessage": "Натисніть тут, щоб записати"
+  },
+  "ui.keybinding-modal.current": {
+    "defaultMessage": "Поточний ярлик"
+  },
+  "ui.keybinding-modal.device-keyboard": {
+    "defaultMessage": "Клавіатура"
+  },
+  "ui.keybinding-modal.device-mouse": {
+    "defaultMessage": "Миша"
+  },
+  "ui.keybinding-modal.group-digits": {
+    "defaultMessage": "Цифри"
+  },
+  "ui.keybinding-modal.group-function": {
+    "defaultMessage": "Функціональні клавіші"
+  },
+  "ui.keybinding-modal.group-letters": {
+    "defaultMessage": "Листи"
+  },
+  "ui.keybinding-modal.group-mouse-buttons": {
+    "defaultMessage": "Ґудзики"
+  },
+  "ui.keybinding-modal.group-navigation": {
+    "defaultMessage": "Клавіші навігації"
+  },
+  "ui.keybinding-modal.group-punctuation": {
+    "defaultMessage": "Пунктуація"
+  },
+  "ui.keybinding-modal.group-wheel": {
+    "defaultMessage": "Колесо"
+  },
+  "ui.keybinding-modal.issue-conflict": {
+    "defaultMessage": "Вже використовується {label}."
+  },
+  "ui.keybinding-modal.issue-needs-modifier": {
+    "defaultMessage": "Також утримуйте Ctrl/Cmd, Alt або Shift, або виберіть функціональну чи навігаційну клавішу."
+  },
+  "ui.keybinding-modal.issue-reserved": {
+    "defaultMessage": "{label} зарезервовано пусковою установкою."
+  },
+  "ui.keybinding-modal.listening-hint": {
+    "defaultMessage": "Натисніть клавіші, які ви хочете використовувати."
+  },
+  "ui.keybinding-modal.listening-title": {
+    "defaultMessage": "Слухання…"
+  },
+  "ui.keybinding-modal.mismatch": {
+    "defaultMessage": "Це була інша комбінація, тому запис розпочався знову."
+  },
+  "ui.keybinding-modal.mod": {
+    "defaultMessage": "Ctrl/Cmd"
+  },
+  "ui.keybinding-modal.modifiers": {
+    "defaultMessage": "Модифікатори"
+  },
+  "ui.keybinding-modal.mouse-back": {
+    "defaultMessage": "Кнопка «Назад»"
+  },
+  "ui.keybinding-modal.mouse-forward": {
+    "defaultMessage": "Кнопка «Вперед»"
+  },
+  "ui.keybinding-modal.mouse-left": {
+    "defaultMessage": "Клік лівою кнопкою миші"
+  },
+  "ui.keybinding-modal.mouse-middle": {
+    "defaultMessage": "Середній клік"
+  },
+  "ui.keybinding-modal.mouse-right": {
+    "defaultMessage": "Клацніть правою кнопкою миші"
+  },
+  "ui.keybinding-modal.nothing-captured": {
+    "defaultMessage": "Ключ не був записаний."
+  },
+  "ui.keybinding-modal.restore-default": {
+    "defaultMessage": "Відновити за замовчуванням"
+  },
+  "ui.keybinding-modal.save": {
+    "defaultMessage": "Зберегти"
+  },
+  "ui.keybinding-modal.shift": {
+    "defaultMessage": "Зсув"
+  },
+  "ui.keybinding-modal.special-hint": {
+    "defaultMessage": "Кнопки миші, коліщатко та комбінації з ними можна вибрати лише тут."
+  },
+  "ui.keybinding-modal.title": {
+    "defaultMessage": "Встановити скорочення"
+  },
+  "ui.keybinding-modal.title-for": {
+    "defaultMessage": "Скорочення для {action}"
+  },
+  "ui.keybinding-modal.tree-label": {
+    "defaultMessage": "Вхідні дані, які може використовувати комбінація клавіш"
+  },
+  "ui.keybinding-modal.unset": {
+    "defaultMessage": "Не встановлено"
+  },
+  "ui.keybinding-modal.use-capture": {
+    "defaultMessage": "Запишіть комбінацію замість цього"
+  },
+  "ui.keybinding-modal.use-special": {
+    "defaultMessage": "Виберіть вхідні дані іншим способом"
+  },
+  "ui.keybinding-modal.verified-hint": {
+    "defaultMessage": "Підтверджено. Збережіть, щоб використовувати цей ярлик."
+  },
+  "ui.keybinding-modal.verified-title": {
+    "defaultMessage": "Підтверджено"
+  },
+  "ui.keybinding-modal.verifying-hint": {
+    "defaultMessage": "Це перевіряє правильність запису комбінації."
+  },
+  "ui.keybinding-modal.verifying-title": {
+    "defaultMessage": "Натисніть ще раз для підтвердження"
+  },
+  "ui.keybinding-modal.wheel-down": {
+    "defaultMessage": "Колесо вниз"
+  },
+  "ui.keybinding-modal.wheel-up": {
+    "defaultMessage": "Підніми колеса"
+  },
+  "ui.scroll-to-top.tooltip": {
+    "defaultMessage": "Прокрутити вгору"
+  },
+  "version.content.name": {
+    "defaultMessage": "Ім&#39;я"
+  },
+  "version.content.version": {
+    "defaultMessage": "Версія"
+  },
+  "version.file-type.dev-jar": {
+    "defaultMessage": "Банка розробника"
+  },
+  "version.file-type.javadoc-jar": {
+    "defaultMessage": "JAR-файл Javadoc"
+  },
+  "version.file-type.optional-resource-pack": {
+    "defaultMessage": "Додатковий пакет ресурсів"
+  },
+  "version.file-type.primary": {
+    "defaultMessage": "Первинний"
+  },
+  "version.file-type.required-resource-pack": {
+    "defaultMessage": "Необхідний пакет ресурсів"
+  },
+  "version.file-type.signature": {
+    "defaultMessage": "Файл підпису"
+  },
+  "version.file-type.sources-jar": {
+    "defaultMessage": "Джерело банки"
+  },
+  "version.file-type.unknown": {
+    "defaultMessage": "Інше"
+  },
+  "version.section.changes": {
+    "defaultMessage": "Зміни"
+  },
+  "version.section.compatibility": {
+    "defaultMessage": "Сумісність"
+  },
+  "version.section.content": {
+    "defaultMessage": "Зміст"
+  },
+  "version.section.content.search-placeholder": {
+    "defaultMessage": "Пошук контенту..."
+  },
+  "version.section.dependencies.any-compatible-version": {
+    "defaultMessage": "Будь-яка сумісна версія"
+  },
+  "version.section.dependencies.any-version": {
+    "defaultMessage": "Будь-яка версія"
+  },
+  "version.section.dependencies.unavailable-version": {
+    "defaultMessage": "Недоступна версія"
+  },
+  "version.section.dependencies.unavailable-version.description": {
+    "defaultMessage": "Можливо, цю версію було видалено або вона переглядається модераторами."
+  },
+  "version.section.dependencies.unavailable-version.description.required": {
+    "defaultMessage": "Можливо, потрібну версію було видалено або вона перевіряється модераторами."
+  },
+  "version.section.files": {
+    "defaultMessage": "Файли"
+  },
+  "version.section.included-content": {
+    "defaultMessage": "Включений контент"
+  },
+  "version.section.known-incompatibilities": {
+    "defaultMessage": "Відомі несумісності"
+  },
+  "version.section.no-changes": {
+    "defaultMessage": "Журнал змін не був наданий."
+  },
+  "version.section.no-modpack-mod-loader": {
+    "defaultMessage": "Немає завантажувача модів"
+  },
+  "version.section.optional-dependencies": {
+    "defaultMessage": "Додаткові залежності"
+  },
+  "version.section.required-content": {
+    "defaultMessage": "Обов&#39;язковий вміст"
+  },
+  "version.section.supplementary-resources": {
+    "defaultMessage": "Додаткові ресурси"
+  },
+  "version.summary.view-version": {
+    "defaultMessage": "Переглянути версію"
+  },
+  "version.supplementary-resources.file": {
+    "defaultMessage": "Файл"
+  },
+  "version.supplementary-resources.size": {
+    "defaultMessage": "Розмір"
+  },
+  "version.supplementary-resources.type": {
+    "defaultMessage": "Тип"
+  },
+  "version.uploaded-by": {
+    "defaultMessage": "Завантажено користувачем"
   }
 }
