@@ -385,6 +385,16 @@ internal class RoundButton : Button
         EnabledChanged += delegate { Invalidate(); };
     }
 
+    protected override void OnResize(EventArgs e)
+    {
+        base.OnResize(e);
+        if (Width > 0 && Height > 0)
+        {
+            using (GraphicsPath path = UiDraw.RoundRect(new RectangleF(0, 0, Width, Height), Math.Min(Width, Height) / 2f))
+                Region = new Region(path);
+        }
+    }
+
     protected override void OnPaint(PaintEventArgs e)
     {
         e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
