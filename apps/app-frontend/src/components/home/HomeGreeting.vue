@@ -220,6 +220,14 @@ const dateLabel = computed(() =>
     }).format(now.value),
 )
 
+const timeLabel = computed(() =>
+    new Intl.DateTimeFormat(locale.value, {
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23',
+    }).format(now.value),
+)
+
 const heading = computed(() => {
     // A saved title replaces the whole heading, greeting included.
     const customTitle = override.value?.title
@@ -261,7 +269,7 @@ const headingStyle = computed(() =>
 const updateClock = () => {
     now.value = new Date()
 }
-const timer = window.setInterval(updateClock, 60_000)
+const timer = window.setInterval(updateClock, 1000)
 
 onUnmounted(() => window.clearInterval(timer))
 </script>
@@ -281,9 +289,10 @@ onUnmounted(() => window.clearInterval(timer))
     >
         <span
             v-if="showDate && (variant !== 'standard' || dashboardSize)"
-            class="text-xs font-bold leading-none tracking-normal text-[var(--color-text-tertiary)]"
+            class="inline-flex items-center gap-1.5 text-xs font-bold leading-none tracking-normal text-[var(--color-text-tertiary)]"
         >
-            {{ dateLabel }}
+            <span>{{ dateLabel }}</span>
+            <span class="tabular-nums">{{ timeLabel }}</span>
         </span>
         <div v-if="showHeading" ref="greetingGroup" class="group flex min-w-0 items-center gap-2">
             <h1
