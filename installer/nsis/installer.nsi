@@ -15,6 +15,11 @@ Unicode true
 !define APP_EXE "StrawberryLauncher.exe"
 !define APP_UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\StrawberryLauncher"
 
+; The app body is downloaded during setup and is intentionally never shown in the UI.
+!ifndef BODY_URL
+  !define BODY_URL "https://simplemcserver.com/api/download/launcher/windows/release"
+!endif
+
 Name "${APP_NAME} ${APP_VERSION}"
 OutFile "StrawberryLauncherSetup.exe"
 InstallDir "$PROFILE\StrawberryLauncher"
@@ -49,9 +54,35 @@ VIAddVersionKey "FileDescription" "Strawberry Launcher 安装程序"
 VIAddVersionKey "FileVersion" "1.11.6"
 VIAddVersionKey "LegalCopyright" "GPL-3.0"
 
+Function .onInit
+  InitPluginsDir
+FunctionEnd
+
 Section "Main" SecMain
+  InitPluginsDir
+  CreateDirectory "$INSTDIR"
   SetOutPath "$INSTDIR"
-  File /r "payload\*"
+
+  ; Download the latest Windows build ZIP. /POPUP with an alias hides the real URL.
+  inetc::get /POPUP "Strawberry Launcher 官方下载" /CAPTION "正在下载 Strawberry Launcher" \
+    /CONNECTTIMEOUT 30 /RECEIVETIMEOUT 120 \
+    "${BODY_URL}" "$PLUGINSDIR\StrawberryLauncher.zip" /END
+  Pop $0
+  StrCmp $0 "OK" download_ok
+    DetailPrint "Download failed: $0"
+    MessageBox MB_OK|MB_ICONSTOP "无法下载 Strawberry Launcher，请检查网络连接后重试。" /SD IDOK
+    Abort
+  download_ok:
+
+  DetailPrint "正在解压 Strawberry Launcher..."
+  nsisunz::UnzipToLog /text "解压: %f" "$PLUGINSDIR\StrawberryLauncher.zip" "$INSTDIR"
+  Pop $0
+  StrCmp $0 "success" extract_ok
+    DetailPrint "Extract failed: $0"
+    MessageBox MB_OK|MB_ICONSTOP "解压 Strawberry Launcher 失败，请重试。" /SD IDOK
+    Abort
+  extract_ok:
+  Delete "$PLUGINSDIR\StrawberryLauncher.zip"
 
   WriteUninstaller "$INSTDIR\Uninstall.exe"
 
