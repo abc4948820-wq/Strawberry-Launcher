@@ -1,0 +1,160 @@
+name: Build latest Linux AppImage
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SQLX_OFFLINE: 'true'
+  AXOLOTL_SKIP_BLOCKBENCH_BUILD: '1'
+  CARGO_HTTP_MULTIPLEXING: 'false'
+  CARGO_HTTP_TIMEOUT: '120'
+  CARGO_PROFILE_RELEASE_LTO: 'false'
+
+jobs:
+  linux-appimage:
+    name: Linux x64 AppImage
+    runs-on: ubuntu-22.04
+    timeout-minutes: 150
+    env:
+      CARGO_BUILD_JOBS: '4'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Prepare Gradle wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          path = Path('packages/app-lib/java/gradlew')
+          path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+          PY
+          chmod +x packages/app-lib/java/gradlew
+
+      - name: Install Linux build dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y \
+            libwebkit2gtk-4.1-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            patchelf \
+            xdg-utils \
+            libxdo-dev \
+            libssl-dev \
+            libgtk-3-dev \
+            mold \
+            libfuse2 \
+            file
+
+      - name: Install Rust toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.95.0 --profile minimal
+          rustup default 1.95.0
+          rustc --version
+
+      - name: Install JavaScript dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Apply private build credentials
+        env:
+          STRAWBERRY_CREDENTIALS_JSON: ${{ secrets.STRAWBERRY_CREDENTIALS_JSON }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          credentials = json.loads(os.environ['STRAWBERRY_CREDENTIALS_JSON'])
+
+          replacements = {
+              'packages/app-lib/src/state/minecraft_auth.rs': [
+                  ('"在这里填写你的微软 Azure 应用（客户端）ID"', f'"{credentials["MS_CLIENT_ID"]}"'),
+                  ('"在这里填写你的微软 Azure 应用客户端密钥；如果使用公共客户端可留空"', f'"{credentials["MS_CLIENT_SECRET"]}"'),
+              ],
+              'packages/app-lib/src/api/ai.rs': [
+                  ('"在这里填写你的 GitHub Copilot OAuth Client ID"', f'"{credentials["COPILOT_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 OpenAI/ChatGPT OAuth Client ID"', f'"{credentials["OPENAI_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 xAI/Grok OAuth Client ID"', f'"{credentials["XAI_CLIENT_ID"]}"'),
+              ],
+              'packages/app-lib/src/state/discord.rs': [
+                  ('DiscordIpcClient::new("在这里填写你的 Discord 应用 ID")', f'DiscordIpcClient::new("{credentials["DISCORD_APP_ID"]}")'),
+              ],
+              'packages/app-lib/src/api/third_party_accounts.rs': [
+                  ('const CLIENT_ID: &str = "在这里填写你的第三方账号 OAuth Client ID";', f'const CLIENT_ID: &str = "{credentials["THIRD_PARTY_CLIENT_ID"]}";'),
+              ],
+              'packages/app-lib/src/api/translation.rs': [
+                  ('"在这里填写你的 Google Translate API Key"', f'"{credentials["GOOGLE_TRANSLATE_API_KEY"]}"'),
+              ],
+          }
+
+          for name, pairs in replacements.items():
+              path = Path(name)
+              text = path.read_text(encoding='utf-8')
+              for old, new in pairs:
+                  if old not in text:
+                      raise SystemExit(f'Missing placeholder in {name}')
+                  text = text.replace(old, new, 1)
+              path.write_text(text, encoding='utf-8')
+          PY
+
+      - name: Build Linux AppImage
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/axolotl/tauri.mjs build --ci --bundles appimage --config tauri-release.conf.json
+
+      - name: Stage AppImage
+        shell: bash
+        run: |
+          set -euo pipefail
+          appimage="$(find target/release/bundle/appimage -maxdepth 1 -name '*.AppImage' -print -quit)"
+          test -n "$appimage"
+          echo "Built AppImage: $appimage"
+          file "$appimage"
+          mkdir -p dist
+          cp "$appimage" dist/StrawberryLauncher.AppImage
+          chmod +x dist/StrawberryLauncher.AppImage
+          ls -lh dist/StrawberryLauncher.AppImage
+
+      - name: Inspect bundled runtime libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd dist
+          chmod +x StrawberryLauncher.AppImage
+          ./StrawberryLauncher.AppImage --appimage-extract >/dev/null
+          echo "Bundled WebKitGTK libs:"
+          find squashfs-root -maxdepth 4 -name 'libwebkit2gtk*' -o -name 'libjavascriptcoregtk*' | sort | head -20
+          echo "Bundled GTK libs:"
+          find squashfs-root -maxdepth 4 -name 'libgtk-3*' -o -name 'libgdk-3*' | sort | head -20
+          echo "AppImage size: $(du -h StrawberryLauncher.AppImage | cut -f1)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-appimage
+          path: dist/StrawberryLauncher.AppImage
+          if-no-files-found: error
+          retention-days: 7
