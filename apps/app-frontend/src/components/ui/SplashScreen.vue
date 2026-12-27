@@ -19,6 +19,9 @@
                     :progress="Math.min(loadingProgress, 100)"
                     :max="100"
                 />
+                <span class="app-loading text-sm text-[var(--color-text-tertiary)]">
+                    {{ formatMessage(messages.loading) }}
+                </span>
                 <span v-if="message">{{ message }}</span>
                 <span v-if="migrationDetail" class="text-sm">{{ migrationDetail }}</span>
                 <span v-if="migrationCount" class="text-sm tabular-nums">{{ migrationCount }}</span>
@@ -51,6 +54,10 @@ const loading = injectLoadingState()
 const { formatMessage } = useVIntl()
 
 const messages = defineMessages({
+    loading: {
+        id: 'app.home.widgets.loading',
+        defaultMessage: 'Loading...',
+    },
     startingLauncher: {
         id: 'app.splash.starting',
         defaultMessage: 'Starting Strawberry Launcher...',
