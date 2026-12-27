@@ -29,7 +29,7 @@ internal static class UiScale
             float fitHeight = work.Height * 0.94f / (Factor * 560f);
             float fitWidth = work.Width * 0.94f / (Factor * 860f);
             float maxZoom = Math.Min(1.8f, Math.Min(fitHeight, fitWidth));
-            Zoom = Math.Max(1.15f, maxZoom);
+            Zoom = Math.Max(0.25f, maxZoom);
         }
         catch
         {
@@ -543,6 +543,8 @@ public class InstallerForm : Form
     readonly RoundButton installButton;
     readonly RoundButton closeButton;
     readonly CloseButton windowCloseButton;
+    readonly RoundButton windowZoomOutButton;
+    readonly RoundButton windowZoomInButton;
     readonly GlowProgressBar progressBar;
     readonly LoadingSpinner spinner;
     readonly Label statusLabel;
@@ -623,6 +625,22 @@ public class InstallerForm : Form
         windowCloseButton.Location = new Point(810, 22);
         windowCloseButton.Click += delegate { if (!installing) Close(); };
         Controls.Add(windowCloseButton);
+
+        windowZoomOutButton = new RoundButton();
+        windowZoomOutButton.Text = "−";
+        windowZoomOutButton.Font = UiFonts.Create(13f, FontStyle.Bold);
+        windowZoomOutButton.Size = new Size(32, 32);
+        windowZoomOutButton.AccessibleName = "缩小界面";
+        windowZoomOutButton.Click += delegate { ChangeZoom(-0.1f); };
+        Controls.Add(windowZoomOutButton);
+
+        windowZoomInButton = new RoundButton();
+        windowZoomInButton.Text = "+";
+        windowZoomInButton.Font = UiFonts.Create(13f, FontStyle.Bold);
+        windowZoomInButton.Size = new Size(32, 32);
+        windowZoomInButton.AccessibleName = "放大界面";
+        windowZoomInButton.Click += delegate { ChangeZoom(0.1f); };
+        Controls.Add(windowZoomInButton);
 
         card = new CardPanel();
         card.Location = new Point(328, 100);
@@ -769,6 +787,10 @@ public class InstallerForm : Form
 
         windowCloseButton.Location = Pt(w - 50f, 22f);
         windowCloseButton.Size = Sz(32f, 32f);
+        windowZoomInButton.Location = Pt(w - 90f, 22f);
+        windowZoomInButton.Size = Sz(32f, 32f);
+        windowZoomOutButton.Location = Pt(w - 130f, 22f);
+        windowZoomOutButton.Size = Sz(32f, 32f);
 
         float cardWidth = Math.Max(360f, w - 328f - 28f);
         card.Location = Pt(328f, 100f);
@@ -802,6 +824,49 @@ public class InstallerForm : Form
         installButton.Location = Pt(w - 178f, h - 70f);
         installButton.Size = Sz(150f, 38f);
         Invalidate();
+    }
+
+    void ChangeZoom(float delta)
+    {
+        float oldZoom = UiScale.Zoom;
+        float target = (float)Math.Round((oldZoom + delta) * 100f) / 100f;
+        float newZoom = Math.Max(0.25f, Math.Min(2.0f, target));
+        if (Math.Abs(newZoom - oldZoom) < 0.001f) return;
+
+        float oldScale = UiScale.Factor * oldZoom;
+        float logicalWidth = ClientSize.Width / oldScale;
+        float logicalHeight = ClientSize.Height / oldScale;
+        float ratio = newZoom / oldZoom;
+
+        UiScale.Zoom = newZoom;
+        MinimumSize = Size.Empty;
+        ClientSize = new Size(
+            (int)Math.Round(logicalWidth * UiScale.Factor * newZoom),
+            (int)Math.Round(logicalHeight * UiScale.Factor * newZoom));
+
+        Font oldFormFont = Font;
+        if (oldFormFont != null)
+        {
+            Font = new Font(oldFormFont.FontFamily, oldFormFont.Size * ratio, oldFormFont.Style, oldFormFont.Unit, oldFormFont.GdiCharSet, oldFormFont.GdiVerticalFont);
+        }
+        ScaleFonts(this, ratio);
+
+        MinimumSize = new Size(UiScale.Px(860f), UiScale.Px(560f));
+        ApplyResponsiveLayout();
+        Invalidate(true);
+    }
+
+    static void ScaleFonts(Control parent, float ratio)
+    {
+        foreach (Control child in parent.Controls)
+        {
+            if (child.Font != null)
+            {
+                Font old = child.Font;
+                child.Font = new Font(old.FontFamily, old.Size * ratio, old.Style, old.Unit, old.GdiCharSet, old.GdiVerticalFont);
+            }
+            if (child.HasChildren) ScaleFonts(child, ratio);
+        }
     }
 
     protected override CreateParams CreateParams
@@ -843,7 +908,10 @@ public class InstallerForm : Form
                 }
 
                 // The custom title bar can be used to move the window too.
-                if (pos.Y < UiScale.Px(84f) && !windowCloseButton.Bounds.Contains(pos))
+                if (pos.Y < UiScale.Px(84f) &&
+                    !windowCloseButton.Bounds.Contains(pos) &&
+                    !windowZoomInButton.Bounds.Contains(pos) &&
+                    !windowZoomOutButton.Bounds.Contains(pos))
                 {
                     m.Result = (IntPtr)2; // HTCAPTION
                     return;
