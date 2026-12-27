@@ -142,7 +142,7 @@ onMounted(focusHeading)
             class="oobe-titlebar relative z-[1] grid h-12 shrink-0 grid-cols-[1fr_auto_1fr] items-stretch pl-4"
         >
             <div data-tauri-drag-region class="flex items-center gap-2">
-                <span class="pointer-events-none flex h-6"><AxolotlLogo icon-only /></span>
+                <span class="pointer-events-none flex h-5"><AxolotlLogo icon-only /></span>
                 <span
                     data-tauri-drag-region
                     class="text-sm font-semibold text-[var(--color-text-tertiary)]"

@@ -9,7 +9,11 @@
                 class="absolute z-[9998] flex h-screen w-full flex-col items-center justify-center gap-4"
                 data-tauri-drag-region
             >
-                <img class="app-logo" src="@/assets/strawberry.png" alt="Strawberry Launcher" />
+                <img
+                    class="app-logo"
+                    :src="strawberryVisual"
+                    alt="Strawberry Launcher"
+                />
                 <ProgressBar
                     class="max-w-xs"
                     :progress="Math.min(loadingProgress, 100)"
@@ -27,6 +31,7 @@
 </template>
 
 <script setup lang="ts">
+import strawberryVisual from '@modrinth/assets/branding/strawberry.svg?url'
 import { defineMessages, injectLoadingState, ProgressBar, useVIntl } from '@modrinth/ui'
 import { computed, onUnmounted, ref, watch } from 'vue'
 
@@ -175,8 +180,8 @@ onUnmounted(() => {
 }
 
 .app-logo {
-    height: min(18rem, 45vh);
-    width: min(18rem, 45vw);
+    height: min(7rem, 18vh);
+    width: min(7rem, 20vw);
     object-fit: contain;
 }
 

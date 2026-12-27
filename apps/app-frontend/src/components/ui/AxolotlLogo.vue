@@ -12,7 +12,7 @@
 </template>
 
 <script setup lang="ts">
-import strawberryVisual from '@modrinth/assets/branding/strawberry.png'
+import strawberryVisual from '@modrinth/assets/branding/strawberry.svg?url'
 
 defineProps<{
     iconOnly?: boolean

@@ -3,7 +3,7 @@
 
 <script setup lang="ts">
 import { RightArrowIcon } from '@modrinth/assets'
-import strawberryVisual from '@modrinth/assets/branding/strawberry.png'
+import strawberryVisual from '@modrinth/assets/branding/strawberry.svg?url'
 import { Button, defineMessages, type MessageDescriptor, useVIntl } from '@modrinth/ui'
 import { onMounted, ref } from 'vue'
 
