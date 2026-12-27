@@ -2742,7 +2742,7 @@
     "defaultMessage": "Pindutin ang start button para simulan ang server!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Maligayang pagdating sa iyong Modrinth server!"
+    "defaultMessage": "Maligayang pagdating sa iyong Strawberry server!"
   },
   "console.filter.error": {
     "defaultMessage": "Mali"
@@ -3186,7 +3186,7 @@
     "defaultMessage": "Direktoryo ng laro"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Direktoryo ng Axolotl"
+    "defaultMessage": "Direktoryo ng Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Mga April Fool"
@@ -3546,7 +3546,7 @@
     "defaultMessage": "Cache"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Axolotl cache"
+    "defaultMessage": "Strawberry cache"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} mga file"

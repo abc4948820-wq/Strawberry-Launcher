@@ -12843,7 +12843,7 @@
     "message": "MCP Model Context Protocol Codex Claude Code Cursor VS Code installation connection agent"
   },
   "app.mcp.codex-step": {
-    "message": "Pagsamahin ito sa ~/.codex/config.toml. Palitan ang anumang umiiral na seksyon ng axolotl sa halip na magdagdag ng duplicate, pagkatapos ay i-restart ang Codex upang i-load ang configuration."
+    "message": "Pagsamahin ito sa ~/.codex/config.toml. Palitan ang anumang umiiral na seksyon ng Strawberry sa halip na magdagdag ng duplicate, pagkatapos ay i-restart ang Codex upang i-load ang configuration."
   },
   "app.mcp.connected": {
     "message": "Nakakonekta ang AI"

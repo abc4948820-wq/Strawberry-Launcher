@@ -1236,7 +1236,7 @@
     "defaultMessage": "انقر على زر البدء لتشغيل الخادم!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "أهلاً بك في خادم Modrinth الخاص بك!"
+    "defaultMessage": "أهلاً بك في خادم Strawberry الخاص بك!"
   },
   "console.filter.error": {
     "defaultMessage": "خطأ"
@@ -1707,7 +1707,7 @@
     "defaultMessage": "دليل الألعاب"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "دليل الأكسولوتل"
+    "defaultMessage": "دليل Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "كذبة أبريل"
@@ -2073,7 +2073,7 @@
     "defaultMessage": "مخبأ"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "مخبأ الأكسولوتل"
+    "defaultMessage": "ذاكرة التخزين المؤقت Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} ملفات"

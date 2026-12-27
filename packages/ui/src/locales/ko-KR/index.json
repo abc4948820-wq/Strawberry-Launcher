@@ -3498,7 +3498,7 @@
     "defaultMessage": "서버를 시작하려면 시작 버튼을 클릭하세요!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Modrinth 서버에 오신 것을 환영합니다!"
+    "defaultMessage": "Strawberry 서버에 오신 것을 환영합니다!"
   },
   "console.filter.error": {
     "defaultMessage": "오류"
@@ -3798,7 +3798,7 @@
     "defaultMessage": "게임 디렉토리"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "아홀로틀 디렉토리"
+    "defaultMessage": "Strawberry 디렉토리"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "만우절"
@@ -4074,7 +4074,7 @@
     "defaultMessage": "은닉처"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "아홀로틀 캐시"
+    "defaultMessage": "Strawberry 캐시"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} 파일"

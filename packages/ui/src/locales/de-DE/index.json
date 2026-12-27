@@ -3657,7 +3657,7 @@
     "defaultMessage": "Klicken Sie auf den Startknopf, um den Server zu starten!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Willkommen auf Ihrem Modrinth-Server!"
+    "defaultMessage": "Willkommen auf Ihrem Strawberry-Server!"
   },
   "console.filter.error": {
     "defaultMessage": "Fehler"
@@ -3903,7 +3903,7 @@
     "defaultMessage": "Spieleverzeichnis"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Axolotl-Verzeichnis"
+    "defaultMessage": "Strawberry-Verzeichnis"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Aprilscherz"
@@ -4179,7 +4179,7 @@
     "defaultMessage": "Cache"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Axolotl-Cache"
+    "defaultMessage": "Strawberry-Cache"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} Dateien"

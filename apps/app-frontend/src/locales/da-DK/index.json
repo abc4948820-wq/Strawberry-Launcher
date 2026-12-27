@@ -12939,7 +12939,7 @@
     "message": "MCP-model, kontekstprotokol, Codex, Claude-kode, markør, VS-kode, installationsforbindelsesagent"
   },
   "app.mcp.codex-step": {
-    "message": "Flet dette ind i ~/.codex/config.toml. Erstat enhver eksisterende axolotl-sektion i stedet for at tilføje en duplikat, og genstart derefter Codex for at indlæse konfigurationen."
+    "message": "Flet dette ind i ~/.codex/config.toml. Erstat enhver eksisterende Strawberry-sektion i stedet for at tilføje en duplikat, og genstart derefter Codex for at indlæse konfigurationen."
   },
   "app.mcp.connected": {
     "message": "AI-forbundet"

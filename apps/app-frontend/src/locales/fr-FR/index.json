@@ -12999,7 +12999,7 @@
     "message": "MCP (Model Context Protocol Codex Claude Code Cursor VS Code installation connection agent)"
   },
   "app.mcp.codex-step": {
-    "message": "Fusionnez ce fichier avec ~/.codex/config.toml. Remplacez toute section axolotl existante au lieu d&#39;en ajouter une dupliquée, puis redémarrez Codex pour charger la configuration."
+    "message": "Fusionnez ce fichier avec ~/.codex/config.toml. Remplacez toute section Strawberry existante au lieu d'en ajouter une dupliquée, puis redémarrez Codex pour charger la configuration."
   },
   "app.mcp.connected": {
     "message": "IA connectée"

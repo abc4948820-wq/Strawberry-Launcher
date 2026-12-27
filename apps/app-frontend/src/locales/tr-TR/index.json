@@ -13002,7 +13002,7 @@
     "message": "MCP Model Bağlam Protokolü Codex Claude Kod İmleci VS Code kurulum bağlantı aracısı"
   },
   "app.mcp.codex-step": {
-    "message": "Bunu ~/.codex/config.toml dosyasına birleştirin. Mevcut axolotl bölümünü ekleyin, yenisini eklemeyin ve ardından yapılandırmayı yüklemek için Codex&#39;i yeniden başlatın."
+    "message": "Bunu ~/.codex/config.toml dosyasına birleştirin. Mevcut Strawberry bölümünü ekleyin, yenisini eklemeyin ve ardından yapılandırmayı yüklemek için Codex'i yeniden başlatın."
   },
   "app.mcp.connected": {
     "message": "Yapay zekâ bağlantılı"

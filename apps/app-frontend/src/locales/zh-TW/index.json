@@ -17718,7 +17718,7 @@
     "message": "MCP 模型上下文協定Codex Claude Code Cursor VS Code 安裝連接智能體Agent"
   },
   "app.mcp.codex-step": {
-    "message": "將以下配置合併到~/.codex/config.toml。如果已有axolotl 區塊，請替換原區塊，不要重複添加。儲存後重啟Codex，使新配置生效。"
+    "message": "將以下配置合併到~/.codex/config.toml。如果已有 Strawberry 區塊，請替換原區塊，不要重複添加。儲存後重啟 Codex，使新配置生效。"
   },
   "app.mcp.connected": {
     "message": "AI 已連接"

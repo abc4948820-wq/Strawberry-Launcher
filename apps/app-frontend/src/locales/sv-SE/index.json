@@ -12999,7 +12999,7 @@
     "message": "MCP-modell, kontextprotokoll, Codex, Claude-kod, markör, VS-kod, installationsanslutningsagent"
   },
   "app.mcp.codex-step": {
-    "message": "Sammanfoga detta till ~/.codex/config.toml. Ersätt eventuella befintliga axolotl-avsnitt istället för att lägga till en dubblett, starta sedan om Codex för att ladda konfigurationen."
+    "message": "Sammanfoga detta till ~/.codex/config.toml. Ersätt eventuella befintliga Strawberry-avsnitt istället för att lägga till en dubblett, starta sedan om Codex för att ladda konfigurationen."
   },
   "app.mcp.connected": {
     "message": "AI-ansluten"

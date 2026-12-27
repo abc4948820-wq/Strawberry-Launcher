@@ -3588,7 +3588,7 @@
     "defaultMessage": "Нажмите кнопку «Старт», чтобы запустить сервер!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Добро пожаловать на ваш сервер Modrinth!"
+    "defaultMessage": "Добро пожаловать на ваш сервер Strawberry!"
   },
   "console.filter.error": {
     "defaultMessage": "Ошибка"
@@ -3885,7 +3885,7 @@
     "defaultMessage": "Каталог игр"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Каталог аксолотлей"
+    "defaultMessage": "каталог Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Первое апреля"
@@ -4161,7 +4161,7 @@
     "defaultMessage": "Кэш"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Кэш аксолотля"
+    "defaultMessage": "кэш Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} файлы"

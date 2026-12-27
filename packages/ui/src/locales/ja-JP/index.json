@@ -3369,7 +3369,7 @@
     "defaultMessage": "サーバーを起動するには、スタートボタンをクリックしてください！"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Modrinthサーバーへようこそ！"
+    "defaultMessage": "Strawberryサーバーへようこそ！"
   },
   "console.filter.error": {
     "defaultMessage": "エラー"
@@ -3672,7 +3672,7 @@
     "defaultMessage": "ゲームディレクトリ"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "アホロートルディレクトリ"
+    "defaultMessage": "Strawberryディレクトリ"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "エイプリルフール"
@@ -3948,7 +3948,7 @@
     "defaultMessage": "キャッシュ"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "アホロートルのキャッシュ"
+    "defaultMessage": "Strawberryキャッシュ"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} ファイル"

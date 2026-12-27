@@ -13002,7 +13002,7 @@
     "message": "MCP-Modellkontextprotokoll Codex Claude Code Cursor VS Code Installationsverbindungsagent"
   },
   "app.mcp.codex-step": {
-    "message": "Füge dies in ~/.codex/config.toml ein. Ersetze einen vorhandenen axolotl-Abschnitt, anstatt eine Kopie hinzuzufügen, und starte Codex anschließend neu, um die Konfiguration zu laden."
+    "message": "Fügen Sie dies in ~/.codex/config.toml ein. Ersetzen Sie einen vorhandenen Strawberry-Abschnitt, anstatt eine Kopie hinzuzufügen, und starten Sie Codex anschließend neu, um die Konfiguration zu laden."
   },
   "app.mcp.connected": {
     "message": "KI-verbunden"

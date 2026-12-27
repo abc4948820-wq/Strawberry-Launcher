@@ -13002,7 +13002,7 @@
     "message": "MCP-malli, konteksti, protokolla, Codex, Claude, koodi, kursori, VS-koodi, asennus, yhteysagentti"
   },
   "app.mcp.codex-step": {
-    "message": "Yhdistä tämä tiedostoon ~/.codex/config.toml. Korvaa kaikki olemassa olevat axolotl-osiot kaksoiskappaleen lisäämisen sijaan ja käynnistä sitten Codex uudelleen ladataksesi kokoonpanon."
+    "message": "Yhdistä tämä tiedostoon ~/.codex/config.toml. Korvaa kaikki olemassa olevat Strawberry-osiot kaksoiskappaleen lisäämisen sijaan ja käynnistä sitten Codex uudelleen ladataksesi kokoonpanon."
   },
   "app.mcp.connected": {
     "message": "Tekoäly yhdistetty"

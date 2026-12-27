@@ -915,7 +915,7 @@
     "defaultMessage": "Кликните на дугме за покретање да бисте покренули сервер!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Добродошли на ваш Modrinth сервер!"
+    "defaultMessage": "Добродошли на ваш Strawberry сервер!"
   },
   "console.filter.error": {
     "defaultMessage": "Грешка"
@@ -1386,7 +1386,7 @@
     "defaultMessage": "Директоријум игара"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Аксолотлов именик"
+    "defaultMessage": "Strawberry директоријум"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Први април"
@@ -1752,7 +1752,7 @@
     "defaultMessage": "Кеш"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Аксолотлов кеш"
+    "defaultMessage": "Strawberry кеш"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} датотеке"

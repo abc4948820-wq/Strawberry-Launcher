@@ -12966,7 +12966,7 @@
     "message": "MCP 모델 컨텍스트 프로토콜 코덱스 클로드 코드 커서 VS 코드 설치 연결 에이전트"
   },
   "app.mcp.codex-step": {
-    "message": "이 내용을 ~/.codex/config.toml 파일에 병합하세요. 기존 axolotl 섹션이 있다면 중복 추가하지 말고 덮어쓰세요. 그런 다음 Codex를 다시 시작하여 설정을 로드하세요."
+    "message": "이 내용을 ~/.codex/config.toml 파일에 병합하세요. 기존에 Strawberry 섹션이 있다면 중복 추가하지 말고 덮어쓰세요. 그런 다음 Codex를 다시 시작하여 구성을 로드하세요."
   },
   "app.mcp.connected": {
     "message": "AI 연결됨"

@@ -12930,7 +12930,7 @@
     "message": "Protokol Konteks Model MCP Codex Claude Kursor Kod VS Ejen sambungan pemasangan Kod"
   },
   "app.mcp.codex-step": {
-    "message": "Gabungkan ini ke dalam ~/.codex/config.toml. Gantikan mana-mana bahagian axolotl sedia ada dan bukannya menambah pendua, kemudian mulakan semula Codex untuk memuatkan konfigurasi."
+    "message": "Gabungkan ini ke dalam ~/.codex/config.toml. Gantikan mana-mana bahagian Strawberry sedia ada dan bukannya menambah pendua, kemudian mulakan semula Codex untuk memuatkan konfigurasi."
   },
   "app.mcp.connected": {
     "message": "AI disambungkan"

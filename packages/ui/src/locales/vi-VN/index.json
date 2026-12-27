@@ -3543,7 +3543,7 @@
     "defaultMessage": "Hãy nhấp vào nút Bắt đầu để khởi động máy chủ!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Chào mừng bạn đến với máy chủ Modrinth!"
+    "defaultMessage": "Chào mừng bạn đến với máy chủ Strawberry!"
   },
   "console.filter.error": {
     "defaultMessage": "Lỗi"
@@ -3801,7 +3801,7 @@
     "defaultMessage": "Thư mục trò chơi"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Danh mục Axolotl"
+    "defaultMessage": "Thư mục Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Ngày Cá tháng Tư"
@@ -4077,7 +4077,7 @@
     "defaultMessage": "Bộ nhớ đệm"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Kho chứa kỳ nhông Axolotl"
+    "defaultMessage": "Bộ nhớ đệm Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} tệp"

@@ -3642,7 +3642,7 @@
     "defaultMessage": "¡Haz clic en el botón de inicio para iniciar el servidor!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "¡Bienvenido a tu servidor Modrinth!"
+    "defaultMessage": "¡Bienvenido a tu servidor Strawberry!"
   },
   "console.filter.error": {
     "defaultMessage": "Error"
@@ -3900,7 +3900,7 @@
     "defaultMessage": "Directorio de juegos"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Directorio de ajolotes"
+    "defaultMessage": "Directorio Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Día de los Inocentes"
@@ -4176,7 +4176,7 @@
     "defaultMessage": "Cache"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Cajón de ajolotes"
+    "defaultMessage": "caché Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} archivos"

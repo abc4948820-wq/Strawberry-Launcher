@@ -13002,7 +13002,7 @@
     "message": "MCP Model Context Protocol Codex Claude Code Cursor VS Code instalace agenta pro připojení"
   },
   "app.mcp.codex-step": {
-    "message": "Sloučit toto do ~/.codex/config.toml. Nahradit všechny existující sekce axolotl namísto přidávání duplikátu a poté restartovat Codex, aby se načetla konfigurace."
+    "message": "Sloučit toto do ~/.codex/config.toml. Nahradit všechny existující sekce Strawberry namísto přidávání duplikátu a poté restartovat Codex, aby se načetla konfigurace."
   },
   "app.mcp.connected": {
     "message": "Umělá inteligence připojena"

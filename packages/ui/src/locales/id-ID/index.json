@@ -2925,7 +2925,7 @@
     "defaultMessage": "Klik tombol mulai untuk menjalankan server!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Selamat datang di server Modrinth Anda!"
+    "defaultMessage": "Selamat datang di server Strawberry Anda!"
   },
   "console.filter.error": {
     "defaultMessage": "Kesalahan"
@@ -3219,7 +3219,7 @@
     "defaultMessage": "Direktori game"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Direktori Axolotl"
+    "defaultMessage": "Direktori Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "April Mop"
@@ -3534,7 +3534,7 @@
     "defaultMessage": "Cache"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Tempat persembunyian axolotl"
+    "defaultMessage": "Cache Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} berkas"

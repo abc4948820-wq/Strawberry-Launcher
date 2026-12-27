@@ -3366,7 +3366,7 @@
     "defaultMessage": "Kattints a Start gombra a szerver elindításához!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Üdvözlünk a Modrinth szerveren!"
+    "defaultMessage": "Üdvözlünk a Strawberry szerveren!"
   },
   "console.filter.error": {
     "defaultMessage": "Hiba"
@@ -3696,7 +3696,7 @@
     "defaultMessage": "Játékkönyvtár"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Axolotl könyvtár"
+    "defaultMessage": "Strawberry könyvtár"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Április elseje"
@@ -3972,7 +3972,7 @@
     "defaultMessage": "Gyorsítótár"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Axolotl-gyűjtemény"
+    "defaultMessage": "Strawberry gyorsítótár"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} fájlok"

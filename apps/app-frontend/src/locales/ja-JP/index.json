@@ -12864,7 +12864,7 @@
     "message": "MCPモデルコンテキストプロトコルコーデックスクロードコードカーソルVSコードインストール接続エージェント"
   },
   "app.mcp.codex-step": {
-    "message": "これを ~/.codex/config.toml にマージしてください。既存の axolotl セクションは重複して追加するのではなく、置き換えてください。その後、Codex を再起動して設定を読み込んでください。"
+    "message": "これを ~/.codex/config.toml にマージしてください。既存の Strawberry セクションは重複して追加するのではなく、置き換えてください。その後、Codex を再起動して設定を読み込んでください。"
   },
   "app.mcp.connected": {
     "message": "AI接続済み"

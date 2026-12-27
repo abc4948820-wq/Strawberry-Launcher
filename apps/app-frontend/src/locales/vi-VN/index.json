@@ -12999,7 +12999,7 @@
     "message": "Mô hình MCP Ngữ cảnh Giao thức Codex Claude Mã Con trỏ VS Mã cài đặt tác nhân kết nối"
   },
   "app.mcp.codex-step": {
-    "message": "Hợp nhất đoạn mã này vào ~/.codex/config.toml. Thay thế bất kỳ phần axolotl nào hiện có thay vì thêm một phần trùng lặp, sau đó khởi động lại Codex để tải cấu hình."
+    "message": "Hợp nhất đoạn mã này vào ~/.codex/config.toml. Thay thế bất kỳ phần Strawberry hiện có nào thay vì thêm một phần trùng lặp, sau đó khởi động lại Codex để tải cấu hình."
   },
   "app.mcp.connected": {
     "message": "AI kết nối"

@@ -1644,7 +1644,7 @@
     "defaultMessage": "לחצו על כפתור התחל כדי להפעיל את השרת!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "ברוכים הבאים לשרת Modrinth שלכם!"
+    "defaultMessage": "ברוכים הבאים לשרת Strawberry שלכם!"
   },
   "console.filter.error": {
     "defaultMessage": "שְׁגִיאָה"
@@ -2100,7 +2100,7 @@
     "defaultMessage": "מדריך משחקים"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "ספריית האקסולוטל"
+    "defaultMessage": "מדריך Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "אחד באפריל"
@@ -2466,7 +2466,7 @@
     "defaultMessage": "מטמון"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "מטמון אקסולוטל"
+    "defaultMessage": "מטמון Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} קבצים"

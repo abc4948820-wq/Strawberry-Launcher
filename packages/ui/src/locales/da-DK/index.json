@@ -1701,7 +1701,7 @@
     "defaultMessage": "Klik på startknappen for at starte serveren!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Velkommen til din Modrinth-server!"
+    "defaultMessage": "Velkommen til din Strawberry-server!"
   },
   "console.filter.error": {
     "defaultMessage": "Fejl"
@@ -2181,7 +2181,7 @@
     "defaultMessage": "Spilkatalog"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Axolotl-kataloget"
+    "defaultMessage": "Strawberry-kataloget"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Aprilsnar"
@@ -2547,7 +2547,7 @@
     "defaultMessage": "Cache"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Axolotl-cache"
+    "defaultMessage": "Strawberry-cache"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} filer"

@@ -1251,7 +1251,7 @@
     "defaultMessage": "คลิกปุ่มเริ่มเพื่อเริ่มเซิร์ฟเวอร์!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "ยินดีต้อนรับสู่เซิร์ฟเวอร์ Modrinth ของคุณ!"
+    "defaultMessage": "ยินดีต้อนรับสู่เซิร์ฟเวอร์ Strawberry ของคุณ!"
   },
   "console.filter.error": {
     "defaultMessage": "ข้อผิดพลาด"
@@ -1719,7 +1719,7 @@
     "defaultMessage": "ไดเร็กทอรีเกม"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "ไดเร็กทอรีแอกโซลอทล์"
+    "defaultMessage": "ไดเร็กทอรี Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "วันโกหกเดือนเมษายน"
@@ -2085,7 +2085,7 @@
     "defaultMessage": "แคช"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "แคชแอกโซลอทล์"
+    "defaultMessage": "แคช Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} ไฟล์"

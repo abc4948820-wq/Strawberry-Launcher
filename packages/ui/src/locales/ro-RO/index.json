@@ -2940,7 +2940,7 @@
     "defaultMessage": "Apasă butonul de pornire pentru a porni serverul!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Bine ați venit pe serverul dumneavoastră Modrinth!"
+    "defaultMessage": "Bine ați venit pe serverul dumneavoastră Strawberry!"
   },
   "console.filter.error": {
     "defaultMessage": "Eroare"
@@ -3285,7 +3285,7 @@
     "defaultMessage": "Directorul de jocuri"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Directorul Axolotl"
+    "defaultMessage": "Directorul Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Aprilie păcăleli"
@@ -3627,7 +3627,7 @@
     "defaultMessage": "Cache"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Cache-ul Axolotl"
+    "defaultMessage": "Cache Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} fișiere"

@@ -12993,7 +12993,7 @@
     "message": "MCP modell kontextus protokoll Codex Claude kód kurzor VS kód telepítési kapcsolat ügynök"
   },
   "app.mcp.codex-step": {
-    "message": "Egyesítsd ezt a ~/.codex/config.toml fájllal. Cseréld le a meglévő axolotl szakaszokat a duplikátum hozzáadása helyett, majd indítsd újra a Codex-et a konfiguráció betöltéséhez."
+    "message": "Egyesítsd ezt a ~/.codex/config.toml fájlba. Cserélj le minden meglévő Strawberry szakaszt a duplikátum hozzáadása helyett, majd indítsd újra a Codexet a konfiguráció betöltéséhez."
   },
   "app.mcp.connected": {
     "message": "AI-hoz csatlakoztatva"

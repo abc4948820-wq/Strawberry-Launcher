@@ -3375,7 +3375,7 @@
     "defaultMessage": "Klikněte na tlačítko Start pro spuštění serveru!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Vítejte na vašem serveru Modrinth!"
+    "defaultMessage": "Vítejte na vašem serveru Strawberry!"
   },
   "console.filter.error": {
     "defaultMessage": "Chyba"
@@ -3657,7 +3657,7 @@
     "defaultMessage": "Herní adresář"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Adresář axolotlů"
+    "defaultMessage": "Adresář Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Apríl"
@@ -3933,7 +3933,7 @@
     "defaultMessage": "Mezipaměť"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Axolotlova keš"
+    "defaultMessage": "Mezipaměť Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} soubory"

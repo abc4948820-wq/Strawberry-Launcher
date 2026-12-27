@@ -1170,7 +1170,7 @@
     "defaultMessage": "Käynnistä palvelin napsauttamalla käynnistyspainiketta!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Tervetuloa Modrinth-palvelimellesi!"
+    "defaultMessage": "Tervetuloa Strawberry-palvelimellesi!"
   },
   "console.filter.error": {
     "defaultMessage": "Virhe"
@@ -1662,7 +1662,7 @@
     "defaultMessage": "Pelihakemisto"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Axolotl-hakemisto"
+    "defaultMessage": "Strawberry-hakemisto"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Aprillin pilkkapäivä"
@@ -2028,7 +2028,7 @@
     "defaultMessage": "Välimuisti"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Axolotl-kätkö"
+    "defaultMessage": "Strawberry-välimuisti"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} tiedostot"

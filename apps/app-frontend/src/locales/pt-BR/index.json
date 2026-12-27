@@ -13002,7 +13002,7 @@
     "message": "Protocolo de contexto do modelo MCP Codex Claude Code Cursor Agente de conexão de instalação do VS Code"
   },
   "app.mcp.codex-step": {
-    "message": "Incorpore este conteúdo em ~/.codex/config.toml. Substitua qualquer seção axolotl existente em vez de adicionar uma duplicata e, em seguida, reinicie o Codex para carregar a configuração."
+    "message": "Incorpore este conteúdo em ~/.codex/config.toml. Substitua qualquer seção Strawberry existente em vez de adicionar uma duplicada e, em seguida, reinicie o Codex para carregar a configuração."
   },
   "app.mcp.connected": {
     "message": "IA conectada"

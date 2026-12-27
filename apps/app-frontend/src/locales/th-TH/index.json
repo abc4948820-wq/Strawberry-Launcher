@@ -12951,7 +12951,7 @@
     "message": "MCP Model Context Protocol Codex Claude Code Cursor VS Code installation connection agent"
   },
   "app.mcp.codex-step": {
-    "message": "รวมโค้ดนี้เข้ากับ ~/.codex/config.toml แทนที่ส่วนของ axolotl ที่มีอยู่แล้วแทนที่จะเพิ่มส่วนที่ซ้ำซ้อน จากนั้นรีสตาร์ท Codex เพื่อโหลดการตั้งค่า"
+    "message": "รวมโค้ดนี้เข้ากับ ~/.codex/config.toml แทนที่ส่วน Strawberry ที่มีอยู่เดิมแทนที่จะเพิ่มส่วนซ้ำ จากนั้นรีสตาร์ท Codex เพื่อโหลดการตั้งค่า"
   },
   "app.mcp.connected": {
     "message": "เชื่อมต่อกับ AI"

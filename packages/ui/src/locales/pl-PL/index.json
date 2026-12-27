@@ -3651,7 +3651,7 @@
     "defaultMessage": "Kliknij przycisk Start, aby uruchomić serwer!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Witamy na serwerze Modrinth!"
+    "defaultMessage": "Witamy na serwerze Strawberry!"
   },
   "console.filter.error": {
     "defaultMessage": "Błąd"
@@ -3897,7 +3897,7 @@
     "defaultMessage": "Katalog gier"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Katalog aksolotli"
+    "defaultMessage": "Katalog Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "Prima aprilis"
@@ -4173,7 +4173,7 @@
     "defaultMessage": "Kryjówka"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Skrytka aksolotla"
+    "defaultMessage": "Pamięć podręczna Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} akta"

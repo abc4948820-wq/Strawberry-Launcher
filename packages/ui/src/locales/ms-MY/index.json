@@ -3453,7 +3453,7 @@
     "defaultMessage": "Klik butang mula untuk memulakan pelayan!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Selamat datang ke pelayan Modrinth anda!"
+    "defaultMessage": "Selamat datang ke pelayan Strawberry anda!"
   },
   "console.filter.error": {
     "defaultMessage": "Ralat"
@@ -3768,7 +3768,7 @@
     "defaultMessage": "Direktori permainan"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Direktori Axolotl"
+    "defaultMessage": "Direktori Strawberry"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "April Fools"
@@ -4059,7 +4059,7 @@
     "defaultMessage": "Cache"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Cache Axolotl"
+    "defaultMessage": "Cache Strawberry"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} fail"

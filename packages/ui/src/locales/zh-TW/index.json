@@ -3834,7 +3834,7 @@
     "defaultMessage": "點選右上角「開始遊戲」即可接收實時日誌"
   },
   "console.empty.server-title": {
-    "defaultMessage": "歡迎使用 Modrinth 伺服器！"
+    "defaultMessage": "歡迎使用 Strawberry 伺服器！"
   },
   "console.empty.server-description": {
     "defaultMessage": "點選啟動按鈕即可啟動伺服器！"
@@ -4152,7 +4152,7 @@
     "message": "缓存"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "message": "Axolotl 缓存"
+    "message": "Strawberry 快取"
   },
   "drop.symlink_method.stats_local": {
     "message": "复用"
@@ -4467,7 +4467,7 @@
     "defaultMessage": "遊戲目錄"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Axolotl 目錄"
+    "defaultMessage": "Strawberry 目錄"
   },
   "drop.confirm.minecraft-root.add": {
     "defaultMessage": "是，直接添加"

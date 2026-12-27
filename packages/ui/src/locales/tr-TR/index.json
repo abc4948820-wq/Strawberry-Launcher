@@ -3516,7 +3516,7 @@
     "defaultMessage": "Sunucuyu başlatmak için başlat düğmesine tıklayın!"
   },
   "console.empty.server-title": {
-    "defaultMessage": "Modrinth sunucunuza hoş geldiniz!"
+    "defaultMessage": "Strawberry sunucunuza hoş geldiniz!"
   },
   "console.filter.error": {
     "defaultMessage": "Hata"
@@ -3804,7 +3804,7 @@
     "defaultMessage": "Oyun dizini"
   },
   "creation-flow.modal.custom-setup.game-dir.managed": {
-    "defaultMessage": "Axolotl dizini"
+    "defaultMessage": "Strawberry dizini"
   },
   "creation-flow.modal.custom-setup.game-version-type.alpha": {
     "defaultMessage": "1 Nisan Şakası"
@@ -4080,7 +4080,7 @@
     "defaultMessage": "Önbellek"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "defaultMessage": "Axolotl hazinesi"
+    "defaultMessage": "Strawberry önbelleği"
   },
   "drop.symlink_method.stats_files": {
     "defaultMessage": "{files} dosyalar"
