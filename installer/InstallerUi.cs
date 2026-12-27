@@ -10,12 +10,12 @@ using System.Windows.Forms;
 internal static class UiScale
 {
     public static float Factor = 1f;
-    public static float Zoom = 1.8f;
+    public static float Zoom = 1.5f;
 
     public static void Initialize()
     {
         Factor = 1f;
-        Zoom = 1.8f;
+        Zoom = 1.5f;
         try
         {
             SetProcessDPIAware();
@@ -27,14 +27,14 @@ internal static class UiScale
             // Keep the larger, sharper UI while still fitting smaller displays.
             Rectangle work = Screen.PrimaryScreen.WorkingArea;
             float fitHeight = work.Height * 0.94f / (Factor * 560f);
-            float fitWidth = work.Width * 0.94f / (Factor * 960f);
-            float maxZoom = Math.Min(1.8f, Math.Min(fitHeight, fitWidth));
+            float fitWidth = work.Width * 0.94f / (Factor * 900f);
+            float maxZoom = Math.Min(1.5f, Math.Min(fitHeight, fitWidth));
             Zoom = Math.Max(0.25f, maxZoom);
         }
         catch
         {
             Factor = 1f;
-            Zoom = 1.5f;
+            Zoom = 1.3f;
         }
     }
 
@@ -595,7 +595,6 @@ internal class LoadingSpinner : Control
 
 public class InstallerForm : Form
 {
-    readonly DarkTextBox urlBox;
     readonly DarkTextBox pathBox;
     readonly RoundButton installButton;
     readonly RoundButton closeButton;
@@ -608,7 +607,6 @@ public class InstallerForm : Form
     readonly Label percentLabel;
     readonly Label titleLabel;
     readonly Label subtitleLabel;
-    readonly Label urlLabel;
     readonly Label dirLabel;
     readonly Label noteLabel;
     readonly Label footerLabel;
@@ -620,17 +618,19 @@ public class InstallerForm : Form
     string installedExe;
     bool nativeWindowBorder;
     bool layoutReady;
+    readonly string downloadUrl;
 
     public InstallerForm(string initialUrl, string initialDir)
     {
+        downloadUrl = initialUrl;
         Text = "Strawberry Launcher 安装程序";
         StartPosition = FormStartPosition.Manual;
         FormBorderStyle = FormBorderStyle.None;
         MaximizeBox = false;
         MinimizeBox = false;
         AutoScaleMode = AutoScaleMode.None;
-        ClientSize = new Size(UiScale.Px(960f), UiScale.Px(560f));
-        MinimumSize = new Size(UiScale.Px(960f), UiScale.Px(560f));
+        ClientSize = new Size(UiScale.Px(900f), UiScale.Px(560f));
+        MinimumSize = new Size(UiScale.Px(900f), UiScale.Px(560f));
         Font = UiFonts.Create(9.5f, FontStyle.Regular);
         DoubleBuffered = true;
         SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.UserPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
@@ -698,24 +698,8 @@ public class InstallerForm : Form
 
         card = new CardPanel();
         card.Location = new Point(328, 100);
-        card.Size = new Size(504, 250);
+        card.Size = new Size(504, 180);
         Controls.Add(card);
-
-        urlLabel = new Label();
-        urlLabel.Text = "软件本体下载地址";
-        urlLabel.ForeColor = UiColors.TextSecondary;
-        urlLabel.BackColor = Color.Transparent;
-        urlLabel.Font = UiFonts.Create(9.5f, FontStyle.Regular);
-        urlLabel.AutoSize = true;
-        urlLabel.Location = new Point(22, 18);
-        card.Controls.Add(urlLabel);
-
-        urlBox = new DarkTextBox();
-        urlBox.IconKind = 3;
-        urlBox.Location = new Point(22, 40);
-        urlBox.Size = new Size(460, 40);
-        urlBox.Value = initialUrl;
-        card.Controls.Add(urlBox);
 
         dirLabel = new Label();
         dirLabel.Text = "安装目录";
@@ -723,19 +707,19 @@ public class InstallerForm : Form
         dirLabel.BackColor = Color.Transparent;
         dirLabel.Font = UiFonts.Create(9.5f, FontStyle.Regular);
         dirLabel.AutoSize = true;
-        dirLabel.Location = new Point(22, 94);
+        dirLabel.Location = new Point(22, 18);
         card.Controls.Add(dirLabel);
 
         pathBox = new DarkTextBox();
         pathBox.IconKind = 2;
-        pathBox.Location = new Point(22, 116);
+        pathBox.Location = new Point(22, 40);
         pathBox.Size = new Size(460, 40);
         pathBox.Value = initialDir;
         pathBox.ReadOnly = true;
         card.Controls.Add(pathBox);
 
         info = new InfoPanel();
-        info.Location = new Point(22, 174);
+        info.Location = new Point(22, 100);
         info.Size = new Size(460, 58);
         card.Controls.Add(info);
 
@@ -826,7 +810,7 @@ public class InstallerForm : Form
         float scale = UiScale.Factor * UiScale.Zoom;
         if (scale <= 0f) return;
 
-        float w = Math.Max(960f, ClientSize.Width / scale);
+        float w = Math.Max(900f, ClientSize.Width / scale);
         float h = Math.Max(560f, ClientSize.Height / scale);
 
         titleLabel.Location = Pt(328f, 32f);
@@ -841,16 +825,13 @@ public class InstallerForm : Form
 
         float cardWidth = Math.Max(360f, w - 328f - 28f);
         card.Location = Pt(328f, 100f);
-        card.Size = Sz(cardWidth, 250f);
+        card.Size = Sz(cardWidth, 180f);
 
         float infoWidth = cardWidth - 44f;
-        urlLabel.Location = Pt(22f, 18f);
-        urlBox.Location = Pt(22f, 40f);
-        urlBox.Size = Sz(cardWidth - 44f, 40f);
-        dirLabel.Location = Pt(22f, 94f);
-        pathBox.Location = Pt(22f, 116f);
+        dirLabel.Location = Pt(22f, 18f);
+        pathBox.Location = Pt(22f, 40f);
         pathBox.Size = Sz(cardWidth - 44f, 40f);
-        info.Location = Pt(22f, 174f);
+        info.Location = Pt(22f, 100f);
         info.Size = Sz(infoWidth, 58f);
         noteLabel.Location = Pt(34f, 8f);
         noteLabel.Size = Sz(Math.Max(180f, infoWidth - 46f), 42f);
@@ -897,7 +878,7 @@ public class InstallerForm : Form
         }
         ScaleFonts(this, ratio);
 
-        MinimumSize = new Size(UiScale.Px(960f), UiScale.Px(560f));
+        MinimumSize = new Size(UiScale.Px(900f), UiScale.Px(560f));
         ApplyResponsiveLayout();
         Invalidate(true);
     }
@@ -1019,7 +1000,7 @@ public class InstallerForm : Form
         g.TextRenderingHint = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
         float f = UiScale.Factor * UiScale.Zoom;
         g.ScaleTransform(f, f);
-        int logicalWidth = Math.Max(960, (int)Math.Round(ClientSize.Width / f));
+        int logicalWidth = Math.Max(900, (int)Math.Round(ClientSize.Width / f));
         int logicalHeight = Math.Max(560, (int)Math.Round(ClientSize.Height / f));
         Rectangle logicalClient = new Rectangle(0, 0, logicalWidth, logicalHeight);
         Rectangle left = new Rectangle(0, 0, 300, logicalHeight);
@@ -1145,7 +1126,7 @@ public class InstallerForm : Form
             return;
         }
 
-        string url = urlBox.Value.Trim();
+        string url = downloadUrl.Trim();
         string dir = pathBox.Value.Trim();
         if (dir.Length == 0)
         {
@@ -1165,7 +1146,6 @@ public class InstallerForm : Form
         }
 
         installing = true;
-        urlBox.Enabled = false;
         pathBox.Enabled = false;
         installButton.Enabled = false;
         closeButton.Enabled = false;
@@ -1244,7 +1224,6 @@ public class InstallerForm : Form
         installButton.Enabled = true;
         installButton.IconKind = 1;
         installButton.Text = "开始安装";
-        urlBox.Enabled = true;
         pathBox.Enabled = true;
         closeButton.Enabled = true;
         windowCloseButton.Enabled = true;
