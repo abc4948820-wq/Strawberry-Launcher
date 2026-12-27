@@ -420,6 +420,52 @@ internal class RoundButton : Button
     }
 }
 
+internal class WindowGlyphButton : Button
+{
+    public bool Plus;
+    bool hovered;
+
+    public WindowGlyphButton()
+    {
+        SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
+        FlatStyle = FlatStyle.Flat;
+        FlatAppearance.BorderSize = 0;
+        UseMnemonic = false;
+        Cursor = Cursors.Hand;
+        MouseEnter += delegate { hovered = true; Invalidate(); };
+        MouseLeave += delegate { hovered = false; Invalidate(); };
+    }
+
+    protected override void OnResize(EventArgs e)
+    {
+        base.OnResize(e);
+        if (Width > 0 && Height > 0)
+        {
+            using (GraphicsPath path = UiDraw.RoundRect(new RectangleF(0, 0, Width, Height), Math.Min(Width, Height) / 2f))
+                Region = new Region(path);
+        }
+    }
+
+    protected override void OnPaint(PaintEventArgs e)
+    {
+        e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
+        Color bg = hovered ? UiColors.Accent : Color.FromArgb(40, 32, 55);
+        using (SolidBrush b = new SolidBrush(bg))
+            e.Graphics.FillEllipse(b, 0, 0, Width - 1, Height - 1);
+        Color color = hovered ? Color.White : Color.FromArgb(205, 196, 218);
+        using (Pen pen = new Pen(color, Math.Max(1.8f, UiScale.Pxf(1.8f))))
+        {
+            pen.StartCap = LineCap.Round;
+            pen.EndCap = LineCap.Round;
+            float cx = Width / 2f;
+            float cy = Height / 2f;
+            float d = UiScale.Pxf(4.5f);
+            e.Graphics.DrawLine(pen, cx - d, cy, cx + d, cy);
+            if (Plus) e.Graphics.DrawLine(pen, cx, cy - d, cx, cy + d);
+        }
+    }
+}
+
 internal class CloseButton : Button
 {
     bool hovered;
@@ -543,8 +589,8 @@ public class InstallerForm : Form
     readonly RoundButton installButton;
     readonly RoundButton closeButton;
     readonly CloseButton windowCloseButton;
-    readonly RoundButton windowZoomOutButton;
-    readonly RoundButton windowZoomInButton;
+    readonly WindowGlyphButton windowZoomOutButton;
+    readonly WindowGlyphButton windowZoomInButton;
     readonly GlowProgressBar progressBar;
     readonly LoadingSpinner spinner;
     readonly Label statusLabel;
@@ -626,17 +672,14 @@ public class InstallerForm : Form
         windowCloseButton.Click += delegate { if (!installing) Close(); };
         Controls.Add(windowCloseButton);
 
-        windowZoomOutButton = new RoundButton();
-        windowZoomOutButton.Text = "−";
-        windowZoomOutButton.Font = UiFonts.Create(13f, FontStyle.Bold);
+        windowZoomOutButton = new WindowGlyphButton();
         windowZoomOutButton.Size = new Size(32, 32);
         windowZoomOutButton.AccessibleName = "缩小界面";
         windowZoomOutButton.Click += delegate { ChangeZoom(-0.1f); };
         Controls.Add(windowZoomOutButton);
 
-        windowZoomInButton = new RoundButton();
-        windowZoomInButton.Text = "+";
-        windowZoomInButton.Font = UiFonts.Create(13f, FontStyle.Bold);
+        windowZoomInButton = new WindowGlyphButton();
+        windowZoomInButton.Plus = true;
         windowZoomInButton.Size = new Size(32, 32);
         windowZoomInButton.AccessibleName = "放大界面";
         windowZoomInButton.Click += delegate { ChangeZoom(0.1f); };
