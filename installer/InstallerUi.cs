@@ -27,7 +27,7 @@ internal static class UiScale
             // Keep the larger, sharper UI while still fitting smaller displays.
             Rectangle work = Screen.PrimaryScreen.WorkingArea;
             float fitHeight = work.Height * 0.94f / (Factor * 560f);
-            float fitWidth = work.Width * 0.94f / (Factor * 860f);
+            float fitWidth = work.Width * 0.94f / (Factor * 960f);
             float maxZoom = Math.Min(1.8f, Math.Min(fitHeight, fitWidth));
             Zoom = Math.Max(0.25f, maxZoom);
         }
@@ -311,6 +311,18 @@ internal class DarkTextBox : Control
         set { inner.Text = value; }
     }
 
+    public bool ReadOnly
+    {
+        get { return inner.ReadOnly; }
+        set
+        {
+            inner.ReadOnly = value;
+            inner.TabStop = !value;
+            Cursor = value ? Cursors.Default : Cursors.IBeam;
+            Invalidate();
+        }
+    }
+
     protected override void OnEnabledChanged(EventArgs e)
     {
         base.OnEnabledChanged(e);
@@ -377,7 +389,7 @@ internal class RoundButton : Button
     {
         e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
         RectangleF rect = new RectangleF(1f, 1f, Width - 2f, Height - 2f);
-        using (GraphicsPath path = UiDraw.RoundRect(rect, UiScale.Pxf(11f)))
+        using (GraphicsPath path = UiDraw.RoundRect(rect, Math.Min(Width, Height) / 2f))
         {
             if (Primary)
             {
@@ -585,7 +597,6 @@ public class InstallerForm : Form
 {
     readonly DarkTextBox urlBox;
     readonly DarkTextBox pathBox;
-    readonly RoundButton browseButton;
     readonly RoundButton installButton;
     readonly RoundButton closeButton;
     readonly CloseButton windowCloseButton;
@@ -618,8 +629,8 @@ public class InstallerForm : Form
         MaximizeBox = false;
         MinimizeBox = false;
         AutoScaleMode = AutoScaleMode.None;
-        ClientSize = new Size(UiScale.Px(860f), UiScale.Px(560f));
-        MinimumSize = new Size(UiScale.Px(860f), UiScale.Px(560f));
+        ClientSize = new Size(UiScale.Px(960f), UiScale.Px(560f));
+        MinimumSize = new Size(UiScale.Px(960f), UiScale.Px(560f));
         Font = UiFonts.Create(9.5f, FontStyle.Regular);
         DoubleBuffered = true;
         SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.UserPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
@@ -718,17 +729,10 @@ public class InstallerForm : Form
         pathBox = new DarkTextBox();
         pathBox.IconKind = 2;
         pathBox.Location = new Point(22, 116);
-        pathBox.Size = new Size(356, 40);
+        pathBox.Size = new Size(460, 40);
         pathBox.Value = initialDir;
+        pathBox.ReadOnly = true;
         card.Controls.Add(pathBox);
-
-        browseButton = new RoundButton();
-        browseButton.Text = "浏览";
-        browseButton.IconKind = 2;
-        browseButton.Location = new Point(388, 116);
-        browseButton.Size = new Size(94, 40);
-        browseButton.Click += OnBrowseClicked;
-        card.Controls.Add(browseButton);
 
         info = new InfoPanel();
         info.Location = new Point(22, 174);
@@ -822,7 +826,7 @@ public class InstallerForm : Form
         float scale = UiScale.Factor * UiScale.Zoom;
         if (scale <= 0f) return;
 
-        float w = Math.Max(860f, ClientSize.Width / scale);
+        float w = Math.Max(960f, ClientSize.Width / scale);
         float h = Math.Max(560f, ClientSize.Height / scale);
 
         titleLabel.Location = Pt(328f, 32f);
@@ -845,9 +849,7 @@ public class InstallerForm : Form
         urlBox.Size = Sz(cardWidth - 44f, 40f);
         dirLabel.Location = Pt(22f, 94f);
         pathBox.Location = Pt(22f, 116f);
-        pathBox.Size = Sz(cardWidth - 148f, 40f);
-        browseButton.Location = Pt(cardWidth - 116f, 116f);
-        browseButton.Size = Sz(94f, 40f);
+        pathBox.Size = Sz(cardWidth - 44f, 40f);
         info.Location = Pt(22f, 174f);
         info.Size = Sz(infoWidth, 58f);
         noteLabel.Location = Pt(34f, 8f);
@@ -862,10 +864,11 @@ public class InstallerForm : Form
         statusLabel.Location = Pt(350f, h - 142f);
         statusLabel.Size = Sz(Math.Max(180f, w - 350f - 28f), 24f);
         footerLabel.Location = Pt(328f, h - 28f);
-        closeButton.Location = Pt(w - 250f, h - 70f);
+        float installWidth = installed ? 224f : 150f;
+        installButton.Location = Pt(w - 28f - installWidth, h - 70f);
+        installButton.Size = Sz(installWidth, 38f);
+        closeButton.Location = Pt(w - 28f - installWidth - 8f - 64f, h - 70f);
         closeButton.Size = Sz(64f, 38f);
-        installButton.Location = Pt(w - 178f, h - 70f);
-        installButton.Size = Sz(150f, 38f);
         Invalidate();
     }
 
@@ -894,7 +897,7 @@ public class InstallerForm : Form
         }
         ScaleFonts(this, ratio);
 
-        MinimumSize = new Size(UiScale.Px(860f), UiScale.Px(560f));
+        MinimumSize = new Size(UiScale.Px(960f), UiScale.Px(560f));
         ApplyResponsiveLayout();
         Invalidate(true);
     }
@@ -1016,7 +1019,7 @@ public class InstallerForm : Form
         g.TextRenderingHint = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
         float f = UiScale.Factor * UiScale.Zoom;
         g.ScaleTransform(f, f);
-        int logicalWidth = Math.Max(860, (int)Math.Round(ClientSize.Width / f));
+        int logicalWidth = Math.Max(960, (int)Math.Round(ClientSize.Width / f));
         int logicalHeight = Math.Max(560, (int)Math.Round(ClientSize.Height / f));
         Rectangle logicalClient = new Rectangle(0, 0, logicalWidth, logicalHeight);
         Rectangle left = new Rectangle(0, 0, 300, logicalHeight);
@@ -1118,18 +1121,6 @@ public class InstallerForm : Form
         }
     }
 
-    void OnBrowseClicked(object sender, EventArgs e)
-    {
-        if (installing) return;
-        using (FolderBrowserDialog dialog = new FolderBrowserDialog())
-        {
-            dialog.Description = "选择 Strawberry Launcher 安装目录";
-            dialog.SelectedPath = pathBox.Value;
-            dialog.ShowNewFolderButton = true;
-            if (dialog.ShowDialog(this) == DialogResult.OK) pathBox.Value = dialog.SelectedPath;
-        }
-    }
-
     void OnCloseClicked(object sender, EventArgs e)
     {
         if (installing) return;
@@ -1176,7 +1167,6 @@ public class InstallerForm : Form
         installing = true;
         urlBox.Enabled = false;
         pathBox.Enabled = false;
-        browseButton.Enabled = false;
         installButton.Enabled = false;
         closeButton.Enabled = false;
         windowCloseButton.Enabled = false;
@@ -1240,6 +1230,7 @@ public class InstallerForm : Form
         closeButton.Enabled = true;
         closeButton.Text = "关闭";
         windowCloseButton.Enabled = true;
+        ApplyResponsiveLayout();
     }
 
     void OnInstallFailed(Exception ex)
@@ -1255,7 +1246,6 @@ public class InstallerForm : Form
         installButton.Text = "开始安装";
         urlBox.Enabled = true;
         pathBox.Enabled = true;
-        browseButton.Enabled = true;
         closeButton.Enabled = true;
         windowCloseButton.Enabled = true;
         MessageBox.Show(this, "安装失败：\n" + ex.Message, "Strawberry Launcher", MessageBoxButtons.OK, MessageBoxIcon.Error);
