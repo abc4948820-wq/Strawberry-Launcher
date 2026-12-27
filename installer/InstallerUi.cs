@@ -10,12 +10,12 @@ using System.Windows.Forms;
 internal static class UiScale
 {
     public static float Factor = 1f;
-    public static float Zoom = 1.5f;
+    public static float Zoom = 1.3f;
 
     public static void Initialize()
     {
         Factor = 1f;
-        Zoom = 1.5f;
+        Zoom = 1.3f;
         try
         {
             SetProcessDPIAware();
@@ -28,13 +28,13 @@ internal static class UiScale
             Rectangle work = Screen.PrimaryScreen.WorkingArea;
             float fitHeight = work.Height * 0.94f / (Factor * 560f);
             float fitWidth = work.Width * 0.94f / (Factor * 900f);
-            float maxZoom = Math.Min(1.5f, Math.Min(fitHeight, fitWidth));
+            float maxZoom = Math.Min(1.3f, Math.Min(fitHeight, fitWidth));
             Zoom = Math.Max(0.25f, maxZoom);
         }
         catch
         {
             Factor = 1f;
-            Zoom = 1.3f;
+            Zoom = 1.2f;
         }
     }
 
@@ -606,6 +606,7 @@ internal class LoadingSpinner : Control
 public class InstallerForm : Form
 {
     readonly DarkTextBox pathBox;
+    readonly RoundButton browseButton;
     readonly RoundButton installButton;
     readonly RoundButton closeButton;
     readonly CloseButton windowCloseButton;
@@ -723,10 +724,17 @@ public class InstallerForm : Form
         pathBox = new DarkTextBox();
         pathBox.IconKind = 2;
         pathBox.Location = new Point(22, 40);
-        pathBox.Size = new Size(460, 40);
+        pathBox.Size = new Size(356, 40);
         pathBox.Value = initialDir;
-        pathBox.ReadOnly = true;
         card.Controls.Add(pathBox);
+
+        browseButton = new RoundButton();
+        browseButton.Text = "浏览";
+        browseButton.IconKind = 2;
+        browseButton.Location = new Point(388, 40);
+        browseButton.Size = new Size(94, 40);
+        browseButton.Click += OnBrowseClicked;
+        card.Controls.Add(browseButton);
 
         info = new InfoPanel();
         info.Location = new Point(22, 100);
@@ -840,7 +848,9 @@ public class InstallerForm : Form
         float infoWidth = cardWidth - 44f;
         dirLabel.Location = Pt(22f, 18f);
         pathBox.Location = Pt(22f, 40f);
-        pathBox.Size = Sz(cardWidth - 44f, 40f);
+        pathBox.Size = Sz(cardWidth - 148f, 40f);
+        browseButton.Location = Pt(cardWidth - 116f, 40f);
+        browseButton.Size = Sz(94f, 40f);
         info.Location = Pt(22f, 100f);
         info.Size = Sz(infoWidth, 58f);
         noteLabel.Location = Pt(34f, 8f);
@@ -1112,6 +1122,18 @@ public class InstallerForm : Form
         }
     }
 
+    void OnBrowseClicked(object sender, EventArgs e)
+    {
+        if (installing) return;
+        using (FolderBrowserDialog dialog = new FolderBrowserDialog())
+        {
+            dialog.Description = "选择 Strawberry Launcher 安装目录";
+            dialog.SelectedPath = pathBox.Value;
+            dialog.ShowNewFolderButton = true;
+            if (dialog.ShowDialog(this) == DialogResult.OK) pathBox.Value = dialog.SelectedPath;
+        }
+    }
+
     void OnCloseClicked(object sender, EventArgs e)
     {
         if (installing) return;
@@ -1157,6 +1179,7 @@ public class InstallerForm : Form
 
         installing = true;
         pathBox.Enabled = false;
+        browseButton.Enabled = false;
         installButton.Enabled = false;
         closeButton.Enabled = false;
         windowCloseButton.Enabled = false;
@@ -1235,6 +1258,7 @@ public class InstallerForm : Form
         installButton.IconKind = 1;
         installButton.Text = "开始安装";
         pathBox.Enabled = true;
+        browseButton.Enabled = true;
         closeButton.Enabled = true;
         windowCloseButton.Enabled = true;
         MessageBox.Show(this, "安装失败：\n" + ex.Message, "Strawberry Launcher", MessageBoxButtons.OK, MessageBoxIcon.Error);

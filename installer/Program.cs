@@ -517,6 +517,7 @@ internal static class Program
             if (string.Equals(arg, "/uninstall", StringComparison.OrdinalIgnoreCase) || string.Equals(arg, "--uninstall", StringComparison.OrdinalIgnoreCase)) uninstall = true;
             else if (string.Equals(arg, "/silent", StringComparison.OrdinalIgnoreCase) || string.Equals(arg, "--silent", StringComparison.OrdinalIgnoreCase)) silent = true;
             else if (arg.StartsWith("--url=", StringComparison.OrdinalIgnoreCase)) url = arg.Substring(6);
+            else if (arg.StartsWith("--dir=", StringComparison.OrdinalIgnoreCase)) dir = arg.Substring(6);
         }
 
         if (uninstall)
