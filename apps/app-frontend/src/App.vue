@@ -210,6 +210,7 @@ import {
     createWindowAppearanceController,
     type WindowFrameResult,
 } from '@/helpers/window-appearance'
+import { checkSiteLauncherUpdate } from '@/helpers/site-updates'
 import { start_join_server, start_join_singleplayer_world } from '@/helpers/worlds.ts'
 import { applyLocalePreference, setFollowSystemLocale } from '@/i18n.config'
 import {
@@ -2887,7 +2888,15 @@ async function performUpdateCheck() {
         lastUpdateChannel = channel
     }
 
-    const update = await checkAppUpdate(channel)
+    const update =
+        (await checkAppUpdate(channel).catch((error) => {
+            console.warn('Native update check failed; falling back to site config', error)
+            return null
+        })) ??
+        (await checkSiteLauncherUpdate(channel, await appVersion).catch((error) => {
+            console.warn('Failed to check for launcher updates on the website', error)
+            return null
+        }))
     if (!update) {
         console.log('No update available')
         return 'up-to-date'

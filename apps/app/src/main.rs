@@ -552,7 +552,7 @@ fn is_dev() -> bool {
 #[tracing::instrument(skip_all, level = "info")]
 #[tauri::command]
 fn are_updates_enabled() -> bool {
-    false
+    cfg!(feature = "updater")
 }
 
 #[cfg(feature = "updater")]

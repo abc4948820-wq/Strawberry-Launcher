@@ -12,7 +12,6 @@ import {
     useVIntl,
 } from '@modrinth/ui'
 import { getVersion } from '@tauri-apps/api/app'
-import { fetch as tauriFetch } from '@tauri-apps/plugin-http'
 import { inject, nextTick, ref, watch } from 'vue'
 
 import UpdateAnnouncementHistory from '@/components/ui/announcement/UpdateAnnouncementHistory.vue'
@@ -23,8 +22,13 @@ import {
     setUpdatePreferences,
     type UpdateChannel,
 } from '@/helpers/settings.ts'
+import { fetchLauncherSiteConfig } from '@/helpers/site-updates'
 import { isDev, restartApp } from '@/helpers/utils.js'
-import { type AppUpdateCheckResult, checkForAppUpdate } from '@/providers/app-update.ts'
+import {
+    type AppUpdateCheckResult,
+    checkForAppUpdate,
+    downloadAvailableAppUpdate,
+} from '@/providers/app-update.ts'
 
 import SettingsRow from './SettingsRow.vue'
 import SettingsSection from './SettingsSection.vue'
@@ -113,6 +117,10 @@ const messages = defineMessages({
         id: 'app.settings.updates.failed',
         defaultMessage: 'Could not check for updates.',
     },
+    downloadPage: {
+        id: 'app.update-popup.download-page',
+        defaultMessage: 'Download page',
+    },
     security: {
         id: 'app.settings.updates.security',
         defaultMessage: 'Updates are installed only when their cryptographic signature is valid.',
@@ -184,22 +192,17 @@ const messages = defineMessages({
 })
 
 async function loadLatestChannelVersions() {
-    const versions = await Promise.all(
-        (['release', 'beta'] as const).map(async (channel) => {
-            try {
-                const response = await tauriFetch(
-                    `https://simplemcserver.com/api/launcher/update/latest?channel=${channel}`,
-                )
-                if (!response.ok) return [channel, undefined] as const
-                const payload = (await response.json()) as { version?: string }
-                return [channel, payload.version] as const
-            } catch {
-                return [channel, undefined] as const
-            }
-        }),
-    )
-    latestChannelVersions.value = Object.fromEntries(versions.filter(([, version]) => version))
-    latestChannelVersionsLoaded.value = true
+    try {
+        const config = await fetchLauncherSiteConfig()
+        latestChannelVersions.value = {
+            release: config.releaseVer,
+            beta: config.betaVer,
+        }
+    } catch {
+        latestChannelVersions.value = {}
+    } finally {
+        latestChannelVersionsLoaded.value = true
+    }
 }
 
 void loadLatestChannelVersions()
@@ -393,6 +396,13 @@ async function checkForUpdates() {
                     >
                         <RefreshCwIcon :class="{ 'animate-spin': checking }" />
                         {{ formatMessage(checking ? messages.checking : messages.check) }}
+                    </Button>
+                    <Button
+                        v-if="checkResult === 'available'"
+                        type="outlined"
+                        @click="downloadAvailableAppUpdate"
+                    >
+                        {{ formatMessage(messages.downloadPage) }}
                     </Button>
                     <Button
                         v-if="isDevEnvironment && previewUpdateAnnouncement"
