@@ -868,6 +868,15 @@ pub async fn auto_install_java(
     auto_install_java_inner(java_version, true, None).await
 }
 
+/// Ensures a required Java runtime is available while a game version installs.
+/// Progress is reported through the installation job when one is attached.
+pub(crate) async fn auto_install_java_for_install(
+    java_version: u32,
+    reporter: Option<InstallProgressReporter>,
+) -> crate::Result<Option<PathBuf>> {
+    auto_install_java_inner(java_version, reporter.is_none(), reporter).await
+}
+
 const JAVA_INSTALL_STEPS: u64 = 4;
 const JAVA_DOWNLOAD_PROGRESS_MIN_BYTES: u64 = 256 * 1024;
 const MOJANG_RUNTIME_INDEX_URL: &str = "https://piston-meta.mojang.com/v1/products/java-runtime/2ec0cc96c44e5a76b9c8b7c39df7210883d12871/all.json";

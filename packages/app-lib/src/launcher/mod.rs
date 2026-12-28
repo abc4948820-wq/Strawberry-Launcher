@@ -1474,23 +1474,39 @@ async fn install_minecraft_with_local_source(
         );
         (std::path::PathBuf::from(discovered.path), true)
     } else {
-        // Cancel the job itself so parallel modpack downloads stop as well.
-        let reason = crate::api::jre::unavailable_java_reason(key).await?;
-        let warning = crate::event::emit::emit_missing_java_warning(
-            &instance.id,
-            &instance.name,
+        tracing::info!(
+            "No Java {key} runtime found; downloading it automatically for this installation"
+        );
+        match crate::api::jre::auto_install_java_for_install(
             key,
-            reason,
+            reporter.clone(),
         )
-        .await;
-        if let Some(reporter) = &reporter {
-            reporter.cancel_job();
+        .await
+        {
+            Ok(Some(path)) => {
+                tracing::info!(
+                    "Automatically installed Java {key} at {}",
+                    path.display()
+                );
+                (path, true)
+            }
+            Ok(None) => {
+                // Cancel the job itself so parallel modpack downloads stop as well.
+                if let Some(reporter) = &reporter {
+                    reporter.cancel_job();
+                }
+                return Err(crate::ErrorKind::LauncherError(format!(
+                    "Could not automatically install Java {key} for this version. Check your network connection and try again."
+                ))
+                .into());
+            }
+            Err(error) => {
+                if let Some(reporter) = &reporter {
+                    reporter.cancel_job();
+                }
+                return Err(error);
+            }
         }
-        warning?;
-        return Err(crate::ErrorKind::LauncherError(format!(
-            "Installation canceled: Java {key} is required. Install or configure Java {key} and try again."
-        ))
-        .into());
     };
 
     let (java_path, set_java) = java_installation;
