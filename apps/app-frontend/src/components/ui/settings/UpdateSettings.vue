@@ -25,6 +25,7 @@ import {
 import { fetchLauncherSiteConfig } from '@/helpers/site-updates'
 import { isDev, restartApp } from '@/helpers/utils.js'
 import {
+    appUpdateState,
     type AppUpdateCheckResult,
     checkForAppUpdate,
     downloadAvailableAppUpdate,
@@ -45,6 +46,7 @@ const latestChannelVersions = ref<Partial<Record<UpdateChannel, string>>>({})
 const latestChannelVersionsLoaded = ref(false)
 const previewUpdateAnnouncement = inject<(version: string) => void>('previewUpdateAnnouncement')
 const restartModal = ref<InstanceType<typeof NewModal>>()
+const siteInstall = appUpdateState.siteInstall
 let restoringChannelSelection = false
 
 const messages = defineMessages({
@@ -120,6 +122,10 @@ const messages = defineMessages({
     downloadPage: {
         id: 'app.update-popup.download-page',
         defaultMessage: 'Download page',
+    },
+    downloadAndInstall: {
+        id: 'app.settings.updates.download-and-install',
+        defaultMessage: 'Download and install',
     },
     security: {
         id: 'app.settings.updates.security',
@@ -402,7 +408,11 @@ async function checkForUpdates() {
                         type="outlined"
                         @click="downloadAvailableAppUpdate"
                     >
-                        {{ formatMessage(messages.downloadPage) }}
+                        {{
+                            formatMessage(
+                                siteInstall ? messages.downloadAndInstall : messages.downloadPage,
+                            )
+                        }}
                     </Button>
                     <Button
                         v-if="isDevEnvironment && previewUpdateAnnouncement"

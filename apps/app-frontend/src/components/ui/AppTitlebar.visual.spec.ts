@@ -105,6 +105,7 @@ vi.mock('@/providers/app-update', () => {
             manualInstall: ref(false),
             metered: ref(false),
             restarting: ref(false),
+            siteInstall: ref(false),
         },
         downloadAvailableAppUpdate: vi.fn(),
         installAvailableAppUpdate: vi.fn(),

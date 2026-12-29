@@ -201,6 +201,7 @@ import {
     exportErrorLogs,
     getOS,
     getUpdateSize,
+    installSiteUpdate,
     isDev,
     isElevated,
     isNetworkMetered,
@@ -2731,6 +2732,14 @@ const updatePopupMessages = defineMessages({
         id: 'app.update-popup.body.manual',
         defaultMessage: `Strawberry Launcher v{version} is available. This copy can't update itself, so download the new version from the website or update it with your package manager.`,
     },
+    siteBody: {
+        id: 'app.update-popup.body.site',
+        defaultMessage: `Strawberry Launcher v{version} is available. Download and install it inside the launcher; it will replace the current version and restart automatically.`,
+    },
+    updateNow: {
+        id: 'app.update-popup.update-now',
+        defaultMessage: 'Update now',
+    },
     downloadPage: {
         id: 'app.update-popup.download-page',
         defaultMessage: 'Download page',
@@ -2803,7 +2812,26 @@ function showDelayedUpdatePopup() {
         return
     }
 
-    if (update.installMethod === 'manual') {
+    if (update.installMethod === 'site') {
+        addPopupNotification({
+            title: formatMessage(updatePopupMessages.updateAvailable),
+            text: formatMessage(updatePopupMessages.siteBody, { version: update.version }),
+            type: 'info',
+            autoCloseMs: null,
+            buttons: [
+                {
+                    label: formatMessage(updatePopupMessages.updateNow),
+                    action: () => downloadAvailableAppUpdate(),
+                    color: 'brand',
+                },
+                {
+                    label: formatMessage(updatePopupMessages.changelog),
+                    action: () => openAppUpdateChangelog(),
+                    keepOpen: true,
+                },
+            ],
+        })
+    } else if (update.installMethod === 'manual') {
         addPopupNotification({
             title: formatMessage(updatePopupMessages.updateAvailable),
             text: formatMessage(updatePopupMessages.manualBody, { version: update.version }),
@@ -2934,6 +2962,13 @@ async function performUpdateCheck() {
 
     console.log(`Update ${update.version} is available.`)
 
+    if (update.installMethod === 'site') {
+        // Updates are downloaded and installed from inside the launcher.
+        markAppUpdateActionable(update.version)
+        scheduleDelayedUpdatePopup()
+        return 'available'
+    }
+
     if (update.installMethod === 'manual') {
         // This copy cannot replace itself; offer the download page instead
         // of downloading a package that would fail to install on exit.
@@ -2977,6 +3012,10 @@ async function manualUpdateCheck() {
 
 async function downloadAvailableUpdate() {
     const update = availableUpdate.value
+    if (update?.installMethod === 'site') {
+        await installUpdateFromSite(update)
+        return
+    }
     if (update?.installMethod === 'manual') {
         await openManualAppUpdate(update.version, openUrl)
         return
@@ -3014,6 +3053,39 @@ async function downloadUpdate(versionToDownload: typeof availableUpdate.value) {
         handleError(error)
     } finally {
         downloading.value = false
+        unlistenUpdateDownload?.()
+        unlistenUpdateDownload = null
+    }
+}
+
+async function installUpdateFromSite(update: typeof availableUpdate.value) {
+    if (!update || downloading.value) return
+
+    downloading.value = true
+    restarting.value = false
+    appUpdateDownload.progress.value = 0
+    appUpdateDownload.version.value = update.version
+
+    try {
+        unlistenUpdateDownload = await subscribeToDownloadProgress(
+            appUpdateDownload,
+            update.version,
+        )
+        await backupAppDbForUpdate(update.version)
+        await installSiteUpdate(update.version)
+        appUpdateDownload.progress.value = 1
+        downloading.value = false
+        restarting.value = true
+        markAppUpdateActionable(update.version, 'downloaded')
+        setTimeout(async () => {
+            await handleClose()
+        }, 250)
+    } catch (error) {
+        appUpdateDownload.progress.value = 0
+        downloading.value = false
+        restarting.value = false
+        handleError(error)
+    } finally {
         unlistenUpdateDownload?.()
         unlistenUpdateDownload = null
     }

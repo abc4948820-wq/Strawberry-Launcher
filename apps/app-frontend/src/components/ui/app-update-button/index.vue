@@ -71,6 +71,7 @@ const {
     manualInstall,
     metered,
     restarting,
+    siteInstall,
 } = appUpdateState
 
 const isUpdateDownloading = computed(
@@ -84,7 +85,8 @@ const showUpdatePill = computed(
         (isUpdateDownloading.value ||
             finishedDownloading.value ||
             metered.value ||
-            manualInstall.value),
+            manualInstall.value ||
+            siteInstall.value),
 )
 const animateReadyPill = ref(false)
 const updateLabel = computed(() => {

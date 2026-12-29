@@ -15,7 +15,7 @@ const UPDATE_PROMPT_STORAGE_KEY = 'modrinth-app-update-prompt-state'
  * reinstalls its package, and a manual install (a copy the launcher cannot
  * replace, such as a source build or a converted package) only reports it.
  */
-export type AppUpdateInstallMethod = 'updater' | 'apt' | 'rpm' | 'manual'
+export type AppUpdateInstallMethod = 'updater' | 'apt' | 'rpm' | 'site' | 'manual'
 
 export interface AppUpdate {
     rid: number
@@ -73,6 +73,7 @@ export const appUpdateState = {
     downloadProgress: computed(() => progress.value),
     downloadPercent: computed(() => Math.trunc(progress.value * 100)),
     manualInstall: computed(() => availableUpdate.value?.installMethod === 'manual'),
+    siteInstall: computed(() => availableUpdate.value?.installMethod === 'site'),
     isVisible: computed(
         () =>
             !!availableUpdate.value &&

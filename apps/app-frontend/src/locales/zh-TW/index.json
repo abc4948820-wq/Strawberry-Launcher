@@ -22066,5 +22066,14 @@
   },
   "settings.backups.repository.usage-description": {
     "message": "實際儲存 {stored}，對應 {logical} 的備份數據，共 {count, plural, other {# 個快照}}。"
+  },
+  "app.settings.updates.download-and-install": {
+    "message": "下載並安裝"
+  },
+  "app.update-popup.body.site": {
+    "message": "Strawberry Launcher v{version} 現已發布。可直接在啟動器內下載並安裝，安裝完成後會自動替換目前版本並重新啟動。"
+  },
+  "app.update-popup.update-now": {
+    "message": "立即更新"
   }
 }

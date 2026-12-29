@@ -4,6 +4,7 @@
 import { fetch as tauriFetch } from '@tauri-apps/plugin-http'
 
 import type { UpdateChannel } from '@/helpers/settings'
+import { getOS } from '@/helpers/utils.js'
 import type { AppUpdate } from '@/providers/app-update'
 
 const LAUNCHER_CONFIG_URL = 'https://simplemcserver.com/api/launcher/config'
@@ -99,12 +100,16 @@ export async function checkSiteLauncherUpdate(
         return null
     }
 
+    const installMethod = (await getOS().catch(() => '')).startsWith('Windows')
+        ? 'site'
+        : 'manual'
+
     return {
         rid: -1,
         version,
         currentVersion,
         publishedAt: new Date(0).toISOString(),
         forceUpdate: false,
-        installMethod: 'manual',
+        installMethod,
     }
 }

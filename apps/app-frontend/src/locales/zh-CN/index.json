@@ -22066,5 +22066,14 @@
   },
   "app.lab.stronghold.results": {
     "message": "候选区块"
+  },
+  "app.settings.updates.download-and-install": {
+    "message": "下载并安装"
+  },
+  "app.update-popup.body.site": {
+    "message": "Strawberry Launcher v{version} 现已发布。可直接在启动器内下载并安装，安装完成后会自动替换当前版本并重启。"
+  },
+  "app.update-popup.update-now": {
+    "message": "立即更新"
   }
 }

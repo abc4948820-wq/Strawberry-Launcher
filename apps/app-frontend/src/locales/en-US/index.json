@@ -18563,6 +18563,9 @@
   "app.settings.updates.disabled": {
     "message": "Updates are disabled in this build."
   },
+  "app.settings.updates.download-and-install": {
+    "message": "Download and install"
+  },
   "app.settings.updates.failed": {
     "message": "Could not check for updates."
   },
@@ -19496,6 +19499,9 @@
   "app.update-popup.body.metered": {
     "message": "Strawberry Launcher v{version} is available now! Since you're on a metered network, we didn't automatically download it."
   },
+  "app.update-popup.body.site": {
+    "message": "Strawberry Launcher v{version} is available. Download and install it inside the launcher; it will replace the current version and restart automatically."
+  },
   "app.update-popup.changelog": {
     "message": "Changelog"
   },
@@ -19519,6 +19525,9 @@
   },
   "app.update-popup.title": {
     "message": "Update available"
+  },
+  "app.update-popup.update-now": {
+    "message": "Update now"
   },
   "app.update.complete-toast.text": {
     "message": "Click here to view the changelog."

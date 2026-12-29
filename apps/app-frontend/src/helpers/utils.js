@@ -31,6 +31,10 @@ export async function enqueueUpdateForInstallation(updateRid) {
     return await invoke('enqueue_update_for_installation', { rid: updateRid })
 }
 
+export async function installSiteUpdate(version) {
+    return await invoke('install_site_update', { version })
+}
+
 export async function backupAppDbForUpdate(version) {
     return await invoke('backup_app_db_for_update', { version })
 }

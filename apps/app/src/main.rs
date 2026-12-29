@@ -40,6 +40,7 @@ mod portable;
 #[path = "../../installer-ui/src/portable_update.rs"]
 mod portable_update;
 mod seed_map;
+mod site_update;
 mod window_frame;
 
 #[derive(Serialize)]
@@ -1183,6 +1184,7 @@ fn main() {
             enqueue_update_for_installation,
             remove_enqueued_update,
             set_restart_after_pending_update,
+            site_update::install_site_update,
             is_apt_linux,
             toggle_decorations,
             set_transparent_window_frame,
