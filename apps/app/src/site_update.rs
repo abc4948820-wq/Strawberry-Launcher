@@ -34,10 +34,7 @@ pub async fn install_site_update(
 }
 
 #[cfg(windows)]
-async fn windows_impl(
-    app: AppHandle,
-    version: String,
-) -> Result<(), String> {
+async fn windows_impl(app: AppHandle, version: String) -> Result<(), String> {
     use std::os::windows::process::CommandExt;
     use std::process::{Command, Stdio};
     use theseus::{
@@ -91,10 +88,8 @@ async fn windows_impl(
             .map_err(|error| error.to_string())?;
         let mut downloaded = 0_u64;
         let mut reported = 0.0_f64;
-        while let Some(chunk) = response
-            .chunk()
-            .await
-            .map_err(|error| error.to_string())?
+        while let Some(chunk) =
+            response.chunk().await.map_err(|error| error.to_string())?
         {
             file.write_all(&chunk)
                 .await
@@ -114,15 +109,13 @@ async fn windows_impl(
                 );
             }
         }
-        file.flush()
-            .await
-            .map_err(|error| error.to_string())?;
+        file.flush().await.map_err(|error| error.to_string())?;
         drop(file);
 
         validate_release_archive(&zip_path)?;
 
-        let executable = std::env::current_exe()
-            .map_err(|error| error.to_string())?;
+        let executable =
+            std::env::current_exe().map_err(|error| error.to_string())?;
         let install_dir = executable
             .parent()
             .ok_or_else(|| {

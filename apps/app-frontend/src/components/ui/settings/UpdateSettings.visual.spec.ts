@@ -11,7 +11,11 @@ const calls = vi.hoisted(() => ({ invoke: vi.fn(), handleError: vi.fn() }))
 vi.mock('@tauri-apps/api/core', () => ({ invoke: calls.invoke }))
 vi.mock('@tauri-apps/api/app', () => ({ getVersion: async () => '1.11.0' }))
 vi.mock('@tauri-apps/plugin-http', () => ({ fetch: async () => ({ ok: false }) }))
-vi.mock('@/helpers/utils.js', () => ({ isDev: async () => false, restartApp: vi.fn() }))
+vi.mock('@/helpers/utils.js', () => ({
+    getOS: async () => 'Windows',
+    isDev: async () => false,
+    restartApp: vi.fn(),
+}))
 vi.mock('@/providers/app-update.ts', () => ({
     checkForAppUpdate: vi.fn(),
     downloadAvailableAppUpdate: vi.fn(),
