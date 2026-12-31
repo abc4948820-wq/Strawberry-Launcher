@@ -27,10 +27,19 @@ export type Theme = (typeof THEMES)[number]
 
 /** The classes `store/theme.ts` toggles on `<html>` in the desktop app. */
 const THEME_CLASSES = THEMES.map((theme) => `${theme}-mode`)
+const ACCENT_CLASSES = [
+    'cyan',
+    'pink',
+    'orange',
+    'green',
+    'blue',
+    'purple',
+    'custom',
+].map((accent) => `accent-${accent}`)
 
 export function applyTheme(theme: Theme): void {
     const root = document.documentElement
-    root.classList.remove(...THEME_CLASSES, 'accent-pink')
+    root.classList.remove(...THEME_CLASSES, ...ACCENT_CLASSES)
     root.classList.add(`${theme}-mode`)
 }
 

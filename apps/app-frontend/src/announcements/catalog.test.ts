@@ -22,13 +22,15 @@ describe('launcher release announcements', () => {
     })
 
     it('provides readable changes in both supported announcement locales', () => {
-        const current = getAnnouncementByVersion('1.13.1')
-        expect(current).toBeDefined()
+        for (const version of ['1.13.1', '1.12.8', '1.12.7', '1.12.6', '1.11.6']) {
+            const announcement = getAnnouncementByVersion(version)
+            expect(announcement).toBeDefined()
 
-        for (const changes of Object.values(current?.changes ?? {})) {
-            for (const change of changes) {
-                expect(change['en-US'].trim().length).toBeGreaterThan(0)
-                expect(change['zh-CN'].trim().length).toBeGreaterThan(0)
+            for (const changes of Object.values(announcement?.changes ?? {})) {
+                for (const change of changes) {
+                    expect(change['en-US'].trim().length).toBeGreaterThan(0)
+                    expect(change['zh-CN'].trim().length).toBeGreaterThan(0)
+                }
             }
         }
     })
