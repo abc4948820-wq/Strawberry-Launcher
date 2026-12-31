@@ -1,4 +1,4 @@
-﻿; Strawberry Launcher — NSIS 3.x (Unicode) graphical installer (Modern UI 2)
+; Strawberry Launcher — NSIS 3.x (Unicode) graphical installer (Modern UI 2)
 ; Mirrors the DeepSeek Harness desktop installer flow:
 ; welcome -> install directory -> progress -> finish (with Run).
 ;
@@ -11,7 +11,7 @@ Unicode true
 !include "nsDialogs.nsh"
 
 !define APP_NAME "Strawberry Launcher"
-!define APP_VERSION "1.12.8"
+!define APP_VERSION "1.13.1"
 !define APP_ID "com.simplemcserver.strawberrylauncher"
 !define APP_EXE "StrawberryLauncher.exe"
 !define APP_UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\StrawberryLauncher"
@@ -50,11 +50,11 @@ UninstPage custom un.CleanupOptionsShow un.CleanupOptionsLeave
 
 !insertmacro MUI_LANGUAGE "SimpChinese"
 
-VIProductVersion "1.12.8.0"
+VIProductVersion "1.13.1.0"
 VIAddVersionKey "ProductName" "Strawberry Launcher"
-VIAddVersionKey "ProductVersion" "1.12.8"
+VIAddVersionKey "ProductVersion" "1.13.1"
 VIAddVersionKey "FileDescription" "Strawberry Launcher 安装程序"
-VIAddVersionKey "FileVersion" "1.12.8"
+VIAddVersionKey "FileVersion" "1.13.1"
 VIAddVersionKey "LegalCopyright" "GPL-3.0"
 
 Function .onInit

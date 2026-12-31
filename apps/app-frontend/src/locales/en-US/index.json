@@ -500,6 +500,9 @@
   "app.appearance-settings.accent-color.custom-preview-light": {
     "message": "Light theme"
   },
+  "app.appearance-settings.accent-color.cyan": {
+    "message": "Cyan"
+  },
   "app.appearance-settings.accent-color.description": {
     "message": "Choose the color used for buttons, selections, and highlights."
   },

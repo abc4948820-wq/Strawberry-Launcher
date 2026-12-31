@@ -404,6 +404,9 @@
   "app.appearance-settings.accent-color.custom-preview-light": {
     "message": "淺色主題"
   },
+  "app.appearance-settings.accent-color.cyan": {
+    "message": "青色"
+  },
   "app.appearance-settings.accent-color.description": {
     "message": "選擇用於按鈕、選取狀態與醒目提示的顏色。"
   },

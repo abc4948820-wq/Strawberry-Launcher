@@ -398,7 +398,7 @@ impl Default for Settings {
             theme: Theme::Dark,
             theme_source: ThemeSource::Builtin,
             custom_theme_colors: None,
-            accent_color: AccentColor::Pink,
+            accent_color: AccentColor::Cyan,
             locale: String::new(),
             default_page: DefaultPage::Home,
             collapsed_navigation: true,
@@ -1144,11 +1144,12 @@ fn legacy_download_source(enabled: bool) -> DownloadSourceMode {
 
 /// Accent color used for interactive controls and highlights.
 ///
-/// Serialized as a plain string: either a preset name (`pink`, `orange`, ...)
+/// Serialized as a plain string: either a preset name (`cyan`, `pink`, ...)
 /// or `custom:#rrggbb` for a user-defined color. Unknown values fall back to
 /// [`AccentColor::Pink`], keeping older builds forward-compatible.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum AccentColor {
+    Cyan,
     Pink,
     Orange,
     Green,
@@ -1161,6 +1162,7 @@ pub enum AccentColor {
 impl AccentColor {
     pub fn as_str(&self) -> &str {
         match self {
+            AccentColor::Cyan => "cyan",
             AccentColor::Pink => "pink",
             AccentColor::Orange => "orange",
             AccentColor::Green => "green",
@@ -1179,6 +1181,7 @@ impl AccentColor {
 
     pub fn from_string(string: &str) -> AccentColor {
         match string {
+            "cyan" => AccentColor::Cyan,
             "orange" => AccentColor::Orange,
             "green" => AccentColor::Green,
             "blue" => AccentColor::Blue,
@@ -1734,12 +1737,18 @@ mod tests {
 
     #[test]
     fn accent_color_parses_preset_values() {
+        assert_eq!(AccentColor::from_string("cyan"), AccentColor::Cyan);
         assert_eq!(AccentColor::from_string("pink"), AccentColor::Pink);
         assert_eq!(AccentColor::from_string("orange"), AccentColor::Orange);
         assert_eq!(AccentColor::from_string("green"), AccentColor::Green);
         assert_eq!(AccentColor::from_string("blue"), AccentColor::Blue);
         assert_eq!(AccentColor::from_string("purple"), AccentColor::Purple);
         assert_eq!(AccentColor::from_string("system"), AccentColor::System);
+    }
+
+    #[test]
+    fn default_accent_color_is_cyan() {
+        assert_eq!(Settings::default().accent_color, AccentColor::Cyan);
     }
 
     #[test]
@@ -1767,6 +1776,10 @@ mod tests {
     #[test]
     fn accent_color_serializes_as_plain_strings() {
         let custom = AccentColor::Custom("custom:#db2777".to_owned());
+        assert_eq!(
+            serde_json::to_string(&AccentColor::Cyan).unwrap(),
+            "\"cyan\""
+        );
         assert_eq!(
             serde_json::to_string(&AccentColor::Blue).unwrap(),
             "\"blue\""

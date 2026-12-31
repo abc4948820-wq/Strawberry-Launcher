@@ -30,6 +30,161 @@ export const ANNOUNCEMENT_CHANGE_TYPES: readonly AnnouncementChangeType[] = [
 
 export const launcherAnnouncements: readonly LauncherAnnouncement[] = [
     {
+        id: 'launcher-1.13.1',
+        version: '1.13.1',
+        publishedAt: '2026-12-31',
+        title: {
+            'en-US': 'Strawberry Launcher 1.13.1',
+            'zh-CN': 'Strawberry Launcher 1.13.1',
+        },
+        changes: {
+            added: [
+                {
+                    'en-US':
+                        'Cyan is now the default accent color, and a Cyan option is available in Settings > Appearance.',
+                    'zh-CN': '默认强调色改为青色，并在「设置 → 外观」中新增青色选项。',
+                },
+                {
+                    'en-US':
+                        'If no usable Java runtime is found when starting a game, the launcher now downloads the required version, verifies it, registers it as the default, and continues launching.',
+                    'zh-CN':
+                        '启动游戏时如果找不到可用的 Java，启动器会自动下载所需版本、完成校验并注册为默认 Java，然后继续启动。',
+                },
+            ],
+            changed: [
+                {
+                    'en-US':
+                        'The in-app update announcement now shows the complete notes for the current version and includes the history from 1.11.6 onward.',
+                    'zh-CN':
+                        '应用内更新公告现在直接显示当前版本的完整更新内容，并补齐 1.11.6 及以后版本的历史记录。',
+                },
+            ],
+            fixed: [
+                {
+                    'en-US':
+                        'Fixed game launches failing or crashing when required Java was missing or the configured Java path had become invalid; the launcher now falls back to automatic detection and download.',
+                    'zh-CN':
+                        '修复缺少 Java 或已配置的 Java 路径失效时，启动游戏失败或崩溃的问题；启动器现在会自动回退到 Java 检测和下载。',
+                },
+            ],
+        },
+    },
+    {
+        id: 'launcher-1.12.8',
+        version: '1.12.8',
+        publishedAt: '2026-12-30',
+        title: {
+            'en-US': 'Strawberry Launcher 1.12.8',
+            'zh-CN': 'Strawberry Launcher 1.12.8',
+        },
+        changes: {
+            added: [
+                {
+                    'en-US':
+                        'The uninstaller now offers an optional "Full cleanup" step that removes settings, login data, caches, and saved credentials.',
+                    'zh-CN':
+                        '卸载器新增可选的「完全清理」步骤，可删除设置、登录数据、缓存和保存的凭据。',
+                },
+            ],
+            changed: [
+                {
+                    'en-US':
+                        'By default, uninstalling now removes only the launcher, shortcuts, file associations, and uninstall entry, keeping settings and login data.',
+                    'zh-CN':
+                        '默认情况下，卸载只删除启动器本体、快捷方式、文件关联和卸载注册项，保留设置与登录数据。',
+                },
+                {
+                    'en-US':
+                        'Saves, game instances, and instance backups are preserved in every uninstall mode.',
+                    'zh-CN': '无论是否勾选「完全清理」，用户存档、游戏实例和实例备份都会保留。',
+                },
+            ],
+            fixed: [
+                {
+                    'en-US': 'Fixed the uninstaller deleting all settings and user data.',
+                    'zh-CN': '修复卸载器会删除全部设置和用户数据的问题。',
+                },
+            ],
+        },
+    },
+    {
+        id: 'launcher-1.12.7',
+        version: '1.12.7',
+        publishedAt: '2026-12-29',
+        title: {
+            'en-US': 'Strawberry Launcher 1.12.7',
+            'zh-CN': 'Strawberry Launcher 1.12.7',
+        },
+        changes: {
+            added: [
+                {
+                    'en-US':
+                        'On Windows, updates detected in Settings > Updates can now be downloaded inside the launcher, automatically replace the installed files, and restart.',
+                    'zh-CN':
+                        '在 Windows 上，在「设置 → 更新」中检测到新版本后，可以直接在启动器内部下载更新、自动替换并重启。',
+                },
+            ],
+            changed: [
+                {
+                    'en-US':
+                        'Update actions now say "Download and install" instead of opening the website.',
+                    'zh-CN': '更新按钮改为「下载并安装」，不再跳转官网。',
+                },
+            ],
+        },
+    },
+    {
+        id: 'launcher-1.12.6',
+        version: '1.12.6',
+        publishedAt: '2026-12-28',
+        title: {
+            'en-US': 'Strawberry Launcher 1.12.6',
+            'zh-CN': 'Strawberry Launcher 1.12.6',
+        },
+        changes: {
+            added: [
+                {
+                    'en-US':
+                        'Installing a Minecraft version now automatically downloads and configures the required Java runtime when it is missing.',
+                    'zh-CN': '安装 Minecraft 版本时如果缺少所需 Java，会自动下载并配置对应 Java。',
+                },
+                {
+                    'en-US':
+                        'Launcher update checks now use the simplemcserver site configuration.',
+                    'zh-CN': '启动器更新检查现在使用 simplemcserver 站点配置。',
+                },
+                {
+                    'en-US':
+                        'The Windows installer is now a compact NSIS wizard: welcome, install directory, progress, and finish. It downloads the latest app during installation without showing the download address.',
+                    'zh-CN':
+                        'Windows 安装器改为小巧的 NSIS 经典向导：欢迎、选择安装目录、安装进度、完成；安装时自动下载最新本体，界面不显示下载地址。',
+                },
+            ],
+            changed: [
+                {
+                    'en-US':
+                        'Added a "Loading" label to the splash screen and minute-level time beside the home date.',
+                    'zh-CN': '启动画面增加「正在加载」提示，主页日期旁增加分钟级时间显示。',
+                },
+                {
+                    'en-US':
+                        'Completed translations for languages other than Simplified and Traditional Chinese.',
+                    'zh-CN': '补齐简体中文和繁体中文以外其他语言的界面翻译。',
+                },
+                {
+                    'en-US':
+                        'Removed the old Axolotl illustration from the empty instances library, and replaced the remaining Axolotl branding, logo, splash screen, and title bar branding with Strawberry.',
+                    'zh-CN':
+                        '移除实例库空状态中的旧 Axolotl 插画，并将残留的 Axolotl 品牌、Logo、启动画面和标题栏替换为 Strawberry。',
+                },
+                {
+                    'en-US': 'Uninstalling now removes all settings and user data.',
+                    'zh-CN': '卸载时会清除全部设置和用户数据。',
+                },
+            ],
+        },
+    },
+    {
         id: 'launcher-1.11.6',
         version: '1.11.6',
         publishedAt: '2026-12-18',

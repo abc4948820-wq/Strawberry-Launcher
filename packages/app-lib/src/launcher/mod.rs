@@ -473,11 +473,9 @@ pub async fn get_java_version_from_launch_context(
     version_info: &VersionInfo,
 ) -> crate::Result<Option<JavaVersion>> {
     if let Some(java) = context.launch_overrides.java_path.as_ref() {
-        let java =
-            crate::api::jre::check_jre(std::path::PathBuf::from(java)).await?;
-        crate::api::jre::ensure_java_storage_approved(&java).await?;
-        validate_loader_java_version(version_info, &java)?;
-        return Ok(Some(java));
+        if let Some(java) = configured_launch_java(version_info, java).await? {
+            return Ok(Some(java));
+        }
     }
 
     let key = required_java_major(version_info);
@@ -489,6 +487,119 @@ pub async fn get_java_version_from_launch_context(
     }
 
     Ok(java_version)
+}
+
+/// Validates a Java path explicitly configured for a launch. A configuration
+/// that points at a removed or broken runtime is treated as stale so launch
+/// can fall back to discovery (and ultimately an automatically installed
+/// runtime) instead of failing before Minecraft starts.
+async fn configured_launch_java(
+    version_info: &VersionInfo,
+    configured: &str,
+) -> crate::Result<Option<JavaVersion>> {
+    let path = std::path::PathBuf::from(configured);
+    match crate::api::jre::check_jre(path.clone()).await {
+        Ok(java) => {
+            crate::api::jre::ensure_java_storage_approved(&java).await?;
+            validate_loader_java_version(version_info, &java)?;
+            Ok(Some(java))
+        }
+        Err(error) => {
+            tracing::warn!(
+                %error,
+                configured_java = %path.display(),
+                "Configured Java runtime is unavailable; falling back to automatic Java detection"
+            );
+            Ok(None)
+        }
+    }
+}
+
+/// Finds an installed Java runtime suitable for this version. Exact major
+/// version wins; a compatible installed runtime is preferred over downloading
+/// another copy.
+async fn automatic_launch_java(
+    version_info: &VersionInfo,
+) -> crate::Result<Option<JavaVersion>> {
+    let key = required_java_major(version_info);
+    if let Some(java) = crate::api::jre::find_java_for_version(key).await? {
+        validate_loader_java_version(version_info, &java)?;
+        return Ok(Some(java));
+    }
+    if let Some(java) =
+        crate::api::jre::find_compatible_java_for_version(key).await?
+    {
+        tracing::info!(
+            version = java.version,
+            java = java.path,
+            "Using a compatible Java runtime instead of the recommended version"
+        );
+        validate_loader_java_version(version_info, &java)?;
+        return Ok(Some(java));
+    }
+    Ok(None)
+}
+
+/// Resolves the Java runtime used to start a game, downloading and registering
+/// the required runtime when neither an exact nor a compatible installation is
+/// available. This keeps launch working after the configured Java has been
+/// removed or when the user has never installed Java manually.
+async fn ensure_launch_java(
+    version_info: &VersionInfo,
+) -> crate::Result<JavaVersion> {
+    if let Some(java) = automatic_launch_java(version_info).await? {
+        return Ok(java);
+    }
+
+    let key = required_java_major(version_info);
+    tracing::info!(
+        java_version = key,
+        "No suitable Java runtime found; downloading it automatically before launch"
+    );
+    match crate::api::jre::auto_install_java(key).await {
+        Ok(Some(path)) => {
+            match crate::api::jre::check_jre(path.clone()).await {
+                Ok(java) => {
+                    crate::api::jre::ensure_java_storage_approved(&java)
+                        .await?;
+                    validate_loader_java_version(version_info, &java)?;
+                    tracing::info!(
+                        java = %path.display(),
+                        "Automatically installed Java runtime for launch"
+                    );
+                    Ok(java)
+                }
+                Err(error) => Err(error),
+            }
+        }
+        Ok(None) => {
+            // A concurrent install may have finished while this attempt was
+            // resolving; try once more before reporting a missing runtime.
+            if let Some(java) = automatic_launch_java(version_info).await? {
+                return Ok(java);
+            }
+            Err(crate::ErrorKind::LauncherError(format!(
+                "Could not automatically install Java {key}. Check your network connection and try again."
+            ))
+            .into())
+        }
+        Err(error) => {
+            // If another process finished installing a usable runtime while
+            // this download failed, prefer launching with it.
+            if let Some(java) = automatic_launch_java(version_info).await? {
+                tracing::warn!(
+                    %error,
+                    "Automatic Java installation failed, but a compatible runtime is available"
+                );
+                return Ok(java);
+            }
+            tracing::warn!(%error, java_version = key, "Automatic Java installation failed; no usable runtime was found");
+            Err(crate::ErrorKind::LauncherError(format!(
+                "Could not automatically install Java {key}: {error}. Check your network connection and try again."
+            ))
+            .into())
+        }
+    }
 }
 
 fn required_java_major(version_info: &VersionInfo) -> u32 {
@@ -2558,10 +2669,12 @@ pub async fn launch_minecraft(
         }
     }
 
-    let java_version = if let Some(java) =
-        context.launch_overrides.java_path.as_ref()
-    {
-        crate::api::jre::check_jre(std::path::PathBuf::from(java)).await?
+    let configured_java = match context.launch_overrides.java_path.as_ref() {
+        Some(java) => configured_launch_java(&version_info, java).await?,
+        None => None,
+    };
+    let java_version = if let Some(java) = configured_java {
+        java
     } else if direct_launch
         .as_ref()
         .is_some_and(|direct| direct.dialect == LinkedLauncherDialect::Hmcl)
@@ -2586,25 +2699,7 @@ pub async fn launch_minecraft(
         // prefer it over Axolotl's discovery.
         java
     } else {
-        let key = required_java_major(&version_info);
-
-        if let Some(java) = crate::api::jre::find_java_for_version(key).await? {
-            java
-        } else if let Some(java) =
-            crate::api::jre::find_compatible_java_for_version(key).await?
-        {
-            tracing::info!(
-                version = java.version,
-                java = java.path,
-                "Using a compatible Java runtime instead of the recommended version"
-            );
-            java
-        } else {
-            return Err(crate::ErrorKind::LauncherError(
-                "Missing correct java installation".to_string(),
-            )
-            .into());
-        }
+        ensure_launch_java(&version_info).await?
     };
 
     // Test jre version

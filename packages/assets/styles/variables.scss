@@ -65,6 +65,19 @@
     --color-blue-950: #112340;
     --color-blue: var(--color-blue-600);
 
+    --color-cyan-50: #ecfeff;
+    --color-cyan-100: #cffafe;
+    --color-cyan-200: #a5f3fc;
+    --color-cyan-300: #67e8f9;
+    --color-cyan-400: #22d3ee;
+    --color-cyan-500: #06b6d4;
+    --color-cyan-600: #0891b2;
+    --color-cyan-700: #0e7490;
+    --color-cyan-800: #155e75;
+    --color-cyan-900: #164e63;
+    --color-cyan-950: #083344;
+    --color-cyan: var(--color-cyan-600);
+
     --color-purple-50: #faf5ff;
     --color-purple-100: #f2e7ff;
     --color-purple-200: #e7d3ff;
@@ -156,6 +169,12 @@
     --color-blue-highlight: color-mix(
         in srgb,
         var(--color-blue-highlight-opaque) var(--opacity-ratio-keep-25, 25%),
+        transparent
+    );
+    --color-cyan-highlight-opaque: rgb(8 145 178);
+    --color-cyan-highlight: color-mix(
+        in srgb,
+        var(--color-cyan-highlight-opaque) var(--opacity-ratio-keep-25, 25%),
         transparent
     );
     --color-purple-highlight-opaque: rgb(142 50 243);
@@ -389,6 +408,19 @@ html {
     --color-blue-950: #152356;
     --color-blue: var(--color-blue-400);
 
+    --color-cyan-50: #ecfeff;
+    --color-cyan-100: #cffafe;
+    --color-cyan-200: #a5f3fc;
+    --color-cyan-300: #67e8f9;
+    --color-cyan-400: #22d3ee;
+    --color-cyan-500: #06b6d4;
+    --color-cyan-600: #0891b2;
+    --color-cyan-700: #0e7490;
+    --color-cyan-800: #155e75;
+    --color-cyan-900: #164e63;
+    --color-cyan-950: #083344;
+    --color-cyan: var(--color-cyan-400);
+
     --color-purple-50: #faf5ff;
     --color-purple-100: #f4e7ff;
     --color-purple-200: #ead4ff;
@@ -473,6 +505,12 @@ html {
     --color-blue-highlight: color-mix(
         in srgb,
         var(--color-blue-highlight-opaque) var(--opacity-ratio-keep-25, 25%),
+        transparent
+    );
+    --color-cyan-highlight-opaque: rgb(34 211 238);
+    --color-cyan-highlight: color-mix(
+        in srgb,
+        var(--color-cyan-highlight-opaque) var(--opacity-ratio-keep-25, 25%),
         transparent
     );
     --color-purple-highlight-opaque: rgb(199 138 255);
@@ -617,7 +655,15 @@ html {
     --color-gradient-button-bg: linear-gradient(180deg, #1b1b20 0%, #25262b 100%);
 }
 
-:is(.accent-pink, .accent-orange, .accent-green, .accent-blue, .accent-purple, .accent-custom) {
+:is(
+    .accent-pink,
+    .accent-orange,
+    .accent-green,
+    .accent-blue,
+    .accent-purple,
+    .accent-cyan,
+    .accent-custom
+) {
     --color-focus-ring: var(--color-brand);
     --brand-gradient-bg: linear-gradient(
         0deg,
@@ -666,6 +712,12 @@ html {
     --color-brand-shadow: color-mix(in srgb, var(--color-blue) 68%, transparent);
 }
 
+.accent-cyan {
+    --color-brand: var(--color-cyan);
+    --color-brand-highlight-opaque: var(--color-cyan-highlight-opaque);
+    --color-brand-shadow: color-mix(in srgb, var(--color-cyan) 68%, transparent);
+}
+
 .accent-purple {
     --color-brand: var(--color-purple);
     --color-brand-highlight-opaque: var(--color-purple-highlight-opaque);
@@ -673,7 +725,7 @@ html {
 }
 
 .accent-custom {
-    --color-brand: var(--custom-accent-light, var(--color-pink));
+    --color-brand: var(--custom-accent-light, var(--color-cyan));
     // A custom accent is not one of the palette tones, so the base is the accent
     // itself rather than a `<tone>-highlight-opaque`.
     --color-brand-highlight-opaque: var(--color-brand);
@@ -682,7 +734,7 @@ html {
 
 .dark-mode.accent-custom,
 .dark.accent-custom {
-    --color-brand: var(--custom-accent-dark, var(--color-pink));
+    --color-brand: var(--custom-accent-dark, var(--color-cyan));
 }
 
 // The one place `--color-brand-highlight` is defined: it mixes whichever base

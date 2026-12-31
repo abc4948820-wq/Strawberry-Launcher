@@ -122,6 +122,10 @@ const messages = defineMessages({
         id: 'app.appearance-settings.accent-color.pink',
         defaultMessage: 'Pink',
     },
+    accentColorCyan: {
+        id: 'app.appearance-settings.accent-color.cyan',
+        defaultMessage: 'Cyan',
+    },
     accentColorOrange: {
         id: 'app.appearance-settings.accent-color.orange',
         defaultMessage: 'Orange',
@@ -573,6 +577,7 @@ const accentColorOptions: Array<{
     color: string
     label: MessageDescriptor
 }> = [
+    { value: 'cyan', color: 'var(--color-cyan)', label: messages.accentColorCyan },
     { value: 'pink', color: 'var(--color-pink)', label: messages.accentColorPink },
     { value: 'orange', color: 'var(--color-orange)', label: messages.accentColorOrange },
     { value: 'green', color: 'var(--color-green)', label: messages.accentColorGreen },

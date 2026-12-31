@@ -29,7 +29,7 @@ internal static class NativeMethods
 public static class InstallerLogic
 {
     public const string AppName = "Strawberry Launcher";
-    public const string AppVersion = "1.12.8";
+    public const string AppVersion = "1.13.1";
     public const string ExeName = "StrawberryLauncher.exe";
     public const string DefaultUrl = "https://simplemcserver.com/api/download/launcher/windows/release";
     public const string Publisher = "Strawberry";

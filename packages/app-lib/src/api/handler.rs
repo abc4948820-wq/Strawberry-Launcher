@@ -446,7 +446,7 @@ fn no_control(value: &str) -> bool {
 fn valid_accent_color(value: &str) -> bool {
     matches!(
         value,
-        "pink" | "orange" | "green" | "blue" | "purple" | "system"
+        "cyan" | "pink" | "orange" | "green" | "blue" | "purple" | "system"
     ) || value.strip_prefix("custom:#").is_some_and(|hex| {
         hex.len() == 6 && hex.chars().all(|c| c.is_ascii_hexdigit())
     })

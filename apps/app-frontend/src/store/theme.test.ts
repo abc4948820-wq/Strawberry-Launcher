@@ -4,8 +4,10 @@
 import { expect, it } from 'vitest'
 
 import {
+    ACCENT_COLOR_OPTIONS,
     applySystemAccentHue,
     DEFAULT_CUSTOM_ACCENT_COLOR,
+    DEFAULT_THEME_STORE,
     deriveCustomThemeVariables,
     hexToHsl,
 } from './theme.ts'
@@ -59,4 +61,9 @@ it('steps raised surfaces toward white on dark palettes and black on light ones'
     expect(Number.parseInt(light['--surface-5'].slice(1), 16)).toBeLessThan(
         Number.parseInt(light['--surface-3'].slice(1), 16),
     )
+})
+
+it('defaults the accent color to cyan', () => {
+    expect(DEFAULT_THEME_STORE.selectedAccentColor).toBe('cyan')
+    expect(ACCENT_COLOR_OPTIONS).toContain('cyan')
 })
