@@ -1,4 +1,4 @@
-; Strawberry Launcher — NSIS 3.x (Unicode) graphical installer (Modern UI 2)
+﻿; Strawberry Launcher — NSIS 3.x (Unicode) graphical installer (Modern UI 2)
 ; Mirrors the DeepSeek Harness desktop installer flow:
 ; welcome -> install directory -> progress -> finish (with Run).
 ;
