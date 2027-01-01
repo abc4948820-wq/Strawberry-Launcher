@@ -3,6 +3,8 @@
 
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
+import { checkSiteLauncherUpdate, siteInstallMethod } from './site-updates'
+
 const mocks = vi.hoisted(() => ({
     invoke: vi.fn(),
     fetch: vi.fn(),
@@ -12,8 +14,6 @@ const mocks = vi.hoisted(() => ({
 vi.mock('@tauri-apps/api/core', () => ({ invoke: mocks.invoke }))
 vi.mock('@tauri-apps/plugin-http', () => ({ fetch: mocks.fetch }))
 vi.mock('@/helpers/utils.js', () => ({ getOS: mocks.getOS }))
-
-import { checkSiteLauncherUpdate, siteInstallMethod } from './site-updates'
 
 const config = {
     release_status: 'online',

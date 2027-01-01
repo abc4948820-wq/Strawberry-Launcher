@@ -56,3 +56,15 @@ it('keeps filling the content corner notch while the window frame owns ::after',
         frame.remove()
     }
 })
+
+it('clips the Linux document to the rounded window shape', () => {
+    document.documentElement.classList.add('linux-window-rounded')
+    try {
+        const style = getComputedStyle(document.body)
+        expect(style.borderTopLeftRadius).toBe('8px')
+        expect(style.clipPath).toContain('inset(0px round 8px)')
+        expect(style.overflow).toBe('hidden')
+    } finally {
+        document.documentElement.classList.remove('linux-window-rounded')
+    }
+})

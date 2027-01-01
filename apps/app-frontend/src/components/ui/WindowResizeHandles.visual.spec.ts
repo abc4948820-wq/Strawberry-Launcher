@@ -4,6 +4,8 @@
 import { mount } from '@vue/test-utils'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
+import WindowResizeHandles from './WindowResizeHandles.vue'
+
 const mocks = vi.hoisted(() => ({
     startResizeDragging: vi.fn(),
 }))
@@ -13,8 +15,6 @@ vi.mock('@tauri-apps/api/window', () => ({
         startResizeDragging: mocks.startResizeDragging,
     }),
 }))
-
-import WindowResizeHandles from './WindowResizeHandles.vue'
 
 describe('WindowResizeHandles', () => {
     beforeEach(() => {

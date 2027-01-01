@@ -437,7 +437,7 @@ async fn linux_impl(
                 "This Linux installation has no supported package manager."
                     .to_string()
             })?;
-            crate::updater_impl::install_linux_package(installer, data)
+            crate::install_linux_package(installer, data)
                 .await
                 .map_err(|error| error.to_string())?;
 
@@ -610,7 +610,7 @@ fn extract_linux_archive(
     for index in 0..archive.len() {
         let entry =
             archive.by_index(index).map_err(|error| error.to_string())?;
-        let name = entry.name().to_string();
+        let name = entry.name().map_err(|error| error.to_string())?.to_string();
         if !is_safe_linux_archive_name(&name) {
             return Err(format!(
                 "The Linux update archive contains an unexpected path: {name}"
@@ -804,6 +804,15 @@ try {{
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[cfg(windows)]
+    #[test]
+    fn windows_uses_the_site_zip_archive() {
+        let target = site_update_target_for(crate::UpdateMethod::Updater);
+        assert!(target.supported);
+        assert_eq!(target.platform, "windows");
+        assert_eq!(target.package_type.as_deref(), Some("zip"));
+    }
 
     #[test]
     fn parses_distribution_identity_from_os_release() {

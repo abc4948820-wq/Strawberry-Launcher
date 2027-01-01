@@ -185,6 +185,7 @@ import {
 } from '@/helpers/shortcut-actions'
 import { resolveAllBindings } from '@/helpers/shortcut-bindings'
 import { getSidebarExpanded, setSidebarExpanded } from '@/helpers/sidebar-state.ts'
+import { checkSiteLauncherUpdate } from '@/helpers/site-updates'
 import { createStartupProgress } from '@/helpers/startup-progress'
 import { type DirectoryMoveWarning, initialize_state, set_discord_activity } from '@/helpers/state'
 import { applyThemeRuntime, reapplyThemeRuntime } from '@/helpers/theme-pack-runtime'
@@ -213,7 +214,6 @@ import {
     createWindowAppearanceController,
     type WindowFrameResult,
 } from '@/helpers/window-appearance'
-import { checkSiteLauncherUpdate } from '@/helpers/site-updates'
 import { start_join_server, start_join_singleplayer_world } from '@/helpers/worlds.ts'
 import { applyLocalePreference, setFollowSystemLocale } from '@/i18n.config'
 import {
