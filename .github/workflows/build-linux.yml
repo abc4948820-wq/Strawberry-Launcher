@@ -1,0 +1,287 @@
+name: Build Strawberry Launcher Linux packages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SQLX_OFFLINE: 'true'
+  AXOLOTL_SKIP_BLOCKBENCH_BUILD: '1'
+  CARGO_HTTP_MULTIPLEXING: 'false'
+  CARGO_HTTP_TIMEOUT: '120'
+  CARGO_PROFILE_RELEASE_LTO: 'false'
+
+jobs:
+  packages:
+    name: Linux deb and rpm
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      CARGO_BUILD_JOBS: '4'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Prepare Gradle wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          path = Path('packages/app-lib/java/gradlew')
+          path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+          PY
+          chmod +x packages/app-lib/java/gradlew
+
+      - name: Install Linux build dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y \
+            libwebkit2gtk-4.1-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            patchelf \
+            xdg-utils \
+            libxdo-dev \
+            libssl-dev \
+            libgtk-3-dev \
+            mold \
+            rpm
+
+      - name: Install Rust toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.95.0 --profile minimal
+          rustup default 1.95.0
+          rustc --version
+
+      - name: Install JavaScript dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Apply private build credentials
+        env:
+          STRAWBERRY_CREDENTIALS_JSON: ${{ secrets.STRAWBERRY_CREDENTIALS_JSON }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          credentials = json.loads(os.environ['STRAWBERRY_CREDENTIALS_JSON'])
+
+          replacements = {
+              'packages/app-lib/src/state/minecraft_auth.rs': [
+                  ('"在这里填写你的微软 Azure 应用（客户端）ID"', f'"{credentials["MS_CLIENT_ID"]}"'),
+                  ('"在这里填写你的微软 Azure 应用客户端密钥；如果使用公共客户端可留空"', f'"{credentials["MS_CLIENT_SECRET"]}"'),
+              ],
+              'packages/app-lib/src/api/ai.rs': [
+                  ('"在这里填写你的 GitHub Copilot OAuth Client ID"', f'"{credentials["COPILOT_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 OpenAI/ChatGPT OAuth Client ID"', f'"{credentials["OPENAI_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 xAI/Grok OAuth Client ID"', f'"{credentials["XAI_CLIENT_ID"]}"'),
+              ],
+              'packages/app-lib/src/state/discord.rs': [
+                  ('DiscordIpcClient::new("在这里填写你的 Discord 应用 ID")', f'DiscordIpcClient::new("{credentials["DISCORD_APP_ID"]}")'),
+              ],
+              'packages/app-lib/src/api/third_party_accounts.rs': [
+                  ('const CLIENT_ID: &str = "在这里填写你的第三方账号 OAuth Client ID";', f'const CLIENT_ID: &str = "{credentials["THIRD_PARTY_CLIENT_ID"]}";'),
+              ],
+              'packages/app-lib/src/api/translation.rs': [
+                  ('"在这里填写你的 Google Translate API Key"', f'"{credentials["GOOGLE_TRANSLATE_API_KEY"]}"'),
+              ],
+          }
+
+          for name, pairs in replacements.items():
+              path = Path(name)
+              text = path.read_text(encoding='utf-8')
+              for old, new in pairs:
+                  if old not in text:
+                      raise SystemExit(f'Missing placeholder in {name}')
+                  text = text.replace(old, new, 1)
+              path.write_text(text, encoding='utf-8')
+          PY
+
+      - name: Build Linux .deb
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/axolotl/tauri.mjs build --ci --bundles deb --config tauri-release.conf.json
+
+      - name: Build Linux .rpm (optional)
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/axolotl/tauri.mjs build --ci --bundles rpm --config tauri-release.conf.json
+
+      - name: Stage Linux packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          deb="$(find target/release/bundle/deb -maxdepth 1 -name '*.deb' -print -quit)"
+          test -n "$deb"
+          mkdir -p dist/linux-packages
+          cp "$deb" dist/linux-packages/StrawberryLauncher.deb
+          rpm="$(find target/release/bundle/rpm -maxdepth 1 -name '*.rpm' -print -quit 2>/dev/null || true)"
+          if [ -n "$rpm" ]; then
+            cp "$rpm" dist/linux-packages/StrawberryLauncher.rpm
+          else
+            echo "RPM package was not produced; continuing with the .deb package."
+          fi
+          ls -lh dist/linux-packages
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-packages
+          path: dist/linux-packages/*
+          if-no-files-found: error
+          retention-days: 7
+
+  appimage:
+    name: Linux AppImage
+    runs-on: ubuntu-22.04
+    timeout-minutes: 150
+    continue-on-error: true
+    env:
+      CARGO_BUILD_JOBS: '4'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Prepare Gradle wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          path = Path('packages/app-lib/java/gradlew')
+          path.write_bytes(path.read_bytes().replace(b'\r\n', b'\n'))
+          PY
+          chmod +x packages/app-lib/java/gradlew
+
+      - name: Install Linux AppImage build dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y \
+            libwebkit2gtk-4.1-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            patchelf \
+            xdg-utils \
+            libxdo-dev \
+            libssl-dev \
+            libgtk-3-dev \
+            mold \
+            libfuse2 \
+            file
+
+      - name: Install Rust toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.95.0 --profile minimal
+          rustup default 1.95.0
+          rustc --version
+
+      - name: Install JavaScript dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Apply private build credentials
+        env:
+          STRAWBERRY_CREDENTIALS_JSON: ${{ secrets.STRAWBERRY_CREDENTIALS_JSON }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          credentials = json.loads(os.environ['STRAWBERRY_CREDENTIALS_JSON'])
+
+          replacements = {
+              'packages/app-lib/src/state/minecraft_auth.rs': [
+                  ('"在这里填写你的微软 Azure 应用（客户端）ID"', f'"{credentials["MS_CLIENT_ID"]}"'),
+                  ('"在这里填写你的微软 Azure 应用客户端密钥；如果使用公共客户端可留空"', f'"{credentials["MS_CLIENT_SECRET"]}"'),
+              ],
+              'packages/app-lib/src/api/ai.rs': [
+                  ('"在这里填写你的 GitHub Copilot OAuth Client ID"', f'"{credentials["COPILOT_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 OpenAI/ChatGPT OAuth Client ID"', f'"{credentials["OPENAI_CLIENT_ID"]}"'),
+                  ('"在这里填写你的 xAI/Grok OAuth Client ID"', f'"{credentials["XAI_CLIENT_ID"]}"'),
+              ],
+              'packages/app-lib/src/state/discord.rs': [
+                  ('DiscordIpcClient::new("在这里填写你的 Discord 应用 ID")', f'DiscordIpcClient::new("{credentials["DISCORD_APP_ID"]}")'),
+              ],
+              'packages/app-lib/src/api/third_party_accounts.rs': [
+                  ('const CLIENT_ID: &str = "在这里填写你的第三方账号 OAuth Client ID";', f'const CLIENT_ID: &str = "{credentials["THIRD_PARTY_CLIENT_ID"]}";'),
+              ],
+              'packages/app-lib/src/api/translation.rs': [
+                  ('"在这里填写你的 Google Translate API Key"', f'"{credentials["GOOGLE_TRANSLATE_API_KEY"]}"'),
+              ],
+          }
+
+          for name, pairs in replacements.items():
+              path = Path(name)
+              text = path.read_text(encoding='utf-8')
+              for old, new in pairs:
+                  if old not in text:
+                      raise SystemExit(f'Missing placeholder in {name}')
+                  text = text.replace(old, new, 1)
+              path.write_text(text, encoding='utf-8')
+          PY
+
+      - name: Build Linux AppImage
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/axolotl/tauri.mjs build --ci --bundles appimage --config tauri-release.conf.json
+
+      - name: Stage AppImage
+        shell: bash
+        run: |
+          set -euo pipefail
+          appimage="$(find target/release/bundle/appimage -maxdepth 1 -name '*.AppImage' -print -quit)"
+          test -n "$appimage"
+          mkdir -p dist
+          cp "$appimage" dist/StrawberryLauncher.AppImage
+          chmod +x dist/StrawberryLauncher.AppImage
+          ls -lh dist/StrawberryLauncher.AppImage
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-appimage
+          path: dist/StrawberryLauncher.AppImage
+          if-no-files-found: error
+          retention-days: 7

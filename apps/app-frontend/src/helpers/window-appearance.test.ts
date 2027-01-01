@@ -93,6 +93,28 @@ it('native decorations and maximization suppress CSS, then restoration reapplies
     expect(border).toBe(true)
 })
 
+it('keeps the Linux custom-frame contour even when transparency is disabled', async () => {
+    let border = false
+    const controller = createWindowAppearanceController(
+        async () => {},
+        async () => ({ cssBorder: true, warnings: [] }),
+        (enabled) => {
+            border = enabled
+        },
+        () => {},
+    )
+
+    await controller.update({ ...transparent, os: 'Linux', transparent: false })
+    expect(border).toBe(true)
+    await controller.update({
+        ...transparent,
+        os: 'Linux',
+        transparent: false,
+        decorated: true,
+    })
+    expect(border).toBe(false)
+})
+
 it('a frame failure leaves CSS disabled and later updates still run', async () => {
     let fail = true
     let border = true

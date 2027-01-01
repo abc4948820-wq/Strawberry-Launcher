@@ -1185,6 +1185,7 @@ fn main() {
             remove_enqueued_update,
             set_restart_after_pending_update,
             site_update::install_site_update,
+            site_update::get_site_update_target,
             is_apt_linux,
             toggle_decorations,
             set_transparent_window_frame,

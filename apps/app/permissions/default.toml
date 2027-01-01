@@ -24,6 +24,7 @@ permissions = [
   "allow-remove-enqueued-update",
   "allow-set-restart-after-pending-update",
   "allow-install-site-update",
+  "allow-get-site-update-target",
   "allow-is-apt-linux",
   "allow-toggle-decorations",
   "allow-set-transparent-window-frame",

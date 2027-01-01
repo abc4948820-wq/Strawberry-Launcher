@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Axolotl Team
 // SPDX-License-Identifier: GPL-3.0-only
 
+import { invoke } from '@tauri-apps/api/core'
 import { fetch as tauriFetch } from '@tauri-apps/plugin-http'
 
 import type { UpdateChannel } from '@/helpers/settings'
@@ -16,6 +17,15 @@ export interface LauncherSiteConfig {
     releaseVer: string
     rcVer: string
     betaVer: string
+}
+
+export interface SiteUpdateTarget {
+    supported: boolean
+    platform: string
+    systemName: string
+    systemVersion: string
+    packageType?: string | null
+    reason?: string | null
 }
 
 interface ParsedVersion {
@@ -42,10 +52,20 @@ export function latestVersionForChannel(
     return channel === 'beta' ? config.betaVer : config.releaseVer
 }
 
+export function siteInstallMethod(
+    target: Pick<SiteUpdateTarget, 'supported'> | null | undefined,
+    operatingSystem: string,
+): 'site' | 'manual' {
+    if (target) {
+        return target.supported ? 'site' : 'manual'
+    }
+    // Older backends only supported Windows in-launcher updates. Keep that
+    // behavior as a fallback if the target probe is unavailable.
+    return operatingSystem.startsWith('Windows') ? 'site' : 'manual'
+}
+
 function parseVersion(value: string): ParsedVersion | null {
-    const match = value
-        .trim()
-        .match(/^v?(\d+)\.(\d+)\.(\d+)(?:[-+\s](.+))?$/i)
+    const match = value.trim().match(/^v?(\d+)\.(\d+)\.(\d+)(?:[-+\s](.+))?$/i)
     if (!match) {
         return null
     }
@@ -87,8 +107,9 @@ export function compareLauncherVersions(left: string, right: string): number {
  * Checks the public website config used by simplemcserver.com. The signed
  * Tauri updater manifest is preferred when available; this is the fallback
  * for builds whose server only publishes launcher versions in the site
- * config. Site-detected updates open the download page instead of replacing
- * the installed binary automatically.
+ * config. The backend reports whether this installation can replace itself
+ * and which Linux package format it needs, so compatible installs can update
+ * inside the launcher.
  */
 export async function checkSiteLauncherUpdate(
     channel: UpdateChannel,
@@ -100,9 +121,9 @@ export async function checkSiteLauncherUpdate(
         return null
     }
 
-    const installMethod = (await getOS().catch(() => '')).startsWith('Windows')
-        ? 'site'
-        : 'manual'
+    const target = await invoke<SiteUpdateTarget>('get_site_update_target').catch(() => null)
+    const operatingSystem = target ? '' : await getOS().catch(() => '')
+    const installMethod = siteInstallMethod(target, operatingSystem)
 
     return {
         rid: -1,

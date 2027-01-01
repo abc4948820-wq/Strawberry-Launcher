@@ -44,7 +44,7 @@ export function createWindowAppearanceController(
                     if (request === revision && !disposed) {
                         publishBorder(
                             result.cssBorder &&
-                                state.transparent &&
+                                (state.transparent || state.os === 'Linux') &&
                                 !state.decorated &&
                                 !state.maximized,
                         )

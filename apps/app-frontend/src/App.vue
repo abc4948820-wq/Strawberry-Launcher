@@ -65,6 +65,7 @@ import {
     provide,
     ref,
     watch,
+    watchEffect,
 } from 'vue'
 import { type RouteLocationNormalizedLoaded, RouterView, useRoute, useRouter } from 'vue-router'
 
@@ -111,6 +112,7 @@ import { themeSuiteMessages } from '@/components/ui/settings/theme-suite/message
 import SplashScreen from '@/components/ui/SplashScreen.vue'
 import UnsavedSelectionModal from '@/components/ui/UnsavedSelectionModal.vue'
 import WindowControls from '@/components/ui/WindowControls.vue'
+import WindowResizeHandles from '@/components/ui/WindowResizeHandles.vue'
 import { useInstanceListUpdates } from '@/composables/instances/use-instance-list'
 import { useCheckDisableMouseover } from '@/composables/macCssFix.js'
 import { isOfflineAccountRestrictedError } from '@/composables/useAntiPiracyStatus'
@@ -462,6 +464,12 @@ const isDevEnvironment = ref(false)
 const isMaximized = ref(false)
 const appearanceReady = ref(false)
 const cssWindowBorder = ref(false)
+watchEffect(() => {
+    document.documentElement.classList.toggle(
+        'linux-window-rounded',
+        os.value === 'Linux' && !nativeDecorations.value && !isMaximized.value,
+    )
+})
 const windowAppearance = createWindowAppearanceController(
     async (state) => {
         if (state.os === 'Linux') return
@@ -474,7 +482,7 @@ const windowAppearance = createWindowAppearanceController(
     },
     (state) =>
         invoke<WindowFrameResult>('set_transparent_window_frame', {
-            enabled: state.transparent,
+            enabled: state.transparent || state.os === 'Linux',
         }),
     (enabled) => {
         cssWindowBorder.value = enabled
@@ -990,6 +998,7 @@ onUnmounted(async () => {
     if (maximizedStateTimer) clearTimeout(maximizedStateTimer)
     unlistenWindowResize?.()
     stopNativeTrafficLightAnchorTracking()
+    document.documentElement.classList.remove('linux-window-rounded')
     window.removeEventListener('keydown', handleGlobalKeydown, true)
     window.removeEventListener('mousedown', handleShortcutMouse, true)
     window.removeEventListener('wheel', handleShortcutWheel, { capture: true })
@@ -1685,6 +1694,7 @@ async function setupApp(directoryMoveWarning?: DirectoryMoveWarning | null) {
 
     nativeDecorations.value = native_decorations
     if (os.value !== 'MacOS') await getCurrentWindow().setDecorations(native_decorations)
+    if (os.value === 'Linux') await getCurrentWindow().setResizable(true)
 
     themeStore.setThemeState(theme)
     await initializeSystemAccentColor()
@@ -3243,14 +3253,20 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
             'is-maximized': isMaximized,
             'has-native-decorations': nativeDecorations,
             'has-css-window-border': cssWindowBorder,
+            'linux-window': os === 'Linux',
         }"
     >
+        <WindowResizeHandles
+            :enabled="os === 'Linux' && !nativeDecorations && !isMaximized && appearanceReady"
+        />
         <McpConnectionOverlay
             :rounded="
                 !isMaximized &&
+                !nativeDecorations &&
                 !!(
                     (themeStore.customBackgroundPath && !themeStore.transparentBackground) ||
-                    (themeStore.transparentBackground && !nativeDecorations)
+                    themeStore.transparentBackground ||
+                    os === 'Linux'
                 )
             "
         />
@@ -3943,6 +3959,12 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
         clip-path: inset(0 round 8px);
         overflow: hidden;
     }
+}
+
+.app-grid-layout.linux-window:not(.is-maximized):not(.has-native-decorations) {
+    border-radius: 8px;
+    clip-path: inset(0 round 8px);
+    overflow: hidden;
 }
 
 .app-grid-layout.has-custom-background {

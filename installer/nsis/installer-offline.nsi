@@ -11,7 +11,7 @@ Unicode true
 !include "nsDialogs.nsh"
 
 !define APP_NAME "Strawberry Launcher"
-!define APP_VERSION "1.13.1"
+!define APP_VERSION "1.14.0"
 !define APP_ID "com.simplemcserver.strawberrylauncher"
 !define APP_EXE "StrawberryLauncher.exe"
 !define APP_UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\StrawberryLauncher"
@@ -50,11 +50,11 @@ UninstPage custom un.CleanupOptionsShow un.CleanupOptionsLeave
 
 !insertmacro MUI_LANGUAGE "SimpChinese"
 
-VIProductVersion "1.13.1.0"
+VIProductVersion "1.14.0.0"
 VIAddVersionKey "ProductName" "Strawberry Launcher"
-VIAddVersionKey "ProductVersion" "1.13.1"
+VIAddVersionKey "ProductVersion" "1.14.0"
 VIAddVersionKey "FileDescription" "Strawberry Launcher 安装程序"
-VIAddVersionKey "FileVersion" "1.13.1"
+VIAddVersionKey "FileVersion" "1.14.0"
 VIAddVersionKey "LegalCopyright" "GPL-3.0"
 
 Function .onInit

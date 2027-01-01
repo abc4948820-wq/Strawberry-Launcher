@@ -1068,8 +1068,8 @@ pub enum UpdateMethod {
 }
 
 /// Package name of the launcher in both the .deb and the .rpm: the Tauri
-/// bundler kebab-cases the product name ("Axolotl Launcher").
-const PACKAGE_NAME: &str = "axolotl-launcher";
+/// bundler kebab-cases the product name ("Strawberry Launcher").
+const PACKAGE_NAME: &str = "strawberry-launcher";
 
 /// The package manager command that installs an update package.
 pub struct PackageInstaller {
@@ -2060,6 +2060,11 @@ mod tests {
             std::path::Path::new("/home/me/Applications/Axolotl Launcher")
         ));
         assert!(!dpkg_list_contains("", std::path::Path::new("/usr/bin/x")));
+    }
+
+    #[test]
+    fn linux_package_name_matches_the_strawberry_bundle() {
+        assert_eq!(PACKAGE_NAME, "strawberry-launcher");
     }
 
     #[test]

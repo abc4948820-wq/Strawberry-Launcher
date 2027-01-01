@@ -42,3 +42,19 @@
     pointer-events: none;
     box-shadow: inset 0 0 0 1px var(--surface-5);
 }
+
+/*
+ * Linux has no native window clipping for undecorated windows, so clip the
+ * document itself. This also rounds the custom-background layer, which lives
+ * outside the app grid, while preserving the same radius as the Windows frame.
+ */
+html.linux-window-rounded,
+html.linux-window-rounded body {
+    background-color: transparent;
+}
+
+html.linux-window-rounded body {
+    border-radius: 8px;
+    clip-path: inset(0 round 8px);
+    overflow: hidden;
+}

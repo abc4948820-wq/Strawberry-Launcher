@@ -30,6 +30,48 @@ export const ANNOUNCEMENT_CHANGE_TYPES: readonly AnnouncementChangeType[] = [
 
 export const launcherAnnouncements: readonly LauncherAnnouncement[] = [
     {
+        id: 'launcher-1.14.0',
+        version: '1.14.0',
+        publishedAt: '2027-01-01',
+        title: {
+            'en-US': 'Strawberry Launcher 1.14.0',
+            'zh-CN': 'Strawberry Launcher 1.14.0',
+        },
+        changes: {
+            added: [
+                {
+                    'en-US':
+                        'Linux can now download and install updates inside the launcher and restart automatically. The launcher detects the Linux distribution, version, and installed package format (.deb, .rpm, or AppImage), then downloads the matching package.',
+                    'zh-CN':
+                        'Linux 版现在可以在启动器内下载并安装更新，完成后自动重启；启动器会自动识别 Linux 发行版、系统版本和安装包类型（.deb、.rpm 或 AppImage），并下载匹配的更新包。',
+                },
+                {
+                    'en-US': 'Linux windows can now be resized by dragging any edge or corner.',
+                    'zh-CN': 'Linux 窗口现在可以通过拖动任意边缘或角落来调整大小。',
+                },
+            ],
+            changed: [
+                {
+                    'en-US': 'Linux windows now use rounded corners to match the Windows version.',
+                    'zh-CN': 'Linux 窗口现在和 Windows 版一样使用圆角。',
+                },
+            ],
+            fixed: [
+                {
+                    'en-US':
+                        'Fixed Linux in-app updates not recognizing official packages after the package name changed to strawberry-launcher.',
+                    'zh-CN':
+                        '修复 Linux 应用内更新在包名改为 strawberry-launcher 后无法识别官方安装包的问题。',
+                },
+                {
+                    'en-US':
+                        'Fixed Linux windows without native decorations being unable to resize.',
+                    'zh-CN': '修复 Linux 窗口在关闭系统标题栏后无法调整大小的问题。',
+                },
+            ],
+        },
+    },
+    {
         id: 'launcher-1.13.1',
         version: '1.13.1',
         publishedAt: '2026-12-31',
