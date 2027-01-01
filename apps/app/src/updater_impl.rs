@@ -1374,7 +1374,7 @@ fn write_package_exclusively(
 #[cfg(test)]
 mod tests {
     use super::{
-        LinuxHost, UPDATE_SERVER_API, UpdateMethod, VersionEntry,
+        LinuxHost, PACKAGE_NAME, UPDATE_SERVER_API, UpdateMethod, VersionEntry,
         dpkg_list_contains, github_release_artifact_url, linux_update_method,
         select_package_artifact, select_portable_artifact,
         select_update_artifact, update_artifact_url, update_endpoint,
